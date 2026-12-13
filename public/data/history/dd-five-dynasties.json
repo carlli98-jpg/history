@@ -1,0 +1,8026 @@
+{
+  "entries": [
+    {
+      "id": "dd-fd-1",
+      "sortYear": 907,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "907–912 CE",
+        "en": "907–912 CE"
+      },
+      "dynasty": {
+        "zh": "後梁・太祖 朱溫",
+        "en": "Emperor Taizu of Later Liang (Zhu Wen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "朱溫",
+          "en": "Emperor Taizu of Later Liang"
+        },
+        "wiki": {
+          "zh": "朱溫",
+          "en": "Zhu_Wen"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "代唐建後梁、開啟五代十國與遭次子弒殺",
+          "en": "Ends Tang, Founds Later Liang & Opens Five Dynasties"
+        },
+        "detail": {
+          "zh": "原為黃巢部將降唐，907 CE 逼唐哀帝禪位建後梁定都開封；連年與晉王李克用血戰，晚年荒淫遭次子朱友珪弒殺。",
+          "en": "Former Huang Chao rebel who ended Tang in 907 CE to found Later Liang at Kaifeng; murdered by his own son in 912 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後梁",
+              "en": "Later Liang"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "白馬之禍",
+              "en": "White Horse Station Massacre"
+            },
+            "wiki": {
+              "zh": "白馬之禍",
+              "en": "Westbury_White_Horse"
+            }
+          },
+          {
+            "label": {
+              "zh": "汴州開封始為中原國都",
+              "en": "Kaifeng"
+            },
+            "wiki": {
+              "zh": "開封市",
+              "en": "Kaifeng"
+            }
+          },
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "岐",
+              "en": "Qi"
+            },
+            "wiki": {
+              "zh": "岐",
+              "en": "Qi_(Li_Maozhen's_state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "梁晉爭霸",
+              "en": "Jin–Later Liang War"
+            },
+            "wiki": {
+              "zh": "梁晋争霸",
+              "en": "Later_Liang–Jin_War"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "諾曼第公國建立（911 CE）",
+          "en": "Founding of Duchy of Normandy (911 CE)"
+        },
+        "detail": {
+          "zh": "法王將諾曼第封予維京領袖羅洛，日後深刻影響英法歷史。",
+          "en": "Viking leader Rollo received Normandy from France in 911 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "諾曼第公國",
+              "en": "Duchy of Normandy"
+            },
+            "wiki": {
+              "zh": "諾曼第公國",
+              "en": "Duchy_of_Normandy"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖克萊爾埃普特條約",
+              "en": "Treaty of Saint-Clair-sur-Epte"
+            },
+            "wiki": {
+              "zh": "埃普特河畔圣克莱尔条约",
+              "en": "Treaty_of_Saint-Clair-sur-Epte"
+            }
+          },
+          {
+            "label": {
+              "zh": "維京時代",
+              "en": "Viking Age"
+            },
+            "wiki": {
+              "zh": "維京時代",
+              "en": "Viking_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "維京領袖羅洛受封諾曼第公爵",
+              "en": "Rollo"
+            },
+            "wiki": {
+              "zh": "羅洛",
+              "en": "Rollo"
+            }
+          },
+          {
+            "label": {
+              "zh": "諾曼人",
+              "en": "Normans"
+            },
+            "wiki": {
+              "zh": "諾曼人",
+              "en": "Normans"
+            }
+          },
+          {
+            "label": {
+              "zh": "維京人",
+              "en": "Vikings"
+            },
+            "wiki": {
+              "zh": "維京人",
+              "en": "Vikings"
+            }
+          },
+          {
+            "label": {
+              "zh": "諾曼第大區",
+              "en": "Normandy"
+            },
+            "wiki": {
+              "zh": "諾曼第大區",
+              "en": "Normandy_(administrative_region)"
+            }
+          },
+          {
+            "label": {
+              "zh": "諾曼第公爵",
+              "en": "Duke of Normandy"
+            },
+            "wiki": {
+              "zh": "諾曼第公爵",
+              "en": "Duke_of_Normandy"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom of England"
+            },
+            "wiki": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "諾曼第王朝",
+              "en": "House of Normandy"
+            },
+            "wiki": {
+              "zh": "诺曼底王朝",
+              "en": "House_of_Normandy"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國—法國關係",
+              "en": "France–United Kingdom relations"
+            },
+            "wiki": {
+              "zh": "英國—法國關係",
+              "en": "France–United_Kingdom_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐特維爾家族",
+              "en": "Hauteville family"
+            },
+            "wiki": {
+              "zh": "歐特維爾家族",
+              "en": "Hauteville_family"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭歷史",
+              "en": "history of England"
+            },
+            "wiki": {
+              "zh": "英格蘭歷史",
+              "en": "History_of_England"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "張延朗",
+            "en": "Zhang Yanlang"
+          },
+          "wiki": {
+            "zh": "张延朗",
+            "en": "Zhang_Yanlang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "敬翔",
+            "en": "Jing Xiang"
+          },
+          "wiki": {
+            "zh": "敬翔",
+            "en": "Jing_Xiang_(politician)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱友珪",
+            "en": "Zhu Yougui"
+          },
+          "wiki": {
+            "zh": "朱友珪",
+            "en": "Zhu_Yougui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱溫",
+            "en": "Emperor Taizu of Later Liang"
+          },
+          "wiki": {
+            "zh": "朱溫",
+            "en": "Zhu_Wen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李克用",
+            "en": "Li Keyong"
+          },
+          "wiki": {
+            "zh": "李克用",
+            "en": "Li_Keyong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Li Siyuan"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Li_Siyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "查理三世",
+            "en": "Charles the Simple"
+          },
+          "wiki": {
+            "zh": "查理三世_(西法蘭克)",
+            "en": "Charles_the_Simple"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "羅洛",
+            "en": "Rollo"
+          },
+          "wiki": {
+            "zh": "羅洛",
+            "en": "Rollo"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "馬紹宏",
+            "en": "Ma Shaohong"
+          },
+          "wiki": {
+            "zh": "马绍宏",
+            "en": "Ma_Shaohong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "朱溫定都開封（汴州），開啟北宋沿用開封為都的地理先河。",
+        "en": "Making Kaifeng his capital set the stage for Northern Song's metropolitan hub."
+      },
+      "impact": {
+        "zh": "代唐建後梁並定都開封（汴州），正式開啟五代十國軍閥更迭格局，亦確立開封作為北宋以後中原運河都城的地理地位。",
+        "en": "Founded Later Liang at Kaifeng in 907 CE, inaugurating the Five Dynasties era and elevating Kaifeng as a major canal-linked capital."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "諾曼第大區",
+            "en": "Normandy"
+          },
+          "wiki": {
+            "zh": "諾曼第大區",
+            "en": "Normandy_(administrative_region)"
+          },
+          "lat": 49.1833,
+          "lng": -0.35
+        },
+        {
+          "name": {
+            "zh": "英格蘭歷史",
+            "en": "history of England"
+          },
+          "wiki": {
+            "zh": "英格蘭歷史",
+            "en": "History_of_England"
+          },
+          "lat": 53.0,
+          "lng": -1.0
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-19",
+        "dd-fd-18",
+        "dd-fd-11"
+      ]
+    },
+    {
+      "id": "dd-fd-2",
+      "sortYear": 913,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society"
+      ],
+      "year": {
+        "zh": "913–923 CE",
+        "en": "913–923 CE"
+      },
+      "dynasty": {
+        "zh": "後梁・末帝 朱友貞",
+        "en": "Zhu Youzhen (Later Liang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "朱友貞",
+          "en": "Zhu Youzhen"
+        },
+        "wiki": {
+          "zh": "朱友貞",
+          "en": "Zhu_Youzhen"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "誅兄奪位、黃河對峙十年與李存勖滅梁",
+          "en": "Ten-Year Yellow River War & Fall to Later Tang"
+        },
+        "detail": {
+          "zh": "發動兵變誅除弒父兄長朱友珪即位，與後唐李存勖夾黃河血戰十年，923 CE 李存勖奇襲開封，末帝命部下刺殺自己，後梁亡。",
+          "en": "Fought a decade-long war along the Yellow River against Li Cunxu before ordering his own death when Kaifeng fell in 923 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後梁",
+              "en": "Later Liang"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "朱友貞",
+              "en": "Later Liang–Jin wars"
+            },
+            "wiki": {
+              "zh": "朱友貞",
+              "en": "Zhu_Youzhen"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "王彥章鐵槍猛將",
+              "en": "Wang Yanzhang"
+            },
+            "wiki": {
+              "zh": "王彦章",
+              "en": "Wang_Yanzhang"
+            }
+          },
+          {
+            "label": {
+              "zh": "河東晉軍與汴梁軍黃河決戰",
+              "en": "Later Liang (Five Dynasties)"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃河",
+              "en": "Yellow River"
+            },
+            "wiki": {
+              "zh": "黃河",
+              "en": "Yellow_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "岐",
+              "en": "Qi"
+            },
+            "wiki": {
+              "zh": "岐",
+              "en": "Qi_(Li_Maozhen's_state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "南唐",
+              "en": "Southern Tang"
+            },
+            "wiki": {
+              "zh": "南唐",
+              "en": "Southern_Tang"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "朝鮮半島",
+          "en": "Korea"
+        },
+        "title": {
+          "zh": "高麗王朝建立（918 CE）",
+          "en": "Founding of Goryeo Dynasty (918 CE)"
+        },
+        "detail": {
+          "zh": "王建建立高麗王朝，並將於 936 CE 重新統一朝鮮半島。",
+          "en": "Wang Geon founded Goryeo in 918 CE, soon reunifying Korea."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "高麗王朝",
+              "en": "Goryeo"
+            },
+            "wiki": {
+              "zh": "高麗王朝",
+              "en": "Goryeo"
+            }
+          },
+          {
+            "label": {
+              "zh": "後三國時代",
+              "en": "Later Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "後三國時代",
+              "en": "Later_Three_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮半島歷史",
+              "en": "History of Korea"
+            },
+            "wiki": {
+              "zh": "朝鮮半島歷史",
+              "en": "History_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "高麗太祖王建建都開城",
+              "en": "Taejo of Goryeo"
+            },
+            "wiki": {
+              "zh": "高麗太祖",
+              "en": "Taejo_of_Goryeo"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮半島再度統一 (936 CE)",
+              "en": "Korea"
+            },
+            "wiki": {
+              "zh": "朝鮮_(地區)",
+              "en": "Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國時代",
+              "en": "Three Kingdoms of Korea"
+            },
+            "wiki": {
+              "zh": "三国时代_(朝鲜半岛)",
+              "en": "Three_Kingdoms_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮戲劇",
+              "en": "theater in Korea"
+            },
+            "wiki": {
+              "zh": "朝鲜戏剧",
+              "en": "Theater_in_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "南北國時代",
+              "en": "North South States Period"
+            },
+            "wiki": {
+              "zh": "南北國時代",
+              "en": "Northern_and_Southern_States_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "高句麗",
+              "en": "Goguryeo"
+            },
+            "wiki": {
+              "zh": "高句麗",
+              "en": "Goguryeo"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐朝與新羅的戰爭",
+              "en": "Silla–Tang War"
+            },
+            "wiki": {
+              "zh": "唐朝與新羅的戰爭",
+              "en": "Silla–Tang_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "百濟",
+              "en": "Baekje"
+            },
+            "wiki": {
+              "zh": "百濟",
+              "en": "Paekche"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮繪畫",
+              "en": "Korean painting"
+            },
+            "wiki": {
+              "zh": "朝鲜绘画",
+              "en": "Korean_painting"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "朱友貞",
+            "en": "Zhu Youzhen"
+          },
+          "wiki": {
+            "zh": "朱友貞",
+            "en": "Zhu_Youzhen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Emperor Mingzong of Later Tang"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Emperor_Mingzong_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李存勖",
+            "en": "Emperor Zhuangzong of Later Tang"
+          },
+          "wiki": {
+            "zh": "李存勖",
+            "en": "Emperor_Zhuangzong_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "高季興",
+            "en": "Gao Jixing"
+          },
+          "wiki": {
+            "zh": "高季興",
+            "en": "Gao_Jixing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "高麗太祖",
+            "en": "Taejo of Goryeo"
+          },
+          "wiki": {
+            "zh": "高麗太祖",
+            "en": "Taejo_of_Goryeo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "弓裔",
+            "en": "Gung Ye"
+          },
+          "wiki": {
+            "zh": "弓裔",
+            "en": "Gung_Ye"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "王彥章",
+            "en": "Wang Yanzhang"
+          },
+          "wiki": {
+            "zh": "王彦章",
+            "en": "Wang_Yanzhang"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馬紹宏",
+            "en": "Ma Shaohong"
+          },
+          "wiki": {
+            "zh": "马绍宏",
+            "en": "Ma_Shaohong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "後梁僅十七年而亡，成為五代更迭迅疾的寫照。",
+        "en": "Later Liang fell after just 17 years."
+      },
+      "impact": {
+        "zh": "與晉王李存勖隔黃河對峙十年，終因用人不當兵敗自殺，後梁覆亡。",
+        "en": "Held the Yellow River line against Li Cunxu for a decade before committing suicide as Later Liang collapsed in 923 CE."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "高句麗",
+            "en": "Goguryeo"
+          },
+          "wiki": {
+            "zh": "高句麗",
+            "en": "Goguryeo"
+          },
+          "lat": 41.04,
+          "lng": 126.67
+        },
+        {
+          "name": {
+            "zh": "百濟",
+            "en": "Baekje"
+          },
+          "wiki": {
+            "zh": "百濟",
+            "en": "Paekche"
+          },
+          "lat": 35.79,
+          "lng": 127.12
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-1",
+        "dd-fd-18",
+        "dd-fd-3"
+      ]
+    },
+    {
+      "id": "dd-fd-3",
+      "sortYear": 923,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "923–926 CE",
+        "en": "923–926 CE"
+      },
+      "dynasty": {
+        "zh": "後唐・莊宗 李存勖",
+        "en": "Emperor Zhuangzong of Later Tang (Li Cunxu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李存勖",
+          "en": "Emperor Zhuangzong of Later Tang"
+        },
+        "wiki": {
+          "zh": "李存勖",
+          "en": "Emperor_Zhuangzong_of_Later_Tang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「亞子」滅梁滅前蜀、沉溺伶人與興教門之變",
+          "en": "Brilliant Warrior King Undone by Court Actors"
+        },
+        "detail": {
+          "zh": "沙陀名將李克用之子，奇襲滅後梁與前蜀建後唐定都洛陽；稱帝後寵信伶人宦官、吝惜賞賜，926 CE 興教門兵變中流矢身亡。",
+          "en": "Brilliant general who conquered Later Liang and Former Shu, then alienated soldiers by favoring court actors and died in a 926 CE mutiny."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "興教門之變",
+              "en": "Mutiny at Xingjiao Gate"
+            },
+            "wiki": {
+              "zh": "興教門之變",
+              "en": "Emperor_Zhuangzong_of_Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐陽修伶官傳序歷史反思",
+              "en": "Ouyang Xiu"
+            },
+            "wiki": {
+              "zh": "歐陽修",
+              "en": "Ouyang_Xiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "戲曲",
+              "en": "Chinese opera"
+            },
+            "wiki": {
+              "zh": "戲曲",
+              "en": "Chinese_opera"
+            }
+          },
+          {
+            "label": {
+              "zh": "後梁",
+              "en": "Later Liang dynasty"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中亞",
+          "en": "Central Asia"
+        },
+        "title": {
+          "zh": "薩曼王朝布哈拉波斯文藝復興",
+          "en": "Samanid Persian Renaissance in Bukhara"
+        },
+        "detail": {
+          "zh": "中亞薩曼王朝推動波斯語文學與伊斯蘭學術繁榮。",
+          "en": "The Samanid Empire fostered Persian literature and scholarship across Central Asia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "薩曼王朝",
+              "en": "Samanid Empire"
+            },
+            "wiki": {
+              "zh": "薩曼王朝",
+              "en": "Samanid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "布哈拉",
+              "en": "Bukhara"
+            },
+            "wiki": {
+              "zh": "布哈拉",
+              "en": "Bukhara"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗間奏曲",
+              "en": "Iranian Intermezzo"
+            },
+            "wiki": {
+              "zh": "伊朗間奏曲",
+              "en": "Iranian_Intermezzo"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯詩歌之父魯達基",
+              "en": "Rudaki"
+            },
+            "wiki": {
+              "zh": "鲁达基",
+              "en": "Rudaki"
+            }
+          },
+          {
+            "label": {
+              "zh": "新波斯語書面文學復興",
+              "en": "Persian literature"
+            },
+            "wiki": {
+              "zh": "波斯文学",
+              "en": "Persian_literature"
+            }
+          },
+          {
+            "label": {
+              "zh": "大呼羅珊",
+              "en": "Khorasan"
+            },
+            "wiki": {
+              "zh": "大呼罗珊",
+              "en": "Khorasan"
+            }
+          },
+          {
+            "label": {
+              "zh": "加茲尼王朝",
+              "en": "Ghaznavids"
+            },
+            "wiki": {
+              "zh": "伽色尼王國",
+              "en": "Ghaznavids"
+            }
+          },
+          {
+            "label": {
+              "zh": "塔希爾王朝",
+              "en": "Tahirid dynasty"
+            },
+            "wiki": {
+              "zh": "塔希爾王朝",
+              "en": "Tahirid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "北伊朗諸阿里王朝",
+              "en": "Alid dynasties of northern Iran"
+            },
+            "wiki": {
+              "zh": "北伊朗诸阿里王朝",
+              "en": "Alid_dynasties_of_northern_Iran"
+            }
+          },
+          {
+            "label": {
+              "zh": "齊亞爾王朝",
+              "en": "Ziyarid dynasty"
+            },
+            "wiki": {
+              "zh": "齊亞爾王朝",
+              "en": "Ziyarid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "白益王朝",
+              "en": "Buyid dynasty"
+            },
+            "wiki": {
+              "zh": "白益王朝",
+              "en": "Buyid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "石汗那",
+              "en": "Principality of Chaghaniyan"
+            },
+            "wiki": {
+              "zh": "石汗那",
+              "en": "Principality_of_Chaghaniyan"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "張延朗",
+            "en": "Zhang Yanlang"
+          },
+          "wiki": {
+            "zh": "张延朗",
+            "en": "Zhang_Yanlang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Emperor Mingzong of Later Tang"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Emperor_Mingzong_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李存勖",
+            "en": "Emperor Zhuangzong of Later Tang"
+          },
+          "wiki": {
+            "zh": "李存勖",
+            "en": "Emperor_Zhuangzong_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李從珂",
+            "en": "Li Congke"
+          },
+          "wiki": {
+            "zh": "李從珂",
+            "en": "Li_Congke"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "魯達基",
+            "en": "Rudaki"
+          },
+          "wiki": {
+            "zh": "鲁达基",
+            "en": "Rudaki"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "楊光遠",
+            "en": "Yang Guangyuan"
+          },
+          "wiki": {
+            "zh": "杨光远",
+            "en": "Yang_Guangyuan"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "納斯爾二世",
+            "en": "Nasr II"
+          },
+          "wiki": {
+            "zh": "納斯爾二世",
+            "en": "Nasr_II"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "郭崇韜",
+            "en": "Guo Chongtao"
+          },
+          "wiki": {
+            "zh": "郭崇韜",
+            "en": "Guo_Chongtao"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "歐陽修〈伶官傳序〉「憂勞可以興國，逸豫可以亡身」即以李存勖為千古借鏡。",
+        "en": "Ouyang Xiu's famous essay used Li Cunxu as the classic lesson that hardship builds states while complacency ruins them."
+      },
+      "impact": {
+        "zh": "以沙陀騎兵滅後梁、平前蜀並幾乎重塑中原統一，卻因沉溺伶人、吝賞將士於三年內慘死兵變，成為歐陽修《伶官傳序》千古警鑑。",
+        "en": "Crushed Later Liang and Former Shu before losing everything in a palace mutiny three years later—immortalized by Ouyang Xiu's essay on hubris."
+      },
+      "primaryQuote": {
+        "zh": "「憂勞可以興國，逸豫可以亡身。」（歐陽修評李存勖興亡）",
+        "en": "\"Diligence and anxiety can build a state; ease and pleasure can ruin a ruler.\"",
+        "source": {
+          "zh": "歐陽修《新五代史・伶官傳序》",
+          "en": "Ouyang Xiu, New History of the Five Dynasties, Preface to the Biographies of Musicians"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "太原／晉陽（今山西太原）",
+            "en": "Taiyuan / Jinyang (modern Taiyuan, Shanxi)"
+          },
+          "wiki": {
+            "zh": "太原市",
+            "en": "Taiyuan"
+          },
+          "lat": 37.8706,
+          "lng": 112.5489
+        },
+        {
+          "name": {
+            "zh": "大呼羅珊",
+            "en": "Khorasan"
+          },
+          "wiki": {
+            "zh": "大呼罗珊",
+            "en": "Khorasan"
+          },
+          "lat": 36.0,
+          "lng": 62.0
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-19",
+        "dd-fd-18",
+        "dd-fd-5"
+      ]
+    },
+    {
+      "id": "dd-fd-4",
+      "sortYear": 926,
+      "categories": [
+        "politics",
+        "culture",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "926–933 CE",
+        "en": "926–933 CE"
+      },
+      "dynasty": {
+        "zh": "後唐・明宗 李嗣源（李亶）",
+        "en": "Emperor Mingzong of Later Tang (Li Siyuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李嗣源",
+          "en": "Emperor Mingzong of Later Tang"
+        },
+        "wiki": {
+          "zh": "李嗣源",
+          "en": "Emperor_Mingzong_of_Later_Tang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "五代難得明君、焚香祝天與官刻儒經",
+          "en": "Rare Benign Ruler of Five Dynasties & First Printed Classics"
+        },
+        "detail": {
+          "zh": "沙陀老將兵變即位，年過六十卻勤政愛民、每夜焚香祝天願早生聖人；任馮道主持官刻《九經》，開創中國官辦雕版印書先河。",
+          "en": "Veteran general who governed frugally, reduced taxes, and commissioned Feng Dao to woodblock-print the Nine Confucian Classics."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "馮道",
+              "en": "Woodblock printing of the Nine Classics"
+            },
+            "wiki": {
+              "zh": "馮道",
+              "en": "Feng_Dao"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "馮道主持監本九經首次官方雕版印書",
+              "en": "Feng Dao"
+            },
+            "wiki": {
+              "zh": "馮道",
+              "en": "Feng_Dao"
+            }
+          },
+          {
+            "label": {
+              "zh": "印刷術推動儒家經典普及",
+              "en": "Woodblock printing"
+            },
+            "wiki": {
+              "zh": "雕版印刷",
+              "en": "Woodblock_printing"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "後晉",
+              "en": "Later Jin dynasty"
+            },
+            "wiki": {
+              "zh": "後晉",
+              "en": "Later_Jin_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙陀部",
+              "en": "Shatuo Turk"
+            },
+            "wiki": {
+              "zh": "沙陀部",
+              "en": "Shatuo"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東",
+          "en": "Middle East"
+        },
+        "title": {
+          "zh": "拉齊等伊斯蘭醫學黃金期",
+          "en": "Islamic Golden Age Medicine"
+        },
+        "detail": {
+          "zh": "波斯醫學家拉齊等人在巴格達推動臨床醫學革新。",
+          "en": "Physicians like al-Razi advanced clinical medicine in Baghdad."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "伊斯蘭黃金時代",
+              "en": "Islamic Golden Age"
+            },
+            "wiki": {
+              "zh": "伊斯蘭黃金時代",
+              "en": "Islamic_Golden_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭醫學",
+              "en": "Medicine in the medieval Islamic world"
+            },
+            "wiki": {
+              "zh": "伊斯蘭醫學",
+              "en": "Medicine_in_the_medieval_Islamic_world"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid Caliphate"
+            },
+            "wiki": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "拉齊區分天花與麻疹醫學巨著",
+              "en": "Muhammad ibn Zakariya al-Razi"
+            },
+            "wiki": {
+              "zh": "阿布·贝克尔·拉齐",
+              "en": "Muhammad_ibn_Zakariya_al-Razi"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教",
+              "en": "Islam"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教",
+              "en": "Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教與奴隸",
+              "en": "Islamic views on slavery"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教與奴隸",
+              "en": "Islamic_views_on_slavery"
+            }
+          },
+          {
+            "label": {
+              "zh": "智慧之家",
+              "en": "House of Wisdom"
+            },
+            "wiki": {
+              "zh": "智慧之家",
+              "en": "House_of_Wisdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "遜尼派",
+              "en": "Sunni Islam"
+            },
+            "wiki": {
+              "zh": "遜尼派",
+              "en": "Sunni_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教與科學",
+              "en": "Islamic attitudes towards science"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教與科學",
+              "en": "Islamic_attitudes_towards_science"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教的傳播",
+              "en": "spread of Islam"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教的傳播",
+              "en": "Spread_of_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拉伯人",
+              "en": "Arabs"
+            },
+            "wiki": {
+              "zh": "阿拉伯人",
+              "en": "Arabs"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "安重誨",
+            "en": "An Chonghui"
+          },
+          "wiki": {
+            "zh": "安重诲",
+            "en": "An_Chonghui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張延朗",
+            "en": "Zhang Yanlang"
+          },
+          "wiki": {
+            "zh": "张延朗",
+            "en": "Zhang_Yanlang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Emperor Mingzong of Later Tang"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Emperor_Mingzong_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李崧",
+            "en": "Li Song"
+          },
+          "wiki": {
+            "zh": "李崧_(五代)",
+            "en": "Li_Song_(official)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石敬瑭",
+            "en": "Shi Jingtang"
+          },
+          "wiki": {
+            "zh": "石敬瑭",
+            "en": "Shi_Jingtang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙瑩",
+            "en": "Zhao Ying"
+          },
+          "wiki": {
+            "zh": "赵莹",
+            "en": "Zhao_Ying"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馮道",
+            "en": "Feng Dao"
+          },
+          "wiki": {
+            "zh": "馮道",
+            "en": "Feng_Dao"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "拉齊",
+            "en": "Abu Bakr al-Razi"
+          },
+          "wiki": {
+            "zh": "阿布·贝克尔·拉齐",
+            "en": "Abu_Bakr_al-Razi"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "阿爾·法拉比",
+            "en": "Al-Farabi"
+          },
+          "wiki": {
+            "zh": "法拉比",
+            "en": "Al-Farabi"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "明宗時期開始官印儒家經典，極大加速知識傳播與宋代印刷出版革命。",
+        "en": "State woodblock printing of the Classics under Mingzong paved the way for Song's print revolution."
+      },
+      "impact": {
+        "zh": "五代難得仁厚明君，在位八年休養生息並命馮道主持官刻《九經》，開創中國政府大規模雕版印刷儒家經典之先河。",
+        "en": "A rare benevolent Five Dynasties ruler who sponsored Feng Dao's woodblock printing of the Nine Confucian Classics—the first state-printed canon in history."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "智慧之家",
+            "en": "House of Wisdom"
+          },
+          "wiki": {
+            "zh": "智慧之家",
+            "en": "House_of_Wisdom"
+          },
+          "lat": 33.3423,
+          "lng": 44.3836
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-5",
+        "dd-fd-11",
+        "p4-29"
+      ]
+    },
+    {
+      "id": "dd-fd-5",
+      "sortYear": 933,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "933–934 CE",
+        "en": "933–934 CE"
+      },
+      "dynasty": {
+        "zh": "後唐・閔帝 李從厚",
+        "en": "Emperor Min of Later Tang (Li Conghou)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李從厚",
+          "en": "Emperor Min of Later Tang"
+        },
+        "wiki": {
+          "zh": "李從厚",
+          "en": "Emperor_Min_of_Later_Tang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "削藩激變、在位五月為養兄李從珂廢殺",
+          "en": "Five-Month Reign Ended by Adoptive Brother's Revolt"
+        },
+        "detail": {
+          "zh": "明宗子，倉促調動鳳翔節度使李從珂引發兵變，出逃遇害，在位僅五個月。",
+          "en": "Botched transfer of adoptive brother Li Congke triggered a coup that killed him after five months."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "李從厚",
+              "en": "Li Congke's rebellion"
+            },
+            "wiki": {
+              "zh": "李從厚",
+              "en": "Emperor_Min_of_Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "藩鎮",
+              "en": "Fanzhen"
+            },
+            "wiki": {
+              "zh": "藩鎮",
+              "en": "Fanzhen"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "後梁",
+              "en": "Later Liang dynasty"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙陀部",
+              "en": "Shatuo Turk"
+            },
+            "wiki": {
+              "zh": "沙陀部",
+              "en": "Shatuo"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中亞／伊朗",
+          "en": "Iran"
+        },
+        "title": {
+          "zh": "布韋希王朝崛起（934 CE）",
+          "en": "Rise of the Buyid Dynasty (934 CE)"
+        },
+        "detail": {
+          "zh": "什葉派布韋希人控制波斯，日後將架空巴格達阿拔斯哈里發。",
+          "en": "The Buyids rose in Persia and soon dominated the Abbasid Caliphate."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "布韋希王朝",
+              "en": "Buyid dynasty"
+            },
+            "wiki": {
+              "zh": "白益王朝",
+              "en": "Buyid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "什葉派",
+              "en": "Shia Islam"
+            },
+            "wiki": {
+              "zh": "什葉派",
+              "en": "Shia_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid Caliphate"
+            },
+            "wiki": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "遜尼派",
+              "en": "Sunni Islam"
+            },
+            "wiki": {
+              "zh": "遜尼派",
+              "en": "Sunni_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖訓",
+              "en": "hadith"
+            },
+            "wiki": {
+              "zh": "聖訓",
+              "en": "Hadith"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊瑪目侯賽因清真寺",
+              "en": "Al-Hussein Mosque"
+            },
+            "wiki": {
+              "zh": "伊玛目侯赛因清真寺",
+              "en": "Al-Hussein_Mosque"
+            }
+          },
+          {
+            "label": {
+              "zh": "十二伊瑪目派",
+              "en": "Twelver Shiism"
+            },
+            "wiki": {
+              "zh": "十二伊玛目派",
+              "en": "Twelver_Shi'ism"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬爾賈",
+              "en": "marja"
+            },
+            "wiki": {
+              "zh": "馬爾賈",
+              "en": "Marja'"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教宗教領袖",
+              "en": "Islamic religious leaders"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教宗教領袖",
+              "en": "Islamic_religious_leaders"
+            }
+          },
+          {
+            "label": {
+              "zh": "法蒂瑪聖陵",
+              "en": "Fatima Masumeh Shrine"
+            },
+            "wiki": {
+              "zh": "法蒂玛圣陵",
+              "en": "Fatima_Masumeh_Shrine"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "張延朗",
+            "en": "Zhang Yanlang"
+          },
+          "wiki": {
+            "zh": "张延朗",
+            "en": "Zhang_Yanlang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李存勖",
+            "en": "Emperor Zhuangzong of Later Tang"
+          },
+          "wiki": {
+            "zh": "李存勖",
+            "en": "Li_Cunxu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李從厚",
+            "en": "Emperor Min of Later Tang"
+          },
+          "wiki": {
+            "zh": "李從厚",
+            "en": "Emperor_Min_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李從珂",
+            "en": "Emperor Mo of Later Tang"
+          },
+          "wiki": {
+            "zh": "李從珂",
+            "en": "Emperor_Mo_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石敬瑭",
+            "en": "Shi Jingtang"
+          },
+          "wiki": {
+            "zh": "石敬瑭",
+            "en": "Shi_Jingtang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿里·伊本·布韋希",
+            "en": "Imad al-Dawla"
+          },
+          "wiki": {
+            "zh": "阿里·伊本·布韋希",
+            "en": "Imad_al-Dawla"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馮道",
+            "en": "Feng Dao"
+          },
+          "wiki": {
+            "zh": "馮道",
+            "en": "Feng_Dao"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "阿爾·拉迪",
+            "en": "Al-Radi"
+          },
+          "wiki": {
+            "zh": "拉迪_(哈里發)",
+            "en": "Al-Radi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "馬紹宏",
+            "en": "Ma Shaohong"
+          },
+          "wiki": {
+            "zh": "马绍宏",
+            "en": "Ma_Shaohong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "後唐由此陷入養子奪位與石敬瑭反叛的危機。",
+        "en": "His overthrow directly set up Shi Jingtang's fateful rebellion."
+      },
+      "impact": {
+        "zh": "倉促削藩逼反鳳翔節度使李從珂，在位僅五月即遭廢殺。",
+        "en": "Hasty attempts to curb regional governors provoked Li Congke's revolt, ending his reign in five months."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "伊瑪目侯賽因清真寺",
+            "en": "Al-Hussein Mosque"
+          },
+          "wiki": {
+            "zh": "伊玛目侯赛因清真寺",
+            "en": "Al-Hussein_Mosque"
+          },
+          "lat": 30.0478,
+          "lng": 31.2631
+        },
+        {
+          "name": {
+            "zh": "法蒂瑪聖陵",
+            "en": "Fatima Masumeh Shrine"
+          },
+          "wiki": {
+            "zh": "法蒂玛圣陵",
+            "en": "Fatima_Masumeh_Shrine"
+          },
+          "lat": 34.6417,
+          "lng": 50.879
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-4",
+        "dd-fd-3",
+        "dd-fd-11"
+      ]
+    },
+    {
+      "id": "dd-fd-6",
+      "sortYear": 934,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "934–936 CE",
+        "en": "934–936 CE"
+      },
+      "dynasty": {
+        "zh": "後唐・末帝 李從珂",
+        "en": "Li Congke (Last Emperor of Later Tang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李從珂",
+          "en": "Li Congke"
+        },
+        "wiki": {
+          "zh": "李從珂",
+          "en": "Li_Congke"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "石敬瑭勾結契丹南下、洛陽自焚與後唐亡",
+          "en": "Defeated by Shi Jingtang & Khitans, Dies by Fire"
+        },
+        "detail": {
+          "zh": "明宗養子奪位，與河東節度使石敬瑭猜忌反目；936 CE 契丹大軍助石敬瑭破洛陽，末帝攜傳國玉璽登玄武樓自焚，後唐亡。",
+          "en": "Clashed with general Shi Jingtang, who enlisted Khitan armies to capture Luoyang; Li Congke burned himself with his family in 936 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後唐滅亡",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "石敬瑭",
+              "en": "Shi Jingtang's rebellion"
+            },
+            "wiki": {
+              "zh": "石敬瑭",
+              "en": "Emperor_Gaozu_of_Later_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "遼朝",
+              "en": "Liao dynasty"
+            },
+            "wiki": {
+              "zh": "遼朝",
+              "en": "Liao_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "李從珂",
+              "en": "Emperor Mo of Later Tang"
+            },
+            "wiki": {
+              "zh": "李從珂",
+              "en": "Emperor_Mo_of_Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "後晉",
+              "en": "Later Jin dynasty"
+            },
+            "wiki": {
+              "zh": "後晉",
+              "en": "Later_Jin_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms Period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "奧托一世即位德意志國王（936 CE）",
+          "en": "Otto I Becomes King of Germany (936 CE)"
+        },
+        "detail": {
+          "zh": "薩克森奧托一世即位，日後建立神聖羅馬帝國。",
+          "en": "Otto I ascended the German throne, later founding the Holy Roman Empire."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "德意志王國",
+              "en": "Kingdom of Germany"
+            },
+            "wiki": {
+              "zh": "德意志王国",
+              "en": "Kingdom_of_Germany"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托王朝",
+              "en": "Ottonian dynasty"
+            },
+            "wiki": {
+              "zh": "奥托王朝",
+              "en": "Ottonian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿亨大教堂",
+              "en": "Aachen Cathedral"
+            },
+            "wiki": {
+              "zh": "阿亨大教堂",
+              "en": "Aachen_Cathedral"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托大帝於阿亨加冕德意志國王",
+              "en": "Otto the Great"
+            },
+            "wiki": {
+              "zh": "奥托一世_(神圣罗马帝国)",
+              "en": "Otto_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托文藝復興文化學術振興",
+              "en": "Ottonian Renaissance"
+            },
+            "wiki": {
+              "zh": "奥托文艺复兴",
+              "en": "Ottonian_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞琛市政廳",
+              "en": "Aachen Town Hall"
+            },
+            "wiki": {
+              "zh": "亚琛市政厅",
+              "en": "Aachen_Town_Hall"
+            }
+          },
+          {
+            "label": {
+              "zh": "盧斯山",
+              "en": "Lousberg"
+            },
+            "wiki": {
+              "zh": "盧斯山",
+              "en": "Lousberg"
+            }
+          },
+          {
+            "label": {
+              "zh": "希爾德斯海姆主教座堂",
+              "en": "Hildesheim Cathedral"
+            },
+            "wiki": {
+              "zh": "希爾德斯海姆主教座堂",
+              "en": "Hildesheim_Cathedral"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞琛",
+              "en": "Aachen"
+            },
+            "wiki": {
+              "zh": "亞琛",
+              "en": "Aachen"
+            }
+          },
+          {
+            "label": {
+              "zh": "呂貝克主教座堂",
+              "en": "Lübeck Cathedral"
+            },
+            "wiki": {
+              "zh": "吕贝克主教座堂",
+              "en": "Lübeck_Cathedral"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬格德堡主教座堂",
+              "en": "Cathedral of Magdeburg"
+            },
+            "wiki": {
+              "zh": "马格德堡主教座堂",
+              "en": "Magdeburg_Cathedral"
+            }
+          },
+          {
+            "label": {
+              "zh": "施派爾主教座堂",
+              "en": "Speyer Cathedral"
+            },
+            "wiki": {
+              "zh": "施派爾主教座堂",
+              "en": "Speyer_Cathedral"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "奧托一世",
+            "en": "Otto the Great"
+          },
+          "wiki": {
+            "zh": "奥托一世_(神圣罗马帝国)",
+            "en": "Otto_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "捕鳥者亨利",
+            "en": "Henry the Fowler"
+          },
+          "wiki": {
+            "zh": "捕鳥者亨利",
+            "en": "Henry_the_Fowler"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李崧",
+            "en": "Li Song"
+          },
+          "wiki": {
+            "zh": "李崧_(五代)",
+            "en": "Li_Song_(official)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李從珂",
+            "en": "Emperor Mo of Later Tang"
+          },
+          "wiki": {
+            "zh": "李從珂",
+            "en": "Emperor_Mo_of_Later_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石敬瑭",
+            "en": "Emperor Gaozu of Later Jin"
+          },
+          "wiki": {
+            "zh": "石敬瑭",
+            "en": "Emperor_Gaozu_of_Later_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石重貴",
+            "en": "Shi Chonggui"
+          },
+          "wiki": {
+            "zh": "石重貴",
+            "en": "Shi_Chonggui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "符彥卿",
+            "en": "Fu Yanqing"
+          },
+          "wiki": {
+            "zh": "符彥卿",
+            "en": "Fu_Yanqing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "耶律德光",
+            "en": "Emperor Taizong of Liao"
+          },
+          "wiki": {
+            "zh": "耶律德光",
+            "en": "Emperor_Taizong_of_Liao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "遼太宗",
+            "en": "Emperor Taizong of Liao"
+          },
+          "wiki": {
+            "zh": "遼太宗",
+            "en": "Emperor_Taizong_of_Liao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桑維翰",
+            "en": "Sang Weihan"
+          },
+          "wiki": {
+            "zh": "桑維翰",
+            "en": "Sang_Weihan"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "傳說秦漢傳國玉璽亦在李從珂自焚洛陽時從此失蹤。",
+        "en": "The legendary Heirloom Seal of the Realm is traditionally believed lost in this 936 CE fire."
+      },
+      "impact": {
+        "zh": "逼反河東節度使石敬瑭引契丹南下，洛陽兵敗自焚，直接導向燕雲十六州淪喪。",
+        "en": "Drove Shi Jingtang to ally with the Khitan Liao, committing suicide in Luoyang as the Sixteen Prefectures were lost."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "太原／晉陽（今山西太原）",
+            "en": "Taiyuan / Jinyang (modern Taiyuan, Shanxi)"
+          },
+          "wiki": {
+            "zh": "太原市",
+            "en": "Taiyuan"
+          },
+          "lat": 37.8706,
+          "lng": 112.5489
+        },
+        {
+          "name": {
+            "zh": "亞琛市政廳",
+            "en": "Aachen Town Hall"
+          },
+          "wiki": {
+            "zh": "亚琛市政厅",
+            "en": "Aachen_Town_Hall"
+          },
+          "lat": 50.7761,
+          "lng": 6.0838
+        },
+        {
+          "name": {
+            "zh": "盧斯山",
+            "en": "Lousberg"
+          },
+          "wiki": {
+            "zh": "盧斯山",
+            "en": "Lousberg"
+          },
+          "lat": 50.7869,
+          "lng": 6.0792
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-7",
+        "dd-fd-8",
+        "p4-29"
+      ]
+    },
+    {
+      "id": "dd-fd-7",
+      "sortYear": 936,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "936–942 CE",
+        "en": "936–942 CE"
+      },
+      "dynasty": {
+        "zh": "後晉・高祖 石敬瑭",
+        "en": "Emperor Gaozu of Later Jin (Shi Jingtang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "石敬瑭",
+          "en": "Emperor Gaozu of Later Jin"
+        },
+        "wiki": {
+          "zh": "石敬瑭",
+          "en": "Emperor_Gaozu_of_Later_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "割讓燕雲十六州、稱「兒皇帝」建後晉",
+          "en": "Cedes Sixteen Prefectures to Khitan Liao & Becomes 'Son Emperor'"
+        },
+        "detail": {
+          "zh": "為滅後唐向契丹耶律德光稱臣認父、自稱「兒皇帝」，並割讓北京與大同在內的燕雲十六州，換取契丹扶立建後晉。",
+          "en": "Ceded the strategic Sixteen Prefectures (including Beijing) to Khitan Liao and styled himself 'son' to gain their backing for Later Jin."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "後晉",
+              "en": "Later Jin"
+            },
+            "wiki": {
+              "zh": "後晉",
+              "en": "Later_Jin_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "遼朝",
+              "en": "Liao dynasty"
+            },
+            "wiki": {
+              "zh": "遼朝",
+              "en": "Liao_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙陀部",
+              "en": "Shatuo Turk"
+            },
+            "wiki": {
+              "zh": "沙陀部",
+              "en": "Shatuo"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "越南",
+          "en": "Vietnam"
+        },
+        "title": {
+          "zh": "吳權白藤江之戰建吳朝（938 CE），越南獨立建國",
+          "en": "Battle of Bach Dang (938 CE) & Vietnamese Independence"
+        },
+        "detail": {
+          "zh": "吳權擊退南漢水師，結束中國對越南北部千年郡縣統治。",
+          "en": "Ngo Quyen defeated Southern Han forces in 938 CE, ending a millennium of Chinese rule over northern Vietnam."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "白藤江之戰",
+              "en": "Battle of Bạch Đằng (938)"
+            },
+            "wiki": {
+              "zh": "白藤江之战_(938年)",
+              "en": "Battle_of_Bạch_Đằng_(938)"
+            }
+          },
+          {
+            "label": {
+              "zh": "吳朝",
+              "en": "Ngô dynasty"
+            },
+            "wiki": {
+              "zh": "吳朝",
+              "en": "Ngô_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "越南北屬時期",
+              "en": "Third Era of Northern Domination"
+            },
+            "wiki": {
+              "zh": "越南第三次北屬時期",
+              "en": "Third_Era_of_Northern_Domination"
+            }
+          },
+          {
+            "label": {
+              "zh": "越南歷史",
+              "en": "History of Vietnam"
+            },
+            "wiki": {
+              "zh": "越南歷史",
+              "en": "History_of_Vietnam"
+            }
+          },
+          {
+            "label": {
+              "zh": "吳權",
+              "en": "Ngô Quyền"
+            },
+            "wiki": {
+              "zh": "吳權",
+              "en": "Ngô_Quyền"
+            }
+          },
+          {
+            "label": {
+              "zh": "撫邊雜錄",
+              "en": "Phủ biên tạp lục"
+            },
+            "wiki": {
+              "zh": "撫邊雜錄",
+              "en": "Phủ_biên_tạp_lục"
+            }
+          },
+          {
+            "label": {
+              "zh": "李朝",
+              "en": "Ly dynasty"
+            },
+            "wiki": {
+              "zh": "李朝_(越南)",
+              "en": "Lý_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "十二使君之亂",
+              "en": "12 Warlords Rebellion"
+            },
+            "wiki": {
+              "zh": "十二使君之亂",
+              "en": "Anarchy_of_the_12_Warlords"
+            }
+          },
+          {
+            "label": {
+              "zh": "阮朝",
+              "en": "Nguyen dynasty"
+            },
+            "wiki": {
+              "zh": "阮朝",
+              "en": "Nguyễn_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "丁朝",
+              "en": "Đinh Dynasty"
+            },
+            "wiki": {
+              "zh": "丁朝",
+              "en": "Đinh_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "安南屬明時期",
+              "en": "Fourth Chinese domination of Vietnam"
+            },
+            "wiki": {
+              "zh": "安南屬明時期",
+              "en": "Fourth_Era_of_Northern_Domination"
+            }
+          },
+          {
+            "label": {
+              "zh": "大越史記",
+              "en": "Đại Việt sử ký"
+            },
+            "wiki": {
+              "zh": "大越史記",
+              "en": "Đại_Việt_sử_ký"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉知遠",
+            "en": "Emperor Gaozu of Later Han"
+          },
+          "wiki": {
+            "zh": "劉知遠",
+            "en": "Emperor_Gaozu_of_Later_Han"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "劉龑",
+            "en": "Liu Yan (Southern Han)"
+          },
+          "wiki": {
+            "zh": "劉龑",
+            "en": "Liu_Yan_(Southern_Han)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "吳權",
+            "en": "Ngô Quyền"
+          },
+          "wiki": {
+            "zh": "吳權",
+            "en": "Ngô_Quyền"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李崧",
+            "en": "Li Song"
+          },
+          "wiki": {
+            "zh": "李崧_(五代)",
+            "en": "Li_Song_(official)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石敬瑭",
+            "en": "Emperor Gaozu of Later Jin"
+          },
+          "wiki": {
+            "zh": "石敬瑭",
+            "en": "Emperor_Gaozu_of_Later_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石重貴",
+            "en": "Shi Chonggui"
+          },
+          "wiki": {
+            "zh": "石重貴",
+            "en": "Shi_Chonggui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "符彥卿",
+            "en": "Fu Yanqing"
+          },
+          "wiki": {
+            "zh": "符彥卿",
+            "en": "Fu_Yanqing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "耶律德光",
+            "en": "Emperor Taizong of Liao"
+          },
+          "wiki": {
+            "zh": "耶律德光",
+            "en": "Emperor_Taizong_of_Liao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "遼太宗",
+            "en": "Emperor Taizong of Liao"
+          },
+          "wiki": {
+            "zh": "遼太宗",
+            "en": "Emperor_Taizong_of_Liao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桑維翰",
+            "en": "Sang Weihan"
+          },
+          "wiki": {
+            "zh": "桑維翰",
+            "en": "Sang_Weihan"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "燕雲十六州長城防線喪失長達四百三十年，使北宋首都開封長期暴露於北方騎兵威脅下。",
+        "en": "Losing the Great Wall frontier for 430 years left Northern Song permanently vulnerable to northern cavalry."
+      },
+      "impact": {
+        "zh": "割讓燕雲十六州予契丹並自稱「兒皇帝」，使中原從此喪失長城天然防線長達四百餘年，深刻改寫兩宋國防命運。",
+        "en": "Ceded the Sixteen Prefectures (including modern Beijing) to the Khitan Liao, stripping northern China of its Great Wall defenses for over four centuries."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "阮朝",
+            "en": "Nguyen dynasty"
+          },
+          "wiki": {
+            "zh": "阮朝",
+            "en": "Nguyễn_dynasty"
+          },
+          "lat": 16.0,
+          "lng": 108.0
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-6",
+        "dd-fd-8",
+        "dd-lxj-2"
+      ]
+    },
+    {
+      "id": "dd-fd-8",
+      "sortYear": 942,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "942–947 CE",
+        "en": "942–947 CE"
+      },
+      "dynasty": {
+        "zh": "後晉・出帝 石重貴",
+        "en": "Emperor Chu of Later Jin (Shi Chonggui)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "石重貴",
+          "en": "Emperor Chu of Later Jin"
+        },
+        "wiki": {
+          "zh": "石重貴",
+          "en": "Emperor_Chu_of_Later_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "對契丹「稱孫不稱臣」、遼太宗滅後晉北俘",
+          "en": "Defies Liao, Captured When Khitans Sack Kaifeng (947 CE)"
+        },
+        "detail": {
+          "zh": "拒絕再向契丹稱臣引發遼太宗三次南侵，947 CE 大將杜重威降遼導致開封陷落，出帝舉族被俘北遷遼東，後晉亡。",
+          "en": "Refused vassalage to Liao; betrayed by his general, he was captured when Liao troops took Kaifeng in 947 CE and exiled north."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後晉",
+              "en": "Later Jin"
+            },
+            "wiki": {
+              "zh": "後晉",
+              "en": "Later_Jin_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "石重貴",
+              "en": "Liao conquest of Later Jin"
+            },
+            "wiki": {
+              "zh": "石重貴",
+              "en": "Emperor_Chu_of_Later_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "契丹入開封建國號大遼 (947)",
+              "en": "Emperor Taizong of Liao"
+            },
+            "wiki": {
+              "zh": "遼太宗",
+              "en": "Emperor_Taizong_of_Liao"
+            }
+          },
+          {
+            "label": {
+              "zh": "契丹",
+              "en": "Khitan people"
+            },
+            "wiki": {
+              "zh": "契丹人",
+              "en": "Khitan_people"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東",
+          "en": "Middle East"
+        },
+        "title": {
+          "zh": "布韋希王朝進佔巴格達（945 CE）",
+          "en": "Buyids Capture Baghdad (945 CE)"
+        },
+        "detail": {
+          "zh": "阿拔斯哈里發從此淪為布韋希與塞爾柱突厥的宗教傀儡。",
+          "en": "Abbasid caliphs became political figureheads under Buyid emirs."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "布韋希王朝進佔巴格達",
+              "en": "Buyid dynasty"
+            },
+            "wiki": {
+              "zh": "白益王朝",
+              "en": "Buyid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴格達",
+              "en": "Baghdad"
+            },
+            "wiki": {
+              "zh": "巴格達",
+              "en": "Baghdad"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid Caliphate"
+            },
+            "wiki": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭神學與哲學多元化",
+              "en": "Islamic Golden Age"
+            },
+            "wiki": {
+              "zh": "伊斯蘭黃金時代",
+              "en": "Islamic_Golden_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "什葉派",
+              "en": "Shia Islam"
+            },
+            "wiki": {
+              "zh": "什葉派",
+              "en": "Shia_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "遜尼派",
+              "en": "Sunni Islam"
+            },
+            "wiki": {
+              "zh": "遜尼派",
+              "en": "Sunni_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教法學",
+              "en": "fiqh"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教法學",
+              "en": "Fiqh"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖訓",
+              "en": "hadith"
+            },
+            "wiki": {
+              "zh": "聖訓",
+              "en": "Hadith"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教宗教領袖",
+              "en": "Islamic religious leaders"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教宗教領袖",
+              "en": "Islamic_religious_leaders"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬爾賈",
+              "en": "marja"
+            },
+            "wiki": {
+              "zh": "馬爾賈",
+              "en": "Marja'"
+            }
+          },
+          {
+            "label": {
+              "zh": "穆拉比特王朝",
+              "en": "Almoravid dynasty"
+            },
+            "wiki": {
+              "zh": "穆拉比特王朝",
+              "en": "Almoravid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗間奏曲",
+              "en": "Iranian Intermezzo"
+            },
+            "wiki": {
+              "zh": "伊朗間奏曲",
+              "en": "Iranian_Intermezzo"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉知遠",
+            "en": "Emperor Gaozu of Later Han"
+          },
+          "wiki": {
+            "zh": "劉知遠",
+            "en": "Emperor_Gaozu_of_Later_Han"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "景延廣",
+            "en": "Jing Yanguang"
+          },
+          "wiki": {
+            "zh": "景延广",
+            "en": "Jing_Yanguang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李崧",
+            "en": "Li Song"
+          },
+          "wiki": {
+            "zh": "李崧_(五代)",
+            "en": "Li_Song_(official)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石敬瑭",
+            "en": "Emperor Gaozu of Later Jin"
+          },
+          "wiki": {
+            "zh": "石敬瑭",
+            "en": "Shi_Jingtang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石重貴",
+            "en": "Emperor Chu of Later Jin"
+          },
+          "wiki": {
+            "zh": "石重貴",
+            "en": "Emperor_Chu_of_Later_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "耶律德光",
+            "en": "Emperor Taizong of Liao"
+          },
+          "wiki": {
+            "zh": "耶律德光",
+            "en": "Emperor_Taizong_of_Liao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張敬達",
+            "en": "Zhang Jingda"
+          },
+          "wiki": {
+            "zh": "张敬达",
+            "en": "Zhang_Jingda"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "杜重威",
+            "en": "Du Chongwei"
+          },
+          "wiki": {
+            "zh": "杜重威",
+            "en": "Du_Chongwei"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "李皇后",
+            "en": "Empress Li"
+          },
+          "wiki": {
+            "zh": "李皇后_(後晉)",
+            "en": "Empress_Li_(Later_Jin)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "遼太宗耶律德光在開封短暫稱大遼皇帝，惟因中原反抗而北撤，劉知遠趁勢建後漢。",
+        "en": "Liao's brief occupation of Kaifeng sparked fierce resistance, clearing the way for Later Han."
+      },
+      "impact": {
+        "zh": "改對契丹「稱孫不稱臣」展現骨氣，卻遭遼太宗親征滅國北俘，後晉覆亡。",
+        "en": "Refused vassalage to Liao, provoking Emperor Taizong of Liao to conquer Later Jin and carry him north as a captive."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-7",
+        "dd-fd-6",
+        "dd-lxj-2"
+      ]
+    },
+    {
+      "id": "dd-fd-9",
+      "sortYear": 947,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "947–948 CE",
+        "en": "947–948 CE"
+      },
+      "dynasty": {
+        "zh": "後漢・高祖 劉知遠",
+        "en": "Emperor Gaozu of Later Han (Liu Zhiyuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "劉知遠",
+          "en": "Emperor Gaozu of Later Han"
+        },
+        "wiki": {
+          "zh": "劉知遠",
+          "en": "Emperor_Gaozu_of_Later_Han"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "趁契丹北撤太原稱帝建後漢、僅一年病逝",
+          "en": "Founds Later Han After Liao Withdrawal, Dies Within a Year"
+        },
+        "detail": {
+          "zh": "沙陀河東節度使，坐視後晉亡後趁契丹北返入據開封稱帝建後漢，惜僅十個月即病卒。",
+          "en": "Held his army back until Liao withdrew, entered Kaifeng to found Later Han in 947 CE, and died ten months later."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後漢",
+              "en": "Later Han"
+            },
+            "wiki": {
+              "zh": "後漢",
+              "en": "Later_Han_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉知遠",
+              "en": "Founding of Later Han"
+            },
+            "wiki": {
+              "zh": "劉知遠",
+              "en": "Emperor_Gaozu_of_Later_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙陀後漢定都開封",
+              "en": "Later Han (Five Dynasties)"
+            },
+            "wiki": {
+              "zh": "後漢",
+              "en": "Later_Han_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "太原",
+              "en": "Taiyuan"
+            },
+            "wiki": {
+              "zh": "太原市",
+              "en": "Taiyuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "後晉",
+              "en": "Later Jin dynasty"
+            },
+            "wiki": {
+              "zh": "後晉",
+              "en": "Later_Jin_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙陀部",
+              "en": "Shatuo Turk"
+            },
+            "wiki": {
+              "zh": "沙陀部",
+              "en": "Shatuo"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "基輔羅斯奧爾加攝政改革稅制",
+          "en": "Regency of Olga of Kiev"
+        },
+        "detail": {
+          "zh": "基輔羅斯推行最早的定額貢賦制度並接觸拜占庭基督教。",
+          "en": "Olga of Kiev modernized tribute collection and strengthened ties with Byzantium."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "基輔羅斯",
+              "en": "Kievan Rus'"
+            },
+            "wiki": {
+              "zh": "基輔羅斯",
+              "en": "Kievan_Rus'"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅斯受洗前史",
+              "en": "Christianization of Kievan Rus'"
+            },
+            "wiki": {
+              "zh": "基輔羅斯的基督教化",
+              "en": "Christianization_of_Kievan_Rus'"
+            }
+          },
+          {
+            "label": {
+              "zh": "留里克王朝",
+              "en": "Rurik dynasty"
+            },
+            "wiki": {
+              "zh": "留里克王朝",
+              "en": "Rurik_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "基輔奧爾加改革貢賦制度 (Pogost)",
+              "en": "Olga of Kiev"
+            },
+            "wiki": {
+              "zh": "基輔的奧莉加",
+              "en": "Olga_of_Kiev"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭皇帝君士坦丁七世著典禮書",
+              "en": "Constantine VII"
+            },
+            "wiki": {
+              "zh": "君士坦丁七世",
+              "en": "Constantine_VII"
+            }
+          },
+          {
+            "label": {
+              "zh": "加利奇公國",
+              "en": "Principality of Halych"
+            },
+            "wiki": {
+              "zh": "加利奇公國",
+              "en": "Principality_of_Galicia"
+            }
+          },
+          {
+            "label": {
+              "zh": "王公",
+              "en": "knyaz"
+            },
+            "wiki": {
+              "zh": "王公_(斯拉夫)",
+              "en": "Knyaz"
+            }
+          },
+          {
+            "label": {
+              "zh": "加利西亞-沃倫王國",
+              "en": "Principality of Galicia–Volhynia"
+            },
+            "wiki": {
+              "zh": "加利西亚-沃伦王国",
+              "en": "Kingdom_of_Galicia–Volhynia"
+            }
+          },
+          {
+            "label": {
+              "zh": "金門站",
+              "en": "Zoloti Vorota"
+            },
+            "wiki": {
+              "zh": "金門站",
+              "en": "Zoloti_Vorota_(Kyiv_Metro)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉知遠",
+            "en": "Emperor Gaozu of Later Han"
+          },
+          "wiki": {
+            "zh": "劉知遠",
+            "en": "Emperor_Gaozu_of_Later_Han"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "史弘肇",
+            "en": "Shi Hongzhao"
+          },
+          "wiki": {
+            "zh": "史弘肇",
+            "en": "Shi_Hongzhao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "君士坦丁七世",
+            "en": "Constantine VII"
+          },
+          "wiki": {
+            "zh": "君士坦丁七世",
+            "en": "Constantine_VII"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "斯維亞托斯拉夫一世",
+            "en": "Sviatoslav I"
+          },
+          "wiki": {
+            "zh": "斯维亚托斯拉夫·伊戈列维奇",
+            "en": "Sviatoslav_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李從珂",
+            "en": "Li Congke"
+          },
+          "wiki": {
+            "zh": "李從珂",
+            "en": "Li_Congke"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙瑩",
+            "en": "Zhao Ying"
+          },
+          "wiki": {
+            "zh": "赵莹",
+            "en": "Zhao_Ying"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭威",
+            "en": "Emperor Taizu of Later Zhou"
+          },
+          "wiki": {
+            "zh": "郭威",
+            "en": "Emperor_Taizu_of_Later_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張敬達",
+            "en": "Zhang Jingda"
+          },
+          "wiki": {
+            "zh": "张敬达",
+            "en": "Zhang_Jingda"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "李國昌",
+            "en": "Li Guochang"
+          },
+          "wiki": {
+            "zh": "李國昌",
+            "en": "Li_Guochang"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "基輔的奧爾加",
+            "en": "Olga of Kiev"
+          },
+          "wiki": {
+            "zh": "基辅的奥莉加",
+            "en": "Olga_of_Kiev"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "後漢僅存四年，為五代中最短命王朝。",
+        "en": "Later Han lasted only four years—the shortest of the Five Dynasties."
+      },
+      "impact": {
+        "zh": "趁契丹北撤之際於太原稱帝入主開封建立後漢，卻僅在位一年病逝，政權基礎極為脆弱。",
+        "en": "Seized Kaifeng as Khitan armies withdrew to found Later Han, dying just a year later before securing the dynasty."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "太原／晉陽（今山西太原）",
+            "en": "Taiyuan / Jinyang (modern Taiyuan, Shanxi)"
+          },
+          "wiki": {
+            "zh": "太原市",
+            "en": "Taiyuan"
+          },
+          "lat": 37.8706,
+          "lng": 112.5489
+        },
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "加利西亞-沃倫王國",
+            "en": "Principality of Galicia–Volhynia"
+          },
+          "wiki": {
+            "zh": "加利西亚-沃伦王国",
+            "en": "Kingdom_of_Galicia–Volhynia"
+          },
+          "lat": 49.9053,
+          "lng": 24.9609
+        },
+        {
+          "name": {
+            "zh": "金門站",
+            "en": "Zoloti Vorota"
+          },
+          "wiki": {
+            "zh": "金門站",
+            "en": "Zoloti_Vorota_(Kyiv_Metro)"
+          },
+          "lat": 50.4461,
+          "lng": 30.5155
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-8",
+        "dd-fd-4",
+        "dd-lxj-2"
+      ]
+    },
+    {
+      "id": "dd-fd-10",
+      "sortYear": 948,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society"
+      ],
+      "year": {
+        "zh": "948–950 CE",
+        "en": "948–950 CE"
+      },
+      "dynasty": {
+        "zh": "後漢・隱帝 劉承祐",
+        "en": "Emperor Yin of Later Han (Liu Chengyou)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "劉承祐",
+          "en": "Emperor Yin of Later Han"
+        },
+        "wiki": {
+          "zh": "劉承祐",
+          "en": "Emperor_Yin_of_Later_Han"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "猜忌誅殺功臣楊邠史弘肇、逼反郭威亡國",
+          "en": "Purges Senior Ministers, Provoking Guo Wei's Revolt"
+        },
+        "detail": {
+          "zh": "年少輕信近臣，密殺顧命大臣並圖殺鄴都大將郭威且屠其滿門，逼使郭威反戈破開封，隱帝出逃遭亂兵殺死。",
+          "en": "Purged senior generals and massacred general Guo Wei's family, driving Guo Wei to overthrow Later Han in 950 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後漢",
+              "en": "Later Han"
+            },
+            "wiki": {
+              "zh": "後漢",
+              "en": "Later_Han_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "乾祐之變",
+              "en": "Guo Wei's rebellion"
+            },
+            "wiki": {
+              "zh": "劉承祐",
+              "en": "Emperor_Yin_of_Later_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "北漢",
+              "en": "Northern Han"
+            },
+            "wiki": {
+              "zh": "北漢",
+              "en": "Northern_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉承祐",
+              "en": "Emperor Yin of Later Han"
+            },
+            "wiki": {
+              "zh": "劉承祐",
+              "en": "Emperor_Yin_of_Later_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "後周",
+              "en": "Later Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "後周",
+              "en": "Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "天曆",
+              "en": "Tenryaku"
+            },
+            "wiki": {
+              "zh": "天曆_(日本)",
+              "en": "Tenryaku"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "日本",
+          "en": "Japan"
+        },
+        "title": {
+          "zh": "平安中期藤原攝關政治成形",
+          "en": "Height of Fujiwara Regency in Japan"
+        },
+        "detail": {
+          "zh": "藤原北家掌控日本朝政，假名文學與國風文化日益成熟。",
+          "en": "The Fujiwara clan consolidated court dominance in Heian Japan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "攝關政治",
+              "en": "Sesshō and Kampaku"
+            },
+            "wiki": {
+              "zh": "攝政關白列表",
+              "en": "Sesshō_and_Kampaku"
+            }
+          },
+          {
+            "label": {
+              "zh": "平安時代",
+              "en": "Heian period"
+            },
+            "wiki": {
+              "zh": "平安時代",
+              "en": "Heian_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "藤原氏",
+              "en": "Fujiwara clan"
+            },
+            "wiki": {
+              "zh": "藤原氏",
+              "en": "Fujiwara_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "平將門之亂與武士階層萌芽",
+              "en": "Taira no Masakado"
+            },
+            "wiki": {
+              "zh": "平將門",
+              "en": "Taira_no_Masakado"
+            }
+          },
+          {
+            "label": {
+              "zh": "藤原北家",
+              "en": "Hokke"
+            },
+            "wiki": {
+              "zh": "藤原北家",
+              "en": "Fujiwara_Hok-ke"
+            }
+          },
+          {
+            "label": {
+              "zh": "九條家",
+              "en": "Kujō family"
+            },
+            "wiki": {
+              "zh": "九条家",
+              "en": "Kujō_family"
+            }
+          },
+          {
+            "label": {
+              "zh": "保元之亂",
+              "en": "Hōgen rebellion"
+            },
+            "wiki": {
+              "zh": "保元之亂",
+              "en": "Hōgen_rebellion"
+            }
+          },
+          {
+            "label": {
+              "zh": "院政",
+              "en": "cloistered rule"
+            },
+            "wiki": {
+              "zh": "院政",
+              "en": "Cloistered_rule"
+            }
+          },
+          {
+            "label": {
+              "zh": "大納言",
+              "en": "Dainagon"
+            },
+            "wiki": {
+              "zh": "大納言",
+              "en": "Dainagon"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉承祐",
+            "en": "Emperor Yin of Later Han"
+          },
+          "wiki": {
+            "zh": "劉承祐",
+            "en": "Emperor_Yin_of_Later_Han"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "劉旻",
+            "en": "Liu Min"
+          },
+          "wiki": {
+            "zh": "劉旻",
+            "en": "Liu_Chong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "劉鈞",
+            "en": "Liu Jun"
+          },
+          "wiki": {
+            "zh": "刘钧_(北汉)",
+            "en": "Liu_Jun_(Northern_Han)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊邠",
+            "en": "Yang Bin"
+          },
+          "wiki": {
+            "zh": "杨邠",
+            "en": "Yang_Bin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭威",
+            "en": "Emperor Taizu of Later Zhou"
+          },
+          "wiki": {
+            "zh": "郭威",
+            "en": "Emperor_Taizu_of_Later_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "藤原忠平",
+            "en": "Fujiwara no Tadahira"
+          },
+          "wiki": {
+            "zh": "藤原忠平",
+            "en": "Fujiwara_no_Tadahira"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "宣懿皇后",
+            "en": "Empress Fu the Elder"
+          },
+          "wiki": {
+            "zh": "宣懿皇后_(後周)",
+            "en": "Elder_Empress_Fu"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "平將門",
+            "en": "Taira no Masakado"
+          },
+          "wiki": {
+            "zh": "平將門",
+            "en": "Taira_no_Masakado"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "藤原道隆",
+            "en": "Fujiwara no Michitaka"
+          },
+          "wiki": {
+            "zh": "藤原道隆",
+            "en": "Fujiwara_no_Michitaka"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "郭威於 951 CE 建後周，趙匡胤亦已在後周軍中嶄露頭角。",
+        "en": "Guo Wei's 951 CE coup founded Later Zhou, where future Song founder Zhao Kuangyin served."
+      },
+      "impact": {
+        "zh": "猜忌誅殺顧命大臣並屠殺郭威家屬，直接逼反郭威建立後周，後漢僅存四年即亡。",
+        "en": "Executed senior ministers and Guo Wei's family, driving Guo Wei to march on Kaifeng and end Later Han after four years."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "保元之亂",
+            "en": "Hōgen rebellion"
+          },
+          "wiki": {
+            "zh": "保元之亂",
+            "en": "Hōgen_rebellion"
+          },
+          "lat": 35.0117,
+          "lng": 135.768
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-12",
+        "dd-tang-13",
+        "dd-fd-9"
+      ]
+    },
+    {
+      "id": "dd-fd-11",
+      "sortYear": 951,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "951–954 CE",
+        "en": "951–954 CE"
+      },
+      "dynasty": {
+        "zh": "後周・太祖 郭威",
+        "en": "Emperor Taizu of Later Zhou (Guo Wei)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "郭威",
+          "en": "Emperor Taizu of Later Zhou"
+        },
+        "wiki": {
+          "zh": "郭威",
+          "en": "Emperor_Taizu_of_Later_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "黃旗加身建後周、輕徭薄賦與薄葬遺詔",
+          "en": "Founds Later Zhou, Tax Relief & Frugal Reforms"
+        },
+        "detail": {
+          "zh": "兵變黃旗加身建後周，廢除牛皮稅與營田苛政、嚴懲貪官且遺詔瓦棺紙衣薄葬，為五代最務實清廉開國之君。",
+          "en": "Founded Later Zhou in 951 CE, abolished harsh taxes, curbed corruption, and ordered a humble clay-coffin burial."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "後周",
+              "en": "Later Zhou"
+            },
+            "wiki": {
+              "zh": "後周",
+              "en": "Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "郭威",
+              "en": "Founding of Later Zhou"
+            },
+            "wiki": {
+              "zh": "郭威",
+              "en": "Emperor_Taizu_of_Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "薄葬",
+              "en": "Burial"
+            },
+            "wiki": {
+              "zh": "土葬",
+              "en": "Burial"
+            }
+          },
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙陀部",
+              "en": "Shatuo Turk"
+            },
+            "wiki": {
+              "zh": "沙陀部",
+              "en": "Shatuo"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "萊希菲爾德戰役（955 CE）前夕",
+          "en": "Otto I Defends Germany Against Magyars"
+        },
+        "detail": {
+          "zh": "德意志奧托一世準備決戰馬扎爾騎兵。",
+          "en": "Otto I prepared to halt Magyar raids into Central Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬扎爾人入侵歐洲",
+              "en": "Hungarian invasions of Europe"
+            },
+            "wiki": {
+              "zh": "匈牙利人入侵歐洲",
+              "en": "Hungarian_invasions_of_Europe"
+            }
+          },
+          {
+            "label": {
+              "zh": "東法蘭克王國",
+              "en": "East Francia"
+            },
+            "wiki": {
+              "zh": "東法蘭克王國",
+              "en": "East_Francia"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托王朝",
+              "en": "Ottonian dynasty"
+            },
+            "wiki": {
+              "zh": "奥托王朝",
+              "en": "Ottonian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托一世",
+              "en": "Otto the Great"
+            },
+            "wiki": {
+              "zh": "奥托一世_(神圣罗马帝国)",
+              "en": "Otto_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy Roman Empire"
+            },
+            "wiki": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "House of Hohenstaufen"
+            },
+            "wiki": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "Hohenstaufen"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy Roman Emperor"
+            },
+            "wiki": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy_Roman_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "選帝侯",
+              "en": "Prince-Elector"
+            },
+            "wiki": {
+              "zh": "選帝侯",
+              "en": "Prince-elector"
+            }
+          },
+          {
+            "label": {
+              "zh": "德意志王國",
+              "en": "Kingdom of Germany"
+            },
+            "wiki": {
+              "zh": "德意志王国",
+              "en": "Kingdom_of_Germany"
+            }
+          },
+          {
+            "label": {
+              "zh": "士瓦本公國",
+              "en": "Duchy of Swabia"
+            },
+            "wiki": {
+              "zh": "士瓦本公國",
+              "en": "Duchy_of_Swabia"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利公國",
+              "en": "Duchy of Austria"
+            },
+            "wiki": {
+              "zh": "奧地利公國",
+              "en": "Duchy_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "維特爾斯巴赫王朝",
+              "en": "House of Wittelsbach"
+            },
+            "wiki": {
+              "zh": "維特爾斯巴赫王朝",
+              "en": "House_of_Wittelsbach"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "奧托一世",
+            "en": "Otto the Great"
+          },
+          "wiki": {
+            "zh": "奥托一世_(神圣罗马帝国)",
+            "en": "Otto_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張延朗",
+            "en": "Zhang Yanlang"
+          },
+          "wiki": {
+            "zh": "张延朗",
+            "en": "Zhang_Yanlang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Li Siyuan"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Li_Siyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "柴榮",
+            "en": "Emperor Shizong of Later Zhou"
+          },
+          "wiki": {
+            "zh": "柴榮",
+            "en": "Emperor_Shizong_of_Later_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王朴",
+            "en": "Wang Pu"
+          },
+          "wiki": {
+            "zh": "王朴_(後周)",
+            "en": "Wang_Pu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙匡胤",
+            "en": "Emperor Taizu of Song"
+          },
+          "wiki": {
+            "zh": "趙匡胤",
+            "en": "Emperor_Taizu_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭威",
+            "en": "Emperor Taizu of Later Zhou"
+          },
+          "wiki": {
+            "zh": "郭威",
+            "en": "Emperor_Taizu_of_Later_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馮道",
+            "en": "Feng Dao"
+          },
+          "wiki": {
+            "zh": "馮道",
+            "en": "Feng_Dao"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馬紹宏",
+            "en": "Ma Shaohong"
+          },
+          "wiki": {
+            "zh": "马绍宏",
+            "en": "Ma_Shaohong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "因親生諸子盡遭後漢屠殺，郭威傳位於傑出的內侄養子柴榮。",
+        "en": "Having lost all his sons in Later Han's purge, Guo Wei passed the throne to his gifted adopted son Chai Rong."
+      },
+      "impact": {
+        "zh": "廢除苛稅、整頓軍紀並留下薄葬遺詔，扭轉五代連年酷政風氣，為後周世宗改革奠基。",
+        "en": "Abolished harsh taxes, disciplined the army, and ordered a frugal burial, reversing Five Dynasties misrule."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "德意志王國",
+            "en": "Kingdom of Germany"
+          },
+          "wiki": {
+            "zh": "德意志王国",
+            "en": "Kingdom_of_Germany"
+          },
+          "lat": 50.4546,
+          "lng": 9.5284
+        },
+        {
+          "name": {
+            "zh": "奧地利公國",
+            "en": "Duchy of Austria"
+          },
+          "wiki": {
+            "zh": "奧地利公國",
+            "en": "Duchy_of_Austria"
+          },
+          "lat": 48.2167,
+          "lng": 16.3667
+        }
+      ],
+      "relatedIds": [
+        "p4-29",
+        "dd-fd-12",
+        "dd-fd-13"
+      ]
+    },
+    {
+      "id": "dd-fd-12",
+      "sortYear": 954,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "954–959 CE",
+        "en": "954–959 CE"
+      },
+      "dynasty": {
+        "zh": "後周・世宗 柴榮",
+        "en": "Emperor Shizong of Later Zhou (Chai Rong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "柴榮",
+          "en": "Emperor Shizong of Later Zhou"
+        },
+        "wiki": {
+          "zh": "柴榮",
+          "en": "Emperor_Shizong_of_Later_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「五代第一明君」、高平大捷、三征南唐與北伐收三關",
+          "en": "Greatest Five Dynasties Ruler & Architect of Reunification"
+        },
+        "detail": {
+          "zh": "高平之戰親冒矢石扭轉戰局，整軍禁兵、廢佛鑄錢、三征南唐奪淮南十四州，959 CE 北伐遼朝連克三關惜途中病逝，年僅三十九歲。",
+          "en": "Reformed the army, minted copper coinage, conquered Huainan from Southern Tang, and recovered three passes from Liao before dying at age 39."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "高平之戰",
+              "en": "Battle of Gaoping"
+            },
+            "wiki": {
+              "zh": "高平市",
+              "en": "Gaoping"
+            }
+          },
+          {
+            "label": {
+              "zh": "周世宗滅佛",
+              "en": "Four Buddhist Persecutions in China"
+            },
+            "wiki": {
+              "zh": "周世宗滅佛",
+              "en": "Four_Buddhist_Persecutions_in_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "柴榮",
+              "en": "Later Zhou–Southern Tang wars"
+            },
+            "wiki": {
+              "zh": "柴榮",
+              "en": "Emperor_Shizong_of_Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "後周",
+              "en": "Later Zhou"
+            },
+            "wiki": {
+              "zh": "後周",
+              "en": "Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "郭榮",
+              "en": "Emperor Shizong of Later Zhou"
+            },
+            "wiki": {
+              "zh": "郭榮",
+              "en": "Emperor_Shizong_of_Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "柴窯",
+              "en": "Chai ware"
+            },
+            "wiki": {
+              "zh": "柴窯",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "北漢",
+              "en": "Northern Han"
+            },
+            "wiki": {
+              "zh": "北漢",
+              "en": "Northern_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "後漢",
+              "en": "Later Han dynasty"
+            },
+            "wiki": {
+              "zh": "後漢",
+              "en": "Later_Han_(Five_Dynasties)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "萊希菲爾德戰役（955 CE）奧托大捷",
+          "en": "Battle of Lechfeld (955 CE)"
+        },
+        "detail": {
+          "zh": "奧托一世徹底擊退馬扎爾人入侵，奠定神聖羅馬帝國威望。",
+          "en": "Otto I decisively defeated Magyar raiders, securing Central Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "萊希菲爾德戰役",
+              "en": "Battle of Lechfeld (955)"
+            },
+            "wiki": {
+              "zh": "莱希菲尔德之战",
+              "en": "Battle_of_Lechfeld_(955)"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy Roman Empire"
+            },
+            "wiki": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬扎爾人",
+              "en": "Hungarians"
+            },
+            "wiki": {
+              "zh": "馬扎爾人",
+              "en": "Hungarians"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托一世終結馬扎爾西侵定居匈牙利",
+              "en": "Battle of Lechfeld"
+            },
+            "wiki": {
+              "zh": "莱希菲尔德之战",
+              "en": "Battle_of_Lechfeld"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐洲中世紀秩序漸趨穩定",
+              "en": "Otto the Great"
+            },
+            "wiki": {
+              "zh": "奥托一世_(神圣罗马帝国)",
+              "en": "Otto_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利公國",
+              "en": "Duchy of Austria"
+            },
+            "wiki": {
+              "zh": "奧地利公國",
+              "en": "Duchy_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy Roman Emperor"
+            },
+            "wiki": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy_Roman_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "士瓦本公國",
+              "en": "Duchy of Swabia"
+            },
+            "wiki": {
+              "zh": "士瓦本公國",
+              "en": "Duchy_of_Swabia"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "House of Hohenstaufen"
+            },
+            "wiki": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "Hohenstaufen"
+            }
+          },
+          {
+            "label": {
+              "zh": "選帝侯",
+              "en": "Prince-Elector"
+            },
+            "wiki": {
+              "zh": "選帝侯",
+              "en": "Prince-elector"
+            }
+          },
+          {
+            "label": {
+              "zh": "德意志王國",
+              "en": "Kingdom of Germany"
+            },
+            "wiki": {
+              "zh": "德意志王国",
+              "en": "Kingdom_of_Germany"
+            }
+          },
+          {
+            "label": {
+              "zh": "帝國鷹",
+              "en": "Reichsadler"
+            },
+            "wiki": {
+              "zh": "帝國鷹_(德國)",
+              "en": "Reichsadler"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉旻",
+            "en": "Liu Min"
+          },
+          "wiki": {
+            "zh": "劉旻",
+            "en": "Liu_Chong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧托一世",
+            "en": "Otto the Great"
+          },
+          "wiki": {
+            "zh": "奥托一世_(神圣罗马帝国)",
+            "en": "Otto_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李穀",
+            "en": "Li Gu (Later Zhou)"
+          },
+          "wiki": {
+            "zh": "李穀_(宋朝)",
+            "en": "Li_Gu_(Later_Zhou)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "柴榮",
+            "en": "Emperor Shizong of Later Zhou"
+          },
+          "wiki": {
+            "zh": "柴榮",
+            "en": "Emperor_Shizong_of_Later_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙匡胤",
+            "en": "Emperor Taizu of Song"
+          },
+          "wiki": {
+            "zh": "趙匡胤",
+            "en": "Emperor_Taizu_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭威",
+            "en": "Emperor Taizu of Later Zhou"
+          },
+          "wiki": {
+            "zh": "郭威",
+            "en": "Guo_Wei"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭宗訓",
+            "en": "Emperor Gongdi of Later Zhou"
+          },
+          "wiki": {
+            "zh": "郭宗训",
+            "en": "Guo_Zongxun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張永德",
+            "en": "Zhang Yongde"
+          },
+          "wiki": {
+            "zh": "張永德"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "柴榮提出「以十年開拓天下、十年養百姓、十年致太平」宏願，惜未竟全功而由部將趙匡胤繼承。",
+        "en": "Chai Rong laid the military and fiscal blueprint that Zhao Kuangyin completed to unify China."
+      },
+      "impact": {
+        "zh": "被譽為「五代第一明君」，高平大捷整編禁軍、三征南唐奪淮南、北伐收復三關，為隨後北宋統一中國鋪平大半江山。",
+        "en": "Hailed as the greatest Five Dynasties ruler, he reformed the palace army, seized the Huai valley from Southern Tang, and recovered strategic northern passes—paving the way for Song unification."
+      },
+      "primaryQuote": {
+        "zh": "「以十年開拓天下，十年養百姓，十年致太平，足矣！」",
+        "en": "\"Ten years to expand the realm, ten years to nurture the people, and ten years to achieve great peace—that will suffice!\"",
+        "source": {
+          "zh": "《舊五代史・周書・世宗紀》",
+          "en": "Old History of the Five Dynasties, Annals of Emperor Shizong"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "奧地利公國",
+            "en": "Duchy of Austria"
+          },
+          "wiki": {
+            "zh": "奧地利公國",
+            "en": "Duchy_of_Austria"
+          },
+          "lat": 48.2167,
+          "lng": 16.3667
+        },
+        {
+          "name": {
+            "zh": "德意志王國",
+            "en": "Kingdom of Germany"
+          },
+          "wiki": {
+            "zh": "德意志王国",
+            "en": "Kingdom_of_Germany"
+          },
+          "lat": 50.4546,
+          "lng": 9.5284
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-11",
+        "dd-fd-13",
+        "dd-song-1"
+      ]
+    },
+    {
+      "id": "dd-fd-13",
+      "sortYear": 959,
+      "categories": [
+        "politics",
+        "society",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "959–960 CE",
+        "en": "959–960 CE"
+      },
+      "dynasty": {
+        "zh": "後周・恭帝 柴宗訓",
+        "en": "Emperor Gong of Later Zhou (Chai Zongxun)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "柴宗訓",
+          "en": "Emperor Gong of Later Zhou"
+        },
+        "wiki": {
+          "zh": "柴宗訓",
+          "en": "Emperor_Gong_of_Later_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "七歲即位、陳橋兵變禪讓趙匡胤（北宋建立）",
+          "en": "Seven-Year-Old Emperor Abdicates to Zhao Kuangyin (960 CE)"
+        },
+        "detail": {
+          "zh": "七歲嗣位，960 CE 殿前都點檢趙匡胤於陳橋驛黃袍加身和平受禪建立北宋；柴氏獲宋太祖賜「丹書鐵券」世世代代善待。",
+          "en": "Enthroned at age seven; peacefully abdicated to Zhao Kuangyin after the 960 CE Chenqiao Mutiny, with the Chai family protected by imperial oath."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "陳橋兵變",
+              "en": "Chenqiao Mutiny"
+            },
+            "wiki": {
+              "zh": "陳橋兵變",
+              "en": "Chenqiao_mutiny"
+            }
+          },
+          {
+            "label": {
+              "zh": "後周",
+              "en": "Later Zhou"
+            },
+            "wiki": {
+              "zh": "後周",
+              "en": "Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "北宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "北宋",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "郭宗訓",
+              "en": "Emperor Gong of Later Zhou"
+            },
+            "wiki": {
+              "zh": "郭宗训",
+              "en": "Emperor_Gong_of_Later_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝皇室",
+              "en": "House of Zhao"
+            },
+            "wiki": {
+              "zh": "宋朝皇室",
+              "en": "House_of_Zhao"
+            }
+          },
+          {
+            "label": {
+              "zh": "北漢",
+              "en": "Northern Han"
+            },
+            "wiki": {
+              "zh": "北漢",
+              "en": "Northern_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "神聖羅馬帝國加冕前夕（962 CE）",
+          "en": "Eve of Holy Roman Empire (962 CE)"
+        },
+        "detail": {
+          "zh": "奧托一世即將受教宗加冕為神聖羅馬皇帝。",
+          "en": "Otto I was about to be crowned Holy Roman Emperor."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy Roman Empire"
+            },
+            "wiki": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托王朝",
+              "en": "Ottonian dynasty"
+            },
+            "wiki": {
+              "zh": "奥托王朝",
+              "en": "Ottonian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬教廷",
+              "en": "Papacy"
+            },
+            "wiki": {
+              "zh": "教宗",
+              "en": "Papacy"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托一世",
+              "en": "Otto the Great"
+            },
+            "wiki": {
+              "zh": "奥托一世_(神圣罗马帝国)",
+              "en": "Otto_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "中世紀教皇權與皇權博弈起點",
+              "en": "Pope John XII"
+            },
+            "wiki": {
+              "zh": "若望十二世",
+              "en": "Pope_John_XII"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托文藝復興",
+              "en": "Ottonian Renaissance"
+            },
+            "wiki": {
+              "zh": "奥托文艺复兴",
+              "en": "Ottonian_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "House of Hohenstaufen"
+            },
+            "wiki": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "Hohenstaufen"
+            }
+          },
+          {
+            "label": {
+              "zh": "士瓦本公國",
+              "en": "Duchy of Swabia"
+            },
+            "wiki": {
+              "zh": "士瓦本公國",
+              "en": "Duchy_of_Swabia"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利公國",
+              "en": "Duchy of Austria"
+            },
+            "wiki": {
+              "zh": "奧地利公國",
+              "en": "Duchy_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy Roman Emperor"
+            },
+            "wiki": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy_Roman_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "大空位時代",
+              "en": "Interregnum of the Holy Roman Empire (1245–1273)"
+            },
+            "wiki": {
+              "zh": "大空位時代",
+              "en": "Interregnum_(Holy_Roman_Empire)"
+            }
+          },
+          {
+            "label": {
+              "zh": "維特爾斯巴赫王朝",
+              "en": "House of Wittelsbach"
+            },
+            "wiki": {
+              "zh": "維特爾斯巴赫王朝",
+              "en": "House_of_Wittelsbach"
+            }
+          },
+          {
+            "label": {
+              "zh": "選帝侯",
+              "en": "Prince-Elector"
+            },
+            "wiki": {
+              "zh": "選帝侯",
+              "en": "Prince-elector"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "奧托一世",
+            "en": "Otto the Great"
+          },
+          "wiki": {
+            "zh": "奥托一世_(神圣罗马帝国)",
+            "en": "Otto_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宋太宗",
+            "en": "Emperor Taizong of Song"
+          },
+          "wiki": {
+            "zh": "宋太宗",
+            "en": "Emperor_Taizong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "教宗若望十二世",
+            "en": "Pope John XII"
+          },
+          "wiki": {
+            "zh": "教宗若望十二世",
+            "en": "Pope_John_XII"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "柴宗訓",
+            "en": "Emperor Gong of Later Zhou"
+          },
+          "wiki": {
+            "zh": "柴宗訓",
+            "en": "Emperor_Gong_of_Later_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙匡胤",
+            "en": "Emperor Taizu of Song"
+          },
+          "wiki": {
+            "zh": "趙匡胤",
+            "en": "Emperor_Taizu_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙普",
+            "en": "Zhao Pu"
+          },
+          "wiki": {
+            "zh": "趙普",
+            "en": "Zhao_Pu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭宗訓",
+            "en": "Emperor Gongdi of Later Zhou"
+          },
+          "wiki": {
+            "zh": "郭宗训",
+            "en": "Guo_Zongxun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石守信",
+            "en": "Shi Shouxin"
+          },
+          "wiki": {
+            "zh": "石守信",
+            "en": "Shi_Shouxin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "趙弘殷",
+            "en": "Zhao Hongyin"
+          },
+          "wiki": {
+            "zh": "趙弘殷",
+            "en": "Zhao_Hongyin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "范質",
+            "en": "Fan Zhi"
+          },
+          "wiki": {
+            "zh": "范質",
+            "en": "Fan_Zhi"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "北宋善待後周柴氏皇族，徹底終結南北朝以來易代屠殺前朝宗室的惡習。",
+        "en": "Song's generous protection of the Chai clan ended centuries of bloody dynastic transitions."
+      },
+      "impact": {
+        "zh": "七歲繼位不久即遇陳橋兵變和平禪讓趙匡胤，北宋建立並終結中原五代五十餘年頻頻易主之局。",
+        "en": "Abdicated peacefully to Zhao Kuangyin after the 960 CE Chenqiao Mutiny, launching the Northern Song dynasty."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "奧地利公國",
+            "en": "Duchy of Austria"
+          },
+          "wiki": {
+            "zh": "奧地利公國",
+            "en": "Duchy_of_Austria"
+          },
+          "lat": 48.2167,
+          "lng": 16.3667
+        },
+        {
+          "name": {
+            "zh": "德意志王國",
+            "en": "Kingdom of Germany"
+          },
+          "wiki": {
+            "zh": "德意志王国",
+            "en": "Kingdom_of_Germany"
+          },
+          "lat": 50.4546,
+          "lng": 9.5284
+        }
+      ],
+      "relatedIds": [
+        "dd-song-1",
+        "p5-2",
+        "dd-fd-12"
+      ]
+    },
+    {
+      "id": "dd-fd-14",
+      "sortYear": 937,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "937–943 CE",
+        "en": "937–943 CE"
+      },
+      "dynasty": {
+        "zh": "十國・南唐烈祖 李昪",
+        "en": "Li Bian (Founder of Southern Tang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李昪",
+          "en": "Li Bian"
+        },
+        "wiki": {
+          "zh": "李昪",
+          "en": "Li_Bian"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "代楊吳建南唐、保境安民與江南繁榮",
+          "en": "Founds Southern Tang & Fosters Jiangnan Prosperity"
+        },
+        "detail": {
+          "zh": "原名徐知誥，代楊吳於金陵（南京）建南唐，推行休養生息、興修水利與重文輕武，令江南成為十國最富庶文化中心。",
+          "en": "Founded Southern Tang at Nanjing in 937 CE, promoting peace, irrigation, and literary culture across rich Jiangnan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "南唐",
+              "en": "Southern Tang"
+            },
+            "wiki": {
+              "zh": "南唐",
+              "en": "Southern_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "金陵",
+              "en": "Nanjing"
+            },
+            "wiki": {
+              "zh": "金陵",
+              "en": "Nanjing"
+            }
+          },
+          {
+            "label": {
+              "zh": "李昪",
+              "en": "Li Bian"
+            },
+            "wiki": {
+              "zh": "李昪",
+              "en": "Li_Bian"
+            }
+          },
+          {
+            "label": {
+              "zh": "董源",
+              "en": "Dong Yuan"
+            },
+            "wiki": {
+              "zh": "董源",
+              "en": "Dong_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "巨然",
+              "en": "Juran (painter)"
+            },
+            "wiki": {
+              "zh": "巨然",
+              "en": "Juran_(painter)"
+            }
+          },
+          {
+            "label": {
+              "zh": "閩國",
+              "en": "Min"
+            },
+            "wiki": {
+              "zh": "閩國",
+              "en": "Min_(Ten_Kingdoms)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／北非",
+          "en": "Middle East / North Africa"
+        },
+        "title": {
+          "zh": "法蒂瑪王朝鞏固馬格里布",
+          "en": "Fatimid Expansion in North Africa"
+        },
+        "detail": {
+          "zh": "北非伊斯蘭海上貿易與埃及進軍籌備展開。",
+          "en": "Fatimid naval power grew across the central Mediterranean."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "法蒂瑪王朝",
+              "en": "Fatimid Caliphate"
+            },
+            "wiki": {
+              "zh": "法蒂玛哈里发国",
+              "en": "Fatimid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬格里布",
+              "en": "Maghreb"
+            },
+            "wiki": {
+              "zh": "馬格里布",
+              "en": "Maghreb"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬赫迪耶",
+              "en": "Mahdia"
+            },
+            "wiki": {
+              "zh": "马赫迪耶",
+              "en": "Mahdia"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥多華阿卜杜拉赫曼三世稱哈里發",
+              "en": "Caliphate of Córdoba"
+            },
+            "wiki": {
+              "zh": "科尔多瓦酋长国",
+              "en": "Caliphate_of_Córdoba"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊比利亞麥地那阿扎哈拉宮",
+              "en": "Medina Azahara"
+            },
+            "wiki": {
+              "zh": "阿爾扎哈拉古城",
+              "en": "Medina_Azahara"
+            }
+          },
+          {
+            "label": {
+              "zh": "凱魯萬",
+              "en": "Kairouan"
+            },
+            "wiki": {
+              "zh": "凯鲁万",
+              "en": "Kairouan"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拉伯人",
+              "en": "Arabs"
+            },
+            "wiki": {
+              "zh": "阿拉伯人",
+              "en": "Arabs"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拉伯馬格里布聯盟",
+              "en": "Arab Maghreb Union"
+            },
+            "wiki": {
+              "zh": "阿拉伯马格里布联盟",
+              "en": "Arab_Maghreb_Union"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拉伯-柏柏爾人",
+              "en": "Arab-Amazighs"
+            },
+            "wiki": {
+              "zh": "阿拉伯-柏柏爾人",
+              "en": "Arab-Berber"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩洛哥",
+              "en": "Morocco"
+            },
+            "wiki": {
+              "zh": "摩洛哥",
+              "en": "Morocco"
+            }
+          },
+          {
+            "label": {
+              "zh": "科爾多瓦哈里發國",
+              "en": "Caliphate of Córdoba"
+            },
+            "wiki": {
+              "zh": "科尔多瓦酋长国",
+              "en": "Caliphate_of_Córdoba"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈桑語",
+              "en": "Hassaniya Arabic"
+            },
+            "wiki": {
+              "zh": "哈桑语",
+              "en": "Hassaniya_Arabic"
+            }
+          },
+          {
+            "label": {
+              "zh": "穆瓦希德哈里發國",
+              "en": "Almohad Caliphate"
+            },
+            "wiki": {
+              "zh": "穆瓦希德哈里发国",
+              "en": "Almohad_Caliphate"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "徐知誥",
+            "en": "Li Bian"
+          },
+          "wiki": {
+            "zh": "李昪",
+            "en": "Li_Bian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Li Siyuan"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Li_Siyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李昪",
+            "en": "Emperor Liezu of Southern Tang"
+          },
+          "wiki": {
+            "zh": "李昪",
+            "en": "Emperor_Liezu_of_Southern_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿卜杜拉赫曼三世",
+            "en": "Abd al-Rahman III"
+          },
+          "wiki": {
+            "zh": "阿卜杜拉赫曼三世",
+            "en": "Abd_al-Rahman_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周本",
+            "en": "Zhou Ben"
+          },
+          "wiki": {
+            "zh": "周本",
+            "en": "Zhou_Ben"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "孫晟",
+            "en": "Sun Sheng"
+          },
+          "wiki": {
+            "zh": "孫晟",
+            "en": "Sun_Sheng_(Southern_Tang)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "宋齊丘",
+            "en": "Song Qiqiu"
+          },
+          "wiki": {
+            "zh": "宋齊丘",
+            "en": "Song_Qiqiu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "馮延巳",
+            "en": "Feng Yansi"
+          },
+          "wiki": {
+            "zh": "馮延巳",
+            "en": "Feng_Yansi"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "南唐保境安民二十餘年，保存大批中原避亂士人與書畫珍寶。",
+        "en": "Southern Tang sheltered northern scholars and preserved elite arts during China's fragmentation."
+      },
+      "impact": {
+        "zh": "代楊吳建南唐、定都金陵，推行保境安民與輕賦政策，使江南在北方戰亂之際躍升為全國最富庶文化中心。",
+        "en": "Founded Southern Tang at Nanjing with peace-first policies, turning Jiangnan into China's wealthiest cultural haven amid northern turmoil."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "阿拉伯馬格里布聯盟",
+            "en": "Arab Maghreb Union"
+          },
+          "wiki": {
+            "zh": "阿拉伯马格里布联盟",
+            "en": "Arab_Maghreb_Union"
+          },
+          "lat": 25.6422,
+          "lng": 2.4604
+        },
+        {
+          "name": {
+            "zh": "科爾多瓦哈里發國",
+            "en": "Caliphate of Córdoba"
+          },
+          "wiki": {
+            "zh": "科爾多瓦哈里發國",
+            "en": "Caliphate_of_Córdoba"
+          },
+          "lat": 37.8833,
+          "lng": -4.7667
+        }
+      ],
+      "relatedIds": [
+        "p4-29",
+        "dd-fd-15",
+        "dd-fd-19"
+      ]
+    },
+    {
+      "id": "dd-fd-15",
+      "sortYear": 943,
+      "categories": [
+        "politics",
+        "culture",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "943–961 CE",
+        "en": "943–961 CE"
+      },
+      "dynasty": {
+        "zh": "十國・南唐元宗 李璟",
+        "en": "Li Jing (Southern Tang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李璟",
+          "en": "Li Jing"
+        },
+        "wiki": {
+          "zh": "李璟",
+          "en": "Li_Jing_(Southern_Tang)"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「吹皺一池春水」、滅閩楚而失淮南於後周",
+          "en": "Poet-King Who Expanded South Yet Lost Huainan"
+        },
+        "detail": {
+          "zh": "詞藝極佳（「細雨夢回雞塞遠」），曾發兵滅閩與馬楚但耗盡國力，後遭後周世宗三征被迫割讓江北十四州並去帝號稱國主。",
+          "en": "Fine ci poet who overextended conquering Min and Chu before losing Huainan to Later Zhou."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "南唐",
+              "en": "Southern Tang"
+            },
+            "wiki": {
+              "zh": "南唐",
+              "en": "Southern_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "南唐詞",
+              "en": "Ci (poetry)"
+            },
+            "wiki": {
+              "zh": "詞_(文學)",
+              "en": "Ci_(poetry)"
+            }
+          },
+          {
+            "label": {
+              "zh": "李璟",
+              "en": "Later Zhou–Southern Tang wars"
+            },
+            "wiki": {
+              "zh": "李璟",
+              "en": "Emperor_Yuanzong_of_Southern_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "馮延巳陽春集開北宋詞風",
+              "en": "Feng Yansi"
+            },
+            "wiki": {
+              "zh": "馮延巳",
+              "en": "Feng_Yansi"
+            }
+          },
+          {
+            "label": {
+              "zh": "江南文房四寶工藝高峰",
+              "en": "Four Treasures of the Study"
+            },
+            "wiki": {
+              "zh": "文房四寶",
+              "en": "Four_Treasures_of_the_Study"
+            }
+          },
+          {
+            "label": {
+              "zh": "韓熙載夜宴圖",
+              "en": "Night Revels of Han Xizai"
+            },
+            "wiki": {
+              "zh": "韓熙載夜宴圖",
+              "en": "The_Night_Revels_of_Han_Xizai"
+            }
+          },
+          {
+            "label": {
+              "zh": "顧閎中",
+              "en": "Gu Hongzhong"
+            },
+            "wiki": {
+              "zh": "顧閎中",
+              "en": "Gu_Hongzhong"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "哥多華哈里發國學術鼎盛（西班牙）",
+          "en": "Golden Age of Caliphate of Cordoba"
+        },
+        "detail": {
+          "zh": "安達盧斯哥多華成為歐洲最大圖書館與科學翻譯重鎮。",
+          "en": "Cordoba flourished as Europe's foremost center of learning and libraries."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "哥多華哈里發國",
+              "en": "Caliphate of Córdoba"
+            },
+            "wiki": {
+              "zh": "科尔多瓦酋长国",
+              "en": "Caliphate_of_Córdoba"
+            }
+          },
+          {
+            "label": {
+              "zh": "安達盧斯",
+              "en": "Al-Andalus"
+            },
+            "wiki": {
+              "zh": "安达卢斯",
+              "en": "Al-Andalus"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭黃金時代",
+              "en": "Islamic Golden Age"
+            },
+            "wiki": {
+              "zh": "伊斯蘭黃金時代",
+              "en": "Islamic_Golden_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "宰赫拉威外科醫學前驅",
+              "en": "Al-Zahrawi"
+            },
+            "wiki": {
+              "zh": "宰赫拉威",
+              "en": "Al-Zahrawi"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥多華清真寺",
+              "en": "Mosque–Cathedral of Córdoba"
+            },
+            "wiki": {
+              "zh": "科尔多瓦主教座堂",
+              "en": "Mosque–Cathedral_of_Córdoba"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教",
+              "en": "Islam"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教",
+              "en": "Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "達瓦",
+              "en": "Da'awah"
+            },
+            "wiki": {
+              "zh": "達瓦_(伊斯蘭教)",
+              "en": "Dawah"
+            }
+          },
+          {
+            "label": {
+              "zh": "中世紀伊斯蘭世界的科學",
+              "en": "science in the medieval Islamic world"
+            },
+            "wiki": {
+              "zh": "中世紀伊斯蘭世界的科學",
+              "en": "Science_in_the_medieval_Islamic_world"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭曆",
+              "en": "Islamic calendar"
+            },
+            "wiki": {
+              "zh": "伊斯蘭曆",
+              "en": "Islamic_calendar"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭哲學",
+              "en": "Islamic philosophy"
+            },
+            "wiki": {
+              "zh": "伊斯蘭哲學",
+              "en": "Islamic_philosophy"
+            }
+          },
+          {
+            "label": {
+              "zh": "遜尼派",
+              "en": "Sunni Islam"
+            },
+            "wiki": {
+              "zh": "遜尼派",
+              "en": "Sunni_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教法學",
+              "en": "fiqh"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教法學",
+              "en": "Fiqh"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "李昪",
+            "en": "Emperor Liezu of Southern Tang"
+          },
+          "wiki": {
+            "zh": "李昪",
+            "en": "Li_Bian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李煜",
+            "en": "Li Yu (Southern Tang)"
+          },
+          "wiki": {
+            "zh": "李煜",
+            "en": "Li_Yu_(Southern_Tang)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李璟",
+            "en": "Emperor Yuanzong of Southern Tang"
+          },
+          "wiki": {
+            "zh": "李璟",
+            "en": "Emperor_Yuanzong_of_Southern_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿卜杜拉赫曼三世",
+            "en": "Abd al-Rahman III"
+          },
+          "wiki": {
+            "zh": "阿卜杜拉赫曼三世",
+            "en": "Abd_al-Rahman_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馮延魯",
+            "en": "Feng Yanlu"
+          },
+          "wiki": {
+            "zh": "馮延魯",
+            "en": "Feng_Yanlu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫晟",
+            "en": "Sun Sheng"
+          },
+          "wiki": {
+            "zh": "孫晟",
+            "en": "Sun_Sheng_(Southern_Tang)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "韓熙載",
+            "en": "Han Xizai"
+          },
+          "wiki": {
+            "zh": "韓熙載",
+            "en": "Han_Xizai"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "馮延巳",
+            "en": "Feng Yansi"
+          },
+          "wiki": {
+            "zh": "馮延巳",
+            "en": "Feng_Yansi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "哈卡姆二世",
+            "en": "Al-Hakam II"
+          },
+          "wiki": {
+            "zh": "哈克木二世",
+            "en": "Al-Hakam_II"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "李景達",
+            "en": "Li Jingda"
+          },
+          "wiki": {
+            "zh": "李景達",
+            "en": "Li_Jingda"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "李璟遷都南昌不久病逝，將日薄西山的南唐交予李煜。",
+        "en": "Left a weakened, tributary Southern Tang to his poet son Li Yu."
+      },
+      "impact": {
+        "zh": "雖工於詩詞卻因對外擴張耗財、敗於後周而割讓江北十四州，被迫去帝號稱江南國主。",
+        "en": "A gifted poet whose costly campaigns ended in defeat by Later Zhou, forcing Southern Tang to cede all territory north of the Yangtze."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-14",
+        "dd-fd-16",
+        "p4-29"
+      ]
+    },
+    {
+      "id": "dd-fd-16",
+      "sortYear": 961,
+      "categories": [
+        "war",
+        "culture",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "961–975 CE",
+        "en": "961–975 CE"
+      },
+      "dynasty": {
+        "zh": "十國・南唐後主 李煜",
+        "en": "Li Yu (Last Ruler of Southern Tang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李煜",
+          "en": "Li Yu"
+        },
+        "wiki": {
+          "zh": "李煜",
+          "en": "Li_Yu_(Southern_Tang)"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「千古詞帝」、〈虞美人〉與宋滅南唐",
+          "en": "'Emperor of Ci Poetry' & Conquest by Song (975 CE)"
+        },
+        "detail": {
+          "zh": "政治軟弱無力拒宋，975 CE 宋軍破金陵肉袒出降；被俘汴京後寫下〈虞美人〉〈浪淘沙〉等絕世名篇，978 CE 遭宋太宗賜牽機藥毒殺。",
+          "en": "Politically weak ruler captured when Song took Nanjing in 975 CE; his poignant poems of exile made him China's supreme master of ci lyric poetry."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "虞美人",
+              "en": "Yu Meiren"
+            },
+            "wiki": {
+              "zh": "李煜",
+              "en": "Li_Yu_(Southern_Tang)"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋滅南唐之戰",
+              "en": "Song conquest of Southern Tang"
+            },
+            "wiki": {
+              "zh": "宋灭南唐之战",
+              "en": "Song_conquest_of_Southern_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "韓熙載夜宴圖",
+              "en": "Night Revels of Han Xizai"
+            },
+            "wiki": {
+              "zh": "韓熙載夜宴圖",
+              "en": "Night_Revels_of_Han_Xizai"
+            }
+          },
+          {
+            "label": {
+              "zh": "南唐",
+              "en": "Southern Tang"
+            },
+            "wiki": {
+              "zh": "南唐",
+              "en": "Southern_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "李後主亡國詞開拓詞境",
+              "en": "Li Yu (Southern Tang)"
+            },
+            "wiki": {
+              "zh": "李煜",
+              "en": "Li_Yu_(Southern_Tang)"
+            }
+          },
+          {
+            "label": {
+              "zh": "董源巨然江南山水畫派",
+              "en": "Dong Yuan"
+            },
+            "wiki": {
+              "zh": "董源",
+              "en": "Dong_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "南京市",
+              "en": "Nanjing"
+            },
+            "wiki": {
+              "zh": "南京市",
+              "en": "Nanjing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "埃及",
+          "en": "Egypt"
+        },
+        "title": {
+          "zh": "法蒂瑪王朝興建開羅與愛資哈爾大學（969–970 CE）",
+          "en": "Founding of Cairo & Al-Azhar University"
+        },
+        "detail": {
+          "zh": "法蒂瑪王朝征服埃及建新都開羅，興辦愛資哈爾學府。",
+          "en": "The Fatimids founded Cairo and Al-Azhar Mosque/University."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "開羅建城",
+              "en": "Cairo"
+            },
+            "wiki": {
+              "zh": "開羅",
+              "en": "Cairo"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛資哈爾大學",
+              "en": "Al-Azhar University"
+            },
+            "wiki": {
+              "zh": "愛資哈爾大學",
+              "en": "Al-Azhar_University"
+            }
+          },
+          {
+            "label": {
+              "zh": "法蒂瑪王朝",
+              "en": "Fatimid Caliphate"
+            },
+            "wiki": {
+              "zh": "法蒂玛哈里发国",
+              "en": "Fatimid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "米特加穆爾",
+              "en": "Mit Ghamr"
+            },
+            "wiki": {
+              "zh": "米特加穆爾",
+              "en": "Mit_Ghamr"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及博物館",
+              "en": "Egyptian Museum"
+            },
+            "wiki": {
+              "zh": "埃及博物館",
+              "en": "Egyptian_Museum"
+            }
+          },
+          {
+            "label": {
+              "zh": "新行政首都",
+              "en": "The New Capital"
+            },
+            "wiki": {
+              "zh": "新行政首都",
+              "en": "The_New_Capital"
+            }
+          },
+          {
+            "label": {
+              "zh": "開羅大學",
+              "en": "Cairo University"
+            },
+            "wiki": {
+              "zh": "开罗大学",
+              "en": "Cairo_University"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿慕爾·本·阿綏清真寺",
+              "en": "Mosque of Amr ibn al-As"
+            },
+            "wiki": {
+              "zh": "阿慕尔·本·阿绥清真寺",
+              "en": "Amr_ibn_al-As_Mosque"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞歷山大大學",
+              "en": "Alexandria University"
+            },
+            "wiki": {
+              "zh": "亚历山大大学",
+              "en": "Alexandria_University"
+            }
+          },
+          {
+            "label": {
+              "zh": "艾因夏姆斯大學",
+              "en": "Ain Shams University"
+            },
+            "wiki": {
+              "zh": "艾因夏姆斯大学",
+              "en": "Ain_Shams_University"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周文矩",
+            "en": "Zhou Wenju"
+          },
+          "wiki": {
+            "zh": "周文矩",
+            "en": "Zhou_Wenju"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "小周后",
+            "en": "Queen Zhou the Younger"
+          },
+          "wiki": {
+            "zh": "小周后",
+            "en": "Queen_Zhou_the_Elder"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李煜",
+            "en": "Li Yu"
+          },
+          "wiki": {
+            "zh": "李煜",
+            "en": "Li_Yu_(Southern_Tang)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "潘佑",
+            "en": "Pan You"
+          },
+          "wiki": {
+            "zh": "潘佑",
+            "en": "Pan_You"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿爾·穆伊茲",
+            "en": "Al-Mu'izz li-Din Allah"
+          },
+          "wiki": {
+            "zh": "穆仪兹_(法蒂玛哈里发)",
+            "en": "Al-Mu'izz_li-Din_Allah"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馮延巳",
+            "en": "Feng Yanji"
+          },
+          "wiki": {
+            "zh": "馮延巳",
+            "en": "Feng_Yanji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹彬",
+            "en": "Cao Bin"
+          },
+          "wiki": {
+            "zh": "曹彬",
+            "en": "Cao_Bin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "董源",
+            "en": "Dong Yuan"
+          },
+          "wiki": {
+            "zh": "董源",
+            "en": "Dong_Yuan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "韓熙載",
+            "en": "Han Xizai"
+          },
+          "wiki": {
+            "zh": "韓熙載",
+            "en": "Han_Xizai"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "顧閎中",
+            "en": "Gu Hongzhong"
+          },
+          "wiki": {
+            "zh": "顧閎中",
+            "en": "Gu_Hongzhong"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "王國維讚李煜詞「眼界始大，感慨遂深，遂變伶工之詞而為士大夫之詞」。",
+        "en": "Critics hail Li Yu for transforming ci from banquet songs into deeply personal high literature."
+      },
+      "impact": {
+        "zh": "雖亡國於北宋卻以〈虞美人〉〈浪淘沙〉等絕世詞章把「詞」從宴樂小調昇華為抒寫家國人生的崇高文學體裁，獲尊「千古詞帝」。",
+        "en": "Though his kingdom fell to Song, his poignant lyrics elevated the ci poetic form from banquet entertainment into timeless literature of loss and exile."
+      },
+      "primaryQuote": {
+        "zh": "「問君能有幾多愁？恰似一江春水向東流。」",
+        "en": "\"Ask me how much sorrow I bear? Just like a river of spring water flowing endlessly east.\"",
+        "source": {
+          "zh": "李煜《虞美人・春花秋月何時了》",
+          "en": "Li Yu, To the Tune of Yu Meiren"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "米特加穆爾",
+            "en": "Mit Ghamr"
+          },
+          "wiki": {
+            "zh": "米特加穆爾",
+            "en": "Mit_Ghamr"
+          },
+          "lat": 30.7192,
+          "lng": 31.2628
+        },
+        {
+          "name": {
+            "zh": "埃及博物館",
+            "en": "Egyptian Museum"
+          },
+          "wiki": {
+            "zh": "埃及博物館",
+            "en": "Egyptian_Museum"
+          },
+          "lat": 30.0478,
+          "lng": 31.2333
+        }
+      ],
+      "relatedIds": [
+        "p4-29",
+        "dd-fd-15",
+        "dd-lxj-4"
+      ]
+    },
+    {
+      "id": "dd-fd-17",
+      "sortYear": 907,
+      "categories": [
+        "politics",
+        "culture",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "907–918 CE",
+        "en": "907–918 CE"
+      },
+      "dynasty": {
+        "zh": "十國・前蜀高祖 王建",
+        "en": "Wang Jian (Former Shu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "王建",
+          "en": "Wang Jian (Former Shu)"
+        },
+        "wiki": {
+          "zh": "王建_(前蜀)",
+          "en": "Wang_Jian_(Former_Shu)"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "據巴蜀建前蜀、保境招賢與永陵石刻",
+          "en": "Founds Former Shu in Sichuan & Shelters Tang Scholars"
+        },
+        "detail": {
+          "zh": "唐末入主成都，907 CE 唐亡後稱帝建前蜀，重農桑、禮遇韋莊等唐末文士，使巴蜀免於中原戰火。",
+          "en": "Established Former Shu in Chengdu in 907 CE, keeping Sichuan peaceful and welcoming Tang literati like Wei Zhuang."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "前蜀",
+              "en": "Former Shu"
+            },
+            "wiki": {
+              "zh": "前蜀",
+              "en": "Former_Shu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王建",
+              "en": "Yongling Mausoleum"
+            },
+            "wiki": {
+              "zh": "王建_(前蜀)",
+              "en": "Wang_Jian_(Former_Shu)"
+            }
+          },
+          {
+            "label": {
+              "zh": "花間集",
+              "en": "Huajian Ji"
+            },
+            "wiki": {
+              "zh": "花间派",
+              "en": "Huajian_Faction"
+            }
+          },
+          {
+            "label": {
+              "zh": "王建墓",
+              "en": "Yongling (Former Shu)"
+            },
+            "wiki": {
+              "zh": "王建墓",
+              "en": "Yongling_(Former_Shu)"
+            }
+          },
+          {
+            "label": {
+              "zh": "貫休",
+              "en": "Guanxiu"
+            },
+            "wiki": {
+              "zh": "貫休",
+              "en": "Guanxiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "漢陽陵",
+              "en": "Han Yang Ling"
+            },
+            "wiki": {
+              "zh": "汉阳陵",
+              "en": "Yangling_Mausoleum_of_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐乾陵",
+              "en": "Qianling Mausoleum"
+            },
+            "wiki": {
+              "zh": "唐乾陵",
+              "en": "Qianling_Mausoleum"
+            }
+          },
+          {
+            "label": {
+              "zh": "金牛區",
+              "en": "Jinniu District"
+            },
+            "wiki": {
+              "zh": "金牛區",
+              "en": "Jinniu,_Chengdu"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "克呂尼修道院成立（910 CE）",
+          "en": "Founding of Cluny Abbey (910 CE)"
+        },
+        "detail": {
+          "zh": "法國克呂尼修道院啟動西歐中世紀修院改革運動。",
+          "en": "Cluny Abbey launched a sweeping monastic reform across Western Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "克呂尼修道院",
+              "en": "Cluny Abbey"
+            },
+            "wiki": {
+              "zh": "克呂尼修道院",
+              "en": "Cluny_Abbey"
+            }
+          },
+          {
+            "label": {
+              "zh": "克呂尼改革",
+              "en": "Cluniac Reforms"
+            },
+            "wiki": {
+              "zh": "克吕尼改革",
+              "en": "Cluniac_Reforms"
+            }
+          },
+          {
+            "label": {
+              "zh": "西法蘭克王國",
+              "en": "West Francia"
+            },
+            "wiki": {
+              "zh": "西法蘭克王國",
+              "en": "West_Francia"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬式建築在法國勃艮第興起",
+              "en": "Romanesque architecture"
+            },
+            "wiki": {
+              "zh": "羅曼式建築",
+              "en": "Romanesque_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "朗格勒主教座堂",
+              "en": "Langres Cathedral"
+            },
+            "wiki": {
+              "zh": "朗格勒主教座堂",
+              "en": "Langres_Cathedral"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬式美術",
+              "en": "Romanesque art"
+            },
+            "wiki": {
+              "zh": "罗马式美术",
+              "en": "Romanesque_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "主教座堂與大教堂建築",
+              "en": "Architecture of cathedrals and great churches"
+            },
+            "wiki": {
+              "zh": "主教座堂与大教堂建筑",
+              "en": "Architecture_of_cathedrals_and_great_churches"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖托菲姆教堂",
+              "en": "Church of St. Trophime, Arles"
+            },
+            "wiki": {
+              "zh": "圣托菲姆教堂",
+              "en": "Church_of_St._Trophime,_Arles"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭式建築",
+              "en": "Byzantine architecture"
+            },
+            "wiki": {
+              "zh": "拜占庭式建筑",
+              "en": "Byzantine_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭哥德式建築",
+              "en": "English Gothic architecture"
+            },
+            "wiki": {
+              "zh": "英格兰哥特式建筑",
+              "en": "English_Gothic_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德式建築",
+              "en": "Gothic architecture"
+            },
+            "wiki": {
+              "zh": "哥德式建築",
+              "en": "Gothic_architecture"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伯諾",
+            "en": "Berno of Cluny"
+          },
+          "wiki": {
+            "zh": "伯諾瓦·帕爾雷",
+            "en": "Benoît_Paire"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孟知祥",
+            "en": "Meng Zhixiang"
+          },
+          "wiki": {
+            "zh": "孟知祥",
+            "en": "Meng_Zhixiang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王建",
+            "en": "Wang Jian"
+          },
+          "wiki": {
+            "zh": "王建_(前蜀)",
+            "en": "Wang_Jian_(Former_Shu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王衍",
+            "en": "Wang Yan"
+          },
+          "wiki": {
+            "zh": "王衍_(前蜀)",
+            "en": "Wang_Zongyan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王鍇",
+            "en": "Wang Kai"
+          },
+          "wiki": {
+            "zh": "王鍇",
+            "en": "Wang_Kai_(Former_Shu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿基坦的威廉一世",
+            "en": "William I, Duke of Aquitaine"
+          },
+          "wiki": {
+            "zh": "威廉一世_(阿基坦)",
+            "en": "William_I,_Duke_of_Aquitaine"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "貫休",
+            "en": "Guanxiu"
+          },
+          "wiki": {
+            "zh": "貫休",
+            "en": "Guanxiu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "韋莊",
+            "en": "Wei Zhuang"
+          },
+          "wiki": {
+            "zh": "韋莊",
+            "en": "Wei_Zhuang"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "成都王建墓（永陵）出土的二十四伎樂石雕為研究唐末五代宮廷樂舞珍品。",
+        "en": "Wang Jian's tomb in Chengdu preserves exquisite stone reliefs of 24 court musicians."
+      },
+      "impact": {
+        "zh": "據巴蜀建前蜀、招納中原流亡文人並留存成都永陵「二十四伎樂」石刻，保全唐末西南文脈與經濟。",
+        "en": "Built Former Shu in Sichuan as a stable refuge for displaced Tang scholars, leaving the remarkable Yongling royal tomb reliefs."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "漢陽陵",
+            "en": "Han Yang Ling"
+          },
+          "wiki": {
+            "zh": "汉阳陵",
+            "en": "Yangling_Mausoleum_of_Han"
+          },
+          "lat": 34.4438,
+          "lng": 108.9407
+        },
+        {
+          "name": {
+            "zh": "唐乾陵",
+            "en": "Qianling Mausoleum"
+          },
+          "wiki": {
+            "zh": "唐乾陵",
+            "en": "Qianling_Mausoleum"
+          },
+          "lat": 34.5692,
+          "lng": 108.2147
+        }
+      ],
+      "relatedIds": [
+        "dd-lxj-8",
+        "p5-45",
+        "dd-fd-18"
+      ]
+    },
+    {
+      "id": "dd-fd-18",
+      "sortYear": 918,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "arts"
+      ],
+      "year": {
+        "zh": "918–925 CE",
+        "en": "918–925 CE"
+      },
+      "dynasty": {
+        "zh": "十國・前蜀後主 王衍",
+        "en": "Wang Yan (Former Shu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "王衍",
+          "en": "Wang Yan (Former Shu)"
+        },
+        "wiki": {
+          "zh": "王衍_(前蜀)",
+          "en": "Wang_Yan_(Former_Shu)"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "荒淫奢靡、七十日亡於後唐",
+          "en": "Lavish Playboy Toppled by Later Tang in 70 Days"
+        },
+        "detail": {
+          "zh": "縱情聲色、大修宮苑且賣官鬻爵；925 CE 後唐莊宗遣軍入蜀，僅七十日即出降，旋在赴洛陽途中遭滅族。",
+          "en": "Squandered Shu's wealth on palaces and banquets; surrendered to Later Tang after a 70-day campaign in 925 CE and was executed."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "前蜀",
+              "en": "Former Shu"
+            },
+            "wiki": {
+              "zh": "前蜀",
+              "en": "Former_Shu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王衍_",
+              "en": "Later Tang conquest of Former Shu"
+            },
+            "wiki": {
+              "zh": "王衍_(前蜀)",
+              "en": "Wang_Yan_(Former_Shu)"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "孟知祥入蜀奠定後蜀前奏",
+              "en": "Later Shu"
+            },
+            "wiki": {
+              "zh": "後蜀",
+              "en": "Later_Shu"
+            }
+          },
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "後梁",
+              "en": "Later Liang dynasty"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英格蘭阿塞爾斯坦統一前夕",
+          "en": "Unification of England Under Athelstan"
+        },
+        "detail": {
+          "zh": "威塞克斯國王即將統一英格蘭各盎格魯-撒克遜王國。",
+          "en": "King Athelstan was about to unite England (927 CE)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "威塞克斯王國",
+              "en": "Wessex"
+            },
+            "wiki": {
+              "zh": "威塞克斯王國",
+              "en": "Wessex"
+            }
+          },
+          {
+            "label": {
+              "zh": "盎格魯-撒克遜英格蘭",
+              "en": "Anglo-Saxon England"
+            },
+            "wiki": {
+              "zh": "盎格鲁-撒克逊英格兰",
+              "en": "Anglo-Saxon_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "丹麥法區",
+              "en": "Danelaw"
+            },
+            "wiki": {
+              "zh": "丹麥法區",
+              "en": "Danelaw"
+            }
+          },
+          {
+            "label": {
+              "zh": "長者愛德華",
+              "en": "Edward the Elder"
+            },
+            "wiki": {
+              "zh": "長者愛德華",
+              "en": "Edward_the_Elder"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃塞爾斯坦",
+              "en": "Æthelstan"
+            },
+            "wiki": {
+              "zh": "埃塞尔斯坦",
+              "en": "Æthelstan"
+            }
+          },
+          {
+            "label": {
+              "zh": "七國時代",
+              "en": "Heptarchy"
+            },
+            "wiki": {
+              "zh": "七國時代",
+              "en": "Heptarchy"
+            }
+          },
+          {
+            "label": {
+              "zh": "肯特王國",
+              "en": "Kingdom of Kent"
+            },
+            "wiki": {
+              "zh": "肯特王國",
+              "en": "Kingdom_of_Kent"
+            }
+          },
+          {
+            "label": {
+              "zh": "盎格魯-撒克遜人",
+              "en": "Anglo-Saxons"
+            },
+            "wiki": {
+              "zh": "盎格魯-撒克遜人",
+              "en": "Anglo-Saxons"
+            }
+          },
+          {
+            "label": {
+              "zh": "麥西亞王國",
+              "en": "Kingdom of Mercia"
+            },
+            "wiki": {
+              "zh": "麥西亞王國",
+              "en": "Mercia"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃塞克斯王國",
+              "en": "Kingdom of Essex"
+            },
+            "wiki": {
+              "zh": "埃塞克斯王國",
+              "en": "Kingdom_of_Essex"
+            }
+          },
+          {
+            "label": {
+              "zh": "威塞克斯王朝",
+              "en": "House of Wessex"
+            },
+            "wiki": {
+              "zh": "威塞克斯王朝",
+              "en": "House_of_Wessex"
+            }
+          },
+          {
+            "label": {
+              "zh": "東盎格利亞王國",
+              "en": "Kingdom of East Anglia"
+            },
+            "wiki": {
+              "zh": "東盎格利亞王國",
+              "en": "Kingdom_of_East_Anglia"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "埃塞爾弗萊德",
+            "en": "Æthelflæd"
+          },
+          "wiki": {
+            "zh": "埃塞爾弗萊德",
+            "en": "Æthelflæd"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孟知祥",
+            "en": "Meng Zhixiang"
+          },
+          "wiki": {
+            "zh": "孟知祥",
+            "en": "Meng_Zhixiang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張延朗",
+            "en": "Zhang Yanlang"
+          },
+          "wiki": {
+            "zh": "张延朗",
+            "en": "Zhang_Yanlang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Li Siyuan"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Li_Siyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王衍",
+            "en": "Wang Yan"
+          },
+          "wiki": {
+            "zh": "王衍_(前蜀)",
+            "en": "Wang_Yan_(Former_Shu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "長者愛德華",
+            "en": "Edward the Elder"
+          },
+          "wiki": {
+            "zh": "長者愛德華",
+            "en": "Edward_the_Elder"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿塞爾斯坦",
+            "en": "Æthelstan"
+          },
+          "wiki": {
+            "zh": "埃塞尔斯坦",
+            "en": "Æthelstan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郭崇韜",
+            "en": "Guo Chongtao"
+          },
+          "wiki": {
+            "zh": "郭崇韜",
+            "en": "Guo_Chongtao"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "馬紹宏",
+            "en": "Ma Shaohong"
+          },
+          "wiki": {
+            "zh": "马绍宏",
+            "en": "Ma_Shaohong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "前蜀亡後，孟知祥隨後於 934 CE 再於成都建立後蜀。",
+        "en": "Meng Zhixiang soon established Later Shu in Sichuan in 934 CE."
+      },
+      "impact": {
+        "zh": "奢靡無度僅七十日即亡於後唐，凸顯割據偏安政權一旦失去吏治紀律便不堪一擊。",
+        "en": "Extravagance led to Former Shu's collapse in just seventy days before Later Tang armies."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "肯特王國",
+            "en": "Kingdom of Kent"
+          },
+          "wiki": {
+            "zh": "肯特王國",
+            "en": "Kingdom_of_Kent"
+          },
+          "lat": 51.2667,
+          "lng": 1.0833
+        },
+        {
+          "name": {
+            "zh": "麥西亞王國",
+            "en": "Kingdom of Mercia"
+          },
+          "wiki": {
+            "zh": "麥西亞王國",
+            "en": "Mercia"
+          },
+          "lat": 52.6,
+          "lng": -1.6
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-3",
+        "dd-fd-1",
+        "dd-fd-11"
+      ]
+    },
+    {
+      "id": "dd-fd-19",
+      "sortYear": 902,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society"
+      ],
+      "year": {
+        "zh": "902–905 CE",
+        "en": "902–905 CE"
+      },
+      "dynasty": {
+        "zh": "十國・吳武帝 楊行密",
+        "en": "Yang Xingmi (Founder of Wu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "楊行密",
+          "en": "Yang Xingmi"
+        },
+        "wiki": {
+          "zh": "楊行密",
+          "en": "Yang_Xingmi"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "據淮南建楊吳、拒朱溫南下與奠定南唐基業",
+          "en": "Founds Wu in Huainan & Blocks Zhu Wen Southward"
+        },
+        "detail": {
+          "zh": "唐末招撫流民、輕稅勸農，在淮南建立強大「黑雲都」軍團屢挫朱溫南侵，為後來南唐繁盛打下基礎（後追尊吳武帝）。",
+          "en": "Built a prosperous, well-defended Huainan realm that blocked Zhu Wen's southward expansion, laying the groundwork for Southern Tang."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "楊吳",
+              "en": "Wu (Ten Kingdoms)"
+            },
+            "wiki": {
+              "zh": "杨吴",
+              "en": "Wu_(Ten_Kingdoms)"
+            }
+          },
+          {
+            "label": {
+              "zh": "淮南",
+              "en": "Huainan"
+            },
+            "wiki": {
+              "zh": "淮南",
+              "en": "Huainan"
+            }
+          },
+          {
+            "label": {
+              "zh": "五代十國",
+              "en": "Five Dynasties and Ten Kingdoms period"
+            },
+            "wiki": {
+              "zh": "五代十國",
+              "en": "Five_Dynasties_and_Ten_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "楊行密",
+              "en": "Yang Xingmi"
+            },
+            "wiki": {
+              "zh": "楊行密",
+              "en": "Yang_Xingmi"
+            }
+          },
+          {
+            "label": {
+              "zh": "揚州",
+              "en": "Yangzhou"
+            },
+            "wiki": {
+              "zh": "揚州市",
+              "en": "Yangzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "後唐",
+              "en": "Later Tang"
+            },
+            "wiki": {
+              "zh": "後唐",
+              "en": "Later_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "後梁",
+              "en": "Later Liang dynasty"
+            },
+            "wiki": {
+              "zh": "後梁",
+              "en": "Later_Liang_(Five_Dynasties)"
+            }
+          },
+          {
+            "label": {
+              "zh": "南唐",
+              "en": "Southern Tang"
+            },
+            "wiki": {
+              "zh": "南唐",
+              "en": "Southern_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "義武軍節度使",
+              "en": "Yiwu Prefecture"
+            },
+            "wiki": {
+              "zh": "义武军节度使",
+              "en": "Yiwu_Province"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中亞",
+          "en": "Central Asia"
+        },
+        "title": {
+          "zh": "薩曼王朝統一河中與呼羅珊",
+          "en": "Samanids Consolidate Transoxiana"
+        },
+        "detail": {
+          "zh": "波斯伊斯蘭文化在中亞絲路城市高度繁盛。",
+          "en": "Persian-Islamic culture flourished across Silk Road oasis cities."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "薩曼王朝",
+              "en": "Samanid Empire"
+            },
+            "wiki": {
+              "zh": "薩曼王朝",
+              "en": "Samanid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "呼羅珊",
+              "en": "Greater Khorasan"
+            },
+            "wiki": {
+              "zh": "大呼罗珊",
+              "en": "Greater_Khorasan"
+            }
+          },
+          {
+            "label": {
+              "zh": "河中地區",
+              "en": "Transoxiana"
+            },
+            "wiki": {
+              "zh": "河中地区",
+              "en": "Transoxiana"
+            }
+          },
+          {
+            "label": {
+              "zh": "布哈拉",
+              "en": "Bukhara"
+            },
+            "wiki": {
+              "zh": "布哈拉",
+              "en": "Bukhara"
+            }
+          },
+          {
+            "label": {
+              "zh": "齊亞爾王朝",
+              "en": "Ziyarid dynasty"
+            },
+            "wiki": {
+              "zh": "齊亞爾王朝",
+              "en": "Ziyarid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "塔希爾王朝",
+              "en": "Tahirid dynasty"
+            },
+            "wiki": {
+              "zh": "塔希爾王朝",
+              "en": "Tahirid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩法爾王朝",
+              "en": "Saffarid dynasty"
+            },
+            "wiki": {
+              "zh": "薩法爾王朝",
+              "en": "Saffarid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "白益王朝",
+              "en": "Buyid dynasty"
+            },
+            "wiki": {
+              "zh": "白益王朝",
+              "en": "Buyid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡倫王朝",
+              "en": "Qarinvand dynasty"
+            },
+            "wiki": {
+              "zh": "卡伦王朝",
+              "en": "Qarinvand_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗的伊斯蘭化",
+              "en": "Islamization of Iran"
+            },
+            "wiki": {
+              "zh": "伊朗的伊斯兰化",
+              "en": "Islamization_of_Iran"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗間奏曲",
+              "en": "Iranian Intermezzo"
+            },
+            "wiki": {
+              "zh": "伊朗間奏曲",
+              "en": "Iranian_Intermezzo"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "徐知訓",
+            "en": "Xu Zhixun"
+          },
+          "wiki": {
+            "zh": "徐知训",
+            "en": "Xu_Zhixun_(elder)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱溫",
+            "en": "Emperor Taizu of Later Liang"
+          },
+          "wiki": {
+            "zh": "朱溫",
+            "en": "Zhu_Wen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李克用",
+            "en": "Li Keyong"
+          },
+          "wiki": {
+            "zh": "李克用",
+            "en": "Li_Keyong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李嗣源",
+            "en": "Li Siyuan"
+          },
+          "wiki": {
+            "zh": "李嗣源",
+            "en": "Li_Siyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李昪",
+            "en": "Li Bian"
+          },
+          "wiki": {
+            "zh": "李昪",
+            "en": "Li_Bian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊行密",
+            "en": "Yang Xingmi"
+          },
+          "wiki": {
+            "zh": "楊行密",
+            "en": "Yang_Xingmi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧文進",
+            "en": "Lu Wenjin"
+          },
+          "wiki": {
+            "zh": "卢文进",
+            "en": "Lu_Wenjin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伊斯梅爾·薩馬尼",
+            "en": "Ismail Samani"
+          },
+          "wiki": {
+            "zh": "伊斯梅尔·萨马尼",
+            "en": "Ismail_Samani"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "徐溫",
+            "en": "Xu Wen"
+          },
+          "wiki": {
+            "zh": "徐溫",
+            "en": "Xu_Wen"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "趙匡凝",
+            "en": "Zhao Kuangning"
+          },
+          "wiki": {
+            "zh": "赵匡凝",
+            "en": "Zhao_Kuangning"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "楊行密治淮南務實愛民，使江淮經濟從唐末殘破中迅速復甦。",
+        "en": "Yang Xingmi's pragmatic governance rapidly revived Huainan's war-torn economy."
+      },
+      "impact": {
+        "zh": "以「黑雲都」精兵守禦淮南、力拒朱溫南下，奠定隨後楊吳與南唐七十年江南繁榮的軍事屏障。",
+        "en": "Defended the Huai valley against Zhu Wen, securing seven decades of southern prosperity for Wu and Southern Tang."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "江都／揚州（今江蘇揚州）",
+            "en": "Jiangdu / Yangzhou (modern Yangzhou, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "揚州市",
+            "en": "Yangzhou"
+          },
+          "lat": 32.3942,
+          "lng": 119.4129
+        },
+        {
+          "name": {
+            "zh": "大呼羅珊",
+            "en": "Khorasan"
+          },
+          "wiki": {
+            "zh": "大呼罗珊",
+            "en": "Khorasan"
+          },
+          "lat": 36.0,
+          "lng": 62.0
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-3",
+        "dd-fd-1",
+        "p4-29"
+      ]
+    },
+    {
+      "id": "dd-fd-20",
+      "sortYear": 907,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "907–932 CE",
+        "en": "907–932 CE"
+      },
+      "dynasty": {
+        "zh": "十國・吳越武肅王 錢鏐",
+        "en": "Qian Liu (King Wusu of Wuyue)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "錢鏐",
+          "en": "Qian Liu"
+        },
+        "wiki": {
+          "zh": "錢鏐",
+          "en": "Qian_Liu"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "建吳越國、築錢塘江海塘與《錢氏家訓》",
+          "en": "Founds Wuyue, Builds Qiantang Seawalls & Saves Hangzhou"
+        },
+        "detail": {
+          "zh": "據兩浙十三州奉中原正朔不稱帝，大修錢塘江悍海塘、疏濬西湖與發展海上貿易，造就「上有天堂，下有蘇杭」盛景。",
+          "en": "Ruled Zhejiang as vassal king, constructed monumental Qiantang River seawalls, dredged West Lake, and made Hangzhou an economic paradise."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "吳越國",
+              "en": "Wuyue"
+            },
+            "wiki": {
+              "zh": "吳越國",
+              "en": "Wuyue"
+            }
+          },
+          {
+            "label": {
+              "zh": "錢塘江海塘",
+              "en": "Qiantang River seawall"
+            },
+            "wiki": {
+              "zh": "錢塘江",
+              "en": "Qiantang_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "錢氏家訓",
+              "en": "Qian Family Precepts"
+            },
+            "wiki": {
+              "zh": "錢鏐",
+              "en": "Qian_Liu"
+            }
+          },
+          {
+            "label": {
+              "zh": "錢鏐",
+              "en": "Qian Liu"
+            },
+            "wiki": {
+              "zh": "錢鏐",
+              "en": "Qian_Liu"
+            }
+          },
+          {
+            "label": {
+              "zh": "雷峰塔與越窯秘色瓷工藝",
+              "en": "Leifeng Pagoda"
+            },
+            "wiki": {
+              "zh": "雷峰塔",
+              "en": "Leifeng_Pagoda"
+            }
+          },
+          {
+            "label": {
+              "zh": "六和塔",
+              "en": "Liuhe Pagoda"
+            },
+            "wiki": {
+              "zh": "六和塔",
+              "en": "Liuhe_Pagoda"
+            }
+          },
+          {
+            "label": {
+              "zh": "秘色瓷",
+              "en": "Yue ware"
+            },
+            "wiki": {
+              "zh": "秘色瓷",
+              "en": "Yue_ware"
+            }
+          },
+          {
+            "label": {
+              "zh": "杭州城牆",
+              "en": "Hangzhou City Wall"
+            },
+            "wiki": {
+              "zh": "杭州城墙",
+              "en": "Hangzhou_City_Wall"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英格蘭王國正式統一（927 CE）",
+          "en": "Kingdom of England United (927 CE)"
+        },
+        "detail": {
+          "zh": "阿塞爾斯坦成為全英格蘭首位國王。",
+          "en": "Athelstan became the first King of all England in 927 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom of England"
+            },
+            "wiki": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "盎格魯-撒克遜英格蘭",
+              "en": "Anglo-Saxon England"
+            },
+            "wiki": {
+              "zh": "盎格鲁-撒克逊英格兰",
+              "en": "Anglo-Saxon_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "不列顛歷史",
+              "en": "History of England"
+            },
+            "wiki": {
+              "zh": "英格蘭歷史",
+              "en": "History_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿塞爾斯坦布魯南伯爾戰役奠定英格蘭",
+              "en": "Æthelstan"
+            },
+            "wiki": {
+              "zh": "埃塞尔斯坦",
+              "en": "Æthelstan"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭歷史",
+              "en": "history of England"
+            },
+            "wiki": {
+              "zh": "英格蘭歷史",
+              "en": "History_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯圖亞特王朝",
+              "en": "House of Stuart"
+            },
+            "wiki": {
+              "zh": "斯圖亞特王朝",
+              "en": "House_of_Stuart"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國歷史",
+              "en": "history of the United Kingdom"
+            },
+            "wiki": {
+              "zh": "英國歷史",
+              "en": "History_of_the_United_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "大不列顛王國",
+              "en": "Kingdom of Great Britain"
+            },
+            "wiki": {
+              "zh": "大不列顛王國",
+              "en": "Kingdom_of_Great_Britain"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇格蘭歷史",
+              "en": "history of Scotland"
+            },
+            "wiki": {
+              "zh": "蘇格蘭歷史",
+              "en": "History_of_Scotland"
+            }
+          },
+          {
+            "label": {
+              "zh": "威爾斯歷史",
+              "en": "history of Wales"
+            },
+            "wiki": {
+              "zh": "威爾斯歷史",
+              "en": "History_of_Wales"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國君主",
+              "en": "monarchy of the United Kingdom"
+            },
+            "wiki": {
+              "zh": "英國君主",
+              "en": "Monarchy_of_the_United_Kingdom"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "康斯坦丁二世",
+            "en": "Constantine II of Scotland"
+          },
+          "wiki": {
+            "zh": "康斯坦丁二世_(苏格兰)",
+            "en": "Constantine_II_of_Scotland"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德蒙一世",
+            "en": "Edmund I"
+          },
+          "wiki": {
+            "zh": "埃德蒙一世",
+            "en": "Edmund_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "錢元瓘",
+            "en": "Qian Yuanguan"
+          },
+          "wiki": {
+            "zh": "錢元瓘",
+            "en": "Qian_Yuanguan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "錢弘佐",
+            "en": "Qian Hongzuo"
+          },
+          "wiki": {
+            "zh": "錢弘佐",
+            "en": "Qian_Hongzuo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "錢弘俶",
+            "en": "Qian Chu"
+          },
+          "wiki": {
+            "zh": "錢弘俶",
+            "en": "Qian_Chu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "錢鏐",
+            "en": "Qian Liu"
+          },
+          "wiki": {
+            "zh": "錢鏐",
+            "en": "Qian_Liu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿塞爾斯坦",
+            "en": "Æthelstan"
+          },
+          "wiki": {
+            "zh": "埃塞尔斯坦",
+            "en": "Æthelstan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "董昌",
+            "en": "Dong Chang"
+          },
+          "wiki": {
+            "zh": "董昌",
+            "en": "Dong_Chang_(warlord)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "其孫錢弘俶於 978 CE「納土歸宋」避免生靈塗炭，《錢氏家訓》後代更輩出錢學森、錢穆等名家。",
+        "en": "His grandson peacefully surrendered Wuyue to Song in 978 CE to spare civilians; his clan produced many modern luminaries."
+      },
+      "impact": {
+        "zh": "建立吳越國、修築錢塘江石塘並疏浚西湖，以「善事中國」與《錢氏家訓》保全兩浙百年繁華，後代更納土歸宋免除江南兵燹。",
+        "en": "Built the Qiantang River seawalls and kept Zhejiang prosperous for generations; his descendants' peaceful submission to Song spared Jiangnan from war."
+      },
+      "primaryQuote": {
+        "zh": "「利在一身勿謀也，利在天下者必謀之。」",
+        "en": "\"Seek not what profits only oneself; pursue without fail what profits all under heaven.\"",
+        "source": {
+          "zh": "《錢氏家訓》（吳越錢氏傳家遺訓）",
+          "en": "Family Precepts of the Qian Clan (Qianshi Jiaxun)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "英格蘭歷史",
+            "en": "history of England"
+          },
+          "wiki": {
+            "zh": "英格蘭歷史",
+            "en": "History_of_England"
+          },
+          "lat": 53.0,
+          "lng": -1.0
+        },
+        {
+          "name": {
+            "zh": "斯圖亞特王朝",
+            "en": "House of Stuart"
+          },
+          "wiki": {
+            "zh": "斯圖亞特王朝",
+            "en": "House_of_Stuart"
+          },
+          "lat": 56.0664,
+          "lng": -4.7697
+        }
+      ],
+      "relatedIds": [
+        "p4-29",
+        "p4-31",
+        "dd-fd-18"
+      ]
+    }
+  ]
+}

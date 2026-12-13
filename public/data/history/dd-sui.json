@@ -1,0 +1,3651 @@
+{
+  "entries": [
+    {
+      "id": "dd-sui-1",
+      "sortYear": 581,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "law",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "581–604 CE",
+        "en": "581–604 CE"
+      },
+      "dynasty": {
+        "zh": "隋文帝 楊堅",
+        "en": "Emperor Wen of Sui (Yang Jian)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "隋文帝",
+          "en": "Emperor Wen of Sui"
+        },
+        "wiki": {
+          "zh": "隋文帝",
+          "en": "Emperor_Wen_of_Sui"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "滅陳統一中國（589 CE）、開皇之治、三省六部與科舉雛形",
+          "en": "Reunification of China (589 CE), Kaihuang Era & Imperial Exams"
+        },
+        "detail": {
+          "zh": "代北周建隋定都大興（長安），589 CE 滅陳結束近四百年分裂；確立三省六部制、推行《開皇律》、創分科舉士，戶口財富激增，史稱「開皇之治」。",
+          "en": "Reunited China in 589 CE, established the Three Departments and Six Ministries, reformed laws, and initiated civil service examinations."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "開皇之治",
+              "en": "Emperor Wen of Sui"
+            },
+            "wiki": {
+              "zh": "開皇之治",
+              "en": "Emperor_Wen_of_Sui"
+            }
+          },
+          {
+            "label": {
+              "zh": "三省六部",
+              "en": "Three Departments and Six Ministries"
+            },
+            "wiki": {
+              "zh": "三省六部",
+              "en": "Three_Departments_and_Six_Ministries"
+            }
+          },
+          {
+            "label": {
+              "zh": "隋滅陳之戰 (589 CE)",
+              "en": "Sui Conquest of Chen"
+            },
+            "wiki": {
+              "zh": "隋滅陳之戰",
+              "en": "Sui_conquest_of_Chen"
+            }
+          },
+          {
+            "label": {
+              "zh": "開皇律",
+              "en": "Kaihuang Code"
+            },
+            "wiki": {
+              "zh": "开皇律",
+              "en": "Kaihuang_Code"
+            }
+          },
+          {
+            "label": {
+              "zh": "大興城 (長安)",
+              "en": "Daxing (Sui-Tang Chang'an)"
+            },
+            "wiki": {
+              "zh": "大興城",
+              "en": "Chang'an"
+            }
+          },
+          {
+            "label": {
+              "zh": "均田制與義倉糧儲",
+              "en": "Equal-field system"
+            },
+            "wiki": {
+              "zh": "均田制",
+              "en": "Equal-field_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "復興佛教建舍利塔",
+              "en": "Chinese Buddhism"
+            },
+            "wiki": {
+              "zh": "漢傳佛教",
+              "en": "Chinese_Buddhism"
+            }
+          },
+          {
+            "label": {
+              "zh": "趙州橋",
+              "en": "Anji Bridge"
+            },
+            "wiki": {
+              "zh": "趙州橋",
+              "en": "Anji_Bridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "大興城",
+              "en": "Chang'an"
+            },
+            "wiki": {
+              "zh": "长安",
+              "en": "Chang'an"
+            }
+          },
+          {
+            "label": {
+              "zh": "義倉",
+              "en": "Ever-normal granary"
+            },
+            "wiki": {
+              "zh": "常平仓",
+              "en": "Buffer_stock_scheme"
+            }
+          },
+          {
+            "label": {
+              "zh": "隋朝",
+              "en": "Sui dynasty"
+            },
+            "wiki": {
+              "zh": "隋朝",
+              "en": "Sui_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "長安",
+              "en": "Chang'an"
+            },
+            "wiki": {
+              "zh": "長安",
+              "en": "Chang'an"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／日本",
+          "en": "Europe / Japan"
+        },
+        "title": {
+          "zh": "教宗額我略一世改革教會、日本聖德太子《十七條憲法》（604 CE）",
+          "en": "Pope Gregory the Great & Japan's Seventeen-Article Constitution"
+        },
+        "detail": {
+          "zh": "羅馬教廷向英格蘭傳教；日本聖德太子遣隋使引進中國律令與佛教制度。",
+          "en": "Pope Gregory expanded Christian missions while Japan's Prince Shotoku sent envoys to Sui and issued the 604 CE Constitution."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "聖德太子",
+              "en": "Prince Shotoku"
+            },
+            "wiki": {
+              "zh": "圣德太子",
+              "en": "Prince_Shōtoku"
+            }
+          },
+          {
+            "label": {
+              "zh": "十七條憲法 (604 CE)",
+              "en": "Seventeen-Article Constitution"
+            },
+            "wiki": {
+              "zh": "十七条宪法",
+              "en": "Seventeen-article_constitution"
+            }
+          },
+          {
+            "label": {
+              "zh": "飛鳥時代",
+              "en": "Asuka Period"
+            },
+            "wiki": {
+              "zh": "飛鳥時代",
+              "en": "Asuka_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "額我略一世改革",
+              "en": "Pope Gregory I"
+            },
+            "wiki": {
+              "zh": "教宗額我略一世",
+              "en": "Pope_Gregory_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "冠位十二階與法隆寺木構",
+              "en": "Hōryū-ji"
+            },
+            "wiki": {
+              "zh": "法隆寺",
+              "en": "Hōryū-ji"
+            }
+          },
+          {
+            "label": {
+              "zh": "格里高利聖詠與羅馬教廷擴張",
+              "en": "Gregorian chant"
+            },
+            "wiki": {
+              "zh": "額我略聖歌",
+              "en": "Gregorian_chant"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭莫里斯戰略書",
+              "en": "Strategikon of Maurice"
+            },
+            "wiki": {
+              "zh": "战略_(莫里斯)",
+              "en": "Strategikon_of_Maurice"
+            }
+          },
+          {
+            "label": {
+              "zh": "東大寺",
+              "en": "Tōdai-ji Temple"
+            },
+            "wiki": {
+              "zh": "東大寺",
+              "en": "Tōdai-ji"
+            }
+          },
+          {
+            "label": {
+              "zh": "白鳳文化",
+              "en": "Hakuhō period"
+            },
+            "wiki": {
+              "zh": "白鳳文化",
+              "en": "Hakuhō_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐招提寺",
+              "en": "Tōshōdai-ji Temple"
+            },
+            "wiki": {
+              "zh": "唐招提寺",
+              "en": "Tōshōdai-ji"
+            }
+          },
+          {
+            "label": {
+              "zh": "鶴林寺",
+              "en": "Kakurin-ji Temple"
+            },
+            "wiki": {
+              "zh": "鶴林寺_(加古川市)",
+              "en": "Kakurin-ji_(Kakogawa)"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本佛教建築",
+              "en": "Japanese Buddhist architecture"
+            },
+            "wiki": {
+              "zh": "日本佛教建築",
+              "en": "Japanese_Buddhist_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "奈良國立博物館",
+              "en": "Nara National Museum"
+            },
+            "wiki": {
+              "zh": "奈良国立博物馆",
+              "en": "Nara_National_Museum"
+            }
+          },
+          {
+            "label": {
+              "zh": "平林寺",
+              "en": "Heirin-ji Temple"
+            },
+            "wiki": {
+              "zh": "平林寺_(寶塚市)",
+              "en": "Heirin-ji_(Hyōgo)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宇文化及",
+            "en": "Yuwen Huaji"
+          },
+          "wiki": {
+            "zh": "宇文化及",
+            "en": "Yuwen_Huaji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊堅",
+            "en": "Emperor Wen of Sui"
+          },
+          "wiki": {
+            "zh": "楊堅",
+            "en": "Emperor_Wen_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "獨孤伽羅",
+            "en": "Empress Dugu Qieluo"
+          },
+          "wiki": {
+            "zh": "獨孤伽羅",
+            "en": "Empress_Dugu_Qieluo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "聖德太子",
+            "en": "Prince Shōtoku"
+          },
+          "wiki": {
+            "zh": "聖德太子",
+            "en": "Prince_Shōtoku"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陳後主",
+            "en": "Chen Shubao"
+          },
+          "wiki": {
+            "zh": "陳後主",
+            "en": "Chen_Shubao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋文帝",
+            "en": "Emperor Wen of Sui"
+          },
+          "wiki": {
+            "zh": "隋文帝",
+            "en": "Emperor_Wen_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "高熲",
+            "en": "Gao Jiong"
+          },
+          "wiki": {
+            "zh": "高熲",
+            "en": "Gao_Jiong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宇文愷",
+            "en": "Yuwen Kai"
+          },
+          "wiki": {
+            "zh": "宇文愷",
+            "en": "Yuwen_Hu"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "楊素",
+            "en": "Yang Su"
+          },
+          "wiki": {
+            "zh": "楊素",
+            "en": "Yang_Su"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "坎特伯雷的奧古斯丁",
+            "en": "Augustine of Canterbury"
+          },
+          "wiki": {
+            "zh": "坎特伯雷的奧古斯丁",
+            "en": "Augustine_of_Canterbury"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "教宗額我略一世",
+            "en": "Pope Gregory I"
+          },
+          "wiki": {
+            "zh": "教宗額我略一世",
+            "en": "Pope_Gregory_I"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "隋文帝開創的三省六部與科舉制度為唐宋明清沿用逾一千三百年。",
+        "en": "Sui Wen's administrative and exam frameworks endured across Chinese dynasties for 1,300 years."
+      },
+      "impact": {
+        "zh": "滅陳終結近三百年南北分裂、創三省六部制與科舉雛形並推行「開皇之治」，以制度創新奠定往後千餘年中華帝國的行政骨架。",
+        "en": "Reunified China after nearly three centuries of division, creating the Three Departments and Six Ministries and early civil examinations that shaped imperial administration for a millennium."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大興城／長安（今陝西西安）",
+            "en": "Daxing / Chang'an (modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "長安",
+            "en": "Chang'an"
+          },
+          "lat": 34.2658,
+          "lng": 108.9541
+        },
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "東大寺",
+            "en": "Tōdai-ji Temple"
+          },
+          "wiki": {
+            "zh": "東大寺",
+            "en": "Tōdai-ji"
+          },
+          "lat": 34.6892,
+          "lng": 135.8397
+        },
+        {
+          "name": {
+            "zh": "唐招提寺",
+            "en": "Tōshōdai-ji Temple"
+          },
+          "wiki": {
+            "zh": "唐招提寺",
+            "en": "Tōshōdai-ji"
+          },
+          "lat": 34.6756,
+          "lng": 135.7848
+        }
+      ],
+      "relatedIds": [
+        "p4-5",
+        "p4-10",
+        "dd-ns-49"
+      ]
+    },
+    {
+      "id": "dd-sui-4",
+      "sortYear": 581,
+      "categories": [
+        "politics",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "581–589 CE",
+        "en": "581–589 CE"
+      },
+      "dynasty": {
+        "zh": "隋朝制度・三省六部與《開皇律》",
+        "en": "Sui Institutions: Three Departments, Six Ministries & Kaihuang Code"
+      },
+      "china": {
+        "title": {
+          "zh": "確立中書、門下、尚書三省與吏戶禮兵刑工六部，頒行《開皇律》",
+          "en": "Three Departments & Six Ministries System; Promulgation of the Kaihuang Code"
+        },
+        "detail": {
+          "zh": "隋文帝整合北周、北齊制度，以中書擬旨、門下審核、尚書執行六部政務，並於 581 年頒《開皇律》廢除宮刑與諸多酷刑，確立「十惡」「八議」法制框架。",
+          "en": "Emperor Wen established the Three Departments and Six Ministries to divide drafting, review, and execution, while the 581 Kaihuang Code abolished mutilating punishments."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "三省六部制",
+              "en": "Three Departments and Six Ministries"
+            },
+            "wiki": {
+              "zh": "三省六部",
+              "en": "Three_Departments_and_Six_Ministries"
+            }
+          },
+          {
+            "label": {
+              "zh": "開皇律",
+              "en": "Kaihuang Code"
+            },
+            "wiki": {
+              "zh": "开皇律",
+              "en": "Kaihuang_Code"
+            }
+          },
+          {
+            "label": {
+              "zh": "五刑",
+              "en": "Five Punishments"
+            },
+            "wiki": {
+              "zh": "五刑",
+              "en": "Five_Punishments"
+            }
+          },
+          {
+            "label": {
+              "zh": "十惡",
+              "en": "Ten Abominations"
+            },
+            "wiki": {
+              "zh": "十恶_(法律)",
+              "en": "Ten_Abominations"
+            }
+          },
+          {
+            "label": {
+              "zh": "均田制",
+              "en": "Equal-field system"
+            },
+            "wiki": {
+              "zh": "均田制",
+              "en": "Equal-field_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "租庸調",
+              "en": "Zuyongdiao"
+            },
+            "wiki": {
+              "zh": "租庸調制",
+              "en": "Zu_Yong_Diao"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "拜占庭帝國／西歐",
+          "en": "Byzantine Empire / Western Europe"
+        },
+        "title": {
+          "zh": "《查士丁尼法典》流傳與法蘭克墨洛溫王朝《薩利克法》",
+          "en": "Legacy of Justinian's Corpus Juris Civilis & Frankish Salic Law"
+        },
+        "detail": {
+          "zh": "查士丁尼編纂的《羅馬法大全》在東地中海持續施行，而西歐法蘭克王國則並行屬人法性質的日耳曼《薩利克法》成文彙編。",
+          "en": "Justinian's Corpus Juris Civilis remained foundational in Byzantium while Frankish kingdoms applied codified Germanic customs such as Salic Law."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "查士丁尼法典",
+              "en": "Code of Justinian"
+            },
+            "wiki": {
+              "zh": "查士丁尼法典",
+              "en": "Code_of_Justinian"
+            }
+          },
+          {
+            "label": {
+              "zh": "民法大全",
+              "en": "Corpus Juris Civilis"
+            },
+            "wiki": {
+              "zh": "民法大全",
+              "en": "Corpus_Juris_Civilis"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩利克法",
+              "en": "Salic law"
+            },
+            "wiki": {
+              "zh": "薩利克法",
+              "en": "Salic_law"
+            }
+          },
+          {
+            "label": {
+              "zh": "墨洛溫王朝",
+              "en": "Merovingian dynasty"
+            },
+            "wiki": {
+              "zh": "墨洛溫王朝",
+              "en": "Merovingian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "莫里斯 (拜占庭)",
+              "en": "Maurice (emperor)"
+            },
+            "wiki": {
+              "zh": "莫里斯_(皇帝)",
+              "en": "Maurice_(emperor)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "蘇威",
+            "en": "Su Wei"
+          },
+          "wiki": {
+            "zh": "蘇威",
+            "en": "Su_Wei_(politician)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋文帝",
+            "en": "Emperor Wen of Sui"
+          },
+          "wiki": {
+            "zh": "楊堅",
+            "en": "Emperor_Wen_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "高熲",
+            "en": "Gao Jiong"
+          },
+          "wiki": {
+            "zh": "高熲",
+            "en": "Gao_Jiong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "牛弘",
+            "en": "Niu Hong"
+          },
+          "wiki": {
+            "zh": "牛弘",
+            "en": ""
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "《隋書・刑法志》完整記錄《開皇律》十二篇五百條體例，成為唐代《永徽律疏》直接藍本。",
+        "en": "The Book of Sui records the 12-section, 500-article structure of the Kaihuang Code, which served directly as the blueprint for the Tang Code."
+      },
+      "impact": {
+        "zh": "三省六部與《開皇律》構築唐宋明清中央行政與中華法系雙重基石，影響日本《大寶律令》與朝鮮、越南法制。",
+        "en": "The Three Departments and Kaihuang Code shaped Chinese governance through the Qing dynasty and directly inspired Japan's Taiho Code and East Asian law."
+      },
+      "primaryQuote": {
+        "zh": "設官分職，參用周漢；制禮作樂，刪定刑名，以寬仁代酷虐。",
+        "en": "Offices were divided by function, combining Zhou and Han precedents, while harsh penalties were pruned to replace cruelty with leniency.",
+        "source": {
+          "zh": "《隋書・刑法志》",
+          "en": "Book of Sui, Treatise on Law"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大興城（今陝西西安）",
+            "en": "Daxing / Chang'an (Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "长安",
+            "en": "Chang'an"
+          },
+          "lat": 34.2667,
+          "lng": 108.9333
+        },
+        {
+          "name": {
+            "zh": "君士坦丁堡（今土耳其伊斯坦堡）",
+            "en": "Constantinople (Istanbul, Turkey)"
+          },
+          "wiki": {
+            "zh": "君士坦丁堡",
+            "en": "Constantinople"
+          },
+          "lat": 41.0082,
+          "lng": 28.9784
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-tang-1",
+        "p5-1"
+      ]
+    },
+    {
+      "id": "dd-sui-5",
+      "sortYear": 582,
+      "categories": [
+        "politics",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "582–583 CE",
+        "en": "582–583 CE"
+      },
+      "dynasty": {
+        "zh": "隋代都城・宇文愷規劃大興城",
+        "en": "Urban Planning: Yuwen Kai Designs Daxing (Sui-Tang Chang'an)"
+      },
+      "china": {
+        "title": {
+          "zh": "放棄漢長安舊城，平地新建棋盤格里坊制世界最大都城大興城",
+          "en": "Yuwen Kai Builds Daxing: Grid-Planned Capital & Model for East Asia"
+        },
+        "detail": {
+          "zh": "因漢長安城水質鹹鹵且空間狹小，隋文帝命建築大師宇文愷於龍首原南麓新建大興城，採宮城、皇城、外郭城三重中軸對稱與 108 坊市分離布局。",
+          "en": "Because old Han Chang'an suffered brackish water, Emperor Wen commissioned architect Yuwen Kai to build Daxing from scratch with a triple-walled axial plan and 108 walled wards."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "大興城",
+              "en": "Daxing"
+            },
+            "wiki": {
+              "zh": "長安",
+              "en": "Chang'an"
+            }
+          },
+          {
+            "label": {
+              "zh": "宇文愷",
+              "en": "Yuwen Kai"
+            },
+            "wiki": {
+              "zh": "宇文愷",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "里坊制",
+              "en": "Fang (urban planning)"
+            },
+            "wiki": {
+              "zh": "里坊制",
+              "en": "Chang'an"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國古建築",
+              "en": "Chinese architecture"
+            },
+            "wiki": {
+              "zh": "中國建築",
+              "en": "Chinese_architecture"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "拜占庭帝國／波斯薩珊",
+          "en": "Byzantine Empire / Sasanian Persia"
+        },
+        "title": {
+          "zh": "君士坦丁堡城牆體系與泰西封薩珊王宮大拱門",
+          "en": "Theodosian Walls of Constantinople & Taq Kasra at Ctesiphon"
+        },
+        "detail": {
+          "zh": "君士坦丁堡憑三重狄奧多西城牆與地下水宮維持地中海第一大城地位；波斯薩珊王朝泰西封塔克基思拉宮以巨型無柱磚拱聞名。",
+          "en": "Constantinople relied on its triple Theodosian Walls and vast cisterns, while Sasanian Ctesiphon showcased the monumental brick vault of Taq Kasra."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "狄奧多西城牆",
+              "en": "Walls of Constantinople"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡城牆",
+              "en": "Walls_of_Constantinople"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰西封",
+              "en": "Ctesiphon"
+            },
+            "wiki": {
+              "zh": "泰西封",
+              "en": "Ctesiphon"
+            }
+          },
+          {
+            "label": {
+              "zh": "塔克基思拉宮",
+              "en": "Taq Kasra"
+            },
+            "wiki": {
+              "zh": "塔克基思拉宮",
+              "en": "Taq_Kasra"
+            }
+          },
+          {
+            "label": {
+              "zh": "地下水宮殿",
+              "en": "Basilica Cistern"
+            },
+            "wiki": {
+              "zh": "地下水宮殿",
+              "en": "Basilica_Cistern"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖索菲亞大教堂",
+              "en": "Hagia Sophia"
+            },
+            "wiki": {
+              "zh": "阿亞索菲亞",
+              "en": "Hagia_Sophia"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "隋文帝",
+            "en": "Emperor Wen of Sui"
+          },
+          "wiki": {
+            "zh": "楊堅",
+            "en": "Emperor_Wen_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "何稠",
+            "en": "He Chou"
+          },
+          "wiki": {
+            "zh": "何稠",
+            "en": ""
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "宇文愷",
+            "en": "Yuwen Kai"
+          },
+          "wiki": {
+            "zh": "宇文愷",
+            "en": ""
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "西安市區考古鑽探證實隋大興城面積達 84 平方公里，東西 9.7 公里、南北 8.6 公里，規模為同時期君士坦丁堡的數倍。",
+        "en": "Archaeological surveys confirm Daxing covered 84 sq km (9.7 × 8.6 km), dwarfing contemporary Constantinople and Rome."
+      },
+      "impact": {
+        "zh": "大興城（唐長安）不僅是唐代百萬人口國際都會，更成為日本平城京、平安京與渤海國上京的直接城市規劃藍本。",
+        "en": "Daxing (later Tang Chang'an) became the world's largest metropolis and served as the direct urban blueprint for Japan's Heijo-kyo and Heian-kyo."
+      },
+      "primaryQuote": {
+        "zh": "龍首山前，地形高爽，宜建大都，以象紫微、太微。",
+        "en": "South of Dragon Head Ridge lies high, clear ground—fitting for a grand capital mirroring the celestial Purple and Supreme Palaces.",
+        "source": {
+          "zh": "《隋書・高祖紀》",
+          "en": "Book of Sui, Annals of Gaozu"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "隋大興城遺址（今陝西西安）",
+            "en": "Sui Daxing / Chang'an (Xi'an)"
+          },
+          "wiki": {
+            "zh": "長安",
+            "en": "Chang'an"
+          },
+          "lat": 34.2583,
+          "lng": 108.94
+        },
+        {
+          "name": {
+            "zh": "泰西封遺址（今伊拉克）",
+            "en": "Ctesiphon (Iraq)"
+          },
+          "wiki": {
+            "zh": "泰西封",
+            "en": "Ctesiphon"
+          },
+          "lat": 33.0936,
+          "lng": 44.5808
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-sui-9",
+        "dd-tang-2"
+      ]
+    },
+    {
+      "id": "dd-sui-6",
+      "sortYear": 587,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "587–605 CE",
+        "en": "587–605 CE"
+      },
+      "dynasty": {
+        "zh": "科舉制創立・分科舉士與進士科",
+        "en": "Birth of the Imperial Examination System (Keju)"
+      },
+      "china": {
+        "title": {
+          "zh": "廢除九品中正制，改由中央分科考試選拔官吏（587）與設進士科（605）",
+          "en": "Abolition of Nine-Rank System & Creation of the Jinshi Examination"
+        },
+        "detail": {
+          "zh": "隋文帝於 587 年下令各州每年貢士三人、分科舉人，徹底廢除門閥壟斷的九品中正制；隋煬帝於大業年間增設進士科，以策論試士。",
+          "en": "In 587 Emperor Wen abolished the aristocratic Nine-Rank system and ordered annual prefectural exams; Emperor Yang later added the Jinshi degree in 605."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "科舉",
+              "en": "Imperial examination"
+            },
+            "wiki": {
+              "zh": "科舉",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "進士",
+              "en": "Jinshi"
+            },
+            "wiki": {
+              "zh": "進士",
+              "en": "Jinshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "九品中正制",
+              "en": "Nine-rank system"
+            },
+            "wiki": {
+              "zh": "九品中正制",
+              "en": "Nine-rank_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "門閥政治",
+              "en": "Aristocracy"
+            },
+            "wiki": {
+              "zh": "紳士階級",
+              "en": "Gentry"
+            }
+          },
+          {
+            "label": {
+              "zh": "秀才科",
+              "en": "Xiucai"
+            },
+            "wiki": {
+              "zh": "秀才",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "吏部",
+              "en": "Ministry of Personnel"
+            },
+            "wiki": {
+              "zh": "吏部",
+              "en": "Ministry_of_Personnel"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "西歐／拜占庭",
+          "en": "Western Europe / Byzantine Empire"
+        },
+        "title": {
+          "zh": "西歐修道院壟斷讀寫教育與世襲封建采邑制興起",
+          "en": "Monastic Literacy Monopoly & Early Feudal Benefices in Europe"
+        },
+        "detail": {
+          "zh": "同時期西歐墨洛溫王朝與拉丁基督教世界將識字與文書權集中於修道院教士手中，世俗官職與土地主要由貴族血統世襲。",
+          "en": "In contemporary Europe, literacy was largely confined to monastic clergy while secular offices and lands passed predominantly through hereditary nobility."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "修道院學校",
+              "en": "Monastic school"
+            },
+            "wiki": {
+              "zh": "修道院學校",
+              "en": "Monastic_school"
+            }
+          },
+          {
+            "label": {
+              "zh": "中世紀大學前身",
+              "en": "Cathedral school"
+            },
+            "wiki": {
+              "zh": "主教座堂學校",
+              "en": "Cathedral_school"
+            }
+          },
+          {
+            "label": {
+              "zh": "采邑",
+              "en": "Fief"
+            },
+            "wiki": {
+              "zh": "領地",
+              "en": "Fief"
+            }
+          },
+          {
+            "label": {
+              "zh": "額我略一世",
+              "en": "Pope Gregory I"
+            },
+            "wiki": {
+              "zh": "額我略一世",
+              "en": "Pope_Gregory_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖本篤會規",
+              "en": "Rule of Saint Benedict"
+            },
+            "wiki": {
+              "zh": "聖本篤會規",
+              "en": "Rule_of_Saint_Benedict"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "隋文帝",
+            "en": "Emperor Wen of Sui"
+          },
+          "wiki": {
+            "zh": "楊堅",
+            "en": "Emperor_Wen_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盧思道",
+            "en": "Lu Sidao"
+          },
+          "wiki": {
+            "zh": "盧思道",
+            "en": "Lu_Sidao"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "薛道衡",
+            "en": "Xue Daoheng"
+          },
+          "wiki": {
+            "zh": "薛道衡",
+            "en": ""
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "《隋書・劉炫傳》及《通典》記載隋代「不問閥閱，投牒自進」，打破魏晉以來「上品無寒門，下品無勢族」局面。",
+        "en": "Historical chronicles record that Sui candidates could apply regardless of pedigree, breaking the Wei-Jin monopoly of elite clans."
+      },
+      "impact": {
+        "zh": "科舉制度實行一千三百餘年，實現官僚選拔向平民開放，亦在近代啟發歐美文官考試制度。",
+        "en": "The imperial examination lasted over 1,300 years, enabling unprecedented social mobility and inspiring modern civil service exams worldwide."
+      },
+      "primaryQuote": {
+        "zh": "罷九品中正，置秀才、明經、進士之科，以文才取士，不限門第。",
+        "en": "Abolish the Nine-Rank system and establish examination categories to select officials by literary and administrative talent rather than pedigree.",
+        "source": {
+          "zh": "《通典・選舉典》",
+          "en": "Tongdian, Treatise on Selection"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽東都（今河南洛陽）",
+            "en": "Luoyang (Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "羅馬（教廷與修道院網絡中心）",
+            "en": "Rome (Italy)"
+          },
+          "wiki": {
+            "zh": "羅馬",
+            "en": "Rome"
+          },
+          "lat": 41.9028,
+          "lng": 12.4964
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-sui-2",
+        "dd-tang-3"
+      ]
+    },
+    {
+      "id": "dd-sui-7",
+      "sortYear": 589,
+      "categories": [
+        "politics",
+        "war",
+        "economy"
+      ],
+      "year": {
+        "zh": "588–589 CE",
+        "en": "588–589 CE"
+      },
+      "dynasty": {
+        "zh": "隋滅陳之戰・結束近三百年南北分裂",
+        "en": "Sui Conquest of Chen: Reunifying China After 270+ Years"
+      },
+      "china": {
+        "title": {
+          "zh": "楊廣掛帥、賀若弼韓擒虎分路渡江，攻克建康滅南朝陳",
+          "en": "Yang Guang, Heruo Bi & Han Qinhu Cross the Yangtze to End Division"
+        },
+        "detail": {
+          "zh": "588 年冬隋軍五十一萬八千人分八路南下，賀若弼出廣陵、韓擒虎取采石，於 589 年正月攻入建康生擒陳後主陳叔寶，結束西晉末年以來長達 273 年的南北分裂。",
+          "en": "In 588–589 CE over half a million Sui troops crossed the Yangtze in eight columns, capturing Jiankang and Chen Shubao to end nearly three centuries of division."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "隋滅陳之戰",
+              "en": "Sui conquest of Chen"
+            },
+            "wiki": {
+              "zh": "隋滅陳之戰",
+              "en": "Chen_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "陳朝",
+              "en": "Chen dynasty"
+            },
+            "wiki": {
+              "zh": "南陳",
+              "en": "Chen_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "建康",
+              "en": "Jiankang"
+            },
+            "wiki": {
+              "zh": "南京市",
+              "en": "Nanjing"
+            }
+          },
+          {
+            "label": {
+              "zh": "采石磯",
+              "en": "Caishiji"
+            },
+            "wiki": {
+              "zh": "采石磯",
+              "en": "Caishi_Rock"
+            }
+          },
+          {
+            "label": {
+              "zh": "楊素",
+              "en": "Yang Su"
+            },
+            "wiki": {
+              "zh": "楊素",
+              "en": "Yang_Su"
+            }
+          },
+          {
+            "label": {
+              "zh": "大一統",
+              "en": "Chinese unification"
+            },
+            "wiki": {
+              "zh": "中國統一",
+              "en": "Chinese_unification"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "拜占庭／伊朗",
+          "en": "Byzantine Empire / Sasanian Persia"
+        },
+        "title": {
+          "zh": "巴爾幹阿瓦爾人入侵與波斯巴赫拉姆·楚賓內戰",
+          "en": "Avar Invasions of the Balkans & Sasanian Civil War"
+        },
+        "detail": {
+          "zh": "589 年拜占庭忙於抵禦阿瓦爾人與斯拉夫人渡過多瑙河；薩珊波斯名將巴赫拉姆·楚賓起兵叛亂，霍斯勞二世一度流亡拜占庭求援。",
+          "en": "In 589 Byzantium battled Avar and Slavic incursions across the Danube while Sasanian Persia erupted in Bahram Chobin's rebellion."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "霍斯勞二世",
+              "en": "Khosrow II"
+            },
+            "wiki": {
+              "zh": "霍斯劳二世",
+              "en": "Khosrow_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿瓦爾汗國",
+              "en": "Avar Khaganate"
+            },
+            "wiki": {
+              "zh": "阿瓦尔人",
+              "en": "Pannonian_Avars"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩珊王朝",
+              "en": "Sasanian Empire"
+            },
+            "wiki": {
+              "zh": "薩珊帝國",
+              "en": "Sasanian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴赫拉姆·楚賓",
+              "en": "Bahram Chobin"
+            },
+            "wiki": {
+              "zh": "巴赫拉姆六世",
+              "en": "Bahram_Chobin"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭-薩珊戰爭",
+              "en": "Byzantine–Sasanian War of 572–591"
+            },
+            "wiki": {
+              "zh": "拜占庭—薩珊戰爭_(572年—591年)",
+              "en": "Byzantine–Sasanian_War_of_572–591"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "陳叔寶",
+            "en": "Chen Shubao"
+          },
+          "wiki": {
+            "zh": "陳後主",
+            "en": "Chen_Shubao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋文帝",
+            "en": "Emperor Wen of Sui"
+          },
+          "wiki": {
+            "zh": "楊堅",
+            "en": "Emperor_Wen_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "霍斯勞二世",
+            "en": "Khosrow II"
+          },
+          "wiki": {
+            "zh": "霍斯劳二世",
+            "en": "Khosrow_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "賀若弼",
+            "en": "Heruo Bi"
+          },
+          "wiki": {
+            "zh": "賀若弼",
+            "en": ""
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "韓擒虎",
+            "en": "Han Qinhu"
+          },
+          "wiki": {
+            "zh": "韓擒虎",
+            "en": ""
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "《資治通鑑》載隋軍戰前「密積糧儲、造大艦於永安」，且戰後採「寬待江南士民、平毀建康城防」策略迅速安定南方。",
+        "en": "Zizhi Tongjian details years of naval buildup along the upper Yangtze and Sui's conciliatory treatment of southern elites after Jiankang fell."
+      },
+      "impact": {
+        "zh": "南北統一使北方軍事組織與江南農業經濟結合，為大運河修築與盛唐氣象創造前提。",
+        "en": "Reunification fused northern military organization with southern agricultural wealth, laying the groundwork for the Grand Canal and Tang golden age."
+      },
+      "primaryQuote": {
+        "zh": "我為百姓父母，豈可限一衣帶水不拯之乎！",
+        "en": "As father and mother to the people, how can I let a mere ribbon-like river stop me from rescuing them!",
+        "source": {
+          "zh": "隋文帝楊堅《資治通鑑》",
+          "en": "Emperor Wen of Sui, Zizhi Tongjian"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建康（今江蘇南京）",
+            "en": "Jiankang (Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "采石磯（今安徽馬鞍山）",
+            "en": "Caishiji (Ma'anshan, Anhui)"
+          },
+          "wiki": {
+            "zh": "采石磯",
+            "en": "Caishi_Rock"
+          },
+          "lat": 31.6531,
+          "lng": 118.4728
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-ns-49",
+        "dd-sui-8"
+      ]
+    },
+    {
+      "id": "dd-sui-8",
+      "sortYear": 599,
+      "categories": [
+        "politics",
+        "war",
+        "society"
+      ],
+      "year": {
+        "zh": "581–610 CE",
+        "en": "581–610 CE"
+      },
+      "dynasty": {
+        "zh": "突厥分裂與隋煬帝西巡河西走廊",
+        "en": "Division of the Göktürks & Emperor Yang's Western Tour"
+      },
+      "china": {
+        "title": {
+          "zh": "長孫晟「遠交近攻、離間突厥」，突厥分東西兩汗國；張掖萬國來朝",
+          "en": "Zhangsun Sheng Splits the Turkic Khaganate; 27 Western Envoys at Zhangye"
+        },
+        "detail": {
+          "zh": "隋初藉長孫晟離間計令突厥分裂為東、西兩部，啟民可汗內附；609 年隋煬帝親征吐谷渾並於張掖會見西域二十七國使節，重開絲路。",
+          "en": "Through Zhangsun Sheng's divide-and-rule diplomacy, the Göktürks split into Eastern and Western khaganates; in 609 Emperor Yang met 27 Western Regions envoys at Zhangye."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "突厥汗國",
+              "en": "First Turkic Khaganate"
+            },
+            "wiki": {
+              "zh": "突厥汗國",
+              "en": "First_Turkic_Khaganate"
+            }
+          },
+          {
+            "label": {
+              "zh": "東突厥",
+              "en": "Eastern Turkic Khaganate"
+            },
+            "wiki": {
+              "zh": "東突厥",
+              "en": "Eastern_Turkic_Khaganate"
+            }
+          },
+          {
+            "label": {
+              "zh": "西突厥",
+              "en": "Western Turkic Khaganate"
+            },
+            "wiki": {
+              "zh": "西突厥",
+              "en": "Western_Turkic_Khaganate"
+            }
+          },
+          {
+            "label": {
+              "zh": "吐谷渾",
+              "en": "Tuyuhun"
+            },
+            "wiki": {
+              "zh": "吐谷渾",
+              "en": "Tuyuhun"
+            }
+          },
+          {
+            "label": {
+              "zh": "張掖",
+              "en": "Zhangye"
+            },
+            "wiki": {
+              "zh": "张掖市",
+              "en": "Zhangye"
+            }
+          },
+          {
+            "label": {
+              "zh": "絲綢之路",
+              "en": "Silk Road"
+            },
+            "wiki": {
+              "zh": "絲綢之路",
+              "en": "Silk_Road"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞草原／東羅馬",
+          "en": "Eurasian Steppe / Eastern Roman Empire"
+        },
+        "title": {
+          "zh": "西突厥與拜占庭結盟夾擊薩珊波斯與控制粟特絲路",
+          "en": "Western Turkic–Byzantine Alliance & Sogdian Silk Road Trade"
+        },
+        "detail": {
+          "zh": "西突厥汗國控制中亞河中地區，與粟特商團共掌絲路貿易，並遣使聯手拜占庭夾擊波斯薩珊帝國。",
+          "en": "The Western Turkic Khaganate dominated Transoxiana alongside Sogdian merchants and forged diplomatic ties with Byzantium against Persia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "粟特",
+              "en": "Sogdia"
+            },
+            "wiki": {
+              "zh": "粟特",
+              "en": "Sogdia"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒馬爾罕",
+              "en": "Samarkand"
+            },
+            "wiki": {
+              "zh": "撒馬爾罕",
+              "en": "Samarkand"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯坦米",
+              "en": "Istämi"
+            },
+            "wiki": {
+              "zh": "室点密",
+              "en": "Istämi"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭-薩珊戰爭",
+              "en": "Byzantine–Sasanian War of 602–628"
+            },
+            "wiki": {
+              "zh": "拜占庭—薩珊戰爭_(602年—628年)",
+              "en": "Byzantine–Sasanian_War_of_602–628"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "啟民可汗",
+            "en": "Yami Qaghan"
+          },
+          "wiki": {
+            "zh": "啟民可汗",
+            "en": "Yami_Qaghan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "裴矩",
+            "en": "Pei Ju"
+          },
+          "wiki": {
+            "zh": "裴矩",
+            "en": "Pei_Ju"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "長孫晟",
+            "en": "Zhangsun Sheng"
+          },
+          "wiki": {
+            "zh": "長孫晟",
+            "en": "Zhangsun_Sheng"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "裴矩撰《西域圖記》詳載通往西域三條絲路幹線及各國風物，現存序言於《隋書・裴矩傳》中。",
+        "en": "Pei Ju's Illustrated Account of the Western Regions mapped the three main Silk Road corridors, preserved in the Book of Sui."
+      },
+      "impact": {
+        "zh": "隋朝確立「以夷制夷」草原外交範式並重奪河西青海通道，直接鋪平唐代設安西四鎮的西域經營格局。",
+        "en": "Sui steppe diplomacy and restoration of the Hexi–Qinghai corridor paved the way for Tang dominance over the Tarim Basin."
+      },
+      "primaryQuote": {
+        "zh": "突厥雖強，然其諸部相猜，宜密遣諜者，離而間之，則可坐而制也。",
+        "en": "Though the Turks are strong, their tribes distrust one another; covertly sowing discord will let us master them without exhausting our armies.",
+        "source": {
+          "zh": "長孫晟《隋書・長孫晟傳》",
+          "en": "Zhangsun Sheng, Book of Sui"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "張掖（今甘肅張掖）",
+            "en": "Zhangye (Gansu)"
+          },
+          "wiki": {
+            "zh": "张掖市",
+            "en": "Zhangye"
+          },
+          "lat": 38.9259,
+          "lng": 100.4498
+        },
+        {
+          "name": {
+            "zh": "撒馬爾罕（今烏茲別克）",
+            "en": "Samarkand (Uzbekistan)"
+          },
+          "wiki": {
+            "zh": "撒馬爾罕",
+            "en": "Samarkand"
+          },
+          "lat": 39.6542,
+          "lng": 66.9597
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-sui-2",
+        "dd-tang-4"
+      ]
+    },
+    {
+      "id": "dd-sui-2",
+      "sortYear": 604,
+      "categories": [
+        "war",
+        "economy",
+        "culture",
+        "science",
+        "society",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "604–618 CE",
+        "en": "604–618 CE"
+      },
+      "dynasty": {
+        "zh": "隋煬帝 楊廣",
+        "en": "Emperor Yang of Sui (Yang Guang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "隋煬帝",
+          "en": "Emperor Yang of Sui"
+        },
+        "wiki": {
+          "zh": "隋煬帝",
+          "en": "Emperor_Yang_of_Sui"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "開鑿京杭大運河、設進士科、三征高句麗與隋末大亂",
+          "en": "Grand Canal, Jinshi Exam & Ruinous Goguryeo Campaigns"
+        },
+        "detail": {
+          "zh": "貫通南北大運河、正式創設進士科、營建東都洛陽並親巡張掖開通西域；惟濫用民力且三征高句麗慘敗引發全國農民起義，618 CE 於江都遭宇文化及縊殺。",
+          "en": "Completed the Grand Canal and launched the jinshi exam, but overwork and three disastrous invasions of Goguryeo sparked rebellions leading to his murder in 618 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "京杭大運河",
+              "en": "Grand Canal (China)"
+            },
+            "wiki": {
+              "zh": "京杭大運河",
+              "en": "Beijing-Hangzhou_Grand_Canal"
+            }
+          },
+          {
+            "label": {
+              "zh": "進士科創設",
+              "en": "Imperial Examination (Jinshi)"
+            },
+            "wiki": {
+              "zh": "科舉",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "隋與高句麗戰爭",
+              "en": "Goguryeo–Sui War"
+            },
+            "wiki": {
+              "zh": "隋與高句麗的戰爭",
+              "en": "Goguryeo–Sui_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦崗軍",
+              "en": "Waganga Army"
+            },
+            "wiki": {
+              "zh": "瓦岗军",
+              "en": "Wagang_Army"
+            }
+          },
+          {
+            "label": {
+              "zh": "科舉制度正式誕生 (605)",
+              "en": "Imperial examination"
+            },
+            "wiki": {
+              "zh": "科舉",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "趙州橋李春敞肩拱橋",
+              "en": "Anji Bridge"
+            },
+            "wiki": {
+              "zh": "趙州橋",
+              "en": "Anji_Bridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "隋煬帝",
+              "en": "Emperor Yang of Sui"
+            },
+            "wiki": {
+              "zh": "隋煬帝",
+              "en": "Emperor_Yang_of_Sui"
+            }
+          },
+          {
+            "label": {
+              "zh": "進士",
+              "en": "Jinshi (imperial examination)"
+            },
+            "wiki": {
+              "zh": "進士",
+              "en": "Jinshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "遣隋使",
+              "en": "Japanese missions to Sui China"
+            },
+            "wiki": {
+              "zh": "遣隋使",
+              "en": "Japanese_missions_to_Sui_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "隋朝",
+              "en": "Sui dynasty"
+            },
+            "wiki": {
+              "zh": "隋朝",
+              "en": "Sui_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮科舉制度",
+              "en": "Gwageo"
+            },
+            "wiki": {
+              "zh": "朝鮮科舉制度",
+              "en": "Gwageo"
+            }
+          },
+          {
+            "label": {
+              "zh": "太學",
+              "en": "Taixue"
+            },
+            "wiki": {
+              "zh": "太學",
+              "en": "Taixue"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東",
+          "en": "Middle East"
+        },
+        "title": {
+          "zh": "穆罕默德初獲啟示（610 CE）與拜占庭—波斯最後大戰",
+          "en": "Muhammad's First Revelation (610 CE) & Byzantine–Persian War"
+        },
+        "detail": {
+          "zh": "伊斯蘭教在麥加萌芽；薩珊波斯攻佔耶路撒冷與埃及，與拜占庭兩敗俱傷。",
+          "en": "Islam began in Mecca (610 CE) while Byzantium and Sasanian Persia exhausted each other in total war."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "伊斯蘭教興起 (610 CE)",
+              "en": "Origin of Islam"
+            },
+            "wiki": {
+              "zh": "伊斯兰教历史",
+              "en": "History_of_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭—薩珊戰爭 (602–628)",
+              "en": "Byzantine–Sasanian War of 602–628"
+            },
+            "wiki": {
+              "zh": "拜占庭—薩珊戰爭_(602年—628年)",
+              "en": "Byzantine–Sasanian_War_of_602–628"
+            }
+          },
+          {
+            "label": {
+              "zh": "穆罕默德",
+              "en": "Muhammad"
+            },
+            "wiki": {
+              "zh": "穆罕默德",
+              "en": "Muhammad"
+            }
+          },
+          {
+            "label": {
+              "zh": "小野妹子國書日出處天子",
+              "en": "Ono no Imoko"
+            },
+            "wiki": {
+              "zh": "小野妹子",
+              "en": "Ono_no_Imoko"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯拉夫人與阿瓦爾人南下巴爾幹",
+              "en": "Avars"
+            },
+            "wiki": {
+              "zh": "阿瓦爾人",
+              "en": "Pannonian_Avars"
+            }
+          },
+          {
+            "label": {
+              "zh": "古蘭經",
+              "en": "Quran"
+            },
+            "wiki": {
+              "zh": "古蘭經",
+              "en": "Quran"
+            }
+          },
+          {
+            "label": {
+              "zh": "希拉克略",
+              "en": "Heraclius"
+            },
+            "wiki": {
+              "zh": "希拉克略",
+              "en": "Heraclius"
+            }
+          },
+          {
+            "label": {
+              "zh": "希吉拉",
+              "en": "Hijra"
+            },
+            "wiki": {
+              "zh": "希吉拉",
+              "en": "Hijrah"
+            }
+          },
+          {
+            "label": {
+              "zh": "什葉派",
+              "en": "Shia Islam"
+            },
+            "wiki": {
+              "zh": "什葉派",
+              "en": "Shia_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖訓",
+              "en": "hadith"
+            },
+            "wiki": {
+              "zh": "聖訓",
+              "en": "Hadith"
+            }
+          },
+          {
+            "label": {
+              "zh": "遜尼派",
+              "en": "Sunni Islam"
+            },
+            "wiki": {
+              "zh": "遜尼派",
+              "en": "Sunni_Islam"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭教法學",
+              "en": "fiqh"
+            },
+            "wiki": {
+              "zh": "伊斯蘭教法學",
+              "en": "Fiqh"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩哈巴",
+              "en": "companions of the Prophet"
+            },
+            "wiki": {
+              "zh": "薩哈巴",
+              "en": "Companions_of_the_Prophet"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖裔",
+              "en": "Ahl al-Bayt"
+            },
+            "wiki": {
+              "zh": "聖裔",
+              "en": "Ahl_al-Bayt"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "嬰陽王",
+            "en": "Yeongyang of Goguryeo"
+          },
+          "wiki": {
+            "zh": "婴阳王",
+            "en": "Yeongyang_of_Goguryeo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宇文化及",
+            "en": "Yuwen Huaji"
+          },
+          "wiki": {
+            "zh": "宇文化及",
+            "en": "Yuwen_Huaji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宇文述",
+            "en": "Yuwen Shu"
+          },
+          "wiki": {
+            "zh": "宇文述",
+            "en": "Yuwen_Shu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "小野妹子",
+            "en": "Ono no Imoko"
+          },
+          "wiki": {
+            "zh": "小野妹子",
+            "en": "Ono_no_Imoko"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "希拉克略",
+            "en": "Heraclius"
+          },
+          "wiki": {
+            "zh": "希拉克略",
+            "en": "Heraclius"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "庫思老二世",
+            "en": "Khosrow II"
+          },
+          "wiki": {
+            "zh": "霍斯劳二世",
+            "en": "Khosrow_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "裴矩",
+            "en": "Pei Ju"
+          },
+          "wiki": {
+            "zh": "裴矩",
+            "en": "Pei_Ju"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿里·本·阿比·塔利卜",
+            "en": "Alī ibn Abī Ṭālib"
+          },
+          "wiki": {
+            "zh": "阿里·本·阿比·塔利卜",
+            "en": "Ali"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "穆罕默德",
+            "en": "Muhammad"
+          },
+          "wiki": {
+            "zh": "穆罕默德",
+            "en": "Muhammad"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "李春",
+            "en": "Li Chun (engineer)"
+          },
+          "wiki": {
+            "zh": "李春_(隋朝)",
+            "en": ""
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "李密",
+            "en": "Li Mi (Sui dynasty)"
+          },
+          "wiki": {
+            "zh": "李密_(隋朝)",
+            "en": "Li_Mi_(Sui_dynasty)"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "大運河雖加速隋亡，卻將江南財賦與北方政治中心緊密相連，造福唐宋以降千餘年。",
+        "en": "Though it bankrupted Sui, the Grand Canal economically unified northern and southern China for a millennium."
+      },
+      "impact": {
+        "zh": "開鑿貫通南北的大運河並設立進士科，以超前基礎建設重塑中國千年經濟動脈，但三征高句麗與過度役民直接引爆隋末崩潰。",
+        "en": "Built the Grand Canal and created the jinshi examination degree, forging China's north-south economic spine—yet Korean wars and forced labor triggered Sui's sudden collapse."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "大運河（洛陽—江都—涿郡）",
+            "en": "Grand Canal (Luoyang–Yangzhou–Beijing)"
+          },
+          "wiki": {
+            "zh": "京杭大運河",
+            "en": "Beijing-Hangzhou_Grand_Canal"
+          },
+          "lat": 33.5513,
+          "lng": 119.1131
+        },
+        {
+          "name": {
+            "zh": "江都／揚州（今江蘇揚州）",
+            "en": "Jiangdu / Yangzhou (modern Yangzhou, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "揚州市",
+            "en": "Yangzhou"
+          },
+          "lat": 32.3942,
+          "lng": 119.4129
+        }
+      ],
+      "relatedIds": [
+        "p4-5",
+        "dd-ns-23",
+        "dd-tang-1"
+      ]
+    },
+    {
+      "id": "dd-sui-10",
+      "sortYear": 605,
+      "categories": [
+        "culture",
+        "science",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 595–610 CE",
+        "en": "c. 595–610 CE"
+      },
+      "dynasty": {
+        "zh": "趙州橋與隋代科技・李春敞肩石拱與《展子虔遊春圖》",
+        "en": "Sui Science & Arts: Zhaozhou Open-Spandrel Bridge & Early Landscape Painting"
+      },
+      "china": {
+        "title": {
+          "zh": "工匠李春建安濟橋領先歐洲七百年，何稠研製綠瓷玻璃與展子虔開山水畫先河",
+          "en": "Li Chun's Zhaozhou Bridge, He Chou's Glazed Ceramics & Zhan Ziqian"
+        },
+        "detail": {
+          "zh": "李春於河北趙縣建安濟橋（趙州橋），首創「敞肩圓弧拱」減輕洪水衝擊；何稠復原失傳綠瓷與玻璃工藝；畫家展子虔《遊春圖》成為現存最早卷軸青綠山水。",
+          "en": "Master builder Li Chun engineered the Zhaozhou open-spandrel stone arch bridge—700 years ahead of Europe—while He Chou revived green-glazed ware and Zhan Ziqian pioneered landscape scrolls."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "趙州橋",
+              "en": "Anji Bridge"
+            },
+            "wiki": {
+              "zh": "趙州橋",
+              "en": "Anji_Bridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "李春 (隋朝)",
+              "en": "Li Chun (architect)"
+            },
+            "wiki": {
+              "zh": "李春_(隋朝)",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "展子虔",
+              "en": "Zhan Ziqian"
+            },
+            "wiki": {
+              "zh": "展子虔",
+              "en": "Zhan_Ziqian"
+            }
+          },
+          {
+            "label": {
+              "zh": "隋代瓷器",
+              "en": "Chinese ceramics"
+            },
+            "wiki": {
+              "zh": "中國陶瓷史",
+              "en": "Chinese_ceramics"
+            }
+          },
+          {
+            "label": {
+              "zh": "陸法言",
+              "en": "Lu Fayan"
+            },
+            "wiki": {
+              "zh": "陸法言",
+              "en": ""
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "拜占庭／印度",
+          "en": "Byzantine Empire / India"
+        },
+        "title": {
+          "zh": "拜占庭穹頂建築傳承與印度笈多晚期石窟壁畫",
+          "en": "Byzantine Vault Engineering & Late Gupta Cave Murals"
+        },
+        "detail": {
+          "zh": "拜占庭工匠在聖索菲亞大教堂經驗上發展跨度石拱技術；印度阿旃陀石窟晚期壁畫則呈現南亞繪畫光影巔峰。",
+          "en": "Byzantine builders refined pendentive domes and masonry arches while late Gupta artists completed the vibrant murals of Ajanta."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "聖索菲亞大教堂",
+              "en": "Hagia Sophia"
+            },
+            "wiki": {
+              "zh": "阿亞索菲亞",
+              "en": "Hagia_Sophia"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿旃陀石窟",
+              "en": "Ajanta Caves"
+            },
+            "wiki": {
+              "zh": "阿旃陀石窟",
+              "en": "Ajanta_Caves"
+            }
+          },
+          {
+            "label": {
+              "zh": "切韻",
+              "en": "Qieyun"
+            },
+            "wiki": {
+              "zh": "切韻",
+              "en": "Qieyun"
+            }
+          },
+          {
+            "label": {
+              "zh": "莫高窟",
+              "en": "Mogao Caves"
+            },
+            "wiki": {
+              "zh": "莫高窟",
+              "en": "Mogao_Caves"
+            }
+          },
+          {
+            "label": {
+              "zh": "雕版印刷術",
+              "en": "Woodblock printing"
+            },
+            "wiki": {
+              "zh": "雕版印刷",
+              "en": "Woodblock_printing"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "何稠",
+            "en": "He Chou"
+          },
+          "wiki": {
+            "zh": "何稠",
+            "en": ""
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "李春",
+            "en": "Li Chun (architect)"
+          },
+          "wiki": {
+            "zh": "李春_(隋朝)",
+            "en": ""
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "展子虔",
+            "en": "Zhan Ziqian"
+          },
+          "wiki": {
+            "zh": "展子虔",
+            "en": "Zhan_Ziqian"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "陸法言",
+            "en": "Lu Fayan"
+          },
+          "wiki": {
+            "zh": "陸法言",
+            "en": ""
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "河北趙縣安濟橋歷經 1,400 年洪水與多次地震仍屹立不倒；北京故宮博物院藏《遊春圖》經款識鑑定為隋代青綠山水開山之作。",
+        "en": "The Zhaozhou Bridge has survived 1,400 years of floods and earthquakes; Zhan Ziqian's Strolling About in Spring survives in the Palace Museum, Beijing."
+      },
+      "impact": {
+        "zh": "隋代在橋樑力學、音韻學（《切韻》）與繪畫構圖上的突破，直接奠定唐代科學、詩律韻書與山水畫盛世基礎。",
+        "en": "Sui breakthroughs in structural engineering, phonology (Qieyun), and landscape painting directly laid the foundation for Tang high culture."
+      },
+      "primaryQuote": {
+        "zh": "製造奇巧，省水患，千歲不壞。",
+        "en": "Engineered with ingenious open spandrels to let floodwaters pass, standing undamaged for a thousand years.",
+        "source": {
+          "zh": "《趙州橋銘文》",
+          "en": "Zhaozhou Bridge Stele"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "趙州橋（今河北趙縣）",
+            "en": "Zhaozhou Bridge (Zhaoxian, Hebei)"
+          },
+          "wiki": {
+            "zh": "趙州橋",
+            "en": "Anji_Bridge"
+          },
+          "lat": 37.7203,
+          "lng": 114.7644
+        },
+        {
+          "name": {
+            "zh": "阿旃陀石窟（今印度馬哈拉施特拉邦）",
+            "en": "Ajanta Caves (India)"
+          },
+          "wiki": {
+            "zh": "阿旃陀石窟",
+            "en": "Ajanta_Caves"
+          },
+          "lat": 20.5519,
+          "lng": 75.7033
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-sui-5",
+        "dd-tang-6"
+      ]
+    },
+    {
+      "id": "dd-sui-9",
+      "sortYear": 605,
+      "categories": [
+        "economy",
+        "science",
+        "society",
+        "environment"
+      ],
+      "year": {
+        "zh": "605–610 CE",
+        "en": "605–610 CE"
+      },
+      "dynasty": {
+        "zh": "京杭大運河・貫通南北兩千公里水運網",
+        "en": "The Grand Canal: Linking Five River Basins Across 2,000 km"
+      },
+      "china": {
+        "title": {
+          "zh": "開鑿通濟渠、永濟渠、疏通邗溝與江南河，以洛陽為樞紐連通五大水系",
+          "en": "Connecting the Yellow, Huai, Yangtze & Hai Rivers Through Luoyang"
+        },
+        "detail": {
+          "zh": "隋煬帝自 605 年起分段徵發數百萬民夫，串聯海河、黃河、淮河、長江與錢塘江，北達涿郡（今北京）、南至餘杭（今杭州），建構帝國大動脈。",
+          "en": "From 605 CE Emperor Yang mobilized millions of laborers to link five river systems from Zhuojun (Beijing) to Yuhang (Hangzhou) via Luoyang."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "京杭大運河",
+              "en": "Grand Canal (China)"
+            },
+            "wiki": {
+              "zh": "京杭大運河",
+              "en": "Beijing-Hangzhou_Grand_Canal"
+            }
+          },
+          {
+            "label": {
+              "zh": "含嘉倉",
+              "en": "Hanjia Granary"
+            },
+            "wiki": {
+              "zh": "大运河",
+              "en": "Grand_Canal_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "洛口倉",
+              "en": "Luokou Granary"
+            },
+            "wiki": {
+              "zh": "大运河",
+              "en": "Grand_Canal_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "漕運",
+              "en": "Caoyun"
+            },
+            "wiki": {
+              "zh": "漕运",
+              "en": "History_of_canals_in_China"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "近東／日本",
+          "en": "Near East / Japan"
+        },
+        "title": {
+          "zh": "波斯坎兒井水利網與日本飛鳥時代水田開發",
+          "en": "Persian Qanat Irrigation Networks & Asuka Japan Paddy Reclamation"
+        },
+        "detail": {
+          "zh": "薩珊波斯在乾旱高原廣泛維護地下坎兒井灌溉網；日本飛鳥時代聖德太子與蘇我氏則大力開墾奈良盆地水田與池溝。",
+          "en": "Sasanian Persia maintained extensive subterranean qanat irrigation networks while Asuka-era Japan expanded paddy fields and reservoirs across Nara."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "坎兒井",
+              "en": "Qanat"
+            },
+            "wiki": {
+              "zh": "坎兒井",
+              "en": "Qanat"
+            }
+          },
+          {
+            "label": {
+              "zh": "飛鳥時代",
+              "en": "Asuka period"
+            },
+            "wiki": {
+              "zh": "飛鳥時代",
+              "en": "Asuka_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "奈良盆地",
+              "en": "Nara Basin"
+            },
+            "wiki": {
+              "zh": "奈良盆地",
+              "en": "Nara_Basin"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇我馬子",
+              "en": "Soga no Umako"
+            },
+            "wiki": {
+              "zh": "蘇我馬子",
+              "en": "Soga_no_Umako"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖德太子",
+              "en": "Prince Shōtoku"
+            },
+            "wiki": {
+              "zh": "聖德太子",
+              "en": "Prince_Shōtoku"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "麻叔謀",
+            "en": "Ma Shumou"
+          },
+          "wiki": {
+            "zh": "麻叔謀",
+            "en": ""
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "宇文愷",
+            "en": "Yuwen Kai"
+          },
+          "wiki": {
+            "zh": "宇文愷",
+            "en": ""
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "洛陽回洛倉與含嘉倉遺址發掘出數百座大型地下儲糧窖穴，碳十四與植物考古證實北運江南稻米與華北粟麥於此匯集。",
+        "en": "Excavations at Luoyang's Hanjia and Huiluo granaries uncovered hundreds of subterranean grain silos storing rice shipped north via the canal."
+      },
+      "impact": {
+        "zh": "大運河雖因役期過急加劇民怨，卻從此將中國政治中心與江南經濟重心緊密綁定，支撐唐宋以後千餘年漕運經濟。",
+        "en": "Though forced labor fueled rebellion, the Grand Canal permanently bound northern capitals to the rich Yangtze economy for over a millennium."
+      },
+      "primaryQuote": {
+        "zh": "通濟渠、永濟渠成，天下利於轉輸，然民力竭矣。",
+        "en": "When the Tongji and Yongji canals were completed, transport across the realm flourished—yet the people's strength was exhausted.",
+        "source": {
+          "zh": "《資治通鑑・隋紀》",
+          "en": "Zizhi Tongjian"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽含嘉倉遺址（今河南洛陽）",
+            "en": "Hanjia Granary (Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.68,
+          "lng": 112.47
+        },
+        {
+          "name": {
+            "zh": "揚州古運河（今江蘇揚州）",
+            "en": "Yangzhou (Jiangsu)"
+          },
+          "wiki": {
+            "zh": "揚州市",
+            "en": "Yangzhou"
+          },
+          "lat": 32.3936,
+          "lng": 119.4127
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-2",
+        "dd-sui-5",
+        "dd-tang-2"
+      ]
+    },
+    {
+      "id": "dd-sui-11",
+      "sortYear": 607,
+      "categories": [
+        "politics",
+        "culture",
+        "religion"
+      ],
+      "year": {
+        "zh": "600–614 CE",
+        "en": "600–614 CE"
+      },
+      "dynasty": {
+        "zh": "遣隋使與佛教復興・小野妹子渡海與天台宗創立",
+        "en": "Envoys to Sui & Buddhist Revival: Ono no Imoko & Tiantai School"
+      },
+      "china": {
+        "title": {
+          "zh": "日本推古朝派遣小野妹子來華留學，智顗於天台山創立中國化佛教天台宗",
+          "en": "Japanese Envoys Study Sui Institutions; Zhiyi Establishes Tiantai Buddhism"
+        },
+        "detail": {
+          "zh": "日本聖德太子遣小野妹子率留學生與學問僧來隋考察律令與佛法；同時期隋朝大力復興佛教，高僧智顗創立融合印度佛學與中國哲思的天台宗。",
+          "en": "Japan's Prince Shotoku dispatched Ono no Imoko and student monks to study Sui law and Buddhism, while Master Zhiyi founded the Tiantai school of Chinese Buddhism."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "遣隋使",
+              "en": "Japanese missions to Sui China"
+            },
+            "wiki": {
+              "zh": "遣隋使",
+              "en": "Japanese_missions_to_Sui_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "小野妹子",
+              "en": "Ono no Imoko"
+            },
+            "wiki": {
+              "zh": "小野妹子",
+              "en": "Ono_no_Imoko"
+            }
+          },
+          {
+            "label": {
+              "zh": "天台宗",
+              "en": "Tiantai"
+            },
+            "wiki": {
+              "zh": "天台宗",
+              "en": "Tiantai"
+            }
+          },
+          {
+            "label": {
+              "zh": "智顗",
+              "en": "Zhiyi"
+            },
+            "wiki": {
+              "zh": "智顗",
+              "en": "Zhiyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "吉藏",
+              "en": "Jizang"
+            },
+            "wiki": {
+              "zh": "吉藏",
+              "en": "Jizang"
+            }
+          },
+          {
+            "label": {
+              "zh": "大興善寺",
+              "en": "Daxingshan Temple"
+            },
+            "wiki": {
+              "zh": "大兴善寺",
+              "en": "Daxingshan_Temple"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "日本／印度／阿拉伯",
+          "en": "Japan / India / Arabia"
+        },
+        "title": {
+          "zh": "日本飛鳥文化形成、那爛陀寺興盛與伊斯蘭教興起前夜",
+          "en": "Asuka Culture in Japan, Nalanda Monastery & Eve of Islam"
+        },
+        "detail": {
+          "zh": "日本吸收隋朝佛教與建築後開創飛鳥文化；印度那爛陀寺成為亞洲佛學最高學府；阿拉伯半島麥加則於 610 年迎來穆罕默德初獲啟示。",
+          "en": "Japan's Asuka culture blossomed from continental imports, Nalanda thrived as Asia's premier Buddhist university, and in 610 Muhammad received his first revelations in Mecca."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "飛鳥文化",
+              "en": "Asuka period"
+            },
+            "wiki": {
+              "zh": "飛鳥時代",
+              "en": "Asuka_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "法隆寺",
+              "en": "Hōryū-ji"
+            },
+            "wiki": {
+              "zh": "法隆寺",
+              "en": "Hōryū-ji"
+            }
+          },
+          {
+            "label": {
+              "zh": "十七條憲法",
+              "en": "Seventeen-article constitution"
+            },
+            "wiki": {
+              "zh": "十七条宪法",
+              "en": "Seventeen-article_constitution"
+            }
+          },
+          {
+            "label": {
+              "zh": "那爛陀寺",
+              "en": "Nalanda Mahavihara"
+            },
+            "wiki": {
+              "zh": "那爛陀寺",
+              "en": "Nalanda_mahavihara"
+            }
+          },
+          {
+            "label": {
+              "zh": "穆罕默德",
+              "en": "Muhammad"
+            },
+            "wiki": {
+              "zh": "穆罕默德",
+              "en": "Muhammad"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "小野妹子",
+            "en": "Ono no Imoko"
+          },
+          "wiki": {
+            "zh": "小野妹子",
+            "en": "Ono_no_Imoko"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "聖德太子",
+            "en": "Prince Shōtoku"
+          },
+          "wiki": {
+            "zh": "聖德太子",
+            "en": "Prince_Shōtoku"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "吉藏",
+            "en": "Jizang"
+          },
+          "wiki": {
+            "zh": "吉藏",
+            "en": "Jizang"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "智顗",
+            "en": "Zhiyi"
+          },
+          "wiki": {
+            "zh": "智顗",
+            "en": "Zhiyi"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "《隋書・俀國傳》保留公元 607 年「日出處天子致書日沒處天子」國書原文，日本《日本書紀》亦互證高向玄理、南淵請安等留學事蹟。",
+        "en": "The Book of Sui preserves the famous 607 CE diplomatic letter from 'the Son of Heaven where the sun rises,' corroborated by the Nihon Shoki."
+      },
+      "impact": {
+        "zh": "遣隋使開啟日本全面學習中華律令與文化的大化革新序幕，天台宗則在漢傳與日本佛教史上地位深遠。",
+        "en": "The Sui missions launched Japan's institutional transformation toward the Taika Reforms, while Tiantai became a pillar of East Asian Buddhism."
+      },
+      "primaryQuote": {
+        "zh": "日出處天子致書日沒處天子，無恙。",
+        "en": "The Son of Heaven in the land where the sun rises sends a letter to the Son of Heaven in the land where the sun sets: may you be well.",
+        "source": {
+          "zh": "《隋書・東夷傳・俀國》",
+          "en": "Book of Sui, Account of Wa"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "浙江天台山國清寺（今浙江台州）",
+            "en": "Guoqing Temple, Mount Tiantai (Zhejiang)"
+          },
+          "wiki": {
+            "zh": "國清寺",
+            "en": "Guoqing_Temple"
+          },
+          "lat": 29.1767,
+          "lng": 121.0456
+        },
+        {
+          "name": {
+            "zh": "飛鳥京（今日本奈良縣明日香村）",
+            "en": "Asuka (Nara, Japan)"
+          },
+          "wiki": {
+            "zh": "明日香村",
+            "en": "Asuka,_Nara"
+          },
+          "lat": 34.4744,
+          "lng": 135.8186
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-1",
+        "dd-sui-2",
+        "dd-tang-8"
+      ]
+    },
+    {
+      "id": "dd-sui-12",
+      "sortYear": 612,
+      "categories": [
+        "politics",
+        "war",
+        "society"
+      ],
+      "year": {
+        "zh": "612–618 CE",
+        "en": "612–618 CE"
+      },
+      "dynasty": {
+        "zh": "三征高句麗與隋末群雄並起",
+        "en": "Three Campaigns Against Goguryeo & Nationwide Rebellions"
+      },
+      "china": {
+        "title": {
+          "zh": "薩水大敗耗盡國力，瓦崗軍李密、竇建德與李淵起兵晉陽終結隋朝",
+          "en": "Disastrous Goguryeo Expeditions Spark Wagang Rebellion & Li Yuan's Rise"
+        },
+        "detail": {
+          "zh": "隋煬帝三次動員逾百萬大軍遠征高句麗，612 年薩水之戰遭乙支文德重創；連年兵役與運河徭役引發瓦崗軍、竇建德等民變，617 年李淵自太原起兵入長安。",
+          "en": "Emperor Yang's three massive invasions of Goguryeo—suffering a catastrophic defeat at Salsu River in 612—triggered widespread rebellions led by Wagang, Dou Jiande, and Li Yuan in 617."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "隋與高句麗的戰爭",
+              "en": "Goguryeo–Sui War"
+            },
+            "wiki": {
+              "zh": "隋與高句麗戰爭",
+              "en": "Goguryeo–Sui_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩水之戰",
+              "en": "Battle of Salsu"
+            },
+            "wiki": {
+              "zh": "薩水之戰",
+              "en": "Battle_of_Salsu"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦崗軍",
+              "en": "Wagang Army"
+            },
+            "wiki": {
+              "zh": "瓦岗军",
+              "en": "Wagang_Army"
+            }
+          },
+          {
+            "label": {
+              "zh": "李密",
+              "en": "Li Mi (Sui dynasty)"
+            },
+            "wiki": {
+              "zh": "李密_(隋朝)",
+              "en": "Li_Mi_(Sui_dynasty)"
+            }
+          },
+          {
+            "label": {
+              "zh": "江都兵變",
+              "en": "Emperor Yang of Sui"
+            },
+            "wiki": {
+              "zh": "隋煬帝",
+              "en": "Emperor_Yang_of_Sui"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉陽起兵",
+              "en": "Emperor Gaozu of Tang"
+            },
+            "wiki": {
+              "zh": "李淵",
+              "en": "Emperor_Gaozu_of_Tang"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "高句麗／拜占庭—波斯",
+          "en": "Goguryeo / Byzantine–Persian Front"
+        },
+        "title": {
+          "zh": "高句麗乙支文德抗隋勝利與波斯攻陷耶路撒冷（614 CE）",
+          "en": "Eulji Mundeok's Victory at Salsu & Sasanian Capture of Jerusalem"
+        },
+        "detail": {
+          "zh": "高句麗名將乙支文德以誘敵深入戰術於薩水大敗隋軍三十萬；西亞方面波斯霍斯勞二世於 614 年攻陷拜占庭統治下的耶路撒冷。",
+          "en": "Goguryeo general Eulji Mundeok lured and routed Sui forces at the Salsu River, while Sasanian Persia captured Byzantine Jerusalem in 614 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "高句麗",
+              "en": "Goguryeo"
+            },
+            "wiki": {
+              "zh": "高句麗",
+              "en": "Goguryeo"
+            }
+          },
+          {
+            "label": {
+              "zh": "乙支文德",
+              "en": "Eulji Mundeok"
+            },
+            "wiki": {
+              "zh": "乙支文德",
+              "en": "Ŭlchi_Mundŏk"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍斯勞二世",
+              "en": "Khosrow II"
+            },
+            "wiki": {
+              "zh": "霍斯劳二世",
+              "en": "Khosrow_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "希拉克略",
+              "en": "Heraclius"
+            },
+            "wiki": {
+              "zh": "希拉克略",
+              "en": "Heraclius"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭-薩珊戰爭",
+              "en": "Byzantine–Sasanian War of 602–628"
+            },
+            "wiki": {
+              "zh": "拜占庭—薩珊戰爭_(602年—628年)",
+              "en": "Byzantine–Sasanian_War_of_602–628"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "唐高祖",
+            "en": "Emperor Gaozu of Tang"
+          },
+          "wiki": {
+            "zh": "李淵",
+            "en": "Emperor_Gaozu_of_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "竇建德",
+            "en": "Dou Jiande"
+          },
+          "wiki": {
+            "zh": "竇建德",
+            "en": "Dou_Jiande"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "隋煬帝",
+            "en": "Emperor Yang of Sui"
+          },
+          "wiki": {
+            "zh": "隋煬帝",
+            "en": "Emperor_Yang_of_Sui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "乙支文德",
+            "en": "Eulji Mundeok"
+          },
+          "wiki": {
+            "zh": "乙支文德",
+            "en": "Ŭlchi_Mundŏk"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "宇文化及",
+            "en": "Yuwen Huaji"
+          },
+          "wiki": {
+            "zh": "宇文化及",
+            "en": "Yuwen_Huaji"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "李密",
+            "en": "Li Mi (Sui dynasty)"
+          },
+          "wiki": {
+            "zh": "李密_(隋朝)",
+            "en": "Li_Mi_(Sui_dynasty)"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "《隋書・煬帝紀》與《資治通鑑》詳載 612 年第一次東征動員兵士一百一十三萬餘人、輓夫倍之，遠超後勤負荷。",
+        "en": "The Book of Sui records over 1.13 million soldiers and double that number of porters mobilized in 612 CE, fatally straining state logistics."
+      },
+      "impact": {
+        "zh": "隋朝「盛極而速亡」與秦朝如出一轍，成為唐太宗君臣日夜引以為鑑的「貞觀之治」歷史鏡鑑。",
+        "en": "Sui's rapid collapse after monumental achievements echoed Qin, serving as Emperor Taizong's foremost historical cautionary tale during the Tang."
+      },
+      "primaryQuote": {
+        "zh": "興師百萬，遠征遼左，運糧千里，民不聊生。",
+        "en": "Mobilizing a million troops for distant Liaodong and hauling grain a thousand li left the people unable to survive.",
+        "source": {
+          "zh": "《資治通鑑・隋紀》",
+          "en": "Zizhi Tongjian"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "平壤（今朝鮮平壤，薩水以南高句麗都城）",
+            "en": "Pyongyang (Goguryeo capital)"
+          },
+          "wiki": {
+            "zh": "平壤市",
+            "en": "Pyongyang"
+          },
+          "lat": 39.0392,
+          "lng": 125.7625
+        },
+        {
+          "name": {
+            "zh": "晉陽／太原（今山西太原）",
+            "en": "Jinyang / Taiyuan (Shanxi)"
+          },
+          "wiki": {
+            "zh": "太原市",
+            "en": "Taiyuan"
+          },
+          "lat": 37.8706,
+          "lng": 112.5489
+        }
+      ],
+      "relatedIds": [
+        "dd-sui-2",
+        "dd-sui-3",
+        "dd-tang-1"
+      ]
+    },
+    {
+      "id": "dd-sui-3",
+      "sortYear": 618,
+      "categories": [
+        "politics",
+        "war",
+        "society"
+      ],
+      "year": {
+        "zh": "618–619 CE",
+        "en": "618–619 CE"
+      },
+      "dynasty": {
+        "zh": "隋・皇泰主 楊侗",
+        "en": "Yang Tong (Emperor Gong of Sui)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "楊侗",
+          "en": "Yang Tong"
+        },
+        "wiki": {
+          "zh": "楊侗",
+          "en": "Yang_Tong"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "洛陽即位抗李密、禪讓王世充與隋朝終結",
+          "en": "Last Sui Claimant at Luoyang Forced to Abdicate"
+        },
+        "detail": {
+          "zh": "隋煬帝孫，江都之變後於洛陽即位（同期李淵在長安立楊侑後稱帝建唐）；619 CE 被權臣王世充逼迫禪位並鴆殺。",
+          "en": "Grandson of Emperor Yang enthroned at Luoyang after the Jiangdu coup; forced to abdicate and poisoned by warlord Wang Shichong in 619 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "隋朝滅亡 (619 CE)",
+              "en": "End of the Sui Dynasty"
+            },
+            "wiki": {
+              "zh": "隋朝",
+              "en": "Sui_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "東都洛陽",
+              "en": "Luoyang"
+            },
+            "wiki": {
+              "zh": "洛陽市",
+              "en": "Luoyang"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦崗軍與李密",
+              "en": "Li Mi (Sui Dynasty)"
+            },
+            "wiki": {
+              "zh": "李密_(隋朝)",
+              "en": "Li_Mi_(Sui_dynasty)"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐朝開國戰爭",
+              "en": "Transition from Sui to Tang"
+            },
+            "wiki": {
+              "zh": "唐朝开国战争",
+              "en": "Transition_from_Sui_to_Tang"
+            }
+          },
+          {
+            "label": {
+              "zh": "楊侗",
+              "en": "Yang Tong"
+            },
+            "wiki": {
+              "zh": "楊侗",
+              "en": "Yang_Tong"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦崗軍",
+              "en": "Wagangs"
+            },
+            "wiki": {
+              "zh": "瓦岗军",
+              "en": "Wagang_Army"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東",
+          "en": "Middle East"
+        },
+        "title": {
+          "zh": "波斯圍攻君士坦丁堡前夕",
+          "en": "Persian Occupation of Egypt (619 CE)"
+        },
+        "detail": {
+          "zh": "薩珊波斯短暫控制埃及與黎凡特全境。",
+          "en": "Sasanian Persia briefly occupied Egypt and the Levant."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "薩珊波斯攻佔耶路撒冷與埃及",
+              "en": "Sasanian Conquest of Egypt"
+            },
+            "wiki": {
+              "zh": "萨珊征服埃及",
+              "en": "Sasanian_conquest_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭軍區制前夜",
+              "en": "Byzantine Empire"
+            },
+            "wiki": {
+              "zh": "拜占庭帝國",
+              "en": "Byzantine_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "突厥汗國",
+              "en": "Eastern Turkic Khaganate"
+            },
+            "wiki": {
+              "zh": "東突厥",
+              "en": "Eastern_Turkic_Khaganate"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩珊波斯奪取耶路撒冷真十字架",
+              "en": "Sasanian conquest of Jerusalem"
+            },
+            "wiki": {
+              "zh": "耶路撒冷",
+              "en": "Jerusalem"
+            }
+          },
+          {
+            "label": {
+              "zh": "西突厥統葉護可汗極盛",
+              "en": "Western Turkic Khaganate"
+            },
+            "wiki": {
+              "zh": "西突厥",
+              "en": "Western_Turkic_Khaganate"
+            }
+          },
+          {
+            "label": {
+              "zh": "希拉克略",
+              "en": "Heraclius"
+            },
+            "wiki": {
+              "zh": "希拉克略",
+              "en": "Heraclius"
+            }
+          },
+          {
+            "label": {
+              "zh": "君士坦丁堡圍城戰",
+              "en": "Siege of Constantinople (626)"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡之围_(626年)",
+              "en": "Siege_of_Constantinople_(626)"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭藝術",
+              "en": "Byzantine art"
+            },
+            "wiki": {
+              "zh": "拜占庭藝術",
+              "en": "Byzantine_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭",
+              "en": "Byzantium"
+            },
+            "wiki": {
+              "zh": "拜占庭",
+              "en": "Byzantium"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭羅馬人",
+              "en": "Byzantines"
+            },
+            "wiki": {
+              "zh": "拜占庭罗马人",
+              "en": "Byzantines"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼西亞帝國",
+              "en": "Empire of Nicaea"
+            },
+            "wiki": {
+              "zh": "尼西亚帝国",
+              "en": "Empire_of_Nicaea"
+            }
+          },
+          {
+            "label": {
+              "zh": "雙帝問題",
+              "en": "two emperor problem"
+            },
+            "wiki": {
+              "zh": "雙帝問題",
+              "en": "Problem_of_two_emperors"
+            }
+          },
+          {
+            "label": {
+              "zh": "科穆寧王朝",
+              "en": "Byzantine Empire under the Komnenos dynasty"
+            },
+            "wiki": {
+              "zh": "科穆宁王朝",
+              "en": "Byzantine_Empire_under_the_Komnenos_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉赫奈宮",
+              "en": "Palace of Blachernae"
+            },
+            "wiki": {
+              "zh": "布拉赫奈宫",
+              "en": "Palace_of_Blachernae"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宇文化及",
+            "en": "Yuwen Huaji"
+          },
+          "wiki": {
+            "zh": "宇文化及",
+            "en": "Yuwen_Huaji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "庫思老二世",
+            "en": "Khosrow II"
+          },
+          "wiki": {
+            "zh": "霍斯劳二世",
+            "en": "Khosrow_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李淵",
+            "en": "Emperor Gaozu of Tang"
+          },
+          "wiki": {
+            "zh": "李淵",
+            "en": "Emperor_Gaozu_of_Tang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "查士丁尼二世",
+            "en": "Justinian II"
+          },
+          "wiki": {
+            "zh": "查士丁尼二世",
+            "en": "Justinian_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊昭",
+            "en": "Yang Zhao"
+          },
+          "wiki": {
+            "zh": "楊昭",
+            "en": "Yang_Zhao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王世充",
+            "en": "Wang Shichong"
+          },
+          "wiki": {
+            "zh": "王世充",
+            "en": "Wang_Shichong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "皇泰主楊侗",
+            "en": "Yang Tong"
+          },
+          "wiki": {
+            "zh": "楊侗",
+            "en": "Yang_Tong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "福卡斯",
+            "en": "Phocas"
+          },
+          "wiki": {
+            "zh": "福卡斯",
+            "en": "Phocas"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "竇建德",
+            "en": "Dou Jiande"
+          },
+          "wiki": {
+            "zh": "竇建德",
+            "en": "Dou_Jiande"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李密",
+            "en": "Li Mi"
+          },
+          "wiki": {
+            "zh": "李密_(隋朝)",
+            "en": "Li_Mi_(Sui_dynasty)"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "李淵長安禪代與王世充洛陽廢殺楊侗，宣告大隋王朝僅三十八年落幕。",
+        "en": "Yang Tong's murder ended the last Sui imperial court."
+      },
+      "impact": {
+        "zh": "在洛陽短暫維繫隋室名義後被迫禪讓王世充，標誌隋朝徹底終結並為李唐統一天下掃清殘局。",
+        "en": "Briefly upheld the Sui title in Luoyang before abdicating to Wang Shichong, closing the Sui dynasty as Tang rose."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "拜占庭",
+            "en": "Byzantium"
+          },
+          "wiki": {
+            "zh": "拜占庭",
+            "en": "Byzantium"
+          },
+          "lat": 41.0134,
+          "lng": 28.9836
+        },
+        {
+          "name": {
+            "zh": "尼西亞帝國",
+            "en": "Empire of Nicaea"
+          },
+          "wiki": {
+            "zh": "尼西亚帝国",
+            "en": "Empire_of_Nicaea"
+          },
+          "lat": 40.4289,
+          "lng": 29.7194
+        }
+      ],
+      "relatedIds": [
+        "dd-ns-37",
+        "dd-ns-20",
+        "dd-ns-48"
+      ]
+    }
+  ]
+}

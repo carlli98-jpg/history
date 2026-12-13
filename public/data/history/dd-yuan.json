@@ -1,0 +1,6629 @@
+{
+  "entries": [
+    {
+      "id": "dd-yuan-1",
+      "sortYear": 1271,
+      "categories": [
+        "politics",
+        "economy",
+        "science",
+        "society",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1271–1294 CE",
+        "en": "1271–1294 CE"
+      },
+      "dynasty": {
+        "zh": "元世祖 忽必烈",
+        "en": "Kublai Khan (Emperor Shizu of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "忽必烈",
+          "en": "Kublai Khan"
+        },
+        "wiki": {
+          "zh": "忽必烈",
+          "en": "Kublai_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "定國號「大元」建大都、滅南宋統一中國、行省制與馬可·波羅來華",
+          "en": "Proclaims Great Yuan, Unifies China, Provinces & Marco Polo"
+        },
+        "detail": {
+          "zh": "1271 CE 取《易經》「大哉乾元」定國號大元、營建大都（北京），1279 CE 滅南宋統一中國；創立「行省制」奠定中國現代省區藍圖，發行中統鈔並接待馬可·波羅，惟兩次征日遭颱風失敗。",
+          "en": "Founded the Yuan dynasty at Dadu (Beijing) in 1271, unified China in 1279, created the provincial system, issued nationwide paper currency, and hosted Marco Polo."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "行省制",
+              "en": "Provinces of the Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "行中書省",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元大都",
+              "en": "Khanbaliq"
+            },
+            "wiki": {
+              "zh": "元大都",
+              "en": "Khanbaliq"
+            }
+          },
+          {
+            "label": {
+              "zh": "授時曆",
+              "en": "Shoushi calendar"
+            },
+            "wiki": {
+              "zh": "授時曆",
+              "en": "Guo_Shoujing"
+            }
+          },
+          {
+            "label": {
+              "zh": "中書省與行中書省奠定中國現代省制",
+              "en": "Province (China)"
+            },
+            "wiki": {
+              "zh": "省_(行政區劃)",
+              "en": "Province_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "八思巴文與藏傳佛教宣政院",
+              "en": "Drogön Chögyal Phagpa"
+            },
+            "wiki": {
+              "zh": "八思巴",
+              "en": "Drogön_Chögyal_Phagpa"
+            }
+          },
+          {
+            "label": {
+              "zh": "京杭大運河裁彎取直通大都",
+              "en": "Grand Canal (China)"
+            },
+            "wiki": {
+              "zh": "大運河",
+              "en": "Grand_Canal_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "元雜劇",
+              "en": "Zaju"
+            },
+            "wiki": {
+              "zh": "雜劇",
+              "en": "Zaju"
+            }
+          },
+          {
+            "label": {
+              "zh": "關漢卿",
+              "en": "Guan Hanqing"
+            },
+            "wiki": {
+              "zh": "關漢卿",
+              "en": "Guan_Hanqing"
+            }
+          },
+          {
+            "label": {
+              "zh": "竇娥冤",
+              "en": "The Injustice to Dou E"
+            },
+            "wiki": {
+              "zh": "竇娥冤",
+              "en": "The_Injustice_to_Dou_E"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵高麗",
+              "en": "Mongol invasions of Korea"
+            },
+            "wiki": {
+              "zh": "蒙古入侵高丽",
+              "en": "Mongol_invasions_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "嶺北等處行中書省",
+              "en": "Mongolia under Yuan rule"
+            },
+            "wiki": {
+              "zh": "岭北等处行中书省",
+              "en": "Lingbei_(Yuan_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "河南江北等處行中書省",
+              "en": "Henan Jiangbei province"
+            },
+            "wiki": {
+              "zh": "河南江北等处行中书省",
+              "en": "Henan_Jiangbei_(Yuan_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈拉和林",
+              "en": "Karakorum"
+            },
+            "wiki": {
+              "zh": "哈拉和林",
+              "en": "Karakorum"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞／日本",
+          "en": "Eurasia / Japan"
+        },
+        "title": {
+          "zh": "蒙古和平（Pax Mongolica）與日本「神風」擊退元軍（1274、1281）",
+          "en": "Pax Mongolica & Japanese 'Kamikaze' Typhoons (1274, 1281)"
+        },
+        "detail": {
+          "zh": "橫跨歐亞大陸的驛站貿易網絡全線貫通，火藥、印刷與指南針加速西傳歐洲。",
+          "en": "Trans-Eurasian Mongol postal networks linked China to Europe while typhoons saved Japan from invasion."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "蒙古和平",
+              "en": "Pax Mongolica"
+            },
+            "wiki": {
+              "zh": "蒙古治世",
+              "en": "Pax_Mongolica"
+            }
+          },
+          {
+            "label": {
+              "zh": "元日戰爭",
+              "en": "Mongol invasions of Japan"
+            },
+            "wiki": {
+              "zh": "元日戰爭",
+              "en": "Mongol_invasions_of_Japan"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬可·波羅遊記",
+              "en": "The Travels of Marco Polo"
+            },
+            "wiki": {
+              "zh": "馬可·波羅遊記",
+              "en": "The_Travels_of_Marco_Polo"
+            }
+          },
+          {
+            "label": {
+              "zh": "拉班·掃馬自北京出使羅馬巴黎",
+              "en": "Rabban Bar Sauma"
+            },
+            "wiki": {
+              "zh": "拉班·扫马",
+              "en": "Rabban_Bar_Sauma"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本—蒙古關係",
+              "en": "Japan–Mongolia relations"
+            },
+            "wiki": {
+              "zh": "日本—蒙古關係",
+              "en": "Japan–Mongolia_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "元緬戰爭",
+              "en": "First Mongol invasion of Burma"
+            },
+            "wiki": {
+              "zh": "元缅战争",
+              "en": "First_Mongol_invasion_of_Burma"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura period"
+            },
+            "wiki": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura_period"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "劉秉忠",
+            "en": "Liu Bingzhong"
+          },
+          "wiki": {
+            "zh": "劉秉忠",
+            "en": "Liu_Bingzhong"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "拉班·掃馬",
+            "en": "Rabban Bar Sauma"
+          },
+          "wiki": {
+            "zh": "拉班·扫马",
+            "en": "Rabban_Bar_Sauma"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "郭守敬",
+            "en": "Guo Shoujing"
+          },
+          "wiki": {
+            "zh": "郭守敬",
+            "en": "Guo_Shoujing"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "馬可·波羅",
+            "en": "Marco Polo"
+          },
+          "wiki": {
+            "zh": "馬可·波羅",
+            "en": "Marco_Polo"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "伯顏",
+            "en": "Bayan of the Baarin"
+          },
+          "wiki": {
+            "zh": "伯顏_(八鄰部)",
+            "en": "Bayan_of_the_Baarin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "八思巴",
+            "en": "Drogön Chögyal Phagpa"
+          },
+          "wiki": {
+            "zh": "八思巴",
+            "en": "Drogön_Chögyal_Phagpa"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "天文學家郭守敬於至元十七年（1280）編成精確的《授時曆》，並重整京杭大運河直通北京。",
+        "en": "Astronomer Guo Shoujing created the highly accurate Shoushi Calendar (1280) and rerouted the Grand Canal to Beijing."
+      },
+      "impact": {
+        "zh": "定國號「大元」、營建大都（北京）、滅南宋完成大一統並創立「行省制」（現代中國省級區劃直接源頭），且以驛站與海運將中國深度接入歐亞世界體系。",
+        "en": "Founded the Yuan dynasty, built Dadu (Beijing), unified China, and created the provincial system (xingsheng)—the direct ancestor of China's modern provinces."
+      },
+      "primaryQuote": {
+        "zh": "「可建國號曰大元，蓋取《易經》『乾元』之義。」",
+        "en": "\"Let the dynastic title be established as Great Yuan, drawing upon the meaning of 'Origin of the Creative' in the Book of Changes.\"",
+        "source": {
+          "zh": "《元史・世祖本紀四》（建國號詔，1271 CE）",
+          "en": "History of Yuan (Yuanshi), Annals of Kublai Khan (1271 CE Edict)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "泉州（今福建泉州）",
+            "en": "Quanzhou (modern Quanzhou, Fujian)"
+          },
+          "wiki": {
+            "zh": "泉州市",
+            "en": "Quanzhou"
+          },
+          "lat": 24.8741,
+          "lng": 118.6757
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        }
+      ],
+      "relatedIds": [
+        "p5-33",
+        "dd-yuan-10",
+        "dd-song-18"
+      ]
+    },
+    {
+      "id": "dd-yuan-12",
+      "sortYear": 1275,
+      "categories": [
+        "politics",
+        "law",
+        "society"
+      ],
+      "year": {
+        "zh": "約 1275 年",
+        "en": "c. 1275 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（制度與社會階層）",
+        "en": "Yuan Dynasty (Institutions & Social Order)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "忽必烈",
+          "en": "Kublai Khan"
+        },
+        "wiki": {
+          "zh": "忽必烈",
+          "en": "Kublai_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "中書省、行省制與四等人制確立",
+          "en": "Central Secretariat, Branch Secretariats & Four-Class System"
+        },
+        "detail": {
+          "zh": "元朝廢尚書、門下，以中書省總領政務，地方設行中書省（行省）奠定中國省制基礎；同時按族群與歸附先後劃分蒙古、色目、漢人、南人四等，形成獨特的統治與法律結構。",
+          "en": "The Yuan abolished the Shangshu and Chancellery, concentrating central administration in the Central Secretariat and establishing Branch Secretariats (provinces) that shaped China's modern provincial map, while dividing subjects into four legal tiers: Mongols, Semu, Han, and Southerners."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "中書省",
+              "en": "Zhongshu Sheng"
+            },
+            "wiki": {
+              "zh": "中書省",
+              "en": "Zhongshu_Sheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "行中書省",
+              "en": "Administrative divisions of the Yuan"
+            },
+            "wiki": {
+              "zh": "行中書省",
+              "en": "Administrative_divisions_of_the_Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "四等人制",
+              "en": "Four-class system"
+            },
+            "wiki": {
+              "zh": "四等人制"
+            }
+          },
+          {
+            "label": {
+              "zh": "樞密院",
+              "en": "Bureau of Military Affairs"
+            },
+            "wiki": {
+              "zh": "樞密院",
+              "en": "Bureau_of_Military_Affairs"
+            }
+          },
+          {
+            "label": {
+              "zh": "御史台",
+              "en": "Censorate"
+            },
+            "wiki": {
+              "zh": "御史臺",
+              "en": "Censorate"
+            }
+          },
+          {
+            "label": {
+              "zh": "色目人",
+              "en": "Semu"
+            },
+            "wiki": {
+              "zh": "色目人",
+              "en": "Semu"
+            }
+          },
+          {
+            "label": {
+              "zh": "站赤",
+              "en": "Jam (postal system)"
+            },
+            "wiki": {
+              "zh": "驛站",
+              "en": "Stage_station"
+            }
+          },
+          {
+            "label": {
+              "zh": "元典章",
+              "en": "Yuan Dianzhang"
+            },
+            "wiki": {
+              "zh": "元典章"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／歐亞草原",
+          "en": "Europe / Eurasian Steppe"
+        },
+        "title": {
+          "zh": "馬可·波羅東行與英國《威斯敏斯特條例》",
+          "en": "Marco Polo's Journey East & England's Statute of Westminster"
+        },
+        "detail": {
+          "zh": "威尼斯商人馬可·波羅約於 1275 年抵達上都覲見忽必烈並任職多年，將東亞驛站、紙幣與行省見聞帶回歐洲；同年英王愛德華一世頒布《威斯敏斯特條例》，系統化普通法。",
+          "en": "Venetian merchant Marco Polo reached Shangdu around 1275, serving Kublai Khan and recording Yuan postal relays, paper money, and provincial governance; in the same year, Edward I issued the Statute of Westminster I to codify English law."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬可·波羅",
+              "en": "Marco Polo"
+            },
+            "wiki": {
+              "zh": "馬可·波羅",
+              "en": "Marco_Polo"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬可·波羅遊記",
+              "en": "The Travels of Marco Polo"
+            },
+            "wiki": {
+              "zh": "馬可·波羅遊記",
+              "en": "The_Travels_of_Marco_Polo"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛德華一世",
+              "en": "Edward I of England"
+            },
+            "wiki": {
+              "zh": "爱德华一世",
+              "en": "Edward_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "大都",
+              "en": "Khanbaliq"
+            },
+            "wiki": {
+              "zh": "元大都",
+              "en": "Dadu_(Beijing)"
+            }
+          },
+          {
+            "label": {
+              "zh": "元上都",
+              "en": "Shangdu"
+            },
+            "wiki": {
+              "zh": "元上都",
+              "en": "Shangdu"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "劉秉忠",
+            "en": "Liu Bingzhong"
+          },
+          "wiki": {
+            "zh": "劉秉忠",
+            "en": "Liu_Bingzhong"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "阿合馬",
+            "en": "Ahmad Fanakati"
+          },
+          "wiki": {
+            "zh": "阿合馬",
+            "en": "Ahmad_Fanakati"
+          },
+          "role": "politics"
+        },
+        {
+          "label": {
+            "zh": "馬可·波羅",
+            "en": "Marco Polo"
+          },
+          "wiki": {
+            "zh": "馬可·波羅",
+            "en": "Marco_Polo"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《元史·百官志》、黑城出土元代文書及《元典章》保存了完整的行省公文、驛站牌符（虎符）與四等人刑律差異條文。",
+        "en": "The History of Yuan (Treatise on Officials), Khara-Khoto administrative manuscripts, and the Statutes of the Yuan Dynasty preserve provincial dispatches, paiza postal tablets, and tiered legal codes."
+      },
+      "impact": {
+        "zh": "行中書省演變為明清以降的「省」級行政區劃，直接塑造了現代中國的疆域版圖與省區名稱。",
+        "en": "Branch Secretariats evolved directly into China's modern provinces (sheng), permanently shaping Chinese territorial administration."
+      },
+      "primaryQuote": {
+        "zh": "「都省握天下之機，十省分天下之治。」——《元史·百官志》",
+        "en": "\"The Central Secretariat holds the pivot of the realm, while the ten Branch Secretariats divide its governance.\" — History of Yuan"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "元大都（今北京）",
+            "en": "Khanbaliq (modern Beijing)"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "wiki": {
+            "zh": "元大都",
+            "en": "Dadu_(Beijing)"
+          }
+        },
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu (modern Inner Mongolia)"
+          },
+          "lat": 42.3614,
+          "lng": 116.1833,
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-1",
+        "dd-yuan-14",
+        "p5-1"
+      ]
+    },
+    {
+      "id": "dd-yuan-13",
+      "sortYear": 1280,
+      "categories": [
+        "science",
+        "economy",
+        "environment"
+      ],
+      "year": {
+        "zh": "1280–1289 年",
+        "en": "1280–1289 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（天文曆法與大運河）",
+        "en": "Yuan Dynasty (Astronomy & Grand Canal)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "郭守敬",
+          "en": "Guo Shoujing"
+        },
+        "wiki": {
+          "zh": "郭守敬",
+          "en": "Guo_Shoujing"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "郭守敬《授時曆》與京杭大運河截彎取直",
+          "en": "Guo Shoujing's Shoushi Calendar & Straightened Grand Canal"
+        },
+        "detail": {
+          "zh": "天文學家郭守敬與王恂主持「四海測驗」，設立 27 座觀測站並研製簡儀，於 1280 年編成《授時曆》，定回歸年為 365.2425 日；隨後開鑿會通河與通惠河，使大運河棄洛陽直抵大都。",
+          "en": "Astronomer Guo Shoujing and Wang Xun conducted the Four Seas Survey across 27 observatories, inventing the abridged armilla and compiling the 1280 Shoushi Calendar (365.2425-day tropical year). Guo also engineered the Huitong and Tonghui canals, straightening the Grand Canal to link Hangzhou directly to Beijing."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "郭守敬",
+              "en": "Guo Shoujing"
+            },
+            "wiki": {
+              "zh": "郭守敬",
+              "en": "Guo_Shoujing"
+            }
+          },
+          {
+            "label": {
+              "zh": "授時曆",
+              "en": "Shoushi Calendar"
+            },
+            "wiki": {
+              "zh": "授時曆"
+            }
+          },
+          {
+            "label": {
+              "zh": "簡儀",
+              "en": "Abridged armilla"
+            },
+            "wiki": {
+              "zh": "簡儀",
+              "en": "Armillary_sphere"
+            }
+          },
+          {
+            "label": {
+              "zh": "登封觀星台",
+              "en": "Gaocheng Astronomical Observatory"
+            },
+            "wiki": {
+              "zh": "登封观星台",
+              "en": "Gaocheng_Astronomical_Observatory"
+            }
+          },
+          {
+            "label": {
+              "zh": "京杭大運河",
+              "en": "Grand Canal"
+            },
+            "wiki": {
+              "zh": "京杭大運河",
+              "en": "Beijing-Hangzhou_Grand_Canal"
+            }
+          },
+          {
+            "label": {
+              "zh": "通惠河",
+              "en": "Tonghui River"
+            },
+            "wiki": {
+              "zh": "通惠河"
+            }
+          },
+          {
+            "label": {
+              "zh": "扎馬魯丁",
+              "en": "Jamal ad-Din Bukhari"
+            },
+            "wiki": {
+              "zh": "札馬剌丁",
+              "en": "Jamal_ad-Din_Bukhari"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "西亞（伊兒汗國）／歐洲",
+          "en": "West Asia (Ilkhanate) / Europe"
+        },
+        "title": {
+          "zh": "馬拉蓋天文台與歐洲格里曆的百年領先",
+          "en": "Maragheh Observatory & Precursor to the Gregorian Year"
+        },
+        "detail": {
+          "zh": "伊兒汗國的馬拉蓋天文台在納西爾丁·圖西主持下編纂《伊兒汗天文表》，與元朝回回司天台交流精密儀器；《授時曆》的 365.2425 日精度比歐洲 1582 年格里曆早三百零二年。",
+          "en": "Under Nasir al-Din al-Tusi, the Ilkhanate's Maragheh Observatory produced the Zij-i Ilkhani and exchanged astronomical instruments with Yuan Beijing; the Shoushi Calendar's 365.2425-day figure matched the 1582 Gregorian reform 302 years early."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬拉蓋天文台",
+              "en": "Maragheh observatory"
+            },
+            "wiki": {
+              "zh": "馬拉蓋天文台",
+              "en": "Maragheh_observatory"
+            }
+          },
+          {
+            "label": {
+              "zh": "納西爾丁·圖西",
+              "en": "Nasir al-Din al-Tusi"
+            },
+            "wiki": {
+              "zh": "奈绥尔丁",
+              "en": "Nasir_al-Din_al-Tusi"
+            }
+          },
+          {
+            "label": {
+              "zh": "格里曆",
+              "en": "Gregorian calendar"
+            },
+            "wiki": {
+              "zh": "公曆",
+              "en": "Gregorian_calendar"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "郭守敬",
+            "en": "Guo Shoujing"
+          },
+          "wiki": {
+            "zh": "郭守敬",
+            "en": "Guo_Shoujing"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "許衡",
+            "en": "Xu Heng"
+          },
+          "wiki": {
+            "zh": "許衡",
+            "en": "Xu_Heng"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "扎馬魯丁",
+            "en": "Jamal ad-Din Bukhari"
+          },
+          "wiki": {
+            "zh": "札馬剌丁",
+            "en": "Jamal_ad-Din_Bukhari"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "納西爾丁·圖西",
+            "en": "Nasir al-Din al-Tusi"
+          },
+          "wiki": {
+            "zh": "奈绥尔丁",
+            "en": "Nasir_al-Din_al-Tusi"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "河南登封現存元代告成觀星台磚石圭表建築，以及《元史·曆志》詳載的《授時曆》太陽運動插值法（招差術）與運河水閘紀錄。",
+        "en": "The extant brick-and-stone Gaocheng Astronomical Observatory in Dengfeng and the History of Yuan's Treatise on the Calendar document Guo's third-order interpolation mathematics and canal lock engineering."
+      },
+      "impact": {
+        "zh": "《授時曆》沿用至明末《大統曆》，達 364 年之久；截彎取直的大運河則成為明清北京糧食與物資命脈。",
+        "en": "The Shoushi Calendar remained China's official calendar for 364 years (renamed Datong in Ming), while the straightened Grand Canal sustained imperial Beijing through the Ming and Qing."
+      },
+      "primaryQuote": {
+        "zh": "「曆之本在於測驗，而測驗之器莫先儀表。」——郭守敬《元史·郭守敬傳》",
+        "en": "\"The foundation of calendrical science lies in observation, and nothing precedes accurate instruments.\" — Guo Shoujing"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "登封觀星台（今河南登封）",
+            "en": "Gaocheng Observatory (Dengfeng, Henan)"
+          },
+          "lat": 34.4106,
+          "lng": 113.1408,
+          "wiki": {
+            "zh": "登封观星台",
+            "en": "Gaocheng_Astronomical_Observatory"
+          }
+        },
+        {
+          "name": {
+            "zh": "馬拉蓋（今伊朗東阿塞拜疆省）",
+            "en": "Maragheh (modern Iran)"
+          },
+          "lat": 37.3892,
+          "lng": 46.2381,
+          "wiki": {
+            "zh": "馬拉蓋",
+            "en": "Maragheh"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-1",
+        "dd-yuan-16",
+        "p5-2"
+      ]
+    },
+    {
+      "id": "dd-yuan-14",
+      "sortYear": 1287,
+      "categories": [
+        "economy",
+        "politics"
+      ],
+      "year": {
+        "zh": "1287 年",
+        "en": "1287 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（紙幣與海上絲路）",
+        "en": "Yuan Dynasty (Paper Money & Maritime Trade)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "忽必烈",
+          "en": "Kublai Khan"
+        },
+        "wiki": {
+          "zh": "忽必烈",
+          "en": "Kublai_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "至元寶鈔流通全國與泉州港世界貿易樞紐",
+          "en": "Nationwide Zhiyuan Paper Currency & Quanzhou Maritime Hub"
+        },
+        "detail": {
+          "zh": "元朝成為歷史上首個以不兌現紙幣（中統鈔、至元寶鈔）作為全國唯一法定貨幣的帝國，禁止金銀私相交易；同時在泉州、慶元、廣州設市舶司，泉州（刺桐港）躍居歐亞最大港口之一。",
+          "en": "The Yuan became the first empire to mandate fiat paper currency (Zhongtong and 1287 Zhiyuan notes) as exclusive nationwide legal tender while banning private gold and silver circulation. Meanwhile, Quanzhou (Zaytun) thrived under Maritime Trade Superintendencies as one of Eurasia's premier ports."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "交鈔",
+              "en": "Jiaochao"
+            },
+            "wiki": {
+              "zh": "交鈔",
+              "en": "Jiaochao"
+            }
+          },
+          {
+            "label": {
+              "zh": "至元通行寶鈔",
+              "en": "Zhiyuan paper money"
+            },
+            "wiki": {
+              "zh": "交鈔",
+              "en": "Jiaochao"
+            }
+          },
+          {
+            "label": {
+              "zh": "泉州港",
+              "en": "Port of Quanzhou"
+            },
+            "wiki": {
+              "zh": "泉州市",
+              "en": "Quanzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "市舶司",
+              "en": "Maritime Trade Superintendency"
+            },
+            "wiki": {
+              "zh": "市舶司"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊本·白圖泰",
+              "en": "Ibn Battuta"
+            },
+            "wiki": {
+              "zh": "伊本·白图泰",
+              "en": "Ibn_Battuta"
+            }
+          },
+          {
+            "label": {
+              "zh": "斡脫錢",
+              "en": "Ortogh merchants"
+            },
+            "wiki": {
+              "zh": "斡脱",
+              "en": "Ortogh"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海／西歐",
+          "en": "Mediterranean / Western Europe"
+        },
+        "title": {
+          "zh": "威尼斯達克特與佛羅倫斯弗羅林金幣崛起",
+          "en": "Rise of the Venetian Ducat & Florentine Florin"
+        },
+        "detail": {
+          "zh": "相對於元朝全面推行桑皮紙鈔，義大利城邦正推動金幣本位——佛羅倫斯弗羅林與威尼斯達克特（1284 年首鑄）成為地中海商業信用標準，伊兒汗國更曾仿效元朝發行「鈔」（Chao）卻以失敗告終。",
+          "en": "While Yuan China standardized mulberry-bark paper money, Italian city-states pioneered gold coinage—Florentine florins and Venetian ducats (1284)—as Mediterranean reserve standards; the Ilkhanate's 1294 attempt to imitate Yuan paper 'Chao' collapsed within months."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "威尼斯達克特",
+              "en": "Venetian ducat"
+            },
+            "wiki": {
+              "zh": "达克特",
+              "en": "Ducat"
+            }
+          },
+          {
+            "label": {
+              "zh": "弗羅林",
+              "en": "Florentine florin"
+            },
+            "wiki": {
+              "zh": "弗罗林",
+              "en": "Florin"
+            }
+          },
+          {
+            "label": {
+              "zh": "海合都",
+              "en": "Gaykhatu"
+            },
+            "wiki": {
+              "zh": "海合都",
+              "en": "Gaykhatu"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "桑哥",
+            "en": "Sangha (Yuan)"
+          },
+          "wiki": {
+            "zh": "桑哥"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "伊本·白圖泰",
+            "en": "Ibn Battuta"
+          },
+          "wiki": {
+            "zh": "伊本·白图泰",
+            "en": "Ibn_Battuta"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "馬可·波羅",
+            "en": "Marco Polo"
+          },
+          "wiki": {
+            "zh": "馬可·波羅",
+            "en": "Marco_Polo"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "內蒙古、寧夏出土多枚「至元通行寶鈔」印版與紙幣實物，泉州灣後渚宋元沉船亦發掘出大量香料、瓷器與船貨木牌。",
+        "en": "Extant Zhiyuan banknote printing plates and specimens excavated in Inner Mongolia and Ningxia, alongside the Quanzhou Bay shipwreck cargo of spices, porcelain, and wooden tally tags."
+      },
+      "impact": {
+        "zh": "元代紙幣展現了信用貨幣的巨大財政動員力，但末年濫發引發惡性通膨，成為紅巾軍起義與元朝崩潰的經濟主因之一。",
+        "en": "Yuan fiat currency demonstrated unprecedented fiscal reach, yet late-dynasty overprinting triggered hyperinflation that helped fuel the Red Turban rebellions."
+      },
+      "primaryQuote": {
+        "zh": "「大汗之印蓋於楮幣之上，舉國上下莫敢不從，猶如純金。」——《馬可·波羅遊記》",
+        "en": "\"The Great Khan's seal is stamped on mulberry-bark notes, which all subjects accept as if they were pure gold.\" — The Travels of Marco Polo"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "泉州（今福建泉州）",
+            "en": "Quanzhou / Zaytun (Fujian)"
+          },
+          "lat": 24.8741,
+          "lng": 118.6757,
+          "wiki": {
+            "zh": "泉州市",
+            "en": "Quanzhou"
+          }
+        },
+        {
+          "name": {
+            "zh": "威尼斯（今義大利）",
+            "en": "Venice (modern Italy)"
+          },
+          "lat": 45.4408,
+          "lng": 12.3155,
+          "wiki": {
+            "zh": "威尼斯",
+            "en": "Venice"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-12",
+        "dd-yuan-11",
+        "p5-3"
+      ]
+    },
+    {
+      "id": "dd-yuan-15",
+      "sortYear": 1290,
+      "categories": [
+        "arts",
+        "culture",
+        "society"
+      ],
+      "year": {
+        "zh": "約 1290 年",
+        "en": "c. 1290 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（元曲與市民文學）",
+        "en": "Yuan Dynasty (Yuan Zaju Drama)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "關漢卿",
+          "en": "Guan Hanqing"
+        },
+        "wiki": {
+          "zh": "關漢卿",
+          "en": "Guan_Hanqing"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "關漢卿、王實甫與元雜劇黃金時代",
+          "en": "Guan Hanqing, Wang Shifu & the Golden Age of Yuan Zaju"
+        },
+        "detail": {
+          "zh": "科舉長期停辦使大批漢族文人轉入勾欄瓦舍創作戲曲，關漢卿《竇娥冤》、王實甫《西廂記》與馬致遠散曲以俗語入詩、四折一楔子的嚴整結構，將中國古典戲劇推向成熟高峰。",
+          "en": "With civil service examinations suspended for decades, literati turned to urban theaters, elevating Yuan zaju drama through Guan Hanqing's The Injustice to Dou E, Wang Shifu's Romance of the Western Chamber, and Ma Zhiyuan's vernacular sanqu poetry."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元雜劇",
+              "en": "Zaju"
+            },
+            "wiki": {
+              "zh": "雜劇",
+              "en": "Zaju"
+            }
+          },
+          {
+            "label": {
+              "zh": "關漢卿",
+              "en": "Guan Hanqing"
+            },
+            "wiki": {
+              "zh": "關漢卿",
+              "en": "Guan_Hanqing"
+            }
+          },
+          {
+            "label": {
+              "zh": "竇娥冤",
+              "en": "The Injustice to Dou E"
+            },
+            "wiki": {
+              "zh": "竇娥冤",
+              "en": "The_Injustice_to_Dou_E"
+            }
+          },
+          {
+            "label": {
+              "zh": "王實甫",
+              "en": "Wang Shifu"
+            },
+            "wiki": {
+              "zh": "王實甫",
+              "en": "Wang_Shifu"
+            }
+          },
+          {
+            "label": {
+              "zh": "西廂記",
+              "en": "Romance of the Western Chamber"
+            },
+            "wiki": {
+              "zh": "西廂記",
+              "en": "Romance_of_the_Western_Chamber"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬致遠",
+              "en": "Ma Zhiyuan"
+            },
+            "wiki": {
+              "zh": "馬致遠",
+              "en": "Ma_Zhiyuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "元曲四大家",
+              "en": "Four Great Yuan Playwrights"
+            },
+            "wiki": {
+              "zh": "元曲四大家"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "義大利／歐洲",
+          "en": "Italy / Europe"
+        },
+        "title": {
+          "zh": "但丁《新生》與歐洲方言文學興起",
+          "en": "Dante's La Vita Nuova & Rise of Vernacular Literature"
+        },
+        "detail": {
+          "zh": "當關漢卿以北方官話與白話寫作戲劇時，義大利詩人但丁約於 1292–1294 年以托斯卡納方言完成《新生》，為後來的《神曲》與文藝復興民族語言文學奠基。",
+          "en": "Just as Guan Hanqing elevated vernacular northern Chinese onto the stage, Dante Alighieri completed La Vita Nuova (c. 1292–1294) in Tuscan Italian rather than Latin, pioneering European vernacular literature."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "但丁·阿利吉耶里",
+              "en": "Dante Alighieri"
+            },
+            "wiki": {
+              "zh": "但丁·阿利吉耶里",
+              "en": "Dante_Alighieri"
+            }
+          },
+          {
+            "label": {
+              "zh": "新生 (詩集)",
+              "en": "La Vita Nuova"
+            },
+            "wiki": {
+              "zh": "新生_(詩集)",
+              "en": "La_Vita_Nuova"
+            }
+          },
+          {
+            "label": {
+              "zh": "神曲",
+              "en": "Divine Comedy"
+            },
+            "wiki": {
+              "zh": "神曲",
+              "en": "Divine_Comedy"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "關漢卿",
+            "en": "Guan Hanqing"
+          },
+          "wiki": {
+            "zh": "關漢卿",
+            "en": "Guan_Hanqing"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王實甫",
+            "en": "Wang Shifu"
+          },
+          "wiki": {
+            "zh": "王實甫",
+            "en": "Wang_Shifu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "馬致遠",
+            "en": "Ma Zhiyuan"
+          },
+          "wiki": {
+            "zh": "馬致遠",
+            "en": "Ma_Zhiyuan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "白樸",
+            "en": "Bai Pu"
+          },
+          "wiki": {
+            "zh": "白樸",
+            "en": "Bai_Renfu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "但丁·阿利吉耶里",
+            "en": "Dante Alighieri"
+          },
+          "wiki": {
+            "zh": "但丁·阿利吉耶里",
+            "en": "Dante_Alighieri"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "元刊本《元刊雜劇三十種》、山西洪洞明應王殿元代戲劇壁畫，以及鐘嗣成《錄鬼簿》記錄了數百位元曲作家與劇目。",
+        "en": "Thirty Yuan-printed zaju scripts, the 1324 Mingyingwang Hall theater mural in Hongtong (Shanxi), and Zhong Sicheng's Register of Ghosts preserve the repertoire and staging of Yuan drama."
+      },
+      "impact": {
+        "zh": "元曲與唐詩、宋詞並稱中國古典文學三大高峰，直接催生明清傳奇與京劇、崑曲等地方戲曲傳統。",
+        "en": "Yuan drama stands alongside Tang poetry and Song lyrics as a pillar of Chinese literature, directly inspiring Ming chuanqi, Kunqu, and Peking Opera."
+      },
+      "primaryQuote": {
+        "zh": "「地也，你不分好歹何為地！天也，你錯勘賢愚枉做天！」——關漢卿《竇娥冤》",
+        "en": "\"Earth! How can you be Earth if you cannot tell good from evil? Heaven! You are Heaven in vain if you mistake the worthy for the foolish!\" — Guan Hanqing, The Injustice to Dou E"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (Beijing)"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "wiki": {
+            "zh": "元大都",
+            "en": "Dadu_(Beijing)"
+          }
+        },
+        {
+          "name": {
+            "zh": "佛羅倫斯（今義大利）",
+            "en": "Florence (modern Italy)"
+          },
+          "lat": 43.7696,
+          "lng": 11.2558,
+          "wiki": {
+            "zh": "佛罗伦萨",
+            "en": "Florence"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-12",
+        "dd-yuan-17",
+        "p5-4"
+      ]
+    },
+    {
+      "id": "dd-yuan-2",
+      "sortYear": 1294,
+      "categories": [
+        "politics",
+        "culture",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1294–1307 CE",
+        "en": "1294–1307 CE"
+      },
+      "dynasty": {
+        "zh": "元成宗 鐵穆耳",
+        "en": "Temür Khan (Emperor Chengzong of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元成宗",
+          "en": "Temür Khan"
+        },
+        "wiki": {
+          "zh": "元成宗",
+          "en": "Temür_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「大德之治」、停征日本安南與四大汗國和解",
+          "en": "Dade Consolidation & Peace Across the Four Khanates"
+        },
+        "detail": {
+          "zh": "忽必烈之孫，停止對日本與越南的耗財遠征，維持國內穩定並於 1304 CE 促成蒙古四大汗國名義和解，陸路絲路空前暢通。",
+          "en": "Halted costly invasions of Japan and Vietnam, stabilized Yuan finances, and brokered a 1304 reconciliation among the Mongol khanates."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元成宗",
+              "en": "Dade era"
+            },
+            "wiki": {
+              "zh": "元成宗",
+              "en": "Temür_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元曲",
+              "en": "Yuan poetry"
+            },
+            "wiki": {
+              "zh": "元曲",
+              "en": "Qu_(poetry)"
+            }
+          },
+          {
+            "label": {
+              "zh": "元雜劇黃金期關漢卿竇娥冤",
+              "en": "Guan Hanqing"
+            },
+            "wiki": {
+              "zh": "關漢卿",
+              "en": "Guan_Hanqing"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝與察合台窩闊台汗國和解",
+              "en": "Temür Khan"
+            },
+            "wiki": {
+              "zh": "元成宗",
+              "en": "Temür_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "趙孟頫",
+              "en": "Zhao Mengfu"
+            },
+            "wiki": {
+              "zh": "趙孟頫",
+              "en": "Zhao_Mengfu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王實甫",
+              "en": "Wang Shifu"
+            },
+            "wiki": {
+              "zh": "王實甫",
+              "en": "Wang_Shifu"
+            }
+          },
+          {
+            "label": {
+              "zh": "西廂記",
+              "en": "The Story of the Western Wing"
+            },
+            "wiki": {
+              "zh": "西廂記",
+              "en": "Romance_of_the_Western_Chamber"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            },
+            "wiki": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            }
+          },
+          {
+            "label": {
+              "zh": "河南江北等處行中書省",
+              "en": "Henan Jiangbei province"
+            },
+            "wiki": {
+              "zh": "河南江北等处行中书省",
+              "en": "Henan_Jiangbei_(Yuan_province)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／歐洲",
+          "en": "Middle East / Europe"
+        },
+        "title": {
+          "zh": "奧斯曼帝國建國（1299 CE）、但丁撰《神曲》時期",
+          "en": "Founding of Ottoman Empire (1299 CE) & Dante's Era"
+        },
+        "detail": {
+          "zh": "奧斯曼一世在小亞細亞建立奧斯曼侯國；歐洲文藝復興前夜開啟。",
+          "en": "Osman I founded the Ottoman state in Anatolia (1299 CE) as Dante began the Divine Comedy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "奧斯曼帝國建立",
+              "en": "Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國",
+              "en": "Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "神曲",
+              "en": "Divine Comedy"
+            },
+            "wiki": {
+              "zh": "神曲",
+              "en": "Divine_Comedy"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬可·波羅口述遊記",
+              "en": "The Travels of Marco Polo"
+            },
+            "wiki": {
+              "zh": "馬可·波羅遊記",
+              "en": "The_Travels_of_Marco_Polo"
+            }
+          },
+          {
+            "label": {
+              "zh": "安納托利亞奧斯曼貝伊國興起",
+              "en": "Osman I"
+            },
+            "wiki": {
+              "zh": "奥斯曼一世",
+              "en": "Osman_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "但丁·阿利吉耶里",
+              "en": "Dante Alighieri"
+            },
+            "wiki": {
+              "zh": "但丁·阿利吉耶里",
+              "en": "Dante_Alighieri"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "history of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "History_of_the_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman dynasty"
+            },
+            "wiki": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄂圖曼哈里發國",
+              "en": "Ottoman caliphate"
+            },
+            "wiki": {
+              "zh": "鄂圖曼哈里發國",
+              "en": "Ottoman_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國國家機關",
+              "en": "administrative territorial entity type of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國國家機關",
+              "en": "Government_of_the_classical_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "米利特",
+              "en": "millet"
+            },
+            "wiki": {
+              "zh": "米利特",
+              "en": "Millet_(Ottoman_Empire)"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman Ancien régime"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman_Old_Regime"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "rise of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "Rise_of_the_Ottoman_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鐵穆耳",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "但丁·阿利吉耶里",
+            "en": "Dante Alighieri"
+          },
+          "wiki": {
+            "zh": "但丁·阿利吉耶里",
+            "en": "Dante_Alighieri"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "伯顏",
+            "en": "Bayan of the Baarin"
+          },
+          "wiki": {
+            "zh": "伯顏_(八鄰部)",
+            "en": "Bayan_of_the_Baarin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王實甫",
+            "en": "Wang Shifu"
+          },
+          "wiki": {
+            "zh": "王實甫",
+            "en": "Wang_Shifu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "趙孟頫",
+            "en": "Zhao Mengfu"
+          },
+          "wiki": {
+            "zh": "趙孟頫",
+            "en": "Zhao_Mengfu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "關漢卿",
+            "en": "Guan Hanqing"
+          },
+          "wiki": {
+            "zh": "關漢卿",
+            "en": "Guan_Hanqing"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "奧斯曼一世",
+            "en": "Osman I"
+          },
+          "wiki": {
+            "zh": "奥斯曼一世",
+            "en": "Osman_I"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "成宗在位十三載平穩守成，惜晚年多病且太子早卒，死後開啟元朝皇位爭奪潮。",
+        "en": "His heir's early death triggered decades of succession coups after 1307."
+      },
+      "impact": {
+        "zh": "停止對日本、安南等耗財遠征並與西北四大汗國達成和解，促成「大德之治」與蒙古和平時期（Pax Mongolica）歐亞商路全盛。",
+        "en": "Halted costly overseas wars and reconciled with the western Mongol khanates, securing the 'Dade Prosperity' and the height of the Pax Mongolica."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "wiki": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "lat": 33.3153,
+          "lng": 44.3661
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-1",
+        "dd-yuan-5",
+        "dd-yuan-9"
+      ]
+    },
+    {
+      "id": "dd-yuan-16",
+      "sortYear": 1300,
+      "categories": [
+        "science",
+        "economy",
+        "society"
+      ],
+      "year": {
+        "zh": "約 1300–1313 年",
+        "en": "c. 1300–1313 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（棉紡革命與農書活字）",
+        "en": "Yuan Dynasty (Cotton Revolution & Movable Type)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "黃道婆",
+          "en": "Huang Daopo"
+        },
+        "wiki": {
+          "zh": "黃道婆",
+          "en": "Huang_Daopo"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "黃道婆棉紡技術與王禎《農書》木活字轉輪排字架",
+          "en": "Huang Daopo's Cotton Spinning & Wang Zhen's Wooden Movable Type"
+        },
+        "detail": {
+          "zh": "黃道婆自崖州（海南）返松江烏泥涇，革新捍、彈、紡、織四道棉紡工藝，帶動江南「衣被天下」的棉業革命；1313 年農學家王禎成書《農書》，詳錄轉輪排字架與木活字印刷術，並推廣水力機械。",
+          "en": "Huang Daopo brought Hainan cotton-processing techniques to Songjiang near Shanghai, inventing multi-spindle treadle wheels that sparked China's cotton clothing revolution. In 1313, agronomist Wang Zhen published the Nongshu, detailing revolving wooden movable-type cases and water-powered agricultural machinery."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "黃道婆",
+              "en": "Huang Daopo"
+            },
+            "wiki": {
+              "zh": "黃道婆",
+              "en": "Huang_Daopo"
+            }
+          },
+          {
+            "label": {
+              "zh": "王禎",
+              "en": "Wang Zhen (inventor)"
+            },
+            "wiki": {
+              "zh": "王祯_(元朝)",
+              "en": "Wang_Zhen_(inventor)"
+            }
+          },
+          {
+            "label": {
+              "zh": "王禎農書",
+              "en": "Nong Shu"
+            },
+            "wiki": {
+              "zh": "王祯农书",
+              "en": "Nong_Shu"
+            }
+          },
+          {
+            "label": {
+              "zh": "木活字印刷術",
+              "en": "Movable type"
+            },
+            "wiki": {
+              "zh": "活字印刷術",
+              "en": "Movable_type"
+            }
+          },
+          {
+            "label": {
+              "zh": "松江府",
+              "en": "Songjiang District"
+            },
+            "wiki": {
+              "zh": "松江區",
+              "en": "Songjiang,_Shanghai"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "西歐／印度洋",
+          "en": "Western Europe / Indian Ocean"
+        },
+        "title": {
+          "zh": "歐洲水車動力擴張與手搖紡車傳播",
+          "en": "European Watermill Expansion & Spread of the Spinning Wheel"
+        },
+        "detail": {
+          "zh": "13–14 世紀歐亞大陸同期經歷紡織與動力革新：西歐廣泛應用水力漂染與鍛鐵水車，手搖紡車經由伊斯蘭世界與印度洋傳入歐洲，與松江腳踏三錠紡車相映成趣。",
+          "en": "Across 13th–14th century Eurasia, textile and hydraulic technologies advanced in parallel: Western Europe scaled water-powered fulling mills and trip hammers while the spinning wheel spread across the Islamic world into Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "水車",
+              "en": "Watermill"
+            },
+            "wiki": {
+              "zh": "水磨",
+              "en": "Watermill"
+            }
+          },
+          {
+            "label": {
+              "zh": "紡車",
+              "en": "Spinning wheel"
+            },
+            "wiki": {
+              "zh": "紡車",
+              "en": "Spinning_wheel"
+            }
+          },
+          {
+            "label": {
+              "zh": "三圃制",
+              "en": "Three-field system"
+            },
+            "wiki": {
+              "zh": "三圃制",
+              "en": "Three-field_system"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "黃道婆",
+            "en": "Huang Daopo"
+          },
+          "wiki": {
+            "zh": "黃道婆",
+            "en": "Huang_Daopo"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "王禎",
+            "en": "Wang Zhen"
+          },
+          "wiki": {
+            "zh": "王祯_(元朝)",
+            "en": "Wang_Zhen_(inventor)"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "陶宗儀《南村輟耕錄》詳記黃道婆在烏泥涇傳授「錯紗、配色、綜線、挈花」之法；《王禎農書》附有〈造活字印書法〉及水轉大紡車圖譜。",
+        "en": "Tao Zongyi's Nancun Chuogeng Lu records Huang Daopo's four-step cotton textile innovations, while Wang Zhen's 1313 Nongshu includes full technical illustrations of revolving type tables and water-driven spinning frames."
+      },
+      "impact": {
+        "zh": "棉花取代麻、葛成為中國平民日常衣料，奠定明清松江與江南市鎮手工業繁榮基礎；木活字則成為清代《武英殿聚珍版叢書》的技術源頭。",
+        "en": "Cotton replaced hemp as everyday Chinese clothing and fueled Jiangnan's proto-industrial textile towns, while Wang Zhen's wooden movable type directly informed Qing imperial printing."
+      },
+      "primaryQuote": {
+        "zh": "「五日可印百部，省費而功倍。」——王禎《農書·造活字印書法》",
+        "en": "\"A hundred copies can be printed in five days, sparing expense while doubling output.\" — Wang Zhen, Nongshu"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "松江烏泥涇（今上海徐匯）",
+            "en": "Wunijing, Songjiang (modern Shanghai)"
+          },
+          "lat": 31.1322,
+          "lng": 121.4365,
+          "wiki": {
+            "zh": "上海市",
+            "en": "Shanghai"
+          }
+        },
+        {
+          "name": {
+            "zh": "旌德（今安徽宣城）",
+            "en": "Jingde County (modern Anhui)"
+          },
+          "lat": 30.2891,
+          "lng": 118.5429,
+          "wiki": {
+            "zh": "旌德县",
+            "en": "Jingde_County"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-13",
+        "dd-yuan-3",
+        "p5-5"
+      ]
+    },
+    {
+      "id": "dd-yuan-3",
+      "sortYear": 1307,
+      "categories": [
+        "politics",
+        "economy",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "1307–1311 CE",
+        "en": "1307–1311 CE"
+      },
+      "dynasty": {
+        "zh": "元武宗 海山",
+        "en": "Külüg Khan (Emperor Wuzong of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元武宗",
+          "en": "Külüg Khan"
+        },
+        "wiki": {
+          "zh": "元武宗",
+          "en": "Külüg_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "漠北軍功奪位、濫賞致財政危機與「叔侄相傳」之約",
+          "en": "Military Accession, Fiscal Strain & Alternating Succession Pact"
+        },
+        "detail": {
+          "zh": "憑鎮守漠北軍功獲弟愛育黎拔力八達協助即位；為酬謝貴族大肆賞賜並濫發「至大銀鈔」引發通膨，與弟約定日後兩支輪流繼位。",
+          "en": "Gained the throne with his brother's help, triggered inflation via lavish grants, and agreed to alternate succession between their two lines."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元武宗",
+              "en": "Yuan succession disputes"
+            },
+            "wiki": {
+              "zh": "元武宗",
+              "en": "Külüg_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "至大銀鈔",
+              "en": "Yuan dynasty currency"
+            },
+            "wiki": {
+              "zh": "中統鈔",
+              "en": "History_of_Chinese_currency"
+            }
+          },
+          {
+            "label": {
+              "zh": "回回",
+              "en": "Hui people"
+            },
+            "wiki": {
+              "zh": "回族",
+              "en": "Hui_people"
+            }
+          },
+          {
+            "label": {
+              "zh": "色目人",
+              "en": "Semu"
+            },
+            "wiki": {
+              "zh": "色目人",
+              "en": "Semu"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵高麗",
+              "en": "Mongol invasions of Korea"
+            },
+            "wiki": {
+              "zh": "蒙古入侵高丽",
+              "en": "Mongol_invasions_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙越戰爭",
+              "en": "Mongol invasions of Vietnam"
+            },
+            "wiki": {
+              "zh": "蒙越戰爭",
+              "en": "Mongol_invasions_of_Vietnam"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            },
+            "wiki": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "亞維農教廷時期開啟（1309 CE）",
+          "en": "Avignon Papacy Begins (1309 CE)"
+        },
+        "detail": {
+          "zh": "羅馬教宗遷往法國亞維農近七十年，法國王權壓倒教廷。",
+          "en": "The papacy moved to Avignon under French royal influence for nearly 70 years."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "亞維農教廷",
+              "en": "Avignon Papacy"
+            },
+            "wiki": {
+              "zh": "亞維農教廷",
+              "en": "Avignon_Papacy"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖殿騎士團審判",
+              "en": "Trials of the Knights Templar"
+            },
+            "wiki": {
+              "zh": "馬爾他騎士團",
+              "en": "Sovereign_Military_Order_of_Malta"
+            }
+          },
+          {
+            "label": {
+              "zh": "法蘭西王國",
+              "en": "Kingdom of France"
+            },
+            "wiki": {
+              "zh": "法蘭西王國",
+              "en": "Kingdom_of_France"
+            }
+          },
+          {
+            "label": {
+              "zh": "腓力四世",
+              "en": "Philip IV of France"
+            },
+            "wiki": {
+              "zh": "腓力四世_(法蘭西)",
+              "en": "Philip_IV_of_France"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡佩王朝",
+              "en": "Capet family"
+            },
+            "wiki": {
+              "zh": "卡佩王朝",
+              "en": "House_of_Capet"
+            }
+          },
+          {
+            "label": {
+              "zh": "法國歷史",
+              "en": "history of France"
+            },
+            "wiki": {
+              "zh": "法國歷史",
+              "en": "History_of_France"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦盧瓦王朝",
+              "en": "House of Valois"
+            },
+            "wiki": {
+              "zh": "瓦盧瓦王朝",
+              "en": "House_of_Valois"
+            }
+          },
+          {
+            "label": {
+              "zh": "中世紀的法國",
+              "en": "France in the Middle Ages"
+            },
+            "wiki": {
+              "zh": "中世纪的法国",
+              "en": "France_in_the_Middle_Ages"
+            }
+          },
+          {
+            "label": {
+              "zh": "波旁王朝",
+              "en": "House of Bourbon"
+            },
+            "wiki": {
+              "zh": "波旁王朝",
+              "en": "House_of_Bourbon"
+            }
+          },
+          {
+            "label": {
+              "zh": "百年戰爭",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "第七次十字軍東征",
+              "en": "Seventh Crusade"
+            },
+            "wiki": {
+              "zh": "第七次十字軍東征",
+              "en": "Seventh_Crusade"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "元武宗",
+            "en": "Külüg Khan"
+          },
+          "wiki": {
+            "zh": "元武宗",
+            "en": "Külüg_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛育黎拔力八達",
+            "en": "Ayurbarwada Buyantu Khan"
+          },
+          "wiki": {
+            "zh": "元仁宗",
+            "en": "Ayurbarwada_Buyantu_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫虎脫",
+            "en": "Tuohutuo"
+          },
+          "wiki": {
+            "zh": "脫虎脫",
+            "en": ""
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "腓力四世",
+            "en": "Philip IV of France"
+          },
+          "wiki": {
+            "zh": "腓力四世_(法蘭西)",
+            "en": "Philip_IV_of_France"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "都哇",
+            "en": "Duwa"
+          },
+          "wiki": {
+            "zh": "都哇",
+            "en": "Duwa"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "教宗克勉五世",
+            "en": "Pope Clement V"
+          },
+          "wiki": {
+            "zh": "教宗克勉五世",
+            "en": "Pope_Clement_V"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "雅克·德·莫萊",
+            "en": "Jacques de Molay"
+          },
+          "wiki": {
+            "zh": "雅克·德·莫莱",
+            "en": "Jacques_de_Molay"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "「叔侄輪立」之約日後遭破壞，成為元朝中後期頻繁宮廷政變的根源。",
+        "en": "Breaking the alternating-succession pact fueled violent Yuan coups for two decades."
+      },
+      "impact": {
+        "zh": "以漠北軍功奪位後濫賞諸王致中統鈔通脹危機，並與弟約定「叔侄相傳」，種下元中期二十年皇位政變不斷的禍根。",
+        "en": "Lavish rewards to Mongol princes sparked paper-money inflation, while his alternating succession pact triggered two decades of court coups."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "wiki": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "lat": 33.3153,
+          "lng": 44.3661
+        }
+      ],
+      "relatedIds": [
+        "p5-22",
+        "dd-yuan-7",
+        "p5-33"
+      ]
+    },
+    {
+      "id": "dd-yuan-4",
+      "sortYear": 1311,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "law",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "1311–1320 CE",
+        "en": "1311–1320 CE"
+      },
+      "dynasty": {
+        "zh": "元仁宗 愛育黎拔力八達",
+        "en": "Ayurbarwada Buyantu Khan (Emperor Renzong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元仁宗",
+          "en": "Ayurbarwada Buyantu Khan"
+        },
+        "wiki": {
+          "zh": "元仁宗",
+          "en": "Ayurbarwada_Buyantu_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「延祐復科」（1313 CE）恢復科舉、定《四書章句集注》為考試標準",
+          "en": "Restores Imperial Exams (1313 CE) Using Zhu Xi's Commentaries"
+        },
+        "detail": {
+          "zh": "深諳漢學，1313 CE 恢復停廢近八十年的科舉制度並規定以朱熹《四書集注》命題，確立程朱理學主導元明清六百年科舉的格局。",
+          "en": "Sinophile ruler who restored the civil exams in 1313 CE using Zhu Xi's Four Books, cementing Neo-Confucianism in Chinese education until 1905."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "延祐復科",
+              "en": "Yanyou Civil Service Examinations"
+            },
+            "wiki": {
+              "zh": "延祐復科",
+              "en": "Ayurbarwada_Buyantu_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "四書章句集注",
+              "en": "Four Books and Five Classics"
+            },
+            "wiki": {
+              "zh": "四书五经",
+              "en": "Four_Books_and_Five_Classics"
+            }
+          },
+          {
+            "label": {
+              "zh": "趙孟頫",
+              "en": "Yuan dynasty art"
+            },
+            "wiki": {
+              "zh": "趙孟頫",
+              "en": "Zhao_Mengfu"
+            }
+          },
+          {
+            "label": {
+              "zh": "朱熹四書集注成為六百年科舉標準",
+              "en": "Imperial examination"
+            },
+            "wiki": {
+              "zh": "科舉",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "趙孟頫書畫復古開元四家先河",
+              "en": "Zhao Mengfu"
+            },
+            "wiki": {
+              "zh": "趙孟頫",
+              "en": "Zhao_Mengfu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王禎農書木活字轉輪排字盤",
+              "en": "Wang Zhen (inventor)"
+            },
+            "wiki": {
+              "zh": "王祯_(元朝)",
+              "en": "Wang_Zhen_(inventor)"
+            }
+          },
+          {
+            "label": {
+              "zh": "元四家",
+              "en": "Four Masters of the Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元四家",
+              "en": "Four_Masters_of_the_Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "進士",
+              "en": "jinshi"
+            },
+            "wiki": {
+              "zh": "進士",
+              "en": "Jinshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮科舉制度",
+              "en": "Gwageo"
+            },
+            "wiki": {
+              "zh": "朝鮮科舉制度",
+              "en": "Gwageo"
+            }
+          },
+          {
+            "label": {
+              "zh": "越南科舉制度",
+              "en": "Khoa bảng Việt Nam"
+            },
+            "wiki": {
+              "zh": "越南科举制度",
+              "en": "Confucian_court_examination_system_in_Vietnam"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "歐洲 1315–1317 大饑荒（小冰期前兆）",
+          "en": "Great Famine of 1315–1317 in Europe"
+        },
+        "detail": {
+          "zh": "北歐氣候濕冷引發大饑荒，歐洲人口增長戛然而止。",
+          "en": "Torrential rains and crop failures triggered a devastating famine across northern Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "1315—1317年大饑荒",
+              "en": "Great Famine of 1315–1317"
+            },
+            "wiki": {
+              "zh": "1315–1317年大饥荒",
+              "en": "Great_Famine_of_1315–1317"
+            }
+          },
+          {
+            "label": {
+              "zh": "小冰期",
+              "en": "Little Ice Age"
+            },
+            "wiki": {
+              "zh": "小冰期",
+              "en": "Little_Ice_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇格蘭獨立戰爭",
+              "en": "First War of Scottish Independence"
+            },
+            "wiki": {
+              "zh": "蘇格蘭獨立戰爭",
+              "en": "Wars_of_Scottish_Independence"
+            }
+          },
+          {
+            "label": {
+              "zh": "班諾克本戰役蘇格蘭大勝英格蘭",
+              "en": "Battle of Bannockburn"
+            },
+            "wiki": {
+              "zh": "班诺克本战役",
+              "en": "Battle_of_Bannockburn"
+            }
+          },
+          {
+            "label": {
+              "zh": "大冰期",
+              "en": "ice age"
+            },
+            "wiki": {
+              "zh": "大冰期",
+              "en": "Ice_age"
+            }
+          },
+          {
+            "label": {
+              "zh": "第四紀冰河時期",
+              "en": "Quaternary glaciation"
+            },
+            "wiki": {
+              "zh": "第四紀冰河時期",
+              "en": "Quaternary_glaciation"
+            }
+          },
+          {
+            "label": {
+              "zh": "金雀花王朝",
+              "en": "House of Plantagenet"
+            },
+            "wiki": {
+              "zh": "金雀花王朝",
+              "en": "House_of_Plantagenet"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇格蘭歷史",
+              "en": "history of Scotland"
+            },
+            "wiki": {
+              "zh": "蘇格蘭歷史",
+              "en": "History_of_Scotland"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom of England"
+            },
+            "wiki": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "內維爾十字之戰",
+              "en": "Battle of Neville's Cross"
+            },
+            "wiki": {
+              "zh": "内维尔十字之战",
+              "en": "Battle_of_Neville's_Cross"
+            }
+          },
+          {
+            "label": {
+              "zh": "間冰期",
+              "en": "interglacial period"
+            },
+            "wiki": {
+              "zh": "間冰期",
+              "en": "Interglacial"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "愛德華·巴里奧",
+            "en": "Edward Balliol"
+          },
+          "wiki": {
+            "zh": "爱德华·巴里奥",
+            "en": "Edward_Balliol"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華一世",
+            "en": "Edward I of England"
+          },
+          "wiki": {
+            "zh": "爱德华一世",
+            "en": "Edward_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華二世",
+            "en": "Edward II of England"
+          },
+          "wiki": {
+            "zh": "爱德华二世",
+            "en": "Edward_II_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛育黎拔力八達",
+            "en": "Ayurbarwada Buyantu Khan"
+          },
+          "wiki": {
+            "zh": "元仁宗",
+            "en": "Ayurbarwada_Buyantu_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "羅伯特一世",
+            "en": "Robert the Bruce"
+          },
+          "wiki": {
+            "zh": "罗伯特一世_(苏格兰)",
+            "en": "Robert_the_Bruce"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王禎",
+            "en": "Wang Zhen (inventor)"
+          },
+          "wiki": {
+            "zh": "王祯_(元朝)",
+            "en": "Wang_Zhen_(inventor)"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "趙孟頫",
+            "en": "Zhao Mengfu"
+          },
+          "wiki": {
+            "zh": "趙孟頫",
+            "en": "Zhao_Mengfu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "黃公望",
+            "en": "Huang Gongwang"
+          },
+          "wiki": {
+            "zh": "黃公望",
+            "en": "Huang_Gongwang"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "書畫巨匠趙孟頫與元曲名家皆活躍於仁宗時期，惟其背約立己子種下南坡之變禍根。",
+        "en": "Master calligrapher Zhao Mengfu thrived at his court, though breaking the succession pact sowed later bloodshed."
+      },
+      "impact": {
+        "zh": "1313 年「延祐復科」恢復中斷近八十年的科舉，並正式將朱熹《四書章句集注》定為科舉標準答案，奠定往後六百年元明清科舉格局。",
+        "en": "Restored civil examinations in 1313 CE and mandated Zhu Xi's Four Books commentaries as the official standard—a framework lasting nearly 600 years."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "班諾克本戰役",
+            "en": "Battle of Bannockburn"
+          },
+          "wiki": {
+            "zh": "班诺克本战役",
+            "en": "Battle_of_Bannockburn"
+          },
+          "lat": 56.0933,
+          "lng": -3.9378
+        },
+        {
+          "name": {
+            "zh": "內維爾十字之戰",
+            "en": "Battle of Neville's Cross"
+          },
+          "wiki": {
+            "zh": "内维尔十字之战",
+            "en": "Battle_of_Neville's_Cross"
+          },
+          "lat": 54.7725,
+          "lng": -1.5933
+        }
+      ],
+      "relatedIds": [
+        "p5-17",
+        "p5-8",
+        "p5-41"
+      ]
+    },
+    {
+      "id": "dd-yuan-17",
+      "sortYear": 1320,
+      "categories": [
+        "arts",
+        "culture"
+      ],
+      "year": {
+        "zh": "約 1320–1350 年",
+        "en": "c. 1320–1350 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（文人畫與青花瓷）",
+        "en": "Yuan Dynasty (Literati Painting & Blue-and-White Porcelain)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "趙孟頫",
+          "en": "Zhao Mengfu"
+        },
+        "wiki": {
+          "zh": "趙孟頫",
+          "en": "Zhao_Mengfu"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "趙孟頫、元四家《富春山居圖》與景德鎮青花瓷",
+          "en": "Zhao Mengfu, Four Masters of Yuan & Jingdezhen Blue-and-White"
+        },
+        "detail": {
+          "zh": "趙孟頫倡導「書畫同源」與復古雅正；隨後黃公望（《富春山居圖》）、吳鎮、倪瓚、王蒙「元四家」確立筆墨寫意的文人畫典範。同時景德鎮運用波斯進口的蘇麻離青鈷料燒造元青花，開創瓷器外銷新紀元。",
+          "en": "Zhao Mengfu championed the unity of calligraphy and painting; the Four Masters of the Yuan—Huang Gongwang (Dwelling in the Fuchun Mountains), Wu Zhen, Ni Zan, and Wang Meng—cemented literati ink painting. Simultaneously, Jingdezhen kilns used imported Persian cobalt (smalt) to fire iconic Yuan blue-and-white porcelain."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "趙孟頫",
+              "en": "Zhao Mengfu"
+            },
+            "wiki": {
+              "zh": "趙孟頫",
+              "en": "Zhao_Mengfu"
+            }
+          },
+          {
+            "label": {
+              "zh": "元四家",
+              "en": "Four Masters of the Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元四家",
+              "en": "Four_Masters_of_the_Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃公望",
+              "en": "Huang Gongwang"
+            },
+            "wiki": {
+              "zh": "黃公望",
+              "en": "Huang_Gongwang"
+            }
+          },
+          {
+            "label": {
+              "zh": "富春山居圖",
+              "en": "Dwelling in the Fuchun Mountains"
+            },
+            "wiki": {
+              "zh": "富春山居图",
+              "en": "Dwelling_in_the_Fuchun_Mountains"
+            }
+          },
+          {
+            "label": {
+              "zh": "青花瓷",
+              "en": "Blue and white pottery"
+            },
+            "wiki": {
+              "zh": "青花瓷",
+              "en": "Blue_and_white_pottery"
+            }
+          },
+          {
+            "label": {
+              "zh": "景德鎮",
+              "en": "Jingdezhen"
+            },
+            "wiki": {
+              "zh": "景德鎮市",
+              "en": "Jingdezhen"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "義大利／西亞",
+          "en": "Italy / West Asia"
+        },
+        "title": {
+          "zh": "喬托濕壁畫革新與伊兒汗國青花瓷需求",
+          "en": "Giotto's Fresco Revolution & Ilkhanate Cobalt Trade"
+        },
+        "detail": {
+          "zh": "義大利畫家喬托在帕多瓦斯克羅威尼禮拜堂以立體光影開創文藝復興繪畫先聲；而波斯與奧斯曼宮廷對高溫青花大盤的龐大需求，促成了景德鎮與伊朗卡尚鈷礦的跨洲工藝結合。",
+          "en": "In Padua's Scrovegni Chapel, Giotto pioneered naturalistic volume and perspective for the early Renaissance, while Persian and Middle Eastern demand for large cobalt-painted dishes linked Kashan cobalt mines to Jingdezhen kilns."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "喬托·迪·邦多納",
+              "en": "Giotto"
+            },
+            "wiki": {
+              "zh": "喬托·迪·邦多內",
+              "en": "Giotto"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯克羅威尼禮拜堂",
+              "en": "Scrovegni Chapel"
+            },
+            "wiki": {
+              "zh": "斯克羅威尼禮拜堂",
+              "en": "Scrovegni_Chapel"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            },
+            "wiki": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "趙孟頫",
+            "en": "Zhao Mengfu"
+          },
+          "wiki": {
+            "zh": "趙孟頫",
+            "en": "Zhao_Mengfu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "黃公望",
+            "en": "Huang Gongwang"
+          },
+          "wiki": {
+            "zh": "黃公望",
+            "en": "Huang_Gongwang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "倪瓚",
+            "en": "Ni Zan"
+          },
+          "wiki": {
+            "zh": "倪瓚",
+            "en": "Ni_Zan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "吳鎮",
+            "en": "Wu Zhen"
+          },
+          "wiki": {
+            "zh": "吴镇_(元朝画家)",
+            "en": "Wu_Zhen_(painter)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王蒙",
+            "en": "Wang Meng"
+          },
+          "wiki": {
+            "zh": "王蒙_(画家)",
+            "en": "Wang_Meng_(painter)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "喬托·迪·邦多納",
+            "en": "Giotto"
+          },
+          "wiki": {
+            "zh": "喬托·迪·邦多內",
+            "en": "Giotto"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "台北故宮與浙江省博物館分藏《富春山居圖》真跡，大英博物館藏「至正十一年（1351）大維德花瓶」銘文青花雲龍紋象耳瓶為元青花斷代標準器。",
+        "en": "The extant Dwelling in the Fuchun Mountains scroll (split between Taipei and Hangzhou) and the 1351 David Vases in the British Museum provide dated benchmarks for Yuan literati painting and blue-and-white porcelain."
+      },
+      "impact": {
+        "zh": "元代文人畫成為明清繪畫正宗，元青花則經海陸絲路風靡伊斯蘭世界與歐洲，成為全球化最早的物質文化象徵之一。",
+        "en": "Yuan literati aesthetics defined Ming and Qing painting orthodoxy, while Jingdezhen blue-and-white porcelain became one of the earliest global luxury commodities across Asia, the Middle East, and Europe."
+      },
+      "primaryQuote": {
+        "zh": "「石如飛白木如籀，寫竹還應八法通。」——趙孟頫《題畫》",
+        "en": "\"Rocks should be painted like flying-white calligraphy, trees like seal script, and bamboo through the Eight Principles of Yong.\" — Zhao Mengfu"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "景德鎮（今江西景德鎮）",
+            "en": "Jingdezhen (Jiangxi)"
+          },
+          "lat": 29.2688,
+          "lng": 117.1784,
+          "wiki": {
+            "zh": "景德鎮市",
+            "en": "Jingdezhen"
+          }
+        },
+        {
+          "name": {
+            "zh": "帕多瓦（今義大利）",
+            "en": "Padua (modern Italy)"
+          },
+          "lat": 45.4064,
+          "lng": 11.8768,
+          "wiki": {
+            "zh": "帕多瓦",
+            "en": "Padua"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-15",
+        "dd-yuan-5",
+        "p5-6"
+      ]
+    },
+    {
+      "id": "dd-yuan-5",
+      "sortYear": 1320,
+      "categories": [
+        "politics",
+        "economy",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "1320–1323 CE",
+        "en": "1320–1323 CE"
+      },
+      "dynasty": {
+        "zh": "元英宗 碩德八剌",
+        "en": "Gegeen Khan (Emperor Yingzong of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元英宗",
+          "en": "Gegeen Khan"
+        },
+        "wiki": {
+          "zh": "元英宗",
+          "en": "Gegeen_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「至治改革」、頒布《大元通制》與南坡之變遇弒",
+          "en": "Zhizhi Reforms, Great Yuan Law Code & Nanpo Assassination"
+        },
+        "detail": {
+          "zh": "銳意推行漢法新政並頒行元代核心法典《大元通制》，觸動守舊蒙古權貴鐵失利益，1323 CE 巡幸上都歸途於南坡遭刺殺，年僅二十歲。",
+          "en": "Pursued energetic administrative reforms and issued the Da Yuan Tongzhi code before conservative nobles assassinated him at Nanpo in 1323 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "大元通制",
+              "en": "Comprehensive Institutions of the Great Yuan"
+            },
+            "wiki": {
+              "zh": "大元通制",
+              "en": "Gegeen_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "南坡之變",
+              "en": "Coup at Nanpo"
+            },
+            "wiki": {
+              "zh": "元英宗",
+              "en": "Gegeen_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝首部系統法典大元通制",
+              "en": "Dayuan Tongzhi"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元英宗",
+              "en": "Gegeen Khan"
+            },
+            "wiki": {
+              "zh": "元英宗",
+              "en": "Gegeen_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "泉州清淨寺",
+              "en": "Qingjing Mosque"
+            },
+            "wiki": {
+              "zh": "清净寺",
+              "en": "Qingjing_Mosque"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          },
+          {
+            "label": {
+              "zh": "河南江北等處行中書省",
+              "en": "Henan Jiangbei province"
+            },
+            "wiki": {
+              "zh": "河南江北等处行中书省",
+              "en": "Henan_Jiangbei_(Yuan_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            },
+            "wiki": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "西非",
+          "en": "West Africa"
+        },
+        "title": {
+          "zh": "馬里帝國曼薩·穆薩麥加朝聖（1324 CE）前夕",
+          "en": "Mansa Musa's Golden Age in Mali"
+        },
+        "detail": {
+          "zh": "西非馬里帝國黃金財富震動地中海與伊斯蘭世界。",
+          "en": "West Africa's Mali Empire reached legendary gold-fueled wealth under Mansa Musa."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬里帝國",
+              "en": "Mali Empire"
+            },
+            "wiki": {
+              "zh": "馬里帝國",
+              "en": "Mali_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "廷巴克圖",
+              "en": "Timbuktu"
+            },
+            "wiki": {
+              "zh": "廷巴克圖",
+              "en": "Timbuktu"
+            }
+          },
+          {
+            "label": {
+              "zh": "跨撒哈拉貿易",
+              "en": "Trans-Saharan trade"
+            },
+            "wiki": {
+              "zh": "跨撒哈拉貿易",
+              "en": "Trans-Saharan_trade"
+            }
+          },
+          {
+            "label": {
+              "zh": "曼薩·穆薩",
+              "en": "Mansa Musa"
+            },
+            "wiki": {
+              "zh": "曼萨·穆萨",
+              "en": "Mansa_Musa"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬里",
+              "en": "Mali"
+            },
+            "wiki": {
+              "zh": "馬里",
+              "en": "Mali"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼日爾歷史",
+              "en": "history of Niger"
+            },
+            "wiki": {
+              "zh": "尼日尔历史",
+              "en": "History_of_Niger"
+            }
+          },
+          {
+            "label": {
+              "zh": "桑科雷大學",
+              "en": "Sankore Madrasah"
+            },
+            "wiki": {
+              "zh": "桑科雷大学",
+              "en": "Sankoré_Madrasah"
+            }
+          },
+          {
+            "label": {
+              "zh": "傑內",
+              "en": "Djenné"
+            },
+            "wiki": {
+              "zh": "杰内",
+              "en": "Djenné"
+            }
+          },
+          {
+            "label": {
+              "zh": "桑海語族",
+              "en": "Songhay"
+            },
+            "wiki": {
+              "zh": "桑海語族",
+              "en": "Songhay_languages"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦拉塔",
+              "en": "Oualata"
+            },
+            "wiki": {
+              "zh": "瓦拉塔",
+              "en": "Oualata"
+            }
+          },
+          {
+            "label": {
+              "zh": "廷巴克圖戰鬥",
+              "en": "Battle of Timbuktu"
+            },
+            "wiki": {
+              "zh": "廷巴克圖戰鬥",
+              "en": "Battle_of_Timbuktu"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "元英宗",
+            "en": "Baiju"
+          },
+          "wiki": {
+            "zh": "元英宗",
+            "en": "Gegeen_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "碩德八剌",
+            "en": "Gegeen Khan"
+          },
+          "wiki": {
+            "zh": "元英宗",
+            "en": "Gegeen_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙孟頫",
+            "en": "Zhao Mengfu"
+          },
+          "wiki": {
+            "zh": "趙孟頫",
+            "en": "Zhao_Mengfu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "曼薩·穆薩",
+            "en": "Mansa Musa"
+          },
+          "wiki": {
+            "zh": "曼萨·穆萨",
+            "en": "Mansa_Musa"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "鐵失",
+            "en": "Tegshi"
+          },
+          "wiki": {
+            "zh": "鐵失",
+            "en": ""
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "南坡之變是元朝首度在位皇帝遭臣下刺殺，朝局自此急劇動盪。",
+        "en": "The Nanpo assassination shattered Yuan's political stability."
+      },
+      "impact": {
+        "zh": "頒布《大元通制》並推行「至治改革」整頓貪腐，卻因觸動蒙古保守貴族利益於「南坡之變」遇弒，元代改革從此中斷。",
+        "en": "Promulgated the Comprehensive Institutions of Great Yuan and fought corruption, only to be assassinated in the Nanpo Coup by conservative nobles."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "wiki": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "lat": 33.3153,
+          "lng": 44.3661
+        }
+      ],
+      "relatedIds": [
+        "p5-20",
+        "dd-yuan-2",
+        "dd-yuan-7"
+      ]
+    },
+    {
+      "id": "dd-yuan-6",
+      "sortYear": 1323,
+      "categories": [
+        "politics",
+        "war",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "1323–1328 CE",
+        "en": "1323–1328 CE"
+      },
+      "dynasty": {
+        "zh": "元泰定帝 也孫鐵木兒",
+        "en": "Yesün Temür (Taiding Emperor)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "泰定帝",
+          "en": "Yesün Temür"
+        },
+        "wiki": {
+          "zh": "泰定帝",
+          "en": "Yesün_Temür"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "鎮守漠北入繼、誅除弒君逆黨與維持五載平穩",
+          "en": "Stabilizes Empire After Nanpo Coup Before Early Death"
+        },
+        "detail": {
+          "zh": "南坡之變後獲擁立，旋即誅除鐵失等弒君主謀以安人心，在位五年尚稱穩健；1328 CE 病逝上都引發兩都之戰。",
+          "en": "Executed the Nanpo assassins upon taking power and kept five stable years until his death sparked the War of the Two Capitals."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元上都",
+              "en": "Shangdu"
+            },
+            "wiki": {
+              "zh": "元上都",
+              "en": "Shangdu"
+            }
+          },
+          {
+            "label": {
+              "zh": "元大都",
+              "en": "Khanbaliq"
+            },
+            "wiki": {
+              "zh": "元大都",
+              "en": "Khanbaliq"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰定帝",
+              "en": "Yesün Temür"
+            },
+            "wiki": {
+              "zh": "泰定帝",
+              "en": "Yesün_Temür"
+            }
+          },
+          {
+            "label": {
+              "zh": "青花瓷",
+              "en": "Blue and white porcelain"
+            },
+            "wiki": {
+              "zh": "青花瓷",
+              "en": "Blue_and_white_pottery"
+            }
+          },
+          {
+            "label": {
+              "zh": "景德鎮",
+              "en": "Jingdezhen"
+            },
+            "wiki": {
+              "zh": "景德鎮市",
+              "en": "Jingdezhen"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "應昌城",
+              "en": "Yingchang"
+            },
+            "wiki": {
+              "zh": "應昌城",
+              "en": "Yingchang"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中美洲",
+          "en": "Mesoamerica"
+        },
+        "title": {
+          "zh": "阿茲特克人建立特諾奇蒂特蘭（1325 CE）",
+          "en": "Founding of Tenochtitlan (1325 CE)"
+        },
+        "detail": {
+          "zh": "墨西哥谷地湖心島建城，成為日後阿茲特克帝國宏偉都城。",
+          "en": "The Mexica founded Tenochtitlan (modern Mexico City) in 1325 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "特諾奇蒂特蘭",
+              "en": "Tenochtitlan"
+            },
+            "wiki": {
+              "zh": "特諾奇蒂特蘭",
+              "en": "Tenochtitlan"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿茲特克帝國",
+              "en": "Aztec Empire"
+            },
+            "wiki": {
+              "zh": "阿兹特克帝国",
+              "en": "Aztec_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "中部美洲文明",
+              "en": "Mesoamerica"
+            },
+            "wiki": {
+              "zh": "中部美洲文明",
+              "en": "Mesoamerica"
+            }
+          },
+          {
+            "label": {
+              "zh": "特斯科科湖上浮島農田奇南帕",
+              "en": "Chinampa"
+            },
+            "wiki": {
+              "zh": "奇南帕",
+              "en": "Chinampa"
+            }
+          },
+          {
+            "label": {
+              "zh": "中美洲蹴球",
+              "en": "Mesoamerican ballgame"
+            },
+            "wiki": {
+              "zh": "中美洲蹴球",
+              "en": "Mesoamerican_ballgame"
+            }
+          },
+          {
+            "label": {
+              "zh": "城邦",
+              "en": "altepetl"
+            },
+            "wiki": {
+              "zh": "城邦_(阿兹特克)",
+              "en": "Altepetl"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿茲特克",
+              "en": "Aztec"
+            },
+            "wiki": {
+              "zh": "阿茲特克",
+              "en": "Aztecs"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙征服阿茲特克帝國",
+              "en": "Spanish conquest of the Aztec Empire"
+            },
+            "wiki": {
+              "zh": "西班牙征服阿兹特克帝国",
+              "en": "Spanish_conquest_of_the_Aztec_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦斯特克文明",
+              "en": "Huastec civilization"
+            },
+            "wiki": {
+              "zh": "瓦斯特克文明",
+              "en": "Huastec_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "希佩托特克",
+              "en": "Xipe Totec"
+            },
+            "wiki": {
+              "zh": "希佩托特克",
+              "en": "Xipe_Totec"
+            }
+          },
+          {
+            "label": {
+              "zh": "普雷佩查帝國",
+              "en": "Tarascan State"
+            },
+            "wiki": {
+              "zh": "普雷佩查帝国",
+              "en": "Purépecha_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "也孫鐵木兒",
+            "en": "Yesün Temür"
+          },
+          "wiki": {
+            "zh": "泰定帝",
+            "en": "Yesün_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "圖帖睦爾",
+            "en": "Jayaatu Khan Tugh Temür"
+          },
+          "wiki": {
+            "zh": "圖帖睦爾",
+            "en": "Jayaatu_Khan_Tugh_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華三世",
+            "en": "Edward III of England"
+          },
+          "wiki": {
+            "zh": "爱德华三世",
+            "en": "Edward_III_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "都哇",
+            "en": "Duwa"
+          },
+          "wiki": {
+            "zh": "都哇",
+            "en": "Duwa"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "倒剌沙",
+            "en": "Dawlat Shah"
+          },
+          "wiki": {
+            "zh": "倒剌沙",
+            "en": "Dawlat_Shah_District"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "曼薩·穆薩",
+            "en": "Mansa Musa"
+          },
+          "wiki": {
+            "zh": "曼萨·穆萨",
+            "en": "Mansa_Musa"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "特諾奇",
+            "en": "Ténoch"
+          },
+          "wiki": {
+            "zh": "特諾奇",
+            "en": "Tenoch"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "泰定帝一系被武宗後人視為異支，故未獲上廟號。",
+        "en": "Denied a traditional temple name after his rivals won the subsequent civil war."
+      },
+      "impact": {
+        "zh": "誅除南坡弒君逆黨並維持五載平穩，但其病逝後立刻引爆大都與上都之間的「兩都之戰」。",
+        "en": "Executed the Nanpo conspirators and kept five years of calm, though his death immediately ignited the War of the Two Capitals."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "應昌城",
+            "en": "Yingchang"
+          },
+          "wiki": {
+            "zh": "應昌城",
+            "en": "Yingchang"
+          },
+          "lat": 43.2543,
+          "lng": 116.4619
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-7",
+        "p5-20",
+        "p5-33"
+      ]
+    },
+    {
+      "id": "dd-yuan-7",
+      "sortYear": 1328,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1328 CE",
+        "en": "1328 CE"
+      },
+      "dynasty": {
+        "zh": "元天順帝 阿速吉八",
+        "en": "Ragibagh Khan (Emperor Tianshun)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "天順帝",
+          "en": "Ragibagh Khan"
+        },
+        "wiki": {
+          "zh": "元天順帝",
+          "en": "Ragibagh_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「兩都之戰」上都九歲幼帝、僅一月兵敗失蹤",
+          "en": "Nine-Year-Old Emperor Vanishes in War of the Two Capitals"
+        },
+        "detail": {
+          "zh": "泰定帝九歲幼子於上都即位，與大都燕帖木兒擁立的元文宗爆發「兩都之戰」，僅一個月餘上都陷落，阿速吉八不知所終。",
+          "en": "Enthroned at Shangdu at age nine; vanished a month later when Dadu forces won the 1328 War of the Two Capitals."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "兩都之戰",
+              "en": "War of the Two Capitals"
+            },
+            "wiki": {
+              "zh": "天曆之變",
+              "en": "War_of_the_Two_Capitals"
+            }
+          },
+          {
+            "label": {
+              "zh": "元上都",
+              "en": "Shangdu"
+            },
+            "wiki": {
+              "zh": "元上都",
+              "en": "Shangdu"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "權臣燕鐵木兒專擅朝政",
+              "en": "El Temür"
+            },
+            "wiki": {
+              "zh": "燕帖木兒",
+              "en": "El_Temür"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            },
+            "wiki": {
+              "zh": "伊兒汗國",
+              "en": "Ilkhanate"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈拉和林",
+              "en": "Karakorum"
+            },
+            "wiki": {
+              "zh": "哈拉和林",
+              "en": "Karakorum"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "法國瓦盧瓦王朝建立（1328 CE）",
+          "en": "House of Valois Takes French Throne (1328 CE)"
+        },
+        "detail": {
+          "zh": "法蘭西王位繼承爭議直接種下英法百年戰爭導火線。",
+          "en": "French succession disputes soon ignited the Hundred Years' War."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "瓦盧瓦王朝",
+              "en": "House of Valois"
+            },
+            "wiki": {
+              "zh": "瓦盧瓦王朝",
+              "en": "House_of_Valois"
+            }
+          },
+          {
+            "label": {
+              "zh": "百年戰爭",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡佩王朝絕嗣",
+              "en": "Capetian dynasty"
+            },
+            "wiki": {
+              "zh": "卡佩家族",
+              "en": "Capetian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "腓力六世",
+              "en": "Philip VI of France"
+            },
+            "wiki": {
+              "zh": "腓力六世_(法蘭西)",
+              "en": "Philip_VI_of_France"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛德華三世",
+              "en": "Edward III of England"
+            },
+            "wiki": {
+              "zh": "爱德华三世",
+              "en": "Edward_III_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國—法國關係",
+              "en": "France–United Kingdom relations"
+            },
+            "wiki": {
+              "zh": "英國—法國關係",
+              "en": "France–United_Kingdom_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛德華戰爭",
+              "en": "Edwardian War"
+            },
+            "wiki": {
+              "zh": "爱德华战争",
+              "en": "Hundred_Years'_War,_1337–1360"
+            }
+          },
+          {
+            "label": {
+              "zh": "科什雷勒之戰",
+              "en": "Battle of Cocherel"
+            },
+            "wiki": {
+              "zh": "科什雷勒之戰",
+              "en": "Battle_of_Cocherel"
+            }
+          },
+          {
+            "label": {
+              "zh": "勃艮第公國",
+              "en": "Duchy of Burgundy"
+            },
+            "wiki": {
+              "zh": "勃艮第公國",
+              "en": "Duchy_of_Burgundy"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡佩王朝",
+              "en": "Capet family"
+            },
+            "wiki": {
+              "zh": "卡佩王朝",
+              "en": "House_of_Capet"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "圖帖睦爾",
+            "en": "Jayaatu Khan Tugh Temür"
+          },
+          "wiki": {
+            "zh": "圖帖睦爾",
+            "en": "Jayaatu_Khan_Tugh_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華三世",
+            "en": "Edward III of England"
+          },
+          "wiki": {
+            "zh": "爱德华三世",
+            "en": "Edward_III_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "燕鐵木兒",
+            "en": "El Temür"
+          },
+          "wiki": {
+            "zh": "燕鐵木兒",
+            "en": "El_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "腓力六世",
+            "en": "Philip VI of France"
+          },
+          "wiki": {
+            "zh": "腓力六世_(法蘭西)",
+            "en": "Philip_VI_of_France"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿速吉八",
+            "en": "Ragibagh Khan"
+          },
+          "wiki": {
+            "zh": "阿速吉八",
+            "en": "Ragibagh_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "倒剌沙",
+            "en": "Dawlat Shah"
+          },
+          "wiki": {
+            "zh": "倒剌沙",
+            "en": "Dawlat_Shah_District"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "兩都之戰徹底消耗元朝中央軍力，權臣燕帖木兒趁勢獨攬大權。",
+        "en": "The civil war handed supreme military power to Kipchak general El Temür."
+      },
+      "impact": {
+        "zh": "九歲於上都即位僅一月即因大都勢力攻破上都而兵敗失蹤，成為元代皇位內戰最悲劇的幼帝。",
+        "en": "Enthroned at Shangdu at age nine, he vanished within a month as rival forces from Dadu won the War of the Two Capitals."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "wiki": {
+            "zh": "伊兒汗國",
+            "en": "Ilkhanate"
+          },
+          "lat": 33.3153,
+          "lng": 44.3661
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-9",
+        "dd-yuan-10",
+        "dd-yuan-6"
+      ]
+    },
+    {
+      "id": "dd-yuan-8",
+      "sortYear": 1328,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1328–1332 CE",
+        "en": "1328–1332 CE"
+      },
+      "dynasty": {
+        "zh": "元文宗 圖帖睦爾",
+        "en": "Jayaatu Khan (Emperor Wenzong of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元文宗",
+          "en": "Jayaatu Khan"
+        },
+        "wiki": {
+          "zh": "元文宗",
+          "en": "Jayaatu_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "設立奎章閣、編《經世大典》與兩度登基",
+          "en": "Patron of Arts, Kuizhangge Academy & Two Reigns"
+        },
+        "detail": {
+          "zh": "武宗次子，兩都之戰勝出後一度讓位兄長明宗，明宗暴卒後復位；熱愛漢文化設奎章閣與編《經世大典》，惟實權受制於權臣燕帖木兒。",
+          "en": "Cultured ruler who founded the Kuizhangge imperial arts academy and commissioned the Jingshi Dadian, though constrained by general El Temür."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "奎章閣",
+              "en": "Pavilion of the Star of Literature"
+            },
+            "wiki": {
+              "zh": "奎章閣",
+              "en": "Kyujanggak"
+            }
+          },
+          {
+            "label": {
+              "zh": "經世大典",
+              "en": "Jingshi Dadian"
+            },
+            "wiki": {
+              "zh": "元文宗",
+              "en": "Jayaatu_Khan_Tugh_Temür"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "奎章閣書畫鑑賞與文治高峰",
+              "en": "Jayaatu Khan Tugh Temür"
+            },
+            "wiki": {
+              "zh": "元文宗",
+              "en": "Jayaatu_Khan_Tugh_Temür"
+            }
+          },
+          {
+            "label": {
+              "zh": "忽思慧飲膳正要中國首部營養學專著",
+              "en": "Hu Sihui"
+            },
+            "wiki": {
+              "zh": "忽思慧",
+              "en": "Hu_Sihui"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃公望富春山居圖時代背景",
+              "en": "Dwelling in the Fuchun Mountains"
+            },
+            "wiki": {
+              "zh": "富春山居图",
+              "en": "Dwelling_in_the_Fuchun_Mountains"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃公望",
+              "en": "Huang Gongwang"
+            },
+            "wiki": {
+              "zh": "黃公望",
+              "en": "Huang_Gongwang"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "河南江北等處行中書省",
+              "en": "Henan Jiangbei province"
+            },
+            "wiki": {
+              "zh": "河南江北等处行中书省",
+              "en": "Henan_Jiangbei_(Yuan_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／亞洲",
+          "en": "Middle East / Asia"
+        },
+        "title": {
+          "zh": "摩洛哥旅行家伊本·白圖泰展開環遊亞非（1325–1354）",
+          "en": "Travels of Ibn Battuta Across Afro-Eurasia"
+        },
+        "detail": {
+          "zh": "伊斯蘭大旅行家伊本·白圖泰足跡遍及北非、印度以至元代泉州與大都。",
+          "en": "Moroccan traveler Ibn Battuta journeyed across the Islamic world, India, and Yuan China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "伊本·白圖泰遊記",
+              "en": "The Rihla"
+            },
+            "wiki": {
+              "zh": "伊本·白图泰",
+              "en": "Ibn_Battuta"
+            }
+          },
+          {
+            "label": {
+              "zh": "印度洋貿易網",
+              "en": "Indian Ocean trade"
+            },
+            "wiki": {
+              "zh": "印度洋戰役_(第二次世界大戰)",
+              "en": "Indian_Ocean_in_World_War_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬林王朝",
+              "en": "Marinid Sultanate"
+            },
+            "wiki": {
+              "zh": "马林苏丹国",
+              "en": "Marinid_Sultanate"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊本·白圖泰三十年十餘萬公里見聞錄",
+              "en": "Ibn Battuta"
+            },
+            "wiki": {
+              "zh": "伊本·白图泰",
+              "en": "Ibn_Battuta"
+            }
+          },
+          {
+            "label": {
+              "zh": "船團救援艦",
+              "en": "convoy rescue ship"
+            },
+            "wiki": {
+              "zh": "船團救援艦",
+              "en": "Convoy_rescue_ship"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊號第十潛艦",
+              "en": "Japanese submarine I-10"
+            },
+            "wiki": {
+              "zh": "伊號第十潛艦",
+              "en": "Japanese_submarine_I-10"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊號第五百一潛艦",
+              "en": "U-181"
+            },
+            "wiki": {
+              "zh": "伊號第五百一潛艦",
+              "en": "German_submarine_U-181"
+            }
+          },
+          {
+            "label": {
+              "zh": "納粹德國海軍",
+              "en": "Kriegsmarine"
+            },
+            "wiki": {
+              "zh": "納粹德國海軍",
+              "en": "Kriegsmarine"
+            }
+          },
+          {
+            "label": {
+              "zh": "軸心國在澳大利亞水域的軍事活動",
+              "en": "Axis naval activity in Australian waters"
+            },
+            "wiki": {
+              "zh": "軸心國在澳大利亞水域的軍事活動",
+              "en": "Axis_naval_activity_in_Australian_waters"
+            }
+          },
+          {
+            "label": {
+              "zh": "XXIII級潛艇",
+              "en": "Type XXIII submarine"
+            },
+            "wiki": {
+              "zh": "XXIII級潛艇",
+              "en": "Type_XXIII_submarine"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊號第二十潛艦",
+              "en": "Japanese submarine I-20"
+            },
+            "wiki": {
+              "zh": "伊號第二十潛艦",
+              "en": "Japanese_submarine_I-20"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "元明宗",
+            "en": "Khutughtu Khan"
+          },
+          "wiki": {
+            "zh": "元明宗",
+            "en": "Khutughtu_Khan_Kusala"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "圖帖睦爾",
+            "en": "Jayaatu Khan Tugh Temür"
+          },
+          "wiki": {
+            "zh": "圖帖睦爾",
+            "en": "Jayaatu_Khan_Tugh_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "燕鐵木兒",
+            "en": "El Temür"
+          },
+          "wiki": {
+            "zh": "燕鐵木兒",
+            "en": "El_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伊本·白圖泰",
+            "en": "Ibn Battuta"
+          },
+          "wiki": {
+            "zh": "伊本·白图泰",
+            "en": "Ibn_Battuta"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "忽思慧",
+            "en": "Hu Sihui"
+          },
+          "wiki": {
+            "zh": "忽思慧",
+            "en": "Hu_Sihui"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "虞集",
+            "en": "Yu Ji"
+          },
+          "wiki": {
+            "zh": "虞集"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "黃公望",
+            "en": "Huang Gongwang"
+          },
+          "wiki": {
+            "zh": "黃公望",
+            "en": "Huang_Gongwang"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "文宗臨終懺悔兄長明宗之死，遺命傳位明宗之子。",
+        "en": "Remorseful over his brother's death, Wenzong willed the throne back to Mingzong's sons."
+      },
+      "impact": {
+        "zh": "設立奎章閣大力提倡漢文藝與書畫、編修《經世大典》，使元代宮廷文化達到高峰，但權臣燕帖木兒實質把持朝政。",
+        "en": "Founded the Pavilion of the Star of Literature and compiled the Grand Canon for Governing the World, elevating Yuan court arts despite warlord dominance."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "伊號第五百一潛艦",
+            "en": "U-181"
+          },
+          "wiki": {
+            "zh": "伊號第五百一潛艦",
+            "en": "German_submarine_U-181"
+          },
+          "lat": 3.0972,
+          "lng": 100.6972
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-7",
+        "dd-yuan-9",
+        "p5-20"
+      ]
+    },
+    {
+      "id": "dd-yuan-9",
+      "sortYear": 1329,
+      "categories": [
+        "politics",
+        "war",
+        "society"
+      ],
+      "year": {
+        "zh": "1329 CE",
+        "en": "1329 CE"
+      },
+      "dynasty": {
+        "zh": "元明宗 和世琜",
+        "en": "Khutughtu Khan (Emperor Mingzong of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元明宗",
+          "en": "Khutughtu Khan"
+        },
+        "wiki": {
+          "zh": "元明宗",
+          "en": "Khutughtu_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "自察合台汗國南歸即位、僅七個月暴卒旺古察都",
+          "en": "Returned from Central Asia, Died Suddenly After 7 Months"
+        },
+        "detail": {
+          "zh": "武宗長子，流亡中亞多年後於和林稱帝南下會弟文宗，設宴後僅數日暴卒（史疑遭燕帖木兒與文宗毒殺），史稱「天曆之變」。",
+          "en": "Returned from exile in Central Asia to take the throne, only to die abruptly days after a banquet with Wenzong and El Temür."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "察合台汗國",
+              "en": "Chagatai Khanate"
+            },
+            "wiki": {
+              "zh": "察合台汗國",
+              "en": "Chagatai_Khanate"
+            }
+          },
+          {
+            "label": {
+              "zh": "兩都之戰餘波",
+              "en": "War of the Two Capitals"
+            },
+            "wiki": {
+              "zh": "天曆之變",
+              "en": "War_of_the_Two_Capitals"
+            }
+          },
+          {
+            "label": {
+              "zh": "中亞察合台汗國捲入元廷皇位之爭",
+              "en": "Khutughtu Khan Kusala"
+            },
+            "wiki": {
+              "zh": "元明宗",
+              "en": "Khutughtu_Khan_Kusala"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵高麗",
+              "en": "Mongol invasions of Korea"
+            },
+            "wiki": {
+              "zh": "蒙古入侵高丽",
+              "en": "Mongol_invasions_of_Korea"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英法貿易與王位摩擦加劇",
+          "en": "Rising Anglo-French Tensions"
+        },
+        "detail": {
+          "zh": "英格蘭愛德華三世親政，英法衝突山雨欲來。",
+          "en": "Edward III assumed personal rule in England as conflict with France brewed."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "英法百年戰爭前夕",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼擴張",
+              "en": "Rise of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "Rise_of_the_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼西亞圍城戰",
+              "en": "Siege of Nicaea (1328–1331)"
+            },
+            "wiki": {
+              "zh": "尼西亞圍城戰",
+              "en": "Siege_of_Nicaea"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧爾汗一世",
+              "en": "Orhan"
+            },
+            "wiki": {
+              "zh": "奥尔汗一世",
+              "en": "Orhan"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛德華三世",
+              "en": "Edward III of England"
+            },
+            "wiki": {
+              "zh": "爱德华三世",
+              "en": "Edward_III"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭—奧斯曼戰爭",
+              "en": "Byzantine–Ottoman wars"
+            },
+            "wiki": {
+              "zh": "拜占庭—奧斯曼戰爭",
+              "en": "Byzantine–Ottoman_wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國",
+              "en": "Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國",
+              "en": "Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman dynasty"
+            },
+            "wiki": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄂圖曼帝國大空位期",
+              "en": "Ottoman Interregnum"
+            },
+            "wiki": {
+              "zh": "鄂圖曼帝國大空位期",
+              "en": "Ottoman_Interregnum"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman Ancien régime"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman_Old_Regime"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "history of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "History_of_the_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的擴張",
+              "en": "expansion of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奥斯曼帝国的扩张",
+              "en": "Classical_Age_of_the_Ottoman_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伯顏 (蔑兒乞部)",
+            "en": "Bayan of the Merkid"
+          },
+          "wiki": {
+            "zh": "伯顏_(蔑兒乞部)",
+            "en": "Bayan_of_the_Merkid"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "元明宗",
+            "en": "Khutughtu Khan Kusala"
+          },
+          "wiki": {
+            "zh": "元明宗",
+            "en": "Khutughtu_Khan_Kusala"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧爾汗一世",
+            "en": "Orhan"
+          },
+          "wiki": {
+            "zh": "奥尔汗一世",
+            "en": "Orhan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "妥懽貼睦爾",
+            "en": "Toghon Temür"
+          },
+          "wiki": {
+            "zh": "元順帝",
+            "en": "Toghon_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華三世",
+            "en": "Edward III of England"
+          },
+          "wiki": {
+            "zh": "爱德华三世",
+            "en": "Edward_III_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "燕鐵木兒",
+            "en": "El Temür"
+          },
+          "wiki": {
+            "zh": "燕鐵木兒",
+            "en": "El_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "明宗兩子（寧宗、順帝）日後先後登基，成為元朝最後兩位皇帝。",
+        "en": "His two sons later became the final emperors of Yuan."
+      },
+      "impact": {
+        "zh": "自察合台汗國南歸即位僅七個月即於旺古察都暴卒，加深元室兄弟猜忌與皇權合法性危機。",
+        "en": "Returned from Central Asia to take the throne only to die mysteriously seven months later, deepening Yuan dynastic distrust."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "奧斯曼帝國",
+            "en": "Ottoman Empire"
+          },
+          "wiki": {
+            "zh": "奧斯曼帝國",
+            "en": "Ottoman_Empire"
+          },
+          "lat": 41.0,
+          "lng": 29.0
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-7",
+        "dd-yuan-10",
+        "dd-yuan-8"
+      ]
+    },
+    {
+      "id": "dd-yuan-10",
+      "sortYear": 1332,
+      "categories": [
+        "politics",
+        "culture",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "1332 CE",
+        "en": "1332 CE"
+      },
+      "dynasty": {
+        "zh": "元寧宗 懿璘質班",
+        "en": "Rinchinbal Khan (Emperor Ningzong of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元寧宗",
+          "en": "Rinchinbal Khan"
+        },
+        "wiki": {
+          "zh": "元宁宗",
+          "en": "Rinchinbal_Khan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "七歲即位、僅五十三日病逝",
+          "en": "Seven-Year-Old Emperor Who Died After 53 Days"
+        },
+        "detail": {
+          "zh": "明宗次子，文宗逝世後七歲登基，僅五十三天即夭折，由其長兄妥懽帖睦爾繼位。",
+          "en": "Ascended at age seven after Wenzong's death and died just 53 days later."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "元大都",
+              "en": "Khanbaliq"
+            },
+            "wiki": {
+              "zh": "元大都",
+              "en": "Khanbaliq"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕帖木兒",
+              "en": "El Temür"
+            },
+            "wiki": {
+              "zh": "燕帖木兒",
+              "en": "El_Temür"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝五年四帝走馬燈更迭",
+              "en": "Rinchinbal Khan"
+            },
+            "wiki": {
+              "zh": "元寧宗",
+              "en": "Rinchinbal_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "元四家文人山水畫成熟",
+              "en": "Four Masters of the Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元四家",
+              "en": "Four_Masters_of_the_Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "倪瓚",
+              "en": "Ni Zan"
+            },
+            "wiki": {
+              "zh": "倪瓚",
+              "en": "Ni_Zan"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵高麗",
+              "en": "Mongol invasions of Korea"
+            },
+            "wiki": {
+              "zh": "蒙古入侵高丽",
+              "en": "Mongol_invasions_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "嶺北等處行中書省",
+              "en": "Mongolia under Yuan rule"
+            },
+            "wiki": {
+              "zh": "岭北等处行中书省",
+              "en": "Lingbei_(Yuan_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈拉和林",
+              "en": "Karakorum"
+            },
+            "wiki": {
+              "zh": "哈拉和林",
+              "en": "Karakorum"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "黑死病在歐亞草原開始醞釀傳播前夕",
+          "en": "Precursors of the 14th-Century Plague"
+        },
+        "detail": {
+          "zh": "歐亞絲路貿易頻繁亦伴隨氣候轉冷與疫病跨洲擴散風險。",
+          "en": "Cooling climate and dense Eurasian trade routes set the stage for the coming pandemic."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "黑死病前兆",
+              "en": "Black Death"
+            },
+            "wiki": {
+              "zh": "黑死病",
+              "en": "Black_Death"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古治世",
+              "en": "Pax Mongolica"
+            },
+            "wiki": {
+              "zh": "蒙古治世",
+              "en": "Pax_Mongolica"
+            }
+          },
+          {
+            "label": {
+              "zh": "義大利文藝復興前夜",
+              "en": "Italian Renaissance"
+            },
+            "wiki": {
+              "zh": "義大利文藝復興",
+              "en": "Italian_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "人文主義之父佩脫拉克抒情詩",
+              "en": "Petrarch"
+            },
+            "wiki": {
+              "zh": "弗朗切斯科·彼特拉克",
+              "en": "Petrarch"
+            }
+          },
+          {
+            "label": {
+              "zh": "喬托繪畫開啟文藝復興透視美學",
+              "en": "Giotto"
+            },
+            "wiki": {
+              "zh": "喬托·迪·邦多內",
+              "en": "Giotto"
+            }
+          },
+          {
+            "label": {
+              "zh": "鼠疫耶爾森氏菌",
+              "en": "Yersinia pestis"
+            },
+            "wiki": {
+              "zh": "鼠疫耶爾森菌",
+              "en": "Yersinia_pestis"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次鼠疫大流行",
+              "en": "second plague pandemic"
+            },
+            "wiki": {
+              "zh": "第二次鼠疫大流行",
+              "en": "Second_plague_pandemic"
+            }
+          },
+          {
+            "label": {
+              "zh": "腺鼠疫",
+              "en": "bubonic plague"
+            },
+            "wiki": {
+              "zh": "腺鼠疫",
+              "en": "Bubonic_plague"
+            }
+          },
+          {
+            "label": {
+              "zh": "鼠疫",
+              "en": "plague"
+            },
+            "wiki": {
+              "zh": "鼠疫",
+              "en": "Plague_(disease)"
+            }
+          },
+          {
+            "label": {
+              "zh": "瘟疫醫生",
+              "en": "plague doctor"
+            },
+            "wiki": {
+              "zh": "瘟疫醫生",
+              "en": "Plague_doctor"
+            }
+          },
+          {
+            "label": {
+              "zh": "查士丁尼大瘟疫",
+              "en": "Plague of Justinian"
+            },
+            "wiki": {
+              "zh": "查士丁尼大瘟疫",
+              "en": "Plague_of_Justinian"
+            }
+          },
+          {
+            "label": {
+              "zh": "倫敦大瘟疫",
+              "en": "Great Plague of London"
+            },
+            "wiki": {
+              "zh": "倫敦大瘟疫",
+              "en": "Great_Plague_of_London"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三次鼠疫大流行",
+              "en": "third plague pandemic"
+            },
+            "wiki": {
+              "zh": "第三次鼠疫大流行",
+              "en": "Third_plague_pandemic"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華三世",
+            "en": "Edward III of England"
+          },
+          "wiki": {
+            "zh": "爱德华三世",
+            "en": "Edward_III_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "懿璘質班",
+            "en": "Rinchinbal Khan"
+          },
+          "wiki": {
+            "zh": "元宁宗",
+            "en": "Rinchinbal_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "燕鐵木兒",
+            "en": "El Temür"
+          },
+          "wiki": {
+            "zh": "燕鐵木兒",
+            "en": "El_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "佩脫拉克",
+            "en": "Petrarch"
+          },
+          "wiki": {
+            "zh": "佩脫拉克",
+            "en": "Petrarch"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "伯顏",
+            "en": "Bayan of the Baarin"
+          },
+          "wiki": {
+            "zh": "伯顏_(八鄰部)",
+            "en": "Bayan_of_the_Baarin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "倪瓚",
+            "en": "Ni Zan"
+          },
+          "wiki": {
+            "zh": "倪瓚",
+            "en": "Ni_Zan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "喬托",
+            "en": "Giotto"
+          },
+          "wiki": {
+            "zh": "喬托",
+            "en": "Giotto"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "寧宗為元代在位時間最短的皇帝。",
+        "en": "Ningzong had the briefest reign among Yuan emperors."
+      },
+      "impact": {
+        "zh": "七歲登基僅五十三日病逝，凸顯元代中後期皇位更迭頻密與權臣專政的嚴重失衡。",
+        "en": "Died 53 days after ascending at age seven, highlighting the acute instability of late Yuan succession."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "哈拉和林",
+            "en": "Karakorum"
+          },
+          "wiki": {
+            "zh": "哈拉和林",
+            "en": "Karakorum"
+          },
+          "lat": 47.1975,
+          "lng": 102.8238
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-7",
+        "dd-yuan-9",
+        "dd-yuan-1"
+      ]
+    },
+    {
+      "id": "dd-yuan-11",
+      "sortYear": 1333,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "1333–1368 CE",
+        "en": "1333–1368 CE"
+      },
+      "dynasty": {
+        "zh": "元惠宗／元順帝 妥懽帖睦爾",
+        "en": "Toghon Temür (Emperor Huizong / Shun of Yuan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "元順帝",
+          "en": "Toghon Temür"
+        },
+        "wiki": {
+          "zh": "元惠宗",
+          "en": "Toghon_Temür"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "脫脫變法與修宋遼金三史、紅巾軍起義與北遁草原（北元）",
+          "en": "Three Dynastic Histories, Red Turban Rebellion & Retreat to Mongolia (1368)"
+        },
+        "detail": {
+          "zh": "在位三十五年為元最久，任脫脫主持修成《宋史》《遼史》《金史》並治黃河；惟黑死病般的災荒與濫發紙幣激發紅巾軍大起義，1368 CE 徐達北伐逼近大都，順帝北逃草原延續「北元」。",
+          "en": "Yuan's longest-reigning emperor; oversaw the Song, Liao, and Jin histories, but floods, inflation, and the Red Turban Rebellion drove him north to Mongolia in 1368 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "紅巾軍起義",
+              "en": "Red Turban Rebellions"
+            },
+            "wiki": {
+              "zh": "紅巾軍起義",
+              "en": "Red_Turban_Rebellions"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋遼金三史",
+              "en": "Twenty-Four Histories"
+            },
+            "wiki": {
+              "zh": "二十四史",
+              "en": "Twenty-Four_Histories"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "脫脫更化",
+              "en": "Toqto'a"
+            },
+            "wiki": {
+              "zh": "脱脱_(消歧义)",
+              "en": "Toqto'a"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝",
+              "en": "Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝",
+              "en": "Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃公望倪瓚吳鎮王蒙元四家",
+              "en": "Four Masters of the Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元四家",
+              "en": "Four_Masters_of_the_Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "白蓮教",
+              "en": "White Lotus"
+            },
+            "wiki": {
+              "zh": "白蓮教",
+              "en": "White_Lotus_Societies"
+            }
+          },
+          {
+            "label": {
+              "zh": "琵琶記",
+              "en": "The Tale of the Pipa"
+            },
+            "wiki": {
+              "zh": "琵琶記",
+              "en": "Tale_of_the_Pipa"
+            }
+          },
+          {
+            "label": {
+              "zh": "賈魯治河",
+              "en": "Yellow River"
+            },
+            "wiki": {
+              "zh": "黃河",
+              "en": "Yellow_River"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英法百年戰爭爆發（1337）與歐洲黑死病大瘟疫（1347–1351）",
+          "en": "Hundred Years' War (1337) & Black Death in Europe (1347–1351)"
+        },
+        "detail": {
+          "zh": "黑死病奪走歐洲逾三分之一人口，同期元末華北亦連年爆發嚴重鼠疫與饑荒。",
+          "en": "The Black Death killed over a third of Europe's population alongside severe epidemics and famines in late-Yuan China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "黑死病",
+              "en": "Black Death"
+            },
+            "wiki": {
+              "zh": "黑死病",
+              "en": "Black_Death"
+            }
+          },
+          {
+            "label": {
+              "zh": "英法百年戰爭",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "英法百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "克雷西戰役",
+              "en": "Battle of Crécy"
+            },
+            "wiki": {
+              "zh": "克雷西之戰",
+              "en": "Battle_of_Crécy"
+            }
+          },
+          {
+            "label": {
+              "zh": "薄伽丘十日談文藝復興世俗文學",
+              "en": "The Decameron"
+            },
+            "wiki": {
+              "zh": "十日談",
+              "en": "The_Decameron"
+            }
+          },
+          {
+            "label": {
+              "zh": "薄伽丘",
+              "en": "Giovanni Boccaccio"
+            },
+            "wiki": {
+              "zh": "乔万尼·薄伽丘",
+              "en": "Giovanni_Boccaccio"
+            }
+          },
+          {
+            "label": {
+              "zh": "科什雷勒之戰",
+              "en": "Battle of Cocherel"
+            },
+            "wiki": {
+              "zh": "科什雷勒之戰",
+              "en": "Battle_of_Cocherel"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國—法國關係",
+              "en": "France–United Kingdom relations"
+            },
+            "wiki": {
+              "zh": "英國—法國關係",
+              "en": "France–United_Kingdom_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "韋爾訥伊戰役",
+              "en": "Battle of Verneuil"
+            },
+            "wiki": {
+              "zh": "韦尔讷伊战役",
+              "en": "Battle_of_Verneuil"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘭斯戰役",
+              "en": "Reims Campaign"
+            },
+            "wiki": {
+              "zh": "蘭斯戰役_(1359—1360年)",
+              "en": "Reims_campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧爾良之圍",
+              "en": "Siege of Orléans"
+            },
+            "wiki": {
+              "zh": "奥尔良之围",
+              "en": "Siege_of_Orléans_(1428–1429)"
+            }
+          },
+          {
+            "label": {
+              "zh": "腺鼠疫",
+              "en": "bubonic plague"
+            },
+            "wiki": {
+              "zh": "腺鼠疫",
+              "en": "Bubonic_plague"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元明宗",
+            "en": "Khutughtu Khan"
+          },
+          "wiki": {
+            "zh": "元明宗",
+            "en": "Khutughtu_Khan_Kusala"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "妥懽貼睦爾",
+            "en": "Toghon Temür"
+          },
+          "wiki": {
+            "zh": "元順帝",
+            "en": "Toghon_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華三世",
+            "en": "Edward III of England"
+          },
+          "wiki": {
+            "zh": "爱德华三世",
+            "en": "Edward_III_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛猷識理達臘",
+            "en": "Biligtü Khan Ayushiridara"
+          },
+          "wiki": {
+            "zh": "愛猷識理達臘",
+            "en": "Biligtü_Khan_Ayushiridara"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱元璋",
+            "en": "Hongwu Emperor"
+          },
+          "wiki": {
+            "zh": "朱元璋",
+            "en": "Hongwu_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal Khan Tögüs Temür"
+          },
+          "wiki": {
+            "zh": "脫古思帖木兒",
+            "en": "Uskhal_Khan_Tögüs_Temür"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "賈魯",
+            "en": "Jia Lu"
+          },
+          "wiki": {
+            "zh": "賈魯",
+            "en": "Jia_Lu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "喬萬尼·薄伽丘",
+            "en": "Giovanni Boccaccio"
+          },
+          "wiki": {
+            "zh": "乔万尼·薄伽丘",
+            "en": "Giovanni_Boccaccio"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "脫脫",
+            "en": "Toqto'a"
+          },
+          "wiki": {
+            "zh": "脫脫",
+            "en": "Toqto'a_(Yuan_dynasty)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "張士誠",
+            "en": "Zhang Shicheng"
+          },
+          "wiki": {
+            "zh": "張士誠",
+            "en": "Zhang_Shicheng"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "擴廓帖木兒",
+            "en": "Köke Temür"
+          },
+          "wiki": {
+            "zh": "擴廓帖木兒",
+            "en": "Köke_Temür"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "順帝退出中原後，明朝建立開啟漢人王朝最後近三百年大一統。",
+        "en": "His 1368 retreat ended Yuan rule in China proper while Northern Yuan persisted on the steppe."
+      },
+      "impact": {
+        "zh": "脫脫主持編修《宋史》《遼史》《金史》三史並治河，但紙鈔崩潰與小冰期饑荒引爆紅巾軍起義，1368 年北遁草原建立北元，終結蒙古對中原近百年統治。",
+        "en": "Oversaw compilation of the Song, Liao, and Jin histories, yet hyperinflation and Red Turban uprisings drove him north to the steppe in 1368 CE."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "元上都（今內蒙古正藍旗）",
+            "en": "Shangdu / Xanadu (modern Zhenglan Banner, Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "元上都",
+            "en": "Shangdu"
+          },
+          "lat": 42.3597,
+          "lng": 116.1856
+        },
+        {
+          "name": {
+            "zh": "科什雷勒之戰",
+            "en": "Battle of Cocherel"
+          },
+          "wiki": {
+            "zh": "科什雷勒之戰",
+            "en": "Battle_of_Cocherel"
+          },
+          "lat": 49.059,
+          "lng": 1.342
+        },
+        {
+          "name": {
+            "zh": "韋爾訥伊戰役",
+            "en": "Battle of Verneuil"
+          },
+          "wiki": {
+            "zh": "韦尔讷伊战役",
+            "en": "Battle_of_Verneuil"
+          },
+          "lat": 48.755,
+          "lng": 0.94
+        }
+      ],
+      "relatedIds": [
+        "p5-9",
+        "dd-yuan-9",
+        "dd-yuan-10"
+      ]
+    },
+    {
+      "id": "dd-yuan-18",
+      "sortYear": 1340,
+      "categories": [
+        "religion",
+        "culture",
+        "politics"
+      ],
+      "year": {
+        "zh": "約 1340 年",
+        "en": "c. 1340 CE"
+      },
+      "dynasty": {
+        "zh": "元朝（宗教多元與八思巴文）",
+        "en": "Yuan Dynasty (Religious Pluralism & 'Phags-pa Script)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "八思巴",
+          "en": "Drogön Chögyal Phagpa"
+        },
+        "wiki": {
+          "zh": "八思巴",
+          "en": "Drogön_Chögyal_Phagpa"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "宣政院、八思巴文與多宗教共存格局",
+          "en": "Bureau of Buddhist & Tibetan Affairs, 'Phags-pa Script & Pluralism"
+        },
+        "detail": {
+          "zh": "元朝設宣政院統轄全國佛教與吐蕃政教事務，並命帝師八思巴創製拼寫蒙、漢、藏語的方形八思巴字；朝廷對藏傳佛教、道教全真派、伊斯蘭教（回回）、景教（也里可溫）與羅馬天主教皆採免稅並存政策。",
+          "en": "The Yuan established the Bureau of Buddhist and Tibetan Affairs (Xuanzheng Yuan) to govern Tibet and Buddhist institutions, commissioning Imperial Preceptor Phagpa to design the square 'Phags-pa alphabet for Mongol, Chinese, and Tibetan. The court granted tax exemptions across Tibetan Buddhism, Quanzhen Daoism, Islam, Nestorianism, and Roman Catholicism."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "宣政院",
+              "en": "Bureau of Buddhist and Tibetan Affairs"
+            },
+            "wiki": {
+              "zh": "宣政院",
+              "en": "Bureau_of_Buddhist_and_Tibetan_Affairs"
+            }
+          },
+          {
+            "label": {
+              "zh": "八思巴文",
+              "en": "'Phags-pa script"
+            },
+            "wiki": {
+              "zh": "八思巴字母",
+              "en": "ʼPhags-pa_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "八思巴",
+              "en": "Drogön Chögyal Phagpa"
+            },
+            "wiki": {
+              "zh": "八思巴",
+              "en": "Drogön_Chögyal_Phagpa"
+            }
+          },
+          {
+            "label": {
+              "zh": "也里可溫",
+              "en": "Christianity among the Mongols"
+            },
+            "wiki": {
+              "zh": "也里可溫教",
+              "en": "Christianity_among_the_Mongols"
+            }
+          },
+          {
+            "label": {
+              "zh": "孟高維諾",
+              "en": "John of Montecorvino"
+            },
+            "wiki": {
+              "zh": "若望·孟高维诺",
+              "en": "John_of_Montecorvino"
+            }
+          },
+          {
+            "label": {
+              "zh": "全真道",
+              "en": "Quanzhen School"
+            },
+            "wiki": {
+              "zh": "全真道",
+              "en": "Quanzhen_School"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "西歐（亞維農）／歐洲思想",
+          "en": "Western Europe (Avignon) / Scholasticism"
+        },
+        "title": {
+          "zh": "亞維農教廷與「奧卡姆剃刀」經院哲學轉折",
+          "en": "Avignon Papacy & William of Ockham's Razor"
+        },
+        "detail": {
+          "zh": "與元大都的跨宗教寬容並行，天主教教廷遷駐法國亞維農（1309–1377）；英國方濟各會士奧卡姆的威廉提出「奧卡姆剃刀」與唯名論，推動歐洲哲學從神學走向經驗觀察。",
+          "en": "While Yuan Khanbaliq hosted Catholic archbishops, mosques, and Tibetan lamas, the Catholic Papacy sat in Avignon (1309–1377), and English Franciscan William of Ockham formulated Ockham's Razor and nominalism, nudging European thought toward empiricism."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "亞維農教廷",
+              "en": "Avignon Papacy"
+            },
+            "wiki": {
+              "zh": "亞維農教廷",
+              "en": "Avignon_Papacy"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧卡姆的威廉",
+              "en": "William of Ockham"
+            },
+            "wiki": {
+              "zh": "奥卡姆的威廉",
+              "en": "William_of_Ockham"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧卡姆剃刀",
+              "en": "Ockham's razor"
+            },
+            "wiki": {
+              "zh": "奧卡姆剃刀",
+              "en": "Occam's_razor"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "八思巴",
+            "en": "Drogön Chögyal Phagpa"
+          },
+          "wiki": {
+            "zh": "八思巴",
+            "en": "Drogön_Chögyal_Phagpa"
+          },
+          "role": "religion"
+        },
+        {
+          "label": {
+            "zh": "孟高維諾",
+            "en": "John of Montecorvino"
+          },
+          "wiki": {
+            "zh": "若望·孟高维诺",
+            "en": "John_of_Montecorvino"
+          },
+          "role": "religion"
+        },
+        {
+          "label": {
+            "zh": "奧卡姆的威廉",
+            "en": "William of Ockham"
+          },
+          "wiki": {
+            "zh": "奥卡姆的威廉",
+            "en": "William_of_Ockham"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "北京居庸關雲台（1345 年）六體刻石並刻梵、藏、八思巴、回鶻、西夏與漢六種文字；泉州發現大量元代基督教、伊斯蘭教與印度教石刻墓碑。",
+        "en": "The 1345 Cloud Platform at Juyongguan Pass preserves hexaglot inscriptions in Sanskrit, Tibetan, 'Phags-pa, Uyghur, Tangut, and Chinese; Quanzhou preserves medieval Christian, Islamic, and Hindu tombstones."
+      },
+      "impact": {
+        "zh": "元朝將吐蕃正式納入中央政教管轄體系，而泉州與大都的跨宗教交流為明清中外文化接觸埋下伏筆。",
+        "en": "Yuan rule formally integrated Tibet into central imperial administration, while its cosmopolitan religious tolerance left lasting architectural and epigraphic legacies."
+      },
+      "primaryQuote": {
+        "zh": "「凡諸教門，皆令祝延聖壽，免其差役。」——元代聖旨碑通行套語",
+        "en": "\"Let all religious orders pray for the Emperor's longevity, and be exempted from corvée and taxation.\" — Standard Yuan imperial edict formula"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "居庸關雲台（今北京昌平）",
+            "en": "Cloud Platform at Juyongguan (Beijing)"
+          },
+          "lat": 40.2892,
+          "lng": 116.0681,
+          "wiki": {
+            "zh": "居庸关云台",
+            "en": "Cloud_Platform_at_Juyong_Pass"
+          }
+        },
+        {
+          "name": {
+            "zh": "亞維農（今法國）",
+            "en": "Avignon (modern France)"
+          },
+          "lat": 43.9493,
+          "lng": 4.8055,
+          "wiki": {
+            "zh": "亞維農",
+            "en": "Avignon"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-1",
+        "dd-yuan-11",
+        "p5-7"
+      ]
+    }
+  ]
+}

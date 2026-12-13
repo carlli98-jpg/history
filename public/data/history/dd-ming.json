@@ -1,0 +1,6577 @@
+{
+  "entries": [
+    {
+      "id": "dd-ming-1",
+      "sortYear": 1368,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1368–1398 年",
+        "en": "1368–1398 CE"
+      },
+      "dynasty": {
+        "zh": "明太祖 朱元璋（洪武）",
+        "en": "Hongwu Emperor (Zhu Yuanzhang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明太祖",
+          "en": "Hongwu Emperor"
+        },
+        "wiki": {
+          "zh": "明太祖",
+          "en": "Hongwu_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "驅逐元廷、廢除宰相與《大明律》",
+          "en": "Founding of Ming & Abolition of the Chancellery"
+        },
+        "detail": {
+          "zh": "推翻元朝定都南京，胡惟庸案後永久廢除宰相制度，皇帝直接統領六部並推行里甲制、衛所制與海禁。",
+          "en": "Drove the Yuan northward, established Nanjing as capital, and abolished the Grand Chancellor post to centralize imperial authority."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "洪武之治",
+              "en": "Hongwu reign"
+            },
+            "wiki": {
+              "zh": "洪武之治",
+              "en": "Reforms_of_the_Hongwu_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "大明律",
+              "en": "Great Ming Code"
+            },
+            "wiki": {
+              "zh": "大明律",
+              "en": "Great_Ming_Code"
+            }
+          },
+          {
+            "label": {
+              "zh": "廢除丞相",
+              "en": "Chancellor of China"
+            },
+            "wiki": {
+              "zh": "宰相",
+              "en": "Chancellor_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "衛所制",
+              "en": "Weisuo system"
+            },
+            "wiki": {
+              "zh": "衛所制",
+              "en": "Weisuo_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "里甲制度與黃冊魚鱗圖冊",
+              "en": "Yellow Registers"
+            },
+            "wiki": {
+              "zh": "黃冊",
+              "en": "Yellow_Registers"
+            }
+          },
+          {
+            "label": {
+              "zh": "錦衣衛特務機構設立",
+              "en": "Embroidered Uniform Guard"
+            },
+            "wiki": {
+              "zh": "錦衣衛指揮使司",
+              "en": "Embroidered_Uniform_Guard"
+            }
+          },
+          {
+            "label": {
+              "zh": "朱元璋",
+              "en": "Hongwu Emperor"
+            },
+            "wiki": {
+              "zh": "朱元璋",
+              "en": "Hongwu_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "海禁政策與朝貢貿易",
+              "en": "Haijin"
+            },
+            "wiki": {
+              "zh": "海禁",
+              "en": "Haijin"
+            }
+          },
+          {
+            "label": {
+              "zh": "里甲制",
+              "en": "Lijia"
+            },
+            "wiki": {
+              "zh": "里甲",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "水滸傳",
+              "en": "Water Margin"
+            },
+            "wiki": {
+              "zh": "水滸傳",
+              "en": "Water_Margin"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國演義",
+              "en": "Romance of the Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "三國演義",
+              "en": "Romance_of_the_Three_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "明初四大案",
+              "en": "Four Major Cases of the early Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明初四大案",
+              "en": "Four_Major_Cases_of_the_early_Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝政治",
+              "en": "Government of the Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝政治",
+              "en": "Government_of_the_Ming_dynasty"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／中亞",
+          "en": "Europe / Central Asia"
+        },
+        "title": {
+          "zh": "百年戰爭持續與帖木兒帝國崛起",
+          "en": "Hundred Years' War & Timurid Empire"
+        },
+        "detail": {
+          "zh": "英法百年戰爭進入相持階段；中亞帖木兒建立橫跨波斯與河中地區的龐大帝國。",
+          "en": "England and France fought the Hundred Years' War while Timur forged a vast empire across Persia and Central Asia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "帖木兒帝國",
+              "en": "Timurid Empire"
+            },
+            "wiki": {
+              "zh": "帖木兒帝國",
+              "en": "Timurid_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "英法百年戰爭",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "英法百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "文藝復興",
+              "en": "Renaissance"
+            },
+            "wiki": {
+              "zh": "文藝復興",
+              "en": "Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒馬爾罕帖木兒文藝復興建築",
+              "en": "Timurid Renaissance"
+            },
+            "wiki": {
+              "zh": "帖木兒文藝復興",
+              "en": "Timurid_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國瓦特·泰勒農民起義 (1381)",
+              "en": "Peasants' Revolt"
+            },
+            "wiki": {
+              "zh": "瓦特·泰勒农民起义",
+              "en": "Peasants'_Revolt"
+            }
+          },
+          {
+            "label": {
+              "zh": "喬叟坎特伯雷故事集",
+              "en": "Geoffrey Chaucer"
+            },
+            "wiki": {
+              "zh": "杰弗里·乔叟",
+              "en": "Geoffrey_Chaucer"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒馬爾罕",
+              "en": "Samarkand"
+            },
+            "wiki": {
+              "zh": "撒馬爾罕",
+              "en": "Samarkand"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman dynasty"
+            },
+            "wiki": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "詹達爾侯國",
+              "en": "Candar dynasty"
+            },
+            "wiki": {
+              "zh": "詹達爾侯國",
+              "en": "Candar_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡拉曼侯國",
+              "en": "Karamanids"
+            },
+            "wiki": {
+              "zh": "卡拉曼侯國",
+              "en": "Karamanids"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "巴耶濟德一世",
+            "en": "Bayezid I"
+          },
+          "wiki": {
+            "zh": "巴耶济德一世",
+            "en": "Bayezid_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "巴耶濟德帕夏",
+            "en": "Bayezid Pasha"
+          },
+          "wiki": {
+            "zh": "巴耶济德帕夏",
+            "en": "Bayezid_Pasha"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "徐達",
+            "en": "Xu Da"
+          },
+          "wiki": {
+            "zh": "徐達",
+            "en": "Xu_Da"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "方國珍",
+            "en": "Fang Guozhen"
+          },
+          "wiki": {
+            "zh": "方國珍",
+            "en": "Fang_Guozhen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱元璋",
+            "en": "Hongwu Emperor"
+          },
+          "wiki": {
+            "zh": "朱元璋",
+            "en": "Hongwu_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "脫脫迷失",
+            "en": "Tokhtamysh"
+          },
+          "wiki": {
+            "zh": "脫脫迷失",
+            "en": "Tokhtamysh"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "傑弗里·喬叟",
+            "en": "Geoffrey Chaucer"
+          },
+          "wiki": {
+            "zh": "杰弗里·乔叟",
+            "en": "Geoffrey_Chaucer"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "宋濂",
+            "en": "Song Lian"
+          },
+          "wiki": {
+            "zh": "宋濂",
+            "en": "Song_Lian"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "劉伯溫",
+            "en": "Liu Bowen"
+          },
+          "wiki": {
+            "zh": "劉伯溫",
+            "en": "Liu_Bowen"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "帖木兒",
+            "en": "Timur"
+          },
+          "wiki": {
+            "zh": "帖木兒",
+            "en": "Timur"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "常遇春",
+            "en": "Chang Yuchun"
+          },
+          "wiki": {
+            "zh": "常遇春",
+            "en": "Chang_Yuchun"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "廢相制度使明清皇權高度集中，亦促成日後內閣大學士與司禮監的權力博弈。",
+        "en": "Abolishing the chancellery concentrated autocratic power and later gave rise to the Grand Secretariat."
+      },
+      "impact": {
+        "zh": "推翻元朝建立大明、廢除延續千餘年的宰相制度由皇帝直轄六部，並頒布《大明律》與衛所黃冊制度，將中國皇權專制推至歷史新高度。",
+        "en": "Overthrew Yuan to found Ming, abolished the prime ministership after a millennium so emperors ruled the Six Ministries directly, and codified the Great Ming Code."
+      },
+      "primaryQuote": {
+        "zh": "「以後嗣君，其毋得議置丞相。臣下有奏請設立者，論以極刑。」",
+        "en": "\"Future sovereigns shall never propose reinstating the Chancellor; any official who petitions to do so shall suffer the extreme penalty.\"",
+        "source": {
+          "zh": "《皇明祖訓・首章》",
+          "en": "Ancestral Injunctions of the Ming (Huang Ming Zuxun)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "應天府／南京（今江蘇南京）",
+            "en": "Yingtian / Nanjing (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "卡拉曼侯國",
+            "en": "Karamanids"
+          },
+          "wiki": {
+            "zh": "卡拉曼侯國",
+            "en": "Karamanids"
+          },
+          "lat": 36.6333,
+          "lng": 32.8833
+        }
+      ],
+      "relatedIds": [
+        "p6-11",
+        "p6-12",
+        "dd-yuan-11"
+      ]
+    },
+    {
+      "id": "dd-ming-2",
+      "sortYear": 1398,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1398–1402 年",
+        "en": "1398–1402 CE"
+      },
+      "dynasty": {
+        "zh": "明惠宗・建文帝 朱允炆（建文）",
+        "en": "Jianwen Emperor (Zhu Yunwen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明惠宗",
+          "en": "Jianwen Emperor"
+        },
+        "wiki": {
+          "zh": "明惠宗",
+          "en": "Jianwen_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "削藩引發「靖難之役」與宮火失蹤之謎",
+          "en": "Jingnan Campaign & Mysterious Disappearance"
+        },
+        "detail": {
+          "zh": "皇太孫即位推行仁政並急於削奪諸叔兵權，激起燕王朱棣起兵「靖難」；1402 年南京城破宮中起火，建文帝生死成千古懸案。",
+          "en": "Moved swiftly to strip his powerful uncles of military fiefs, triggering Prince of Yan Zhu Di's Jingnan civil war; vanished in the 1402 Nanjing palace fire."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "靖難之役",
+              "en": "Jingnan campaign"
+            },
+            "wiki": {
+              "zh": "靖難之役",
+              "en": "Jingnan_campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "削藩",
+              "en": "Jianwen Emperor"
+            },
+            "wiki": {
+              "zh": "削藩",
+              "en": "Jianwen_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝",
+              "en": "Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝",
+              "en": "Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "方孝孺誅十族事件",
+              "en": "Fang Xiaoru"
+            },
+            "wiki": {
+              "zh": "方孝孺",
+              "en": "Fang_Xiaoru"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東",
+          "en": "Middle East"
+        },
+        "title": {
+          "zh": "安卡拉戰役（1402 年）帖木兒大破奧斯曼",
+          "en": "Battle of Ankara (1402)"
+        },
+        "detail": {
+          "zh": "帖木兒於安卡拉生擒奧斯曼蘇丹巴耶濟德一世，推遲拜占庭滅亡半個世紀。",
+          "en": "Timur captured Ottoman Sultan Bayezid I at Ankara, delaying Constantinople's fall by 50 years."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "安卡拉戰役",
+              "en": "Battle of Ankara"
+            },
+            "wiki": {
+              "zh": "安卡拉之战",
+              "en": "Battle_of_Ankara"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼空位期",
+              "en": "Ottoman Interregnum"
+            },
+            "wiki": {
+              "zh": "鄂圖曼帝國大空位期",
+              "en": "Ottoman_Interregnum"
+            }
+          },
+          {
+            "label": {
+              "zh": "帖木兒帝國",
+              "en": "Timurid Empire"
+            },
+            "wiki": {
+              "zh": "帖木兒帝國",
+              "en": "Timurid_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "帖木兒東征明朝途中病逝",
+              "en": "Timur"
+            },
+            "wiki": {
+              "zh": "帖木兒",
+              "en": "Timur"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊本·赫勒敦歷史緒論社會學先驅",
+              "en": "Ibn Khaldun"
+            },
+            "wiki": {
+              "zh": "伊本·赫勒敦",
+              "en": "Ibn_Khaldun"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman dynasty"
+            },
+            "wiki": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "希瓦汗國",
+              "en": "Khanate of Khiva"
+            },
+            "wiki": {
+              "zh": "希瓦汗國",
+              "en": "Khanate_of_Khiva"
+            }
+          },
+          {
+            "label": {
+              "zh": "奇爾奇克河戰役",
+              "en": "Battle of the Chirciq River"
+            },
+            "wiki": {
+              "zh": "奇爾奇克河戰役",
+              "en": "Battle_of_the_Chirciq_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "帖木兒王朝",
+              "en": "Timurid dynasty"
+            },
+            "wiki": {
+              "zh": "帖木儿王朝",
+              "en": "Timurid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "莫扎法爾王朝",
+              "en": "Muzaffarids of Iran"
+            },
+            "wiki": {
+              "zh": "莫扎法爾王朝",
+              "en": "Muzaffarids_(Iran)"
+            }
+          },
+          {
+            "label": {
+              "zh": "昔班王朝",
+              "en": "Shaybanids"
+            },
+            "wiki": {
+              "zh": "昔班王朝",
+              "en": "Shaybanids"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "巴耶濟德一世",
+            "en": "Bayezid I"
+          },
+          "wiki": {
+            "zh": "巴耶济德一世",
+            "en": "Bayezid_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "建文帝",
+            "en": "Jianwen Emperor"
+          },
+          "wiki": {
+            "zh": "建文帝",
+            "en": "Jianwen_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "明成祖",
+            "en": "Yongle Emperor"
+          },
+          "wiki": {
+            "zh": "明成祖",
+            "en": "Yongle_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱允炆",
+            "en": "Jianwen Emperor"
+          },
+          "wiki": {
+            "zh": "朱允炆",
+            "en": "Jianwen_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱棣",
+            "en": "Yongle Emperor"
+          },
+          "wiki": {
+            "zh": "朱棣",
+            "en": "Yongle_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鐵鉉",
+            "en": "Tie Xuan"
+          },
+          "wiki": {
+            "zh": "鐵鉉",
+            "en": "Tie_Xuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "黃子澄",
+            "en": "Huang Zicheng"
+          },
+          "wiki": {
+            "zh": "黃子澄",
+            "en": "Huang_Zicheng"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "齊泰",
+            "en": "Qi Tai"
+          },
+          "wiki": {
+            "zh": "齊泰",
+            "en": "Qi_Tai"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伊本·赫勒敦",
+            "en": "Ibn Khaldun"
+          },
+          "wiki": {
+            "zh": "伊本·赫勒敦",
+            "en": "Ibn_Khaldun"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "方孝孺",
+            "en": "Fang Xiaoru"
+          },
+          "wiki": {
+            "zh": "方孝孺",
+            "en": "Fang_Xiaoru"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "朱棣奪位後一度革除建文年號，直至明神宗萬曆年間始恢復其年號與廟號。",
+        "en": "His reign era was erased by Yongle and officially restored only nearly two centuries later."
+      },
+      "impact": {
+        "zh": "急於削藩引發燕王朱棣「靖難之役」，南京城破後下落成謎，直接改寫明代定都北京與軍政重心北移的歷史走向。",
+        "en": "Aggressive princely reductions provoked his uncle Zhu Di's Jingnan Rebellion; his mysterious disappearance upon Nanjing's fall reshaped Ming history."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "應天府／南京（今江蘇南京）",
+            "en": "Yingtian / Nanjing (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "希瓦汗國",
+            "en": "Khanate of Khiva"
+          },
+          "wiki": {
+            "zh": "希瓦汗國",
+            "en": "Khanate_of_Khiva"
+          },
+          "lat": 41.3783,
+          "lng": 60.3639
+        }
+      ],
+      "relatedIds": [
+        "dd-ming-3",
+        "p6-12",
+        "p6-26"
+      ]
+    },
+    {
+      "id": "dd-ming-3",
+      "sortYear": 1402,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "culture",
+        "science",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1402–1424 年",
+        "en": "1402–1424 CE"
+      },
+      "dynasty": {
+        "zh": "明成祖 朱棣（永樂）",
+        "en": "Yongle Emperor (Zhu Di)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明成祖",
+          "en": "Yongle Emperor"
+        },
+        "wiki": {
+          "zh": "明成祖",
+          "en": "Yongle_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "遷都北京建紫禁城、鄭和下西洋與《永樂大典》",
+          "en": "Forbidden City, Zheng He's Voyages & Yongle Encyclopedia"
+        },
+        "detail": {
+          "zh": "靖難奪位後營建北京紫禁城並於 1421 年正式遷都；設內閣、派鄭和六下西洋遠抵東非、編纂《永樂大典》並五度親征漠北。",
+          "en": "Built Beijing's Forbidden City and moved the capital north (1421), dispatched Zheng He's treasure fleets to East Africa, and compiled the Yongle Encyclopedia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "鄭和下西洋",
+              "en": "Ming treasure voyages"
+            },
+            "wiki": {
+              "zh": "鄭和下西洋",
+              "en": "Ming_treasure_voyages"
+            }
+          },
+          {
+            "label": {
+              "zh": "永樂大典",
+              "en": "Yongle Encyclopedia"
+            },
+            "wiki": {
+              "zh": "永樂大典",
+              "en": "Yongle_Encyclopedia"
+            }
+          },
+          {
+            "label": {
+              "zh": "紫禁城",
+              "en": "Forbidden City"
+            },
+            "wiki": {
+              "zh": "紫禁城",
+              "en": "Forbidden_City"
+            }
+          },
+          {
+            "label": {
+              "zh": "明成祖遷都北京",
+              "en": "Beijing"
+            },
+            "wiki": {
+              "zh": "北京市",
+              "en": "Beijing"
+            }
+          },
+          {
+            "label": {
+              "zh": "明成祖",
+              "en": "Yongle Emperor"
+            },
+            "wiki": {
+              "zh": "明成祖",
+              "en": "Yongle_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "五次親征漠北與武當山道觀群",
+              "en": "Wudang Mountains"
+            },
+            "wiki": {
+              "zh": "武當山",
+              "en": "Wudang_Mountains"
+            }
+          },
+          {
+            "label": {
+              "zh": "天壇",
+              "en": "Temple of Heaven"
+            },
+            "wiki": {
+              "zh": "天壇",
+              "en": "Temple_of_Heaven"
+            }
+          },
+          {
+            "label": {
+              "zh": "明十三陵",
+              "en": "Ming tombs"
+            },
+            "wiki": {
+              "zh": "明十三陵",
+              "en": "Ming_tombs"
+            }
+          },
+          {
+            "label": {
+              "zh": "靖難之役",
+              "en": "Jingnan Campaign"
+            },
+            "wiki": {
+              "zh": "靖難之役",
+              "en": "Jingnan_campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "永樂",
+              "en": "Yongle"
+            },
+            "wiki": {
+              "zh": "永樂",
+              "en": "Yongle_era"
+            }
+          },
+          {
+            "label": {
+              "zh": "明故宮",
+              "en": "Ming Palace"
+            },
+            "wiki": {
+              "zh": "明故宮",
+              "en": "Ming_Palace"
+            }
+          },
+          {
+            "label": {
+              "zh": "明長陵",
+              "en": "Changling Mausoleum (Ming dynasty)"
+            },
+            "wiki": {
+              "zh": "明長陵",
+              "en": "Chang_mausoleum"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英法阿金庫爾戰役（1415）與葡萄牙佔休達開啟大航海",
+          "en": "Battle of Agincourt (1415) & Portuguese Expansion"
+        },
+        "detail": {
+          "zh": "葡萄牙 1415 年攻克北非休達，歐洲大航海時代序幕拉開。",
+          "en": "Portugal's 1415 capture of Ceuta marked the start of Europe's Age of Discovery."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "阿金庫爾戰役",
+              "en": "Battle of Agincourt"
+            },
+            "wiki": {
+              "zh": "阿金庫爾戰役",
+              "en": "Battle_of_Agincourt"
+            }
+          },
+          {
+            "label": {
+              "zh": "休達征服",
+              "en": "Conquest of Ceuta"
+            },
+            "wiki": {
+              "zh": "休達旗幟",
+              "en": "Flag_of_Ceuta"
+            }
+          },
+          {
+            "label": {
+              "zh": "大航海時代",
+              "en": "Age of Discovery"
+            },
+            "wiki": {
+              "zh": "大航海時代",
+              "en": "Age_of_Discovery"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡萄牙航海家恩里克王子啟動大西洋探險",
+              "en": "Prince Henry the Navigator"
+            },
+            "wiki": {
+              "zh": "航海家恩里克王子",
+              "en": "Prince_Henry_the_Navigator"
+            }
+          },
+          {
+            "label": {
+              "zh": "佛羅倫斯布魯內萊斯基聖母百花大教堂穹頂",
+              "en": "Filippo Brunelleschi"
+            },
+            "wiki": {
+              "zh": "菲利波·布鲁内莱斯基",
+              "en": "Filippo_Brunelleschi"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮世宗創製諺文前奏",
+              "en": "Sejong the Great"
+            },
+            "wiki": {
+              "zh": "朝鮮世宗",
+              "en": "Sejong_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "休達",
+              "en": "Ceuta"
+            },
+            "wiki": {
+              "zh": "休達",
+              "en": "Ceuta"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡萄牙—西班牙關係",
+              "en": "Portugal–Spain relations"
+            },
+            "wiki": {
+              "zh": "葡萄牙—西班牙關係",
+              "en": "Portugal–Spain_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿夫勒爾圍城戰",
+              "en": "Siege of Harfleur"
+            },
+            "wiki": {
+              "zh": "阿夫勒尔围城战",
+              "en": "Siege_of_Harfleur"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿索維斯波之戰",
+              "en": "Battle of Arzobispo"
+            },
+            "wiki": {
+              "zh": "阿索维斯波之战",
+              "en": "Battle_of_Arzobispo"
+            }
+          },
+          {
+            "label": {
+              "zh": "麥哲倫海峽",
+              "en": "Strait of Magellan"
+            },
+            "wiki": {
+              "zh": "麥哲倫海峽",
+              "en": "Strait_of_Magellan"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉加之戰",
+              "en": "Battle of Braga"
+            },
+            "wiki": {
+              "zh": "布拉加之战",
+              "en": "Battle_of_Braga_(1809)"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙王位繼承戰爭",
+              "en": "War of the Spanish Succession"
+            },
+            "wiki": {
+              "zh": "西班牙王位繼承戰爭",
+              "en": "War_of_the_Spanish_Succession"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿爾坎塔拉之戰",
+              "en": "Battle of Alcántara"
+            },
+            "wiki": {
+              "zh": "阿尔坎塔拉之战",
+              "en": "Battle_of_Alcántara_(1809)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亨利五世",
+            "en": "Henry V of England"
+          },
+          "wiki": {
+            "zh": "亨利五世_(英格蘭)",
+            "en": "Henry_V_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "建文帝",
+            "en": "Jianwen Emperor"
+          },
+          "wiki": {
+            "zh": "建文帝",
+            "en": "Jianwen_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "方孝孺",
+            "en": "Fang Xiaoru"
+          },
+          "wiki": {
+            "zh": "方孝孺",
+            "en": "Fang_Xiaoru"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱棣",
+            "en": "Yongle Emperor"
+          },
+          "wiki": {
+            "zh": "朱棣",
+            "en": "Yongle_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "恩里克王子",
+            "en": "Prince Henry the Navigator"
+          },
+          "wiki": {
+            "zh": "恩里克王子",
+            "en": "Prince_Henry_the_Navigator"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "姚廣孝",
+            "en": "Yao Guangxiao"
+          },
+          "wiki": {
+            "zh": "姚廣孝",
+            "en": "Yao_Guangxiao"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "鄭和",
+            "en": "Zheng He"
+          },
+          "wiki": {
+            "zh": "鄭和",
+            "en": "Zheng_He"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "解縉",
+            "en": "Xie Jin (Ming dynasty)"
+          },
+          "wiki": {
+            "zh": "解縉",
+            "en": "Xie_Jin_(mandarin)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "張玉",
+            "en": "Zhang Yu"
+          },
+          "wiki": {
+            "zh": "張玉",
+            "en": "Zhang_Yu_(general)"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "李景隆",
+            "en": "Li Jinglong"
+          },
+          "wiki": {
+            "zh": "李景隆",
+            "en": "Li_Jinglong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "永樂盛世展現明初最強國力與海洋投射能力，五征蒙古途中病逝榆木川。",
+        "en": "Yongle's reign showcased Ming's peak military and maritime reach."
+      },
+      "impact": {
+        "zh": "營建紫禁城正式遷都北京（天子守國門）、派遣鄭和六下西洋開創世界航海奇蹟、編纂《永樂大典》並設內閣，將大明國威與制度推至巔峰。",
+        "en": "Built the Forbidden City and moved the capital to Beijing, launched Zheng He's treasure fleets across the Indian Ocean, and commissioned the monumental Yongle Encyclopedia."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "應天府／南京（今江蘇南京）",
+            "en": "Yingtian / Nanjing (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "泉州（今福建泉州）",
+            "en": "Quanzhou (modern Quanzhou, Fujian)"
+          },
+          "wiki": {
+            "zh": "泉州市",
+            "en": "Quanzhou"
+          },
+          "lat": 24.8741,
+          "lng": 118.6757
+        },
+        {
+          "name": {
+            "zh": "明故宮",
+            "en": "Ming Palace"
+          },
+          "wiki": {
+            "zh": "明故宮",
+            "en": "Ming_Palace"
+          },
+          "lat": 32.0396,
+          "lng": 118.8124
+        }
+      ],
+      "relatedIds": [
+        "dd-ming-2",
+        "p6-12",
+        "p6-2"
+      ]
+    },
+    {
+      "id": "dd-ming-4",
+      "sortYear": 1424,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "1424–1425 年",
+        "en": "1424–1425 CE"
+      },
+      "dynasty": {
+        "zh": "明仁宗 朱高熾（洪熙）",
+        "en": "Hongxi Emperor (Zhu Gaozhi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明仁宗",
+          "en": "Hongxi Emperor"
+        },
+        "wiki": {
+          "zh": "明仁宗",
+          "en": "Hongxi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「仁宣之治」開端、平反建文舊臣與暫停遠航",
+          "en": "Start of Ren–Xuan Golden Age & Fiscal Retrenchment"
+        },
+        "detail": {
+          "zh": "在位雖僅十個月卻政績斐然：赦免建文忠臣家屬、暫停耗費巨資的西洋寶船與遠征、輕徭薄賦並提升內閣「三楊」地位。",
+          "en": "In just ten months, pardoned Jianwen loyalists, halted costly expeditions, lowered taxes, and elevated the Three Yang grand secretaries."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "仁宣之治",
+              "en": "Reign of Ren and Xuan"
+            },
+            "wiki": {
+              "zh": "仁宣之治",
+              "en": "Reign_of_Ren_and_Xuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝內閣",
+              "en": "Grand Secretariat"
+            },
+            "wiki": {
+              "zh": "大学士",
+              "en": "Grand_Secretariat"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝",
+              "en": "Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝",
+              "en": "Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "明仁宗寬仁減稅救災",
+              "en": "Hongxi Emperor"
+            },
+            "wiki": {
+              "zh": "明仁宗",
+              "en": "Hongxi_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "寧王之亂",
+              "en": "Prince of Ning rebellion"
+            },
+            "wiki": {
+              "zh": "寧王之亂",
+              "en": "Prince_of_Ning_rebellion"
+            }
+          },
+          {
+            "label": {
+              "zh": "土木堡之變",
+              "en": "Tumu Crisis"
+            },
+            "wiki": {
+              "zh": "土木堡之變",
+              "en": "Tumu_Crisis"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "胡斯戰爭席捲波希米亞",
+          "en": "Hussite Wars in Central Europe"
+        },
+        "detail": {
+          "zh": "捷克宗教改革派多次擊退神聖羅馬十字軍，動搖中世紀教廷權威。",
+          "en": "Bohemian Hussite reformers defied imperial crusades in Central Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "胡斯戰爭",
+              "en": "Hussite Wars"
+            },
+            "wiki": {
+              "zh": "胡斯戰爭",
+              "en": "Hussite_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "波希米亞王國",
+              "en": "Kingdom of Bohemia"
+            },
+            "wiki": {
+              "zh": "波希米亞王國",
+              "en": "Kingdom_of_Bohemia"
+            }
+          },
+          {
+            "label": {
+              "zh": "胡斯派",
+              "en": "Hussites"
+            },
+            "wiki": {
+              "zh": "胡斯派",
+              "en": "Hussites"
+            }
+          },
+          {
+            "label": {
+              "zh": "揚·胡斯宗教改革先驅",
+              "en": "Jan Hus"
+            },
+            "wiki": {
+              "zh": "扬·胡斯",
+              "en": "Jan_Hus"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉格拋窗事件",
+              "en": "defenestrations of Prague"
+            },
+            "wiki": {
+              "zh": "布拉格拋窗事件",
+              "en": "Defenestrations_of_Prague"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉格歷史",
+              "en": "history of Prague"
+            },
+            "wiki": {
+              "zh": "布拉格历史",
+              "en": "History_of_Prague"
+            }
+          },
+          {
+            "label": {
+              "zh": "捷克歷史",
+              "en": "history of the Czech lands"
+            },
+            "wiki": {
+              "zh": "捷克歷史",
+              "en": "History_of_the_Czech_lands"
+            }
+          },
+          {
+            "label": {
+              "zh": "康士坦斯大公會議",
+              "en": "Council of Constance"
+            },
+            "wiki": {
+              "zh": "康士坦斯大公會議",
+              "en": "Council_of_Constance"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "明宣宗",
+            "en": "Xuande Emperor"
+          },
+          "wiki": {
+            "zh": "明宣宗",
+            "en": "Xuande_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱高熾",
+            "en": "Hongxi Emperor"
+          },
+          "wiki": {
+            "zh": "朱高熾",
+            "en": "Hongxi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦茨拉夫四世",
+            "en": "Wenceslaus IV of Bohemia"
+          },
+          "wiki": {
+            "zh": "瓦茨拉夫四世",
+            "en": "Wenceslaus_IV_of_Bohemia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "皮爾克施泰因的欣采·普塔切克",
+            "en": "Hynek Ptáček of Pirkstein"
+          },
+          "wiki": {
+            "zh": "皮尔克施泰因的欣采·普塔切克",
+            "en": "Hynce_Ptáček_of_Pirkštejn"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "西吉斯蒙德",
+            "en": "Sigismund"
+          },
+          "wiki": {
+            "zh": "西吉斯蒙德_(神聖羅馬帝國)",
+            "en": "Sigismund,_Holy_Roman_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "揚·杰式卡",
+            "en": "Jan Žižka"
+          },
+          "wiki": {
+            "zh": "揚·傑式卡",
+            "en": "Jan_Žižka"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "揚·胡斯",
+            "en": "Jan Hus"
+          },
+          "wiki": {
+            "zh": "扬·胡斯",
+            "en": "Jan_Hus"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "楊士奇",
+            "en": "Yang Shiqi"
+          },
+          "wiki": {
+            "zh": "楊士奇",
+            "en": "Yang_Shiqi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "楊榮",
+            "en": "Yang Rong"
+          },
+          "wiki": {
+            "zh": "楊榮",
+            "en": "Yang_Rong_(mandarin)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "楊溥",
+            "en": "Yang Pu"
+          },
+          "wiki": {
+            "zh": "楊溥_(明朝)",
+            "en": ""
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "仁宗以寬仁休養生息為「仁宣之治」定調，年僅四十七歲驟逝。",
+        "en": "His merciful retrenchment set the tone for the celebrated Ren–Xuan era."
+      },
+      "impact": {
+        "zh": "在位雖僅十月卻平反建文舊臣、減免稅賦並暫停耗財遠航，以寬仁轉向開啟「仁宣之治」。",
+        "en": "In just ten months, pardoned Jianwen loyalists, eased taxes, and paused costly expeditions—launching the 'Ren-Xuan Golden Age.'"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "土木堡之變",
+            "en": "Tumu Crisis"
+          },
+          "wiki": {
+            "zh": "土木堡之變",
+            "en": "Tumu_Crisis"
+          },
+          "lat": 40.3833,
+          "lng": 115.6
+        },
+        {
+          "name": {
+            "zh": "康士坦斯大公會議",
+            "en": "Council of Constance"
+          },
+          "wiki": {
+            "zh": "康士坦斯大公會議",
+            "en": "Council_of_Constance"
+          },
+          "lat": 47.6633,
+          "lng": 9.1769
+        }
+      ],
+      "relatedIds": [
+        "p6-10",
+        "p6-32",
+        "dd-ming-5"
+      ]
+    },
+    {
+      "id": "dd-ming-5",
+      "sortYear": 1425,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1425–1435 年",
+        "en": "1425–1435 CE"
+      },
+      "dynasty": {
+        "zh": "明宣宗 朱瞻基（宣德）",
+        "en": "Xuande Emperor (Zhu Zhanji)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明宣宗",
+          "en": "Xuande Emperor"
+        },
+        "wiki": {
+          "zh": "明宣宗",
+          "en": "Xuande_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「仁宣之治」高峰、鄭和第七次下西洋與宣德爐青花",
+          "en": "Peak of Ren–Xuan Era, Final Zheng He Voyage & Arts"
+        },
+        "detail": {
+          "zh": "文武兼備、善書畫（工筆花鳥名家），平定漢王朱高煦叛亂、撤軍安南止兵休民，並派遣鄭和完成第七次也是最後一次下西洋。",
+          "en": "Talented painter and able ruler who quelled rebellion, withdrew from Vietnam, and sent Zheng He on his seventh and final maritime voyage."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "仁宣之治",
+              "en": "Reign of Ren and Xuan"
+            },
+            "wiki": {
+              "zh": "仁宣之治",
+              "en": "Reign_of_Ren_and_Xuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "宣德爐",
+              "en": "Xuande incense burner"
+            },
+            "wiki": {
+              "zh": "宣德爐",
+              "en": "Xuande_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "青花瓷",
+              "en": "Blue and white pottery"
+            },
+            "wiki": {
+              "zh": "青花瓷",
+              "en": "Blue_and_white_pottery"
+            }
+          },
+          {
+            "label": {
+              "zh": "明宣宗",
+              "en": "Xuande Emperor"
+            },
+            "wiki": {
+              "zh": "明宣宗",
+              "en": "Xuande_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄭和最後一次遠航病逝古里",
+              "en": "Zheng He"
+            },
+            "wiki": {
+              "zh": "鄭和",
+              "en": "Zheng_He"
+            }
+          },
+          {
+            "label": {
+              "zh": "宣德青花瓷與宣德爐工藝巔峰",
+              "en": "Xuande"
+            },
+            "wiki": {
+              "zh": "明宣宗",
+              "en": "Xuande"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "法國聖女貞德奧爾良解圍（1429）與佛羅倫斯美第奇崛起",
+          "en": "Joan of Arc (1429) & Rise of the Medici in Florence"
+        },
+        "detail": {
+          "zh": "貞德扭轉百年戰爭局勢；義大利文藝復興在佛羅倫斯步入全盛。",
+          "en": "Joan of Arc turned the Hundred Years' War as the Medici launched Florence's Renaissance peak."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "奧爾良之圍",
+              "en": "Siege of Orléans"
+            },
+            "wiki": {
+              "zh": "奥尔良之围",
+              "en": "Siege_of_Orléans_(1428–1429)"
+            }
+          },
+          {
+            "label": {
+              "zh": "美第奇家族",
+              "en": "House of Medici"
+            },
+            "wiki": {
+              "zh": "美第奇家族",
+              "en": "House_of_Medici"
+            }
+          },
+          {
+            "label": {
+              "zh": "佛羅倫斯文藝復興",
+              "en": "Florentine Renaissance"
+            },
+            "wiki": {
+              "zh": "義大利文藝復興",
+              "en": "Florentine_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖女貞德扭轉百年戰爭激發法蘭西民族意識",
+              "en": "Joan of Arc"
+            },
+            "wiki": {
+              "zh": "聖女貞德",
+              "en": "Joan_of_Arc"
+            }
+          },
+          {
+            "label": {
+              "zh": "美第奇銀行資助文藝復興藝術家",
+              "en": "Cosimo de' Medici"
+            },
+            "wiki": {
+              "zh": "科西莫·德·美第奇",
+              "en": "Cosimo_de'_Medici"
+            }
+          },
+          {
+            "label": {
+              "zh": "美第奇小聖堂",
+              "en": "Medici Chapels"
+            },
+            "wiki": {
+              "zh": "美第奇小圣堂",
+              "en": "Medici_Chapels"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亞歷山德羅·德·美第奇",
+            "en": "Alessandro de' Medici"
+          },
+          "wiki": {
+            "zh": "亚历山德罗·德·美第奇",
+            "en": "Alessandro_de'_Medici,_Duke_of_Florence"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱瞻基",
+            "en": "Xuande Emperor"
+          },
+          "wiki": {
+            "zh": "朱瞻基",
+            "en": "Xuande_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊溥",
+            "en": "Yang Pu"
+          },
+          "wiki": {
+            "zh": "杨溥_(建文进士)",
+            "en": "Yang_Pu_(Ming_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "洛倫佐·德·美第奇",
+            "en": "Lorenzo de' Medici"
+          },
+          "wiki": {
+            "zh": "洛伦佐·德·美第奇",
+            "en": "Lorenzo_de'_Medici"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "科西莫·德·美第奇",
+            "en": "Cosimo de' Medici"
+          },
+          "wiki": {
+            "zh": "科西莫·德·美第奇",
+            "en": "Cosimo_de'_Medici"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "聖女貞德",
+            "en": "Joan of Arc"
+          },
+          "wiki": {
+            "zh": "聖女貞德",
+            "en": "Joan_of_Arc"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "菲利波·布魯內萊斯基",
+            "en": "Filippo Brunelleschi"
+          },
+          "wiki": {
+            "zh": "菲利波·布鲁内莱斯基",
+            "en": "Filippo_Brunelleschi"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "鄭和",
+            "en": "Zheng He"
+          },
+          "wiki": {
+            "zh": "鄭和",
+            "en": "Zheng_He"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "三楊 (楊士奇)",
+            "en": "Yang Shiqi"
+          },
+          "wiki": {
+            "zh": "楊士奇",
+            "en": "Yang_Shiqi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "胡善祥",
+            "en": "Empress Gongrangzhang"
+          },
+          "wiki": {
+            "zh": "胡善祥",
+            "en": "Empress_Hu_(Xuande)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "宣宗創設「內書堂」教宦官讀書並賦予司禮監批紅權，種下明代中後期宦官專權制度隱患。",
+        "en": "Educating palace eunuchs and granting them red-ink seal approval later enabled Ming eunuch dominance."
+      },
+      "impact": {
+        "zh": "與內閣「三楊」共創明代最穩定的「仁宣之治」，派遣鄭和第七次下西洋，並以宣德青花瓷與宣德爐樹立明代工藝美學巔峰。",
+        "en": "Co-authored Ming's finest domestic era with the 'Three Yangs,' dispatched Zheng He's seventh voyage, and set unmatched standards in porcelain and bronze craft."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "美第奇小聖堂",
+            "en": "Medici Chapels"
+          },
+          "wiki": {
+            "zh": "美第奇小圣堂",
+            "en": "Medici_Chapels"
+          },
+          "lat": 43.7752,
+          "lng": 11.2531
+        }
+      ],
+      "relatedIds": [
+        "p6-27",
+        "p6-36",
+        "p6-32"
+      ]
+    },
+    {
+      "id": "dd-ming-6",
+      "sortYear": 1435,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1435–1449、1457–1464 年",
+        "en": "1435–1449, 1457–1464 CE"
+      },
+      "dynasty": {
+        "zh": "明英宗 朱祁鎮（正統／天順）",
+        "en": "Zhengtong / Tianshun Emperor (Zhu Qizhen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明英宗",
+          "en": "Emperor Yingzong of Ming"
+        },
+        "wiki": {
+          "zh": "明英宗",
+          "en": "Emperor_Yingzong_of_Ming"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "土木堡之變被俘（1449）、奪門之變復辟與廢除殉葬制",
+          "en": "Tumu Crisis Capture (1449), Restoration Coup & End of Imperial Retinue Burial"
+        },
+        "detail": {
+          "zh": "寵信宦官王振親征瓦剌於土木堡慘敗被俘；南宮幽禁七年後發動「奪門之變」復辟改元天順，冤殺救國功臣于謙，惟臨終下詔永久廢除明初宮妃殉葬制度。",
+          "en": "Captured by Oirat Mongols in the 1449 Tumu Crisis; regained the throne in an 1457 coup, executed savior Yu Qian, yet permanently abolished human tomb-burial of imperial consorts."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "土木堡之變",
+              "en": "Tumu Crisis"
+            },
+            "wiki": {
+              "zh": "土木堡之變",
+              "en": "Tumu_Crisis"
+            }
+          },
+          {
+            "label": {
+              "zh": "奪門之變",
+              "en": "Duomen Incident"
+            },
+            "wiki": {
+              "zh": "奪門之變",
+              "en": "Emperor_Yingzong_of_Ming"
+            }
+          },
+          {
+            "label": {
+              "zh": "明英宗",
+              "en": "Emperor Yingzong of Ming"
+            },
+            "wiki": {
+              "zh": "明英宗",
+              "en": "Emperor_Yingzong_of_Ming"
+            }
+          },
+          {
+            "label": {
+              "zh": "殉葬",
+              "en": "Human sacrifice"
+            },
+            "wiki": {
+              "zh": "殉葬",
+              "en": "Human_sacrifice"
+            }
+          },
+          {
+            "label": {
+              "zh": "明長城",
+              "en": "Ming Great Wall"
+            },
+            "wiki": {
+              "zh": "明長城",
+              "en": "Ming_Great_Wall"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／中東",
+          "en": "Europe / Middle East"
+        },
+        "title": {
+          "zh": "君士坦丁堡陷落（1453）、古騰堡活字印刷（約 1450）",
+          "en": "Fall of Constantinople (1453) & Gutenberg Printing Press"
+        },
+        "detail": {
+          "zh": "奧斯曼攻滅拜占庭帝國；德國古騰堡金屬活字印刷改變歐洲知識傳播。",
+          "en": "Ottomans conquered Constantinople (1453) as Gutenberg's press revolutionized European publishing."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "君士坦丁堡陷落",
+              "en": "Fall of Constantinople"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡陷落",
+              "en": "Fall_of_Constantinople"
+            }
+          },
+          {
+            "label": {
+              "zh": "古騰堡印刷術",
+              "en": "Printing press"
+            },
+            "wiki": {
+              "zh": "印刷机",
+              "en": "Printing_press"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國",
+              "en": "Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國",
+              "en": "Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘學者西遷加速義大利文藝復興",
+              "en": "Byzantine scholars in the Renaissance"
+            },
+            "wiki": {
+              "zh": "文艺复兴时期的希腊学者",
+              "en": "Byzantine_scholars_in_the_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "古騰堡聖經",
+              "en": "Gutenberg Bible"
+            },
+            "wiki": {
+              "zh": "古騰堡聖經",
+              "en": "Gutenberg_Bible"
+            }
+          },
+          {
+            "label": {
+              "zh": "約翰尼斯·古騰堡",
+              "en": "Johannes Gutenberg"
+            },
+            "wiki": {
+              "zh": "约翰内斯·谷登堡",
+              "en": "Johannes_Gutenberg"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman dynasty"
+            },
+            "wiki": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "history of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "History_of_the_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼之劍",
+              "en": "Sword of Osman"
+            },
+            "wiki": {
+              "zh": "奧斯曼之劍",
+              "en": "Sword_of_Osman"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄂圖曼帝國大空位期",
+              "en": "Ottoman Interregnum"
+            },
+            "wiki": {
+              "zh": "鄂圖曼帝國大空位期",
+              "en": "Ottoman_Interregnum"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "rise of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "Rise_of_the_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄂圖曼哈里發國",
+              "en": "Ottoman caliphate"
+            },
+            "wiki": {
+              "zh": "鄂圖曼哈里發國",
+              "en": "Ottoman_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman Ancien régime"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman_Old_Regime"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "君士坦丁十一世",
+            "en": "Constantine XI Palaiologos"
+          },
+          "wiki": {
+            "zh": "君士坦丁十一世",
+            "en": "Constantine_XI_Palaiologos"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "景泰帝",
+            "en": "Jingtai Emperor"
+          },
+          "wiki": {
+            "zh": "景泰帝",
+            "en": "Jingtai_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱祁鎮",
+            "en": "Emperor Yingzong of Ming"
+          },
+          "wiki": {
+            "zh": "朱祁鎮",
+            "en": "Emperor_Yingzong_of_Ming"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王振",
+            "en": "Wang Zhen (eunuch)"
+          },
+          "wiki": {
+            "zh": "王振",
+            "en": "Wang_Zhen_(eunuch)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "穆罕默德一世",
+            "en": "Mehmed I"
+          },
+          "wiki": {
+            "zh": "穆罕默德一世_(奧斯曼帝國)",
+            "en": "Mehmed_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "穆罕默德二世",
+            "en": "Mehmed II"
+          },
+          "wiki": {
+            "zh": "穆罕默德二世_(奧斯曼帝國)",
+            "en": "Mehmed_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "約翰內斯·古騰堡",
+            "en": "Johannes Gutenberg"
+          },
+          "wiki": {
+            "zh": "約翰內斯·古騰堡",
+            "en": "Johannes_Gutenberg"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "于謙",
+            "en": "Yu Qian"
+          },
+          "wiki": {
+            "zh": "于謙",
+            "en": "Yu_Qian"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "吳賢妃",
+            "en": "Empress Dowager Xiaoyi, of the Wu clan"
+          },
+          "wiki": {
+            "zh": "吳賢妃",
+            "en": "Consort_Wu_(Xuande)"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "汪皇后",
+            "en": "Empress Xiaoyuanjing"
+          },
+          "wiki": {
+            "zh": "汪皇后",
+            "en": "Empress_Wang_(Jingtai)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "土木堡之變徹底消耗明初精銳京營，明朝從此由攻勢轉為修築長城防禦。",
+        "en": "Tumu Crisis shattered Ming's offensive cavalry, shifting strategy toward building the Ming Great Wall."
+      },
+      "impact": {
+        "zh": "1449 年土木堡之變遭瓦剌俘虜重創明朝精銳京營（由攻轉守分水嶺），復辟後錯殺于謙卻亦下詔永久廢除殘酷的帝王殉葬制度。",
+        "en": "His 1449 capture at Tumu shattered Ming's offensive power; after regaining the throne, he executed Yu Qian yet permanently abolished imperial human sacrifice."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "土木堡（今河北懷來）",
+            "en": "Tumu Fortress (modern Huailai, Hebei)"
+          },
+          "wiki": {
+            "zh": "土木堡之變",
+            "en": "Tumu_Crisis"
+          },
+          "lat": 40.3833,
+          "lng": 115.6167
+        }
+      ],
+      "relatedIds": [
+        "p6-22",
+        "p6-3",
+        "p6-11"
+      ]
+    },
+    {
+      "id": "dd-ming-7",
+      "sortYear": 1449,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1449–1457 年",
+        "en": "1449–1457 CE"
+      },
+      "dynasty": {
+        "zh": "明代宗 朱祁鈺（景泰）",
+        "en": "Jingtai Emperor (Zhu Qiyu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明代宗",
+          "en": "Jingtai Emperor"
+        },
+        "wiki": {
+          "zh": "明代宗",
+          "en": "Jingtai_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "北京保衛戰擊退瓦剌、景泰藍工藝與奪門之變被廢",
+          "en": "Defense of Beijing (1449), Cloisonné & Overthrow"
+        },
+        "detail": {
+          "zh": "土木堡危局中臨危受命，全力支持兵部尚書于謙打贏「北京保衛戰」力挽大明江山；惜因易儲與軟禁英宗埋下禍根，1457 年病重遭奪門之變廢黜暴卒。",
+          "en": "Stepped up during the 1449 crisis and backed Yu Qian to save Beijing from Oirat siege; overthrown while ill in the 1457 coup."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "北京保衛戰",
+              "en": "Defense of Beijing (1449)"
+            },
+            "wiki": {
+              "zh": "北京保衛戰",
+              "en": "Defense_of_Beijing"
+            }
+          },
+          {
+            "label": {
+              "zh": "景泰藍",
+              "en": "Cloisonné"
+            },
+            "wiki": {
+              "zh": "景泰藍",
+              "en": "Cloisonné"
+            }
+          },
+          {
+            "label": {
+              "zh": "土木堡之變",
+              "en": "Tumu Crisis"
+            },
+            "wiki": {
+              "zh": "土木堡之變",
+              "en": "Tumu_Crisis"
+            }
+          },
+          {
+            "label": {
+              "zh": "于謙",
+              "en": "Yu Qian"
+            },
+            "wiki": {
+              "zh": "于謙",
+              "en": "Yu_Qian"
+            }
+          },
+          {
+            "label": {
+              "zh": "麓川之役",
+              "en": "Luchuan–Pingmian campaigns"
+            },
+            "wiki": {
+              "zh": "麓川之役",
+              "en": "Luchuan–Pingmian_campaigns"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英法百年戰爭結束（1453）、英國玫瑰戰爭爆發（1455）",
+          "en": "End of Hundred Years' War (1453) & Wars of the Roses (1455)"
+        },
+        "detail": {
+          "zh": "英格蘭退出法蘭西本土並陷入約克與蘭開斯特兩家內戰。",
+          "en": "France won the Hundred Years' War while England plunged into the Wars of the Roses."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "英法百年戰爭結束",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "玫瑰戰爭",
+              "en": "Wars of the Roses"
+            },
+            "wiki": {
+              "zh": "玫瑰戰爭",
+              "en": "Wars_of_the_Roses"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡斯蒂永戰役",
+              "en": "Battle of Castillon"
+            },
+            "wiki": {
+              "zh": "卡斯蒂永战役",
+              "en": "Battle_of_Castillon"
+            }
+          },
+          {
+            "label": {
+              "zh": "查理七世",
+              "en": "Charles VII of France"
+            },
+            "wiki": {
+              "zh": "查理七世_(法兰西)",
+              "en": "Charles_VII_of_France"
+            }
+          },
+          {
+            "label": {
+              "zh": "約克王朝",
+              "en": "House of York"
+            },
+            "wiki": {
+              "zh": "約克王朝",
+              "en": "House_of_York"
+            }
+          },
+          {
+            "label": {
+              "zh": "金雀花王朝",
+              "en": "House of Plantagenet"
+            },
+            "wiki": {
+              "zh": "金雀花王朝",
+              "en": "House_of_Plantagenet"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom of England"
+            },
+            "wiki": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "韋克菲爾德戰役",
+              "en": "Battle of Wakefield"
+            },
+            "wiki": {
+              "zh": "韦克菲尔德战役",
+              "en": "Battle_of_Wakefield"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亨利六世",
+            "en": "Henry VI of England"
+          },
+          "wiki": {
+            "zh": "亨利六世_(英格蘭)",
+            "en": "Henry_VI_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛德華四世",
+            "en": "Edward IV of England"
+          },
+          "wiki": {
+            "zh": "爱德华四世",
+            "en": "Edward_IV"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "明英宗",
+            "en": "Zhengtong Emperor"
+          },
+          "wiki": {
+            "zh": "明英宗",
+            "en": "Emperor_Yingzong_of_Ming"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "景泰帝",
+            "en": "Jingtai Emperor"
+          },
+          "wiki": {
+            "zh": "景泰帝",
+            "en": "Jingtai_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱祁鈺",
+            "en": "Jingtai Emperor"
+          },
+          "wiki": {
+            "zh": "朱祁鈺",
+            "en": "Jingtai_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "查理七世 (法蘭西)",
+            "en": "Charles VII of France"
+          },
+          "wiki": {
+            "zh": "查理七世_(法兰西)",
+            "en": "Charles_VII_of_France"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王直",
+            "en": "Wang Zhi"
+          },
+          "wiki": {
+            "zh": "王直_(明朝官员)",
+            "en": "Wang_Zhi_(minister)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "也先",
+            "en": "Esen Taishi"
+          },
+          "wiki": {
+            "zh": "也先",
+            "en": "Esen_Taishi"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "石亨",
+            "en": "Shi Heng"
+          },
+          "wiki": {
+            "zh": "石亨",
+            "en": ""
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "于謙",
+            "en": "Yu Qian"
+          },
+          "wiki": {
+            "zh": "于謙",
+            "en": "Yu_Qian"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "著名的宮廷銅胎掐絲琺瑯「景泰藍」即因景泰年間工藝成熟而得名。",
+        "en": "Famous Chinese cloisonné enamelware ('Jingtai Blue') took its name from his reign."
+      },
+      "impact": {
+        "zh": "土木堡危機中臨危登基、重用于謙贏得北京保衛戰力挽大明於既倒，並以景泰藍工藝留名後世，終因奪門之變遭廢。",
+        "en": "Stepped up during the Tumu Crisis, backing Yu Qian to save Beijing from the Oirats and lending his reign name to cloisonné (Jingtai Blue)."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "韋克菲爾德戰役",
+            "en": "Battle of Wakefield"
+          },
+          "wiki": {
+            "zh": "韦克菲尔德战役",
+            "en": "Battle_of_Wakefield"
+          },
+          "lat": 53.6801,
+          "lng": -1.4922
+        }
+      ],
+      "relatedIds": [
+        "p6-32",
+        "dd-ming-6",
+        "dd-ming-8"
+      ]
+    },
+    {
+      "id": "dd-ming-8",
+      "sortYear": 1464,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1464–1487 年",
+        "en": "1464–1487 CE"
+      },
+      "dynasty": {
+        "zh": "明憲宗 朱見深（成化）",
+        "en": "Chenghua Emperor (Zhu Jianshen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明憲宗",
+          "en": "Chenghua Emperor"
+        },
+        "wiki": {
+          "zh": "明憲宗",
+          "en": "Chenghua_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "平反于謙、設西廠、萬貴妃專寵與成化鬥彩雞缸杯",
+          "en": "Rehabilitation of Yu Qian, Western Depot & Chenghua Porcelain"
+        },
+        "detail": {
+          "zh": "即位初年平反于謙並重整朝政，中後期獨寵年長十七歲的萬貴妃、設立西廠特務機構；景德鎮「成化鬥彩」瓷器達致明代工藝頂峰。",
+          "en": "Rehabilitated Yu Qian early on before establishing the notorious Western Depot secret police under Lady Wan's influence; oversaw peak Chenghua porcelain art."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "西廠",
+              "en": "Western Depot"
+            },
+            "wiki": {
+              "zh": "西廠",
+              "en": "Denver_and_Rio_Grande_Western_Depot_(Salt_Lake_City)"
+            }
+          },
+          {
+            "label": {
+              "zh": "成化鬥彩",
+              "en": "Doucai"
+            },
+            "wiki": {
+              "zh": "斗彩",
+              "en": "Doucai"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝",
+              "en": "Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝",
+              "en": "Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "明憲宗",
+              "en": "Chenghua Emperor"
+            },
+            "wiki": {
+              "zh": "明憲宗",
+              "en": "Chenghua_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "商輅三元及第賢相",
+              "en": "Shang Lu"
+            },
+            "wiki": {
+              "zh": "商輅",
+              "en": "Shang_Lu"
+            }
+          },
+          {
+            "label": {
+              "zh": "沈周",
+              "en": "Shen Zhou"
+            },
+            "wiki": {
+              "zh": "沈周",
+              "en": "Shen_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "吳門畫派",
+              "en": "Wu School"
+            },
+            "wiki": {
+              "zh": "吴门画派",
+              "en": "Wu_School"
+            }
+          },
+          {
+            "label": {
+              "zh": "永樂",
+              "en": "Yongle"
+            },
+            "wiki": {
+              "zh": "永樂",
+              "en": "Yongle_era"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／日本",
+          "en": "Europe / Japan"
+        },
+        "title": {
+          "zh": "日本應仁之亂開啟戰國時代（1467）、伊莎貝拉與斐迪南統一西班牙",
+          "en": "Japan's Onin War (1467) & Unification of Spain"
+        },
+        "detail": {
+          "zh": "日本進入百年戰國；西班牙天主教雙王聯姻並籌備遠航。",
+          "en": "Japan entered its Warring States period while Ferdinand and Isabella united Spain."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "應仁之亂",
+              "en": "Ōnin War"
+            },
+            "wiki": {
+              "zh": "應仁之亂",
+              "en": "Ōnin_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本戰國時代",
+              "en": "Sengoku period"
+            },
+            "wiki": {
+              "zh": "日本戰國時代",
+              "en": "Sengoku_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "天主教雙王",
+              "en": "Catholic Monarchs of Spain"
+            },
+            "wiki": {
+              "zh": "天主教双王",
+              "en": "Catholic_Monarchs_of_Spain"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊比利亞天主教雙王完成收復失地前奏",
+              "en": "Catholic Monarchs"
+            },
+            "wiki": {
+              "zh": "天主教双王",
+              "en": "Catholic_Monarchs"
+            }
+          },
+          {
+            "label": {
+              "zh": "莫斯科大公伊凡三世擺脫蒙古羈絆 (1480)",
+              "en": "Ivan III of Russia"
+            },
+            "wiki": {
+              "zh": "伊凡三世",
+              "en": "Ivan_III_of_Russia"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙宗教裁判所",
+              "en": "Spanish Inquisition"
+            },
+            "wiki": {
+              "zh": "西班牙宗教裁判所",
+              "en": "Spanish_Inquisition"
+            }
+          },
+          {
+            "label": {
+              "zh": "河內源氏",
+              "en": "Kawachi Genji"
+            },
+            "wiki": {
+              "zh": "河內源氏",
+              "en": "Kawachi_Genji"
+            }
+          },
+          {
+            "label": {
+              "zh": "細川氏",
+              "en": "Hosokawa clan"
+            },
+            "wiki": {
+              "zh": "細川氏",
+              "en": "Hosokawa_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "嘉吉之亂",
+              "en": "Kakitsu Incident"
+            },
+            "wiki": {
+              "zh": "嘉吉之乱",
+              "en": "Kakitsu_incident"
+            }
+          },
+          {
+            "label": {
+              "zh": "明應之變",
+              "en": "Meiō incident"
+            },
+            "wiki": {
+              "zh": "明應之變",
+              "en": "Meiō_incident"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯波氏",
+              "en": "Shiba clan"
+            },
+            "wiki": {
+              "zh": "斯波氏",
+              "en": "Shiba_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "征夷大將軍",
+              "en": "shogun"
+            },
+            "wiki": {
+              "zh": "征夷大將軍",
+              "en": "Shogun"
+            }
+          },
+          {
+            "label": {
+              "zh": "山名氏",
+              "en": "Yamana clan"
+            },
+            "wiki": {
+              "zh": "山名氏",
+              "en": "Yamana_clan"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伊凡三世",
+            "en": "Ivan III of Russia"
+          },
+          "wiki": {
+            "zh": "伊凡三世",
+            "en": "Ivan_III_of_Russia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伊莎貝拉一世",
+            "en": "Isabella I of Castile"
+          },
+          "wiki": {
+            "zh": "伊莎貝拉一世",
+            "en": "Isabella_I_of_Castile"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "商輅",
+            "en": "Shang Lu"
+          },
+          "wiki": {
+            "zh": "商輅",
+            "en": "Shang_Lu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "明英宗",
+            "en": "Zhengtong Emperor"
+          },
+          "wiki": {
+            "zh": "明英宗",
+            "en": "Emperor_Yingzong_of_Ming"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "景泰帝",
+            "en": "Jingtai Emperor"
+          },
+          "wiki": {
+            "zh": "景泰帝",
+            "en": "Jingtai_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱標",
+            "en": "Zhu Biao"
+          },
+          "wiki": {
+            "zh": "朱標",
+            "en": "Zhu_Biao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱見深",
+            "en": "Chenghua Emperor"
+          },
+          "wiki": {
+            "zh": "朱見深",
+            "en": "Chenghua_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "汪直",
+            "en": "Wang Zhi"
+          },
+          "wiki": {
+            "zh": "汪直_(明朝宦官)",
+            "en": "Wang_Zhi_(eunuch)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "永安公主",
+            "en": "Princess Yong'an"
+          },
+          "wiki": {
+            "zh": "永安公主_(明朝)",
+            "en": "Princess_Yong'an"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "憲宗時期雖有「紙糊三閣老」之譏，整體社會經濟仍呈復甦與商品化趨勢。",
+        "en": "Despite court cronyism, Ming's commercial economy steadily recovered during Chenghua."
+      },
+      "impact": {
+        "zh": "平反于謙並締造成化鬥彩瓷器工藝高峰，但增設西廠與宦官皇莊擴張使明中葉政治開始走向失衡。",
+        "en": "Rehabilitated Yu Qian and oversaw exquisite Chenghua porcelain, yet creating the Western Depot intelligence agency widened eunuch abuse."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        }
+      ],
+      "relatedIds": [
+        "dd-ming-7",
+        "p6-32",
+        "p6-31"
+      ]
+    },
+    {
+      "id": "dd-ming-9",
+      "sortYear": 1487,
+      "categories": [
+        "politics",
+        "economy",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1487–1505 年",
+        "en": "1487–1505 CE"
+      },
+      "dynasty": {
+        "zh": "明孝宗 朱祐樘（弘治）",
+        "en": "Hongzhi Emperor (Zhu Youcheng)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明孝宗",
+          "en": "Hongzhi Emperor"
+        },
+        "wiki": {
+          "zh": "明孝宗",
+          "en": "Hongzhi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「弘治中興」、中國唯一一生一夫一妻制皇帝",
+          "en": "Hongzhi Revival & China's Only Monogamous Emperor"
+        },
+        "detail": {
+          "zh": "童年歷劫險遭萬貴妃迫害，登基後勵精圖治、親賢遠佞、減免賦稅開創「弘治中興」，更為中國歷代皇帝中唯一終身僅娶張皇后一人的君主。",
+          "en": "Diligent reformer who presided over the peaceful Hongzhi Revival and famously remained monogamous to Empress Zhang—unique among Chinese emperors."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "弘治中興",
+              "en": "Hongzhi Restoration"
+            },
+            "wiki": {
+              "zh": "明孝宗",
+              "en": "Hongzhi_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝內閣",
+              "en": "Grand Secretariat"
+            },
+            "wiki": {
+              "zh": "大学士",
+              "en": "Grand_Secretariat"
+            }
+          },
+          {
+            "label": {
+              "zh": "明代繪畫",
+              "en": "Ming dynasty painting"
+            },
+            "wiki": {
+              "zh": "吴门画派",
+              "en": "Wu_School"
+            }
+          },
+          {
+            "label": {
+              "zh": "江南吳門四家沈周文徵明唐寅仇英",
+              "en": "Four Masters of the Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明四家",
+              "en": "Four_Masters_of_the_Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "大明會典編纂與弘治朝清流政治",
+              "en": "Hongzhi Emperor"
+            },
+            "wiki": {
+              "zh": "明孝宗",
+              "en": "Hongzhi_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "張皇后與弘治帝一夫一妻佳話",
+              "en": "Empress Zhang (Hongzhi)"
+            },
+            "wiki": {
+              "zh": "孝康敬皇后",
+              "en": "Empress_Zhang_(Hongzhi)"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐寅",
+              "en": "Tang Yin"
+            },
+            "wiki": {
+              "zh": "唐寅",
+              "en": "Tang_Yin"
+            }
+          },
+          {
+            "label": {
+              "zh": "文徵明",
+              "en": "Wen Zhengming"
+            },
+            "wiki": {
+              "zh": "文徵明",
+              "en": "Wen_Zhengming"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美洲／歐洲",
+          "en": "Americas / Europe"
+        },
+        "title": {
+          "zh": "哥倫布抵達美洲（1492）、達伽馬抵印度（1498）、達文西與米開朗基羅",
+          "en": "Columbus (1492), Da Gama (1498) & High Renaissance"
+        },
+        "detail": {
+          "zh": "歐洲大航海貫通大西洋與印度洋，全球白銀貿易網即將連結明朝。",
+          "en": "Columbus reached the Americas and Da Gama reached India, soon linking global silver to Ming China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "哥倫布大交換",
+              "en": "Columbian exchange"
+            },
+            "wiki": {
+              "zh": "哥倫布大交換",
+              "en": "Columbian_exchange"
+            }
+          },
+          {
+            "label": {
+              "zh": "大航海時代",
+              "en": "Age of Discovery"
+            },
+            "wiki": {
+              "zh": "大航海時代",
+              "en": "Age_of_Discovery"
+            }
+          },
+          {
+            "label": {
+              "zh": "義大利文藝復興全盛期",
+              "en": "High Renaissance"
+            },
+            "wiki": {
+              "zh": "文藝復興全盛期",
+              "en": "High_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "托德西利亞斯條約瓜分全球航路 (1494)",
+              "en": "Treaty of Tordesillas"
+            },
+            "wiki": {
+              "zh": "托德西利亚斯条约",
+              "en": "Treaty_of_Tordesillas"
+            }
+          },
+          {
+            "label": {
+              "zh": "拉普拉塔河",
+              "en": "Río de la Plata"
+            },
+            "wiki": {
+              "zh": "拉普拉塔河",
+              "en": "Río_de_la_Plata"
+            }
+          },
+          {
+            "label": {
+              "zh": "麥哲倫海峽",
+              "en": "Strait of Magellan"
+            },
+            "wiki": {
+              "zh": "麥哲倫海峽",
+              "en": "Strait_of_Magellan"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡萄牙—西班牙關係",
+              "en": "Portugal–Spain relations"
+            },
+            "wiki": {
+              "zh": "葡萄牙—西班牙關係",
+              "en": "Portugal–Spain_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "克拉克帆船",
+              "en": "carrack"
+            },
+            "wiki": {
+              "zh": "克拉克帆船",
+              "en": "Carrack"
+            }
+          },
+          {
+            "label": {
+              "zh": "征服者",
+              "en": "conquistador"
+            },
+            "wiki": {
+              "zh": "征服者",
+              "en": "Conquistador"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙帝國",
+              "en": "Spanish Empire"
+            },
+            "wiki": {
+              "zh": "西班牙帝國",
+              "en": "Spanish_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡萄牙帝國",
+              "en": "Portuguese Empire"
+            },
+            "wiki": {
+              "zh": "葡萄牙帝國",
+              "en": "Portuguese_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "明憲宗",
+            "en": "Chenghua Emperor"
+          },
+          "wiki": {
+            "zh": "明憲宗",
+            "en": "Chenghua_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱祐杬",
+            "en": "Zhu Youyuan"
+          },
+          "wiki": {
+            "zh": "朱祐杬",
+            "en": "Zhu_Youyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱祐樘",
+            "en": "Hongzhi Emperor"
+          },
+          "wiki": {
+            "zh": "朱祐樘",
+            "en": "Hongzhi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "萬貴妃",
+            "en": "Consort Wan"
+          },
+          "wiki": {
+            "zh": "万贵妃_(明朝)",
+            "en": "Wan_Zhen'er"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "克里斯多福·哥倫布",
+            "en": "Christopher Columbus"
+          },
+          "wiki": {
+            "zh": "克里斯多福·哥倫布",
+            "en": "Christopher_Columbus"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "李奧納多·達文西",
+            "en": "Leonardo da Vinci"
+          },
+          "wiki": {
+            "zh": "李奧納多·達文西",
+            "en": "Leonardo_da_Vinci"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "瓦斯科·達伽馬",
+            "en": "Vasco da Gama"
+          },
+          "wiki": {
+            "zh": "瓦斯科·達伽馬",
+            "en": "Vasco_da_Gama"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "唐伯虎",
+            "en": "Tang Yin"
+          },
+          "wiki": {
+            "zh": "唐寅",
+            "en": "Tang_Yin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "米開朗基羅",
+            "en": "Michelangelo"
+          },
+          "wiki": {
+            "zh": "米開朗基羅",
+            "en": "Michelangelo"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "汪皇后",
+            "en": "Empress Xiaoyuanjing"
+          },
+          "wiki": {
+            "zh": "汪皇后",
+            "en": "Empress_Wang_(Jingtai)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "註：原簡表編號漏列孝宗，此處補齊完整明代 16 位皇帝序列以保史實嚴謹。",
+        "en": "Note: Added to complete all 16 Ming emperors (from Hongwu through Chongzhen)."
+      },
+      "impact": {
+        "zh": "寬厚勤政、重用賢臣實現「弘治中興」，更是中國歷史上唯一一生堅持一夫一妻制的皇帝，為明代中期帶來難得清明氣象。",
+        "en": "Delivered the 'Hongzhi Revival' through conscientious governance and remains the only monogamous emperor in Chinese imperial history."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "拉普拉塔河",
+            "en": "Río de la Plata"
+          },
+          "wiki": {
+            "zh": "拉普拉塔河",
+            "en": "Río_de_la_Plata"
+          },
+          "lat": -34.8831,
+          "lng": -56.7136
+        },
+        {
+          "name": {
+            "zh": "麥哲倫海峽",
+            "en": "Strait of Magellan"
+          },
+          "wiki": {
+            "zh": "麥哲倫海峽",
+            "en": "Strait_of_Magellan"
+          },
+          "lat": -54.0,
+          "lng": -71.0
+        }
+      ],
+      "relatedIds": [
+        "p6-16",
+        "p6-20",
+        "p6-1"
+      ]
+    },
+    {
+      "id": "dd-ming-10",
+      "sortYear": 1505,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "science",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1505–1521 年",
+        "en": "1505–1521 CE"
+      },
+      "dynasty": {
+        "zh": "明武宗 朱厚照（正德）",
+        "en": "Zhengde Emperor (Zhu Houzong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明武宗",
+          "en": "Zhengde Emperor"
+        },
+        "wiki": {
+          "zh": "明武宗",
+          "en": "Zhengde_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "建豹房、劉瑾專權、應州大捷與王陽明平寧王之亂",
+          "en": "Leopard Quarter, Eunuch Liu Jin, Yingzhou Victory & Wang Yangming"
+        },
+        "detail": {
+          "zh": "特立獨行自封「威武大將軍朱壽」建豹房遊樂，卻在應州親冒矢石擊退蒙古達延汗；任內葡萄牙人首抵廣東屯門，王陽明平定寧王之亂並創立心學。",
+          "en": "Eccentric emperor who built the Leopard Quarter yet personally repelled Mongols at Yingzhou; saw first Portuguese arrival in Guangdong and Wang Yangming's rise."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "寧王之亂",
+              "en": "Prince of Ning rebellion"
+            },
+            "wiki": {
+              "zh": "寧王之亂",
+              "en": "Prince_of_Ning_rebellion"
+            }
+          },
+          {
+            "label": {
+              "zh": "應州大捷",
+              "en": "Battle of Yingzhou"
+            },
+            "wiki": {
+              "zh": "明武宗",
+              "en": "Zhengde_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "陽明心學",
+              "en": "Yangmingism"
+            },
+            "wiki": {
+              "zh": "陽明心學",
+              "en": "Yangmingism"
+            }
+          },
+          {
+            "label": {
+              "zh": "王陽明龍場悟道知行合一與致良知",
+              "en": "Wang Yangming"
+            },
+            "wiki": {
+              "zh": "王陽明",
+              "en": "Wang_Yangming"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡萄牙使團屯門交鋒與佛朗機炮傳入",
+              "en": "Battle of Tunmen"
+            },
+            "wiki": {
+              "zh": "屯門海戰",
+              "en": "Battle_of_Tunmen"
+            }
+          },
+          {
+            "label": {
+              "zh": "明武宗",
+              "en": "Zhengde Emperor"
+            },
+            "wiki": {
+              "zh": "明武宗",
+              "en": "Zhengde_Emperor"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／美洲",
+          "en": "Europe / Americas"
+        },
+        "title": {
+          "zh": "馬丁·路德宗教改革（1517）、麥哲倫環球航行（1519）與滅阿茲特克（1521）",
+          "en": "Protestant Reformation (1517) & Magellan's Circumnavigation (1519)"
+        },
+        "detail": {
+          "zh": "歐洲宗教改革爆發，西班牙征服墨西哥並開啟太平洋大帆船時代。",
+          "en": "Luther sparked the Reformation, Magellan circled the globe, and Spain conquered the Aztecs."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "宗教改革",
+              "en": "Reformation"
+            },
+            "wiki": {
+              "zh": "宗教改革",
+              "en": "Reformation"
+            }
+          },
+          {
+            "label": {
+              "zh": "麥哲倫環球航行",
+              "en": "Magellan expedition"
+            },
+            "wiki": {
+              "zh": "麥哲倫探險隊",
+              "en": "Magellan_expedition"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙征服阿茲特克帝國",
+              "en": "Spanish conquest of the Aztec Empire"
+            },
+            "wiki": {
+              "zh": "西班牙征服阿兹特克帝国",
+              "en": "Spanish_conquest_of_the_Aztec_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "威登堡九十五條論綱引發基督新教分裂",
+              "en": "Ninety-five Theses"
+            },
+            "wiki": {
+              "zh": "九十五条论纲",
+              "en": "Ninety-five_Theses"
+            }
+          },
+          {
+            "label": {
+              "zh": "科爾特斯征服特諾奇蒂特蘭",
+              "en": "Hernán Cortés"
+            },
+            "wiki": {
+              "zh": "埃爾南·科爾特斯",
+              "en": "Hernán_Cortés"
+            }
+          },
+          {
+            "label": {
+              "zh": "反宗教改革",
+              "en": "Counter-Reformation"
+            },
+            "wiki": {
+              "zh": "反宗教改革",
+              "en": "Counter-Reformation"
+            }
+          },
+          {
+            "label": {
+              "zh": "帕爾馬爾天主教教會",
+              "en": "Palmarian Church"
+            },
+            "wiki": {
+              "zh": "帕爾馬爾天主教教會",
+              "en": "Palmarian_Catholic_Church"
+            }
+          },
+          {
+            "label": {
+              "zh": "教會法",
+              "en": "canon law"
+            },
+            "wiki": {
+              "zh": "教会法",
+              "en": "Canon_law"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭宗教改革",
+              "en": "English Reformation"
+            },
+            "wiki": {
+              "zh": "英格兰宗教改革",
+              "en": "English_Reformation"
+            }
+          },
+          {
+            "label": {
+              "zh": "煉獄",
+              "en": "purgatory"
+            },
+            "wiki": {
+              "zh": "煉獄",
+              "en": "Purgatory"
+            }
+          },
+          {
+            "label": {
+              "zh": "教宗無謬誤",
+              "en": "papal infallibility"
+            },
+            "wiki": {
+              "zh": "教宗無謬誤",
+              "en": "Papal_infallibility"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦勒度派",
+              "en": "Waldensians"
+            },
+            "wiki": {
+              "zh": "瓦勒度派",
+              "en": "Waldensians"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉瑾",
+            "en": "Liu Jin"
+          },
+          "wiki": {
+            "zh": "劉瑾",
+            "en": "Liu_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "弗朗西斯科·希梅內斯·德·西斯內羅斯",
+            "en": "Francisco Jiménez de Cisneros"
+          },
+          "wiki": {
+            "zh": "弗朗西斯科·希梅内斯·德·西斯内罗斯",
+            "en": "Francisco_Jiménez_de_Cisneros"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱厚照",
+            "en": "Zhengde Emperor"
+          },
+          "wiki": {
+            "zh": "朱厚照",
+            "en": "Zhengde_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊廷和",
+            "en": "Yang Tinghe"
+          },
+          "wiki": {
+            "zh": "楊廷和",
+            "en": "Yang_Tinghe"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王陽明",
+            "en": "Wang Yangming"
+          },
+          "wiki": {
+            "zh": "王陽明",
+            "en": "Wang_Yangming"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "約翰·加爾文",
+            "en": "John Calvin"
+          },
+          "wiki": {
+            "zh": "约翰·加尔文",
+            "en": "John_Calvin"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "馬丁·路德",
+            "en": "Martin Luther"
+          },
+          "wiki": {
+            "zh": "馬丁·路德",
+            "en": "Martin_Luther"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "埃爾南·科爾特斯",
+            "en": "Hernán Cortés"
+          },
+          "wiki": {
+            "zh": "埃爾南·科爾特斯",
+            "en": "Hernán_Cortés"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "斐迪南·麥哲倫",
+            "en": "Ferdinand Magellan"
+          },
+          "wiki": {
+            "zh": "斐迪南·麥哲倫",
+            "en": "Ferdinand_Magellan"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "朱宸濠",
+            "en": "Zhu Chenhao"
+          },
+          "wiki": {
+            "zh": "朱宸濠",
+            "en": "Zhu_Chenhao"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "錢寧",
+            "en": "Qian Ning"
+          },
+          "wiki": {
+            "zh": "錢寧",
+            "en": "Qian_Ning"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "無子嗣而逝，引發堂弟朱厚熜（嘉靖帝）以旁支入繼的「大禮議」政治風暴。",
+        "en": "Dying heirless triggered the bitter Great Rites Controversy under his cousin Jiajing."
+      },
+      "impact": {
+        "zh": "雖性格放浪、建豹房並放任劉瑾專權，在位期間王陽明平定寧王之亂並創立「心學」（致良知、知行合一），深刻重塑東亞思想史。",
+        "en": "Despite erratic rule and eunuch Liu Jin's abuses, his reign saw Wang Yangming crush a princely revolt and pioneer Neo-Confucian 'Philosophy of Mind.'"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        }
+      ],
+      "relatedIds": [
+        "p6-5",
+        "p6-17",
+        "p6-20"
+      ]
+    },
+    {
+      "id": "dd-ming-11",
+      "sortYear": 1521,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "1521–1567 年",
+        "en": "1521–1567 CE"
+      },
+      "dynasty": {
+        "zh": "明世宗 朱厚熜（嘉靖）",
+        "en": "Jiajing Emperor (Zhu Houcong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明世宗",
+          "en": "Jiajing Emperor"
+        },
+        "wiki": {
+          "zh": "明世宗",
+          "en": "Jiajing_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "大禮議、二十年不上朝、東南倭患（戚繼光）與葡萄牙租借澳門（1557）",
+          "en": "Great Rites, 20-Year Court Absence, Wokou Pirates & Portuguese Macao (1557)"
+        },
+        "detail": {
+          "zh": "在位四十五年精於權術卻沉迷修道煉丹、遭遇壬寅宮變後二十餘年不上朝；任內嚴嵩專權、南倭北虜交迫，戚繼光俞大猷平倭，1557 年葡萄牙獲准居留澳門。",
+          "en": "Shrewd yet Daoist-obsessed ruler absent from court for over 20 years; endured Mongol and wokou raids (repelled by Qi Jiguang) as Portugal settled Macao in 1557."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "大禮議",
+              "en": "Great Rites Controversy"
+            },
+            "wiki": {
+              "zh": "大禮議",
+              "en": "Great_Rites_Controversy"
+            }
+          },
+          {
+            "label": {
+              "zh": "嘉靖倭亂",
+              "en": "Jiajing wokou raids"
+            },
+            "wiki": {
+              "zh": "嘉靖倭乱",
+              "en": "Jiajing_wokou_raids"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡屬澳門",
+              "en": "Portuguese Macau"
+            },
+            "wiki": {
+              "zh": "葡屬澳門",
+              "en": "Portuguese_Macau"
+            }
+          },
+          {
+            "label": {
+              "zh": "戚家軍鴛鴦陣平定東南倭寇",
+              "en": "Qi Jiguang"
+            },
+            "wiki": {
+              "zh": "戚繼光",
+              "en": "Qi_Jiguang"
+            }
+          },
+          {
+            "label": {
+              "zh": "嘉靖大地震關中八十三萬人罹難 (1556)",
+              "en": "1556 Shaanxi earthquake"
+            },
+            "wiki": {
+              "zh": "嘉靖大地震",
+              "en": "1556_Shaanxi_earthquake"
+            }
+          },
+          {
+            "label": {
+              "zh": "吳承恩西遊記與歸有光散文",
+              "en": "Wu Cheng'en"
+            },
+            "wiki": {
+              "zh": "吳承恩",
+              "en": "Wu_Cheng'en"
+            }
+          },
+          {
+            "label": {
+              "zh": "西遊記",
+              "en": "Journey to the West"
+            },
+            "wiki": {
+              "zh": "西遊記",
+              "en": "Journey_to_the_West"
+            }
+          },
+          {
+            "label": {
+              "zh": "澳門歷史城區",
+              "en": "Historic Centre of Macau"
+            },
+            "wiki": {
+              "zh": "澳門歷史城區",
+              "en": "Historic_Centre_of_Macau"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國—葡萄牙關係",
+              "en": "China–Portugal relations"
+            },
+            "wiki": {
+              "zh": "中國—葡萄牙關係",
+              "en": "China–Portugal_relations"
+            }
+          },
+          {
+            "label": {
+              "zh": "倭寇",
+              "en": "wokou"
+            },
+            "wiki": {
+              "zh": "倭寇",
+              "en": "Wokou"
+            }
+          },
+          {
+            "label": {
+              "zh": "屯門海戰",
+              "en": "First Battle of Tamao"
+            },
+            "wiki": {
+              "zh": "屯門海戰",
+              "en": "Battle_of_Tunmen"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／印度",
+          "en": "Europe / India"
+        },
+        "title": {
+          "zh": "莫臥兒帝國建立（1526）、哥白尼《天體運行論》（1543）與奧斯曼蘇萊曼大帝",
+          "en": "Mughal Empire (1526), Copernicus (1543) & Suleiman the Magnificent"
+        },
+        "detail": {
+          "zh": "哥白尼提出日心說啟動科學革命；西班牙波托西銀礦（1545）推動白銀源源湧入明朝。",
+          "en": "Copernicus launched the Scientific Revolution while Potosi silver mines began fueling Ming China's economy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "莫臥兒帝國",
+              "en": "Mughal Empire"
+            },
+            "wiki": {
+              "zh": "莫臥兒帝國",
+              "en": "Mughal_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "天體運行論",
+              "en": "De revolutionibus orbium coelestium"
+            },
+            "wiki": {
+              "zh": "天体运行论",
+              "en": "De_revolutionibus_orbium_coelestium"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國全盛期",
+              "en": "Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國",
+              "en": "Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼古拉·哥白尼",
+              "en": "Nicolaus Copernicus"
+            },
+            "wiki": {
+              "zh": "尼古拉·哥白尼",
+              "en": "Nicolaus_Copernicus"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬基維利君主論現代政治學",
+              "en": "Niccolò Machiavelli"
+            },
+            "wiki": {
+              "zh": "尼古洛·馬基雅維利",
+              "en": "Niccolò_Machiavelli"
+            }
+          },
+          {
+            "label": {
+              "zh": "特倫托大公會議",
+              "en": "Council of Trent"
+            },
+            "wiki": {
+              "zh": "特利騰大公會議",
+              "en": "Council_of_Trent"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman dynasty"
+            },
+            "wiki": {
+              "zh": "奧斯曼王朝",
+              "en": "Ottoman_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄂圖曼哈里發國",
+              "en": "Ottoman caliphate"
+            },
+            "wiki": {
+              "zh": "鄂圖曼哈里發國",
+              "en": "Ottoman_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "history of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國歷史",
+              "en": "History_of_the_Ottoman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞夫爾條約",
+              "en": "Treaty of Sèvres"
+            },
+            "wiki": {
+              "zh": "塞夫爾條約",
+              "en": "Treaty_of_Sèvres"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman Ancien régime"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的滯止",
+              "en": "Ottoman_Old_Regime"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "rise of the Ottoman Empire"
+            },
+            "wiki": {
+              "zh": "奧斯曼帝國的崛起",
+              "en": "Rise_of_the_Ottoman_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "嚴嵩",
+            "en": "Yan Song"
+          },
+          "wiki": {
+            "zh": "嚴嵩",
+            "en": "Yan_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "巴布爾",
+            "en": "Babur"
+          },
+          "wiki": {
+            "zh": "巴布爾",
+            "en": "Babur"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張璁",
+            "en": "Zhang Cong"
+          },
+          "wiki": {
+            "zh": "張璁",
+            "en": "Zhang_Cong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "徐階",
+            "en": "Xu Jie (Ming dynasty)"
+          },
+          "wiki": {
+            "zh": "徐階",
+            "en": "Xu_Jie_(Ming_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "明世宗",
+            "en": "Jiajing Emperor of Ming"
+          },
+          "wiki": {
+            "zh": "明世宗",
+            "en": "Jiajing_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱厚熜",
+            "en": "Jiajing Emperor"
+          },
+          "wiki": {
+            "zh": "朱厚熜",
+            "en": "Jiajing_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蘇萊曼一世",
+            "en": "Suleiman the Magnificent"
+          },
+          "wiki": {
+            "zh": "苏莱曼一世_(奥斯曼帝国)",
+            "en": "Suleiman_the_Magnificent"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "譚綸",
+            "en": "Tan Lun"
+          },
+          "wiki": {
+            "zh": "譚綸",
+            "en": "Tan_Lun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "尼古拉·哥白尼",
+            "en": "Nicolaus Copernicus"
+          },
+          "wiki": {
+            "zh": "尼古拉·哥白尼",
+            "en": "Nicolaus_Copernicus"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "吳承恩",
+            "en": "Wu Cheng'en"
+          },
+          "wiki": {
+            "zh": "吳承恩",
+            "en": "Wu_Cheng'en"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "戚繼光",
+            "en": "Qi Jiguang"
+          },
+          "wiki": {
+            "zh": "戚繼光",
+            "en": "Qi_Jiguang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "俞大猷",
+            "en": "Yu Dayou"
+          },
+          "wiki": {
+            "zh": "俞大猷",
+            "en": "Yu_Dayou"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "海瑞",
+            "en": "Hai Rui"
+          },
+          "wiki": {
+            "zh": "海瑞",
+            "en": "Hai_Rui"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1556 年嘉靖關中大地震造成逾八十萬人罹難，為人類史上記錄最慘重地震。",
+        "en": "The 1556 Shaanxi earthquake killed over 800,000 people—history's deadliest quake."
+      },
+      "impact": {
+        "zh": "「大禮議」強化皇權後二十年不上朝，同期戚繼光抗倭、葡萄牙於 1557 年租居澳門，中國正式捲入大航海時代全球白銀貿易網。",
+        "en": "Withdrew from court for two decades after the Great Rites Controversy while Qi Jiguang fought wokou pirates and Portugal leased Macau (1557), tying Ming to global silver trade."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "廣州（今廣東廣州）",
+            "en": "Guangzhou / Canton (modern Guangdong)"
+          },
+          "wiki": {
+            "zh": "廣州市",
+            "en": "Guangzhou"
+          },
+          "lat": 23.1291,
+          "lng": 113.2644
+        },
+        {
+          "name": {
+            "zh": "屯門海戰",
+            "en": "First Battle of Tamao"
+          },
+          "wiki": {
+            "zh": "屯門海戰",
+            "en": "Battle_of_Tunmen"
+          },
+          "lat": 22.3713,
+          "lng": 113.9782
+        }
+      ],
+      "relatedIds": [
+        "p6-11",
+        "p6-31",
+        "p6-29"
+      ]
+    },
+    {
+      "id": "dd-ming-12",
+      "sortYear": 1567,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1567–1572 年",
+        "en": "1567–1572 CE"
+      },
+      "dynasty": {
+        "zh": "明穆宗 朱載垕（隆慶）",
+        "en": "Longqing Emperor (Zhu Zaiji)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明穆宗",
+          "en": "Longqing Emperor"
+        },
+        "wiki": {
+          "zh": "明穆宗",
+          "en": "Longqing_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「隆慶開關」（1567）開放海禁與「俺答封貢」北疆和平",
+          "en": "Longqing Opening of Maritime Trade (1567) & Mongol Peace (1571)"
+        },
+        "detail": {
+          "zh": "在位僅六年卻促成明朝兩大轉折：1567 年在福建月港開放民間海外貿易（「隆慶開關」），美洲白銀大量流入；1571 年與蒙古俺答汗和議終結二百年邊患。",
+          "en": "In just six years, lifted the maritime ban in Fujian (1567)—unleashing global silver trade—and brokered a lasting 1571 peace with Altan Khan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "隆慶開關",
+              "en": "Longqing lifting of maritime ban"
+            },
+            "wiki": {
+              "zh": "明穆宗",
+              "en": "Longqing_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "俺答封貢",
+              "en": "Altan Khan peace accord"
+            },
+            "wiki": {
+              "zh": "俺答汗",
+              "en": "Altan_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "福建漳州月港合法開海通商",
+              "en": "Yuegang"
+            },
+            "wiki": {
+              "zh": "月港",
+              "en": "Yuegang"
+            }
+          },
+          {
+            "label": {
+              "zh": "美洲日本白銀大量流入中國推動白銀貨幣化",
+              "en": "Global silver trade from the 16th to 19th centuries"
+            },
+            "wiki": {
+              "zh": "白银贸易",
+              "en": "Global_silver_trade_from_the_16th_to_19th_centuries"
+            }
+          },
+          {
+            "label": {
+              "zh": "俺答汗",
+              "en": "Altan Khan"
+            },
+            "wiki": {
+              "zh": "俺答汗",
+              "en": "Altan_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "韃靼",
+              "en": "Tatar (Mongolia)"
+            },
+            "wiki": {
+              "zh": "韃靼_(蒙古)",
+              "en": "Tatars_(Mongols)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "亞洲／歐洲",
+          "en": "Asia / Europe"
+        },
+        "title": {
+          "zh": "西班牙建立馬尼拉大帆船貿易（1571）、勒班陀海戰（1571）",
+          "en": "Manila Galleon Trade Begins (1571) & Battle of Lepanto (1571)"
+        },
+        "detail": {
+          "zh": "西班牙佔領馬尼拉開啟橫跨太平洋的「白銀換絲綢瓷器」全球貿易首條閉環。",
+          "en": "Spain founded Manila in 1571, linking American silver directly to Ming silk and porcelain."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬尼拉大帆船",
+              "en": "Manila galleon"
+            },
+            "wiki": {
+              "zh": "马尼拉大帆船",
+              "en": "Manila_galleon"
+            }
+          },
+          {
+            "label": {
+              "zh": "勒班陀戰役",
+              "en": "Battle of Lepanto"
+            },
+            "wiki": {
+              "zh": "勒班陀戰役",
+              "en": "Battle_of_Lepanto"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙帝國",
+              "en": "Spanish Empire"
+            },
+            "wiki": {
+              "zh": "西班牙帝國",
+              "en": "Spanish_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "世界首個真正全球化貿易網絡形成",
+              "en": "First globalization"
+            },
+            "wiki": {
+              "zh": "公平貿易",
+              "en": "Fair_trade"
+            }
+          },
+          {
+            "label": {
+              "zh": "第四次鄂圖曼威尼斯戰爭",
+              "en": "Ottoman–Venetian War of 1570–1573"
+            },
+            "wiki": {
+              "zh": "第四次鄂圖曼威尼斯戰爭",
+              "en": "Ottoman–Venetian_War_(1570–1573)"
+            }
+          },
+          {
+            "label": {
+              "zh": "大英帝國",
+              "en": "British Empire"
+            },
+            "wiki": {
+              "zh": "大英帝國",
+              "en": "British_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "荷蘭帝國",
+              "en": "Dutch Empire"
+            },
+            "wiki": {
+              "zh": "荷蘭帝國",
+              "en": "Dutch_colonial_empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "克里米亞戰爭",
+              "en": "Crimean War"
+            },
+            "wiki": {
+              "zh": "克里米亞戰爭",
+              "en": "Crimean_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬耳他歷史",
+              "en": "history of Malta"
+            },
+            "wiki": {
+              "zh": "馬耳他歷史",
+              "en": "History_of_Malta"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖同盟",
+              "en": "Holy Alliance"
+            },
+            "wiki": {
+              "zh": "神聖同盟",
+              "en": "Holy_Alliance"
+            }
+          },
+          {
+            "label": {
+              "zh": "葡萄牙帝國",
+              "en": "Portuguese Empire"
+            },
+            "wiki": {
+              "zh": "葡萄牙帝國",
+              "en": "Portuguese_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "三娘子",
+            "en": "Sanniangzi"
+          },
+          "wiki": {
+            "zh": "三娘子",
+            "en": "Erketü_Qatun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "俺答汗",
+            "en": "Altan Khan"
+          },
+          "wiki": {
+            "zh": "俺答汗",
+            "en": "Altan_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "博迪",
+            "en": "Bodi Alagh Khan"
+          },
+          "wiki": {
+            "zh": "博迪",
+            "en": "Bodi_Alagh_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "徐階",
+            "en": "Xu Jie (Ming dynasty)"
+          },
+          "wiki": {
+            "zh": "徐階",
+            "en": "Xu_Jie_(Ming_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱載坖",
+            "en": "Longqing Emperor"
+          },
+          "wiki": {
+            "zh": "明穆宗",
+            "en": "Longqing_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "腓力二世",
+            "en": "Philip II of Spain"
+          },
+          "wiki": {
+            "zh": "腓力二世_(西班牙)",
+            "en": "Philip_II_of_Spain"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "高拱",
+            "en": "Gao Gong"
+          },
+          "wiki": {
+            "zh": "高拱",
+            "en": "Gao_Gong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧地利的唐胡安",
+            "en": "John of Austria"
+          },
+          "wiki": {
+            "zh": "奧地利的唐胡安",
+            "en": "John_of_Austria"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "張居正",
+            "en": "Zhang Juzheng"
+          },
+          "wiki": {
+            "zh": "張居正",
+            "en": "Zhang_Juzheng"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "「隆慶開關」使十六世紀晚明深度嵌入第一波全球化白銀貨幣體系。",
+        "en": "The Longqing Opening integrated late-Ming China directly into the first truly global economy."
+      },
+      "impact": {
+        "zh": "1567 年「隆慶開關」開放福建月港民間海貿並促成「俺答封貢」北疆和平，使美洲與日本白銀大量流入中國，引爆晚明商品經濟繁榮。",
+        "en": "Lifted the private maritime ban in 1567 ('Longqing Opening') and made peace with Altan Khan, unleashing massive global silver inflows and a late-Ming commercial boom."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "泉州（今福建泉州）",
+            "en": "Quanzhou (modern Quanzhou, Fujian)"
+          },
+          "wiki": {
+            "zh": "泉州市",
+            "en": "Quanzhou"
+          },
+          "lat": 24.8741,
+          "lng": 118.6757
+        },
+        {
+          "name": {
+            "zh": "大英帝國",
+            "en": "British Empire"
+          },
+          "wiki": {
+            "zh": "大英帝國",
+            "en": "British_Empire"
+          },
+          "lat": 51.5072,
+          "lng": -0.1275
+        },
+        {
+          "name": {
+            "zh": "葡萄牙帝國",
+            "en": "Portuguese Empire"
+          },
+          "wiki": {
+            "zh": "葡萄牙帝國",
+            "en": "Portuguese_Empire"
+          },
+          "lat": 38.7167,
+          "lng": -9.1333
+        }
+      ],
+      "relatedIds": [
+        "p6-4",
+        "p6-34",
+        "p6-11"
+      ]
+    },
+    {
+      "id": "dd-ming-13",
+      "sortYear": 1572,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "science",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1572–1620 年",
+        "en": "1572–1620 CE"
+      },
+      "dynasty": {
+        "zh": "明神宗 朱翊鈞（萬曆）",
+        "en": "Wanli Emperor (Zhu Yijun)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明神宗",
+          "en": "Wanli Emperor"
+        },
+        "wiki": {
+          "zh": "明神宗",
+          "en": "Wanli_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "張居正一條鞭法、萬曆三大征、近三十年怠政與利瑪竇來華",
+          "en": "Zhang Juzheng Reforms, Three Great Campaigns, 30-Year Strike & Matteo Ricci"
+        },
+        "detail": {
+          "zh": "明代在位最長（48 年）；前期張居正推行「一條鞭法」稅改國庫大增，中期打贏萬曆三大征（含援朝抗豐臣秀吉）並接待利瑪竇開啟西學東漸；後期因國本之爭怠政近三十年，薩爾滸敗於努爾哈赤。",
+          "en": "Reigned 48 years; early Zhang Juzheng Single Whip tax reforms and victories in Korea gave way to a decades-long imperial strike and defeat by Manchus at Sarhu (1619)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "一條鞭法",
+              "en": "Single whip law"
+            },
+            "wiki": {
+              "zh": "一條鞭法",
+              "en": "Single_whip_law"
+            }
+          },
+          {
+            "label": {
+              "zh": "萬曆朝鮮之役",
+              "en": "Japanese invasions of Korea (1592–1598)"
+            },
+            "wiki": {
+              "zh": "萬曆朝鮮之役",
+              "en": "Japanese_invasions_of_Korea_(1592–1598)"
+            }
+          },
+          {
+            "label": {
+              "zh": "本草綱目",
+              "en": "Compendium of Materia Medica"
+            },
+            "wiki": {
+              "zh": "本草綱目",
+              "en": "Compendium_of_Materia_Medica"
+            }
+          },
+          {
+            "label": {
+              "zh": "西學東漸",
+              "en": "Jesuit China missions"
+            },
+            "wiki": {
+              "zh": "西學東漸",
+              "en": "Eastward_spread_of_Western_learning"
+            }
+          },
+          {
+            "label": {
+              "zh": "利瑪竇與徐光啟合譯幾何原本與坤輿萬國全圖",
+              "en": "Kunyu Wanguo Quantu"
+            },
+            "wiki": {
+              "zh": "坤輿萬國全圖",
+              "en": "Kunyu_Wanguo_Quantu"
+            }
+          },
+          {
+            "label": {
+              "zh": "朱載堉十二平均律世界首創",
+              "en": "Zhu Zaiyu"
+            },
+            "wiki": {
+              "zh": "朱載堉",
+              "en": "Zhu_Zaiyu"
+            }
+          },
+          {
+            "label": {
+              "zh": "牡丹亭",
+              "en": "The Peony Pavilion"
+            },
+            "wiki": {
+              "zh": "牡丹亭",
+              "en": "The_Peony_Pavilion"
+            }
+          },
+          {
+            "label": {
+              "zh": "湯顯祖",
+              "en": "Tang Xianzu"
+            },
+            "wiki": {
+              "zh": "湯顯祖",
+              "en": "Tang_Xianzu"
+            }
+          },
+          {
+            "label": {
+              "zh": "崑曲",
+              "en": "Kunqu"
+            },
+            "wiki": {
+              "zh": "崑曲",
+              "en": "Kunqu"
+            }
+          },
+          {
+            "label": {
+              "zh": "金瓶梅",
+              "en": "Jin Ping Mei"
+            },
+            "wiki": {
+              "zh": "金瓶梅",
+              "en": "Jin_Ping_Mei"
+            }
+          },
+          {
+            "label": {
+              "zh": "閒山島海戰",
+              "en": "Battle of Hansan Island"
+            },
+            "wiki": {
+              "zh": "閒山島海戰",
+              "en": "Battle_of_Hansan_Island"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝軍事",
+              "en": "Military of the Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝軍事",
+              "en": "Military_of_the_Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "露梁海戰",
+              "en": "Battle of Noryang"
+            },
+            "wiki": {
+              "zh": "露梁海戰",
+              "en": "Battle_of_Noryang"
+            }
+          },
+          {
+            "label": {
+              "zh": "萬曆三大征",
+              "en": "Three Great Campaigns of the Wanli Emperor"
+            },
+            "wiki": {
+              "zh": "萬曆三大征",
+              "en": "Three_Great_Campaigns_of_the_Wanli_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "平壤之戰",
+              "en": "Siege of Pyongyang"
+            },
+            "wiki": {
+              "zh": "平壤之戰_(1592年)",
+              "en": "Siege_of_Pyongyang_(1592)"
+            }
+          },
+          {
+            "label": {
+              "zh": "1593年",
+              "en": "1593"
+            },
+            "wiki": {
+              "zh": "1593年",
+              "en": "1593"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次晉州城之戰",
+              "en": "Siege of Jinju"
+            },
+            "wiki": {
+              "zh": "第二次晉州城之戰",
+              "en": "Siege_of_Jinju_(1593)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／日本",
+          "en": "Europe / Japan"
+        },
+        "title": {
+          "zh": "英西海戰（1588）、德川幕府建立（1603）、莎士比亞與伽利略望遠鏡（1609）",
+          "en": "Spanish Armada (1588), Tokugawa Shogunate (1603) & Galileo (1609)"
+        },
+        "detail": {
+          "zh": "英荷東印度公司相繼成立；莎士比亞創作巔峰；歐洲三十年戰爭爆發（1618）。",
+          "en": "British and Dutch East India Companies formed, Tokugawa united Japan, and Galileo turned his telescope skyward."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "英西海戰",
+              "en": "Spanish Armada"
+            },
+            "wiki": {
+              "zh": "西班牙無敵艦隊",
+              "en": "Spanish_Armada"
+            }
+          },
+          {
+            "label": {
+              "zh": "江戶幕府",
+              "en": "Tokugawa shogunate"
+            },
+            "wiki": {
+              "zh": "江戶幕府",
+              "en": "Tokugawa_shogunate"
+            }
+          },
+          {
+            "label": {
+              "zh": "科學革命",
+              "en": "Scientific Revolution"
+            },
+            "wiki": {
+              "zh": "科學革命",
+              "en": "Scientific_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "威廉·莎士比亞戲劇黃金時代",
+              "en": "William Shakespeare"
+            },
+            "wiki": {
+              "zh": "威廉·莎士比亞",
+              "en": "William_Shakespeare"
+            }
+          },
+          {
+            "label": {
+              "zh": "東印度公司股份制近代資本主義誕生 (1600/1602)",
+              "en": "Dutch East India Company"
+            },
+            "wiki": {
+              "zh": "荷蘭東印度公司",
+              "en": "Dutch_East_India_Company"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐吉訶德",
+              "en": "Don Quixote"
+            },
+            "wiki": {
+              "zh": "堂吉訶德",
+              "en": "Don_Quixote"
+            }
+          },
+          {
+            "label": {
+              "zh": "耶穌會",
+              "en": "Jesuits"
+            },
+            "wiki": {
+              "zh": "耶穌會",
+              "en": "Jesuits"
+            }
+          },
+          {
+            "label": {
+              "zh": "莎士比亞環球劇場",
+              "en": "Shakespeare's Globe"
+            },
+            "wiki": {
+              "zh": "莎士比亚环球剧场",
+              "en": "Shakespeare's_Globe"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅密歐與朱麗葉",
+              "en": "Romeo and Juliet"
+            },
+            "wiki": {
+              "zh": "羅密歐與朱麗葉",
+              "en": "Romeo_and_Juliet"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈姆雷特",
+              "en": "Hamlet"
+            },
+            "wiki": {
+              "zh": "哈姆雷特",
+              "en": "Hamlet"
+            }
+          },
+          {
+            "label": {
+              "zh": "李爾王",
+              "en": "King Lear"
+            },
+            "wiki": {
+              "zh": "李爾王",
+              "en": "King_Lear"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬克白",
+              "en": "Macbeth"
+            },
+            "wiki": {
+              "zh": "馬克白",
+              "en": "Macbeth"
+            }
+          },
+          {
+            "label": {
+              "zh": "莎士比亞的傳奇劇",
+              "en": "William Shakespeare's late romances"
+            },
+            "wiki": {
+              "zh": "莎士比亚的传奇剧",
+              "en": "Shakespeare's_late_romances"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一對開本",
+              "en": "First Folio"
+            },
+            "wiki": {
+              "zh": "第一對開本",
+              "en": "First_Folio"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宋應昌",
+            "en": "Song Yingchang"
+          },
+          "wiki": {
+            "zh": "宋應昌",
+            "en": "Song_Yingchang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱翊鈞",
+            "en": "Wanli Emperor"
+          },
+          "wiki": {
+            "zh": "朱翊鈞",
+            "en": "Wanli_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李如松",
+            "en": "Li Rusong"
+          },
+          "wiki": {
+            "zh": "李如松",
+            "en": "Li_Rusong"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "權慄",
+            "en": "Kwŏn Yul"
+          },
+          "wiki": {
+            "zh": "權慄",
+            "en": "Kwŏn_Yul_(general)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "伽利略·伽利萊",
+            "en": "Galileo Galilei"
+          },
+          "wiki": {
+            "zh": "伽利略·伽利莱",
+            "en": "Galileo_Galilei"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "利瑪竇",
+            "en": "Matteo Ricci"
+          },
+          "wiki": {
+            "zh": "利瑪竇",
+            "en": "Matteo_Ricci"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "徐光啟",
+            "en": "Xu Guangqi"
+          },
+          "wiki": {
+            "zh": "徐光啟",
+            "en": "Xu_Guangqi"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "朱載堉",
+            "en": "Zhu Zaiyu"
+          },
+          "wiki": {
+            "zh": "朱載堉",
+            "en": "Zhu_Zaiyu"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "李時珍",
+            "en": "Li Shizhen"
+          },
+          "wiki": {
+            "zh": "李時珍",
+            "en": "Li_Shizhen"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "蘇珊娜·霍爾",
+            "en": "Susanna Hall"
+          },
+          "wiki": {
+            "zh": "苏珊娜·霍尔",
+            "en": "Susanna_Hall"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "威廉·莎士比亞",
+            "en": "William Shakespeare"
+          },
+          "wiki": {
+            "zh": "威廉·莎士比亞",
+            "en": "William_Shakespeare"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "張居正",
+            "en": "Zhang Juzheng"
+          },
+          "wiki": {
+            "zh": "張居正",
+            "en": "Zhang_Juzheng"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "湯顯祖",
+            "en": "Tang Xianzu"
+          },
+          "wiki": {
+            "zh": "湯顯祖",
+            "en": "Tang_Xianzu"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "《本草綱目》《幾何原本》中譯本與《金瓶梅》《牡丹亭》均問世於萬曆文化大爆發時代。",
+        "en": "Late-Ming publishing boomed with Compendium of Materia Medica, Euclid's Elements in Chinese, and Peony Pavilion."
+      },
+      "impact": {
+        "zh": "前期張居正推行「一條鞭法」以白銀統徵賦役並贏得萬曆三大征，後期近三十年怠政導致黨爭與遼東危機；同期利瑪竇來華開啟中西科學文化直接對話。",
+        "en": "Zhang Juzheng's Single Whip silver-tax reform and Matteo Ricci's arrival marked late-Ming highs, yet thirty years of imperial strike crippled governance as Manchu power rose."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "廣州（今廣東廣州）",
+            "en": "Guangzhou / Canton (modern Guangdong)"
+          },
+          "wiki": {
+            "zh": "廣州市",
+            "en": "Guangzhou"
+          },
+          "lat": 23.1291,
+          "lng": 113.2644
+        },
+        {
+          "name": {
+            "zh": "閒山島海戰",
+            "en": "Battle of Hansan Island"
+          },
+          "wiki": {
+            "zh": "閒山島海戰",
+            "en": "Battle_of_Hansan_Island"
+          },
+          "lat": 34.7622,
+          "lng": 128.5025
+        },
+        {
+          "name": {
+            "zh": "露梁海戰",
+            "en": "Battle of Noryang"
+          },
+          "wiki": {
+            "zh": "露梁海戰",
+            "en": "Battle_of_Noryang"
+          },
+          "lat": 34.9453,
+          "lng": 127.8764
+        }
+      ],
+      "relatedIds": [
+        "p6-3",
+        "p6-6",
+        "p6-23"
+      ]
+    },
+    {
+      "id": "dd-ming-14",
+      "sortYear": 1620,
+      "categories": [
+        "politics",
+        "society",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "1620 年",
+        "en": "1620 CE"
+      },
+      "dynasty": {
+        "zh": "明光宗 朱常洛（泰昌）",
+        "en": "Taichang Emperor (Zhu Changluo)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明光宗",
+          "en": "Taichang Emperor"
+        },
+        "wiki": {
+          "zh": "明光宗",
+          "en": "Taichang_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「一月天子」、罷礦稅與紅丸案暴崩",
+          "en": "'One-Month Emperor' & Mysterious Red Pill Case"
+        },
+        "detail": {
+          "zh": "歷經萬曆「國本之爭」苦等近四十年方登基，即位即下令廢除礦稅並撥餉遼東，惟僅在位二十九日即因服食紅丸暴卒，史稱「紅丸案」。",
+          "en": "Waited decades through succession battles, abolished hated mining taxes upon accession, and died mysteriously after 29 days in the 'Red Pill Case.'"
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "紅丸案",
+              "en": "Red Pill Case"
+            },
+            "wiki": {
+              "zh": "紅丸案",
+              "en": "Taichang_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "明末三案",
+              "en": "Three Cases of the Late Ming"
+            },
+            "wiki": {
+              "zh": "明末三案",
+              "en": "Taichang_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝",
+              "en": "Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝",
+              "en": "Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "梃擊案紅丸案移宮案動搖明末朝局",
+              "en": "Three Great Cases of the late Ming"
+            },
+            "wiki": {
+              "zh": "明朝",
+              "en": "Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "明光宗",
+              "en": "Taichang Emperor"
+            },
+            "wiki": {
+              "zh": "明光宗",
+              "en": "Taichang_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "東林黨",
+              "en": "Donglin movement"
+            },
+            "wiki": {
+              "zh": "東林黨",
+              "en": "Donglin_movement"
+            }
+          },
+          {
+            "label": {
+              "zh": "明朝歷史",
+              "en": "history of the Ming dynasty"
+            },
+            "wiki": {
+              "zh": "明朝歷史",
+              "en": "History_of_the_Ming_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "洪武",
+              "en": "Hongwu era"
+            },
+            "wiki": {
+              "zh": "洪武",
+              "en": "Hongwu_era"
+            }
+          },
+          {
+            "label": {
+              "zh": "永樂",
+              "en": "Yongle"
+            },
+            "wiki": {
+              "zh": "永樂",
+              "en": "Yongle_era"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美洲",
+          "en": "Americas"
+        },
+        "title": {
+          "zh": "「五月花號」清教徒抵達北美普利茅斯（1620 年）",
+          "en": "Mayflower Pilgrims Land at Plymouth (1620)"
+        },
+        "detail": {
+          "zh": "英國清教徒簽署《五月花號公約》，成為美國早期殖民歷史里程碑。",
+          "en": "English Pilgrims landed in Massachusetts and signed the Mayflower Compact in 1620."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "五月花號",
+              "en": "Mayflower"
+            },
+            "wiki": {
+              "zh": "五月花號",
+              "en": "Mayflower"
+            }
+          },
+          {
+            "label": {
+              "zh": "五月花號公約",
+              "en": "Mayflower Compact"
+            },
+            "wiki": {
+              "zh": "五月花號公約",
+              "en": "Mayflower_Compact"
+            }
+          },
+          {
+            "label": {
+              "zh": "普利茅斯殖民地",
+              "en": "Plymouth Colony"
+            },
+            "wiki": {
+              "zh": "普利茅斯殖民地",
+              "en": "Plymouth_Colony"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝聖先輩",
+              "en": "Pilgrims (Plymouth Colony)"
+            },
+            "wiki": {
+              "zh": "朝圣先辈",
+              "en": "Pilgrims_(Plymouth_Colony)"
+            }
+          },
+          {
+            "label": {
+              "zh": "培根新工具歸納科學法 (1620)",
+              "en": "Francis Bacon"
+            },
+            "wiki": {
+              "zh": "弗朗西斯·培根",
+              "en": "Francis_Bacon"
+            }
+          },
+          {
+            "label": {
+              "zh": "清教徒",
+              "en": "Puritans"
+            },
+            "wiki": {
+              "zh": "清教徒",
+              "en": "Puritans"
+            }
+          },
+          {
+            "label": {
+              "zh": "五月花後裔總會",
+              "en": "The Mayflower Society"
+            },
+            "wiki": {
+              "zh": "五月花後裔總會",
+              "en": "Mayflower_Society"
+            }
+          },
+          {
+            "label": {
+              "zh": "普利茅斯",
+              "en": "Plymouth"
+            },
+            "wiki": {
+              "zh": "普利茅斯_(麻薩諸塞州)",
+              "en": "Plymouth,_Massachusetts"
+            }
+          },
+          {
+            "label": {
+              "zh": "新英格蘭殖民地",
+              "en": "New England colonies"
+            },
+            "wiki": {
+              "zh": "新英格蘭殖民地",
+              "en": "New_England_Colonies"
+            }
+          },
+          {
+            "label": {
+              "zh": "科學革命",
+              "en": "Scientific Revolution"
+            },
+            "wiki": {
+              "zh": "科學革命",
+              "en": "Scientific_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝聖者三百周年半美元",
+              "en": "Pilgrim Tercentenary half dollar"
+            },
+            "wiki": {
+              "zh": "朝圣者三百周年半美元",
+              "en": "Pilgrim_Tercentenary_half_dollar"
+            }
+          },
+          {
+            "label": {
+              "zh": "基督教與科學",
+              "en": "Christianity and science"
+            },
+            "wiki": {
+              "zh": "基督教与科学",
+              "en": "Christianity_and_science"
+            }
+          },
+          {
+            "label": {
+              "zh": "培根法",
+              "en": "Baconian method"
+            },
+            "wiki": {
+              "zh": "培根法",
+              "en": "Baconian_method"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "左光斗",
+            "en": "Zuo Guangdou"
+          },
+          "wiki": {
+            "zh": "左光斗",
+            "en": "Zuo_Guangdou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱常洛",
+            "en": "Taichang Emperor"
+          },
+          "wiki": {
+            "zh": "朱常洛",
+            "en": "Taichang_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "詹姆斯一世",
+            "en": "James VI and I"
+          },
+          "wiki": {
+            "zh": "詹姆士六世及一世",
+            "en": "James_VI_and_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "弗朗西斯·培根",
+            "en": "Francis Bacon"
+          },
+          "wiki": {
+            "zh": "弗朗西斯·培根",
+            "en": "Francis_Bacon"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "威廉·布拉德福德",
+            "en": "William Bradford"
+          },
+          "wiki": {
+            "zh": "威廉·布拉德福德_(朝圣先辈)",
+            "en": "William_Bradford_(governor)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "孝和皇太后",
+            "en": "Empress Dowager Xiaohe"
+          },
+          "wiki": {
+            "zh": "孝和皇太后",
+            "en": "Empress_Dowager_Xiaohe"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "楊漣",
+            "en": "Yang Lian"
+          },
+          "wiki": {
+            "zh": "楊漣",
+            "en": "Yang_Lian"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "梃擊、紅丸、移宮並稱「明末三案」，徹底激化東林黨與閹黨死鬥。",
+        "en": "His sudden death intensified the lethal factional war between Donglin scholars and eunuchs."
+      },
+      "impact": {
+        "zh": "即位一月即罷除萬曆苛刻礦稅卻旋即因「紅丸案」暴崩，加劇晚明東林黨與閹黨之間的政治裂痕。",
+        "en": "Abolished hated mining taxes within days before dying in the mysterious 'Red Pill Case' after one month, deepening Ming court factionalism."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "普利茅斯",
+            "en": "Plymouth"
+          },
+          "wiki": {
+            "zh": "普利茅斯_(麻薩諸塞州)",
+            "en": "Plymouth,_Massachusetts"
+          },
+          "lat": 41.9586,
+          "lng": -70.6678
+        }
+      ],
+      "relatedIds": [
+        "p6-33",
+        "p6-26",
+        "p6-18"
+      ]
+    },
+    {
+      "id": "dd-ming-15",
+      "sortYear": 1620,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1620–1627 年",
+        "en": "1620–1627 CE"
+      },
+      "dynasty": {
+        "zh": "明熹宗 朱由校（天啟）",
+        "en": "Tianqi Emperor (Zhu Youxiao)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "明熹宗",
+          "en": "Tianqi Emperor"
+        },
+        "wiki": {
+          "zh": "明熹宗",
+          "en": "Tianqi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「木匠皇帝」、魏忠賢閹黨專權與寧遠大捷",
+          "en": "'Carpenter Emperor', Eunuch Wei Zhongxian & Ningyuan Victory"
+        },
+        "detail": {
+          "zh": "酷愛木工巧藝卻不理朝政，縱容宦官魏忠賢與乳母客氏把持朝政、大興冤獄殘殺東林六君子；遼東戰場袁崇煥以紅夷大砲於寧遠大敗努爾哈赤。",
+          "en": "Passionately devoted to carpentry while leaving power to ruthless eunuch Wei Zhongxian; on the frontier, Yuan Chonghuan's cannons repelled Nurhaci at Ningyuan (1626)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "寧遠之戰",
+              "en": "Battle of Ningyuan"
+            },
+            "wiki": {
+              "zh": "宁远之战",
+              "en": "Battle_of_Ningyuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "東林黨爭",
+              "en": "Donglin movement"
+            },
+            "wiki": {
+              "zh": "東林黨爭",
+              "en": "Donglin_movement"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏忠賢",
+              "en": "Eunuch faction"
+            },
+            "wiki": {
+              "zh": "魏忠賢",
+              "en": "Wei_Zhongxian"
+            }
+          },
+          {
+            "label": {
+              "zh": "明熹宗",
+              "en": "Tianqi Emperor"
+            },
+            "wiki": {
+              "zh": "明熹宗",
+              "en": "Tianqi_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "明式家具",
+              "en": "Chinese furniture"
+            },
+            "wiki": {
+              "zh": "明式家具",
+              "en": "Chinese_furniture"
+            }
+          },
+          {
+            "label": {
+              "zh": "董其昌",
+              "en": "Dong Qichang"
+            },
+            "wiki": {
+              "zh": "董其昌",
+              "en": "Dong_Qichang"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／美洲",
+          "en": "Europe / Americas"
+        },
+        "title": {
+          "zh": "荷蘭佔領台灣台南（1624）、歐洲三十年戰爭白熱化",
+          "en": "Dutch Formosa Established (1624) & Thirty Years' War"
+        },
+        "detail": {
+          "zh": "荷蘭東印度公司在台南興建熱蘭遮城，將台灣捲入東亞海上商貿網。",
+          "en": "The Dutch East India Company established Fort Zeelandia in southern Taiwan in 1624."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "荷蘭統治台灣時期",
+              "en": "Dutch Formosa"
+            },
+            "wiki": {
+              "zh": "臺灣荷蘭統治時期",
+              "en": "Dutch_Formosa"
+            }
+          },
+          {
+            "label": {
+              "zh": "三十年戰爭",
+              "en": "Thirty Years' War"
+            },
+            "wiki": {
+              "zh": "三十年戰爭",
+              "en": "Thirty_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "荷蘭東印度公司",
+              "en": "Dutch East India Company"
+            },
+            "wiki": {
+              "zh": "荷蘭東印度公司",
+              "en": "Dutch_East_India_Company"
+            }
+          },
+          {
+            "label": {
+              "zh": "安平古堡",
+              "en": "Fort Zeelandia (Taiwan)"
+            },
+            "wiki": {
+              "zh": "安平古堡",
+              "en": "Fort_Zeelandia_(Taiwan)"
+            }
+          },
+          {
+            "label": {
+              "zh": "格勞秀斯戰爭與和平法國際法奠基 (1625)",
+              "en": "Hugo Grotius"
+            },
+            "wiki": {
+              "zh": "胡果·格勞秀斯",
+              "en": "Hugo_Grotius"
+            }
+          },
+          {
+            "label": {
+              "zh": "郭懷一事件",
+              "en": "Guo Huaiyi Rebellion"
+            },
+            "wiki": {
+              "zh": "郭懷一事件",
+              "en": "Guo_Huaiyi_rebellion"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄭成功攻臺之役",
+              "en": "Siege of Fort Zeelandia"
+            },
+            "wiki": {
+              "zh": "鄭成功攻臺之役",
+              "en": "Siege_of_Fort_Zeelandia"
+            }
+          },
+          {
+            "label": {
+              "zh": "荷蘭在臺灣之平定行動",
+              "en": "Dutch pacification campaign on Formosa"
+            },
+            "wiki": {
+              "zh": "荷蘭在臺灣之平定行動",
+              "en": "Dutch_pacification_campaign_on_Formosa"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次聖薩爾瓦多城戰役",
+              "en": "First Battle of San Salvador"
+            },
+            "wiki": {
+              "zh": "第一次聖薩爾瓦多城戰役",
+              "en": "Battle_of_San_Salvador_(1641)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "努爾哈赤",
+            "en": "Nurhaci"
+          },
+          "wiki": {
+            "zh": "努爾哈赤",
+            "en": "Nurhaci"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫承宗",
+            "en": "Sun Chengzong"
+          },
+          "wiki": {
+            "zh": "孫承宗",
+            "en": "Sun_Chengzong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "崇禎帝",
+            "en": "Chongzhen Emperor"
+          },
+          "wiki": {
+            "zh": "崇禎帝",
+            "en": "Chongzhen_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "左光斗",
+            "en": "Zuo Guangdou"
+          },
+          "wiki": {
+            "zh": "左光斗",
+            "en": "Zuo_Guangdou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱由校",
+            "en": "Tianqi Emperor"
+          },
+          "wiki": {
+            "zh": "朱由校",
+            "en": "Tianqi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馬丁努斯·宋克",
+            "en": "Martinus Sonck"
+          },
+          "wiki": {
+            "zh": "馬丁努斯·宋克",
+            "en": "Martinus_Sonck"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "魏忠賢",
+            "en": "Wei Zhongxian"
+          },
+          "wiki": {
+            "zh": "魏忠賢",
+            "en": "Wei_Zhongxian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "袁崇煥",
+            "en": "Yuan Chonghuan"
+          },
+          "wiki": {
+            "zh": "袁崇煥",
+            "en": "Yuan_Chonghuan"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "胡果·格勞秀斯",
+            "en": "Hugo Grotius"
+          },
+          "wiki": {
+            "zh": "胡果·格勞秀斯",
+            "en": "Hugo_Grotius"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "張皇后",
+            "en": "Empress Xiao'aizhe"
+          },
+          "wiki": {
+            "zh": "張皇后_(明熹宗)",
+            "en": "Empress_Zhang_(Tianqi)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1626 年北京發生神秘的「王恭廠大爆炸」，天啟朝內外交困已難挽回。",
+        "en": "The mysterious 1626 Wanggongchang gunpowder explosion rocked Beijing near the end of his reign."
+      },
+      "impact": {
+        "zh": "沉迷木工放任魏忠賢閹黨殘害東林黨人，雖有袁崇煥寧遠大捷暫阻後金，明朝文官體系與政治道德已遭嚴重摧殘。",
+        "en": "Known as the 'Carpenter Emperor,' he left power to eunuch Wei Zhongxian's terror; despite Yuan Chonghuan's victory at Ningyuan, the bureaucracy was hollowed out."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "山海關（今河北秦皇島）",
+            "en": "Shanhai Pass (modern Qinhuangdao, Hebei)"
+          },
+          "wiki": {
+            "zh": "山海關",
+            "en": "Shanhai_Pass"
+          },
+          "lat": 40.0094,
+          "lng": 119.7544
+        },
+        {
+          "name": {
+            "zh": "鄭成功攻臺之役",
+            "en": "Siege of Fort Zeelandia"
+          },
+          "wiki": {
+            "zh": "鄭成功攻臺之役",
+            "en": "Siege_of_Fort_Zeelandia"
+          },
+          "lat": 23.0017,
+          "lng": 120.1608
+        },
+        {
+          "name": {
+            "zh": "荷蘭在臺灣之平定行動",
+            "en": "Dutch pacification campaign on Formosa"
+          },
+          "wiki": {
+            "zh": "荷蘭在臺灣之平定行動",
+            "en": "Dutch_pacification_campaign_on_Formosa"
+          },
+          "lat": 23.18,
+          "lng": 120.23
+        }
+      ],
+      "relatedIds": [
+        "p6-7",
+        "p6-30",
+        "p6-22"
+      ]
+    },
+    {
+      "id": "dd-ming-16",
+      "sortYear": 1627,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "1627–1644 年",
+        "en": "1627–1644 CE"
+      },
+      "dynasty": {
+        "zh": "明思宗・崇禎帝 朱由檢（崇禎）",
+        "en": "Chongzhen Emperor (Zhu Youjian)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "崇禎帝",
+          "en": "Chongzhen Emperor"
+        },
+        "wiki": {
+          "zh": "崇禎帝",
+          "en": "Chongzhen_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "剷除魏忠賢、小冰期大旱民變、煤山自縊與明朝覆亡（1644）",
+          "en": "Purges Wei Zhongxian, Little Ice Age Famines & Fall of Ming (1644)"
+        },
+        "detail": {
+          "zh": "十七歲即位迅速清除魏忠賢，極為勤政節儉卻性格多疑剛愎（冤殺袁崇煥、十七年換五十名內閣首輔）；面對小冰期特大旱災、鼠疫、李自成張獻忠起義與滿清兩面夾擊，1644 年北京城破自縊景山，大明 276 年終結。",
+          "en": "Diligent yet paranoid ruler who purged Wei Zhongxian but executed defender Yuan Chonghuan; overwhelmed by Little Ice Age famines, Li Zicheng's rebels, and Manchu invasions, he hanged himself on Jingshan Hill in 1644."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "甲申之變",
+              "en": "Transition from Ming to Qing"
+            },
+            "wiki": {
+              "zh": "甲申之變",
+              "en": "Jiashen_Incident"
+            }
+          },
+          {
+            "label": {
+              "zh": "明末民變",
+              "en": "Late Ming peasant rebellions"
+            },
+            "wiki": {
+              "zh": "明末民變",
+              "en": "Late_Ming_peasant_rebellions"
+            }
+          },
+          {
+            "label": {
+              "zh": "山海關之戰",
+              "en": "Battle of Shanhai Pass"
+            },
+            "wiki": {
+              "zh": "一片石之战",
+              "en": "Battle_of_Shanhai_Pass"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋應星天工開物 (1637) 與徐霞客遊記",
+              "en": "Tiangong Kaiwu"
+            },
+            "wiki": {
+              "zh": "天工開物",
+              "en": "Tiangong_Kaiwu"
+            }
+          },
+          {
+            "label": {
+              "zh": "崇禎帝",
+              "en": "Chongzhen Emperor"
+            },
+            "wiki": {
+              "zh": "崇禎帝",
+              "en": "Chongzhen_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐霞客遊記",
+              "en": "Xu Xiake"
+            },
+            "wiki": {
+              "zh": "徐霞客遊記",
+              "en": "Xu_Xiake's_Travels"
+            }
+          },
+          {
+            "label": {
+              "zh": "小冰期",
+              "en": "Little Ice Age"
+            },
+            "wiki": {
+              "zh": "小冰期",
+              "en": "Little_Ice_Age"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "英格蘭內戰爆發（1642）、伽利略受審（1633）與法國太陽王路易十四即位（1643）",
+          "en": "English Civil War (1642), Galileo Trial (1633) & Louis XIV (1643)"
+        },
+        "detail": {
+          "zh": "小冰期「十七世紀普遍危機」同步衝擊歐亞，英格蘭內戰與法國投石黨亂接連爆發。",
+          "en": "The Little Ice Age 'General Crisis of the 17th Century' struck Eurasia simultaneously, triggering the English Civil War and Ming's collapse."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "英格蘭內戰",
+              "en": "English Civil War"
+            },
+            "wiki": {
+              "zh": "英格蘭內戰",
+              "en": "English_Civil_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "伽利略審判",
+              "en": "Galileo affair"
+            },
+            "wiki": {
+              "zh": "伽利略事件",
+              "en": "Galileo_affair"
+            }
+          },
+          {
+            "label": {
+              "zh": "路易十四",
+              "en": "Louis XIV"
+            },
+            "wiki": {
+              "zh": "路易十四",
+              "en": "Louis_XIV"
+            }
+          },
+          {
+            "label": {
+              "zh": "笛卡兒方法論與解析幾何 (1637)",
+              "en": "René Descartes"
+            },
+            "wiki": {
+              "zh": "勒內·笛卡兒",
+              "en": "René_Descartes"
+            }
+          },
+          {
+            "label": {
+              "zh": "伽利略關於兩門新科學的對話",
+              "en": "Galileo Galilei"
+            },
+            "wiki": {
+              "zh": "伽利略·伽利莱",
+              "en": "Galileo_Galilei"
+            }
+          },
+          {
+            "label": {
+              "zh": "笛卡兒主義",
+              "en": "Cartesianism"
+            },
+            "wiki": {
+              "zh": "笛卡兒主義",
+              "en": "Cartesianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "數學物理",
+              "en": "mathematical physics"
+            },
+            "wiki": {
+              "zh": "數學物理",
+              "en": "Mathematical_physics"
+            }
+          },
+          {
+            "label": {
+              "zh": "日心說",
+              "en": "heliocentrism"
+            },
+            "wiki": {
+              "zh": "日心說",
+              "en": "Heliocentrism"
+            }
+          },
+          {
+            "label": {
+              "zh": "伽利略定位系統",
+              "en": "Galileo"
+            },
+            "wiki": {
+              "zh": "伽利略定位系統",
+              "en": "Galileo_(satellite_navigation_system)"
+            }
+          },
+          {
+            "label": {
+              "zh": "星際信使",
+              "en": "Sidereus Nuncius"
+            },
+            "wiki": {
+              "zh": "星際信使",
+              "en": "Sidereus_Nuncius"
+            }
+          },
+          {
+            "label": {
+              "zh": "伽利略衛星",
+              "en": "Galilean moons"
+            },
+            "wiki": {
+              "zh": "伽利略衛星",
+              "en": "Galilean_moons"
+            }
+          },
+          {
+            "label": {
+              "zh": "科學革命",
+              "en": "Scientific Revolution"
+            },
+            "wiki": {
+              "zh": "科學革命",
+              "en": "Scientific_Revolution"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "吳三桂",
+            "en": "Wu Sangui"
+          },
+          "wiki": {
+            "zh": "吳三桂",
+            "en": "Wu_Sangui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "明熹宗",
+            "en": "Tianqi Emperor"
+          },
+          "wiki": {
+            "zh": "明熹宗",
+            "en": "Tianqi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱常洵",
+            "en": "Zhu Changxun"
+          },
+          "wiki": {
+            "zh": "朱常洵",
+            "en": "Zhu_Changxun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "朱由檢",
+            "en": "Chongzhen Emperor"
+          },
+          "wiki": {
+            "zh": "朱由檢",
+            "en": "Chongzhen_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李自成",
+            "en": "Li Zicheng"
+          },
+          "wiki": {
+            "zh": "李自成",
+            "en": "Li_Zicheng"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "路易十四",
+            "en": "Louis XIV"
+          },
+          "wiki": {
+            "zh": "路易十四",
+            "en": "Louis_XIV"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "魏忠賢",
+            "en": "Wei Zhongxian"
+          },
+          "wiki": {
+            "zh": "魏忠賢",
+            "en": "Wei_Zhongxian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "勒內·笛卡兒",
+            "en": "René Descartes"
+          },
+          "wiki": {
+            "zh": "勒內·笛卡兒",
+            "en": "René_Descartes"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "徐霞客",
+            "en": "Xu Xiake"
+          },
+          "wiki": {
+            "zh": "徐霞客",
+            "en": "Xu_Xiake"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "宋應星",
+            "en": "Song Yingxing"
+          },
+          "wiki": {
+            "zh": "宋應星",
+            "en": "Song_Yingxing"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "朱慈烺",
+            "en": "Zhu Cilang"
+          },
+          "wiki": {
+            "zh": "朱慈烺",
+            "en": "Zhu_Cilang"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "崇禎「天子守國門，君王死社稷」自縊殉國後，南明弘光、隆武、永曆三朝仍在南方抗清近二十年。",
+        "en": "After Chongzhen's suicide in 1644, Southern Ming loyalist regimes resisted Qing in southern China for nearly two decades."
+      },
+      "impact": {
+        "zh": "雖勤政節儉並剷除魏忠賢，仍難敵小冰期連年大旱、財政破產與李自成、清軍兩線夾擊，1644 年自縊煤山，終結漢人最後一個大一統王朝。",
+        "en": "Diligently purged Wei Zhongxian yet could not survive Little Ice Age famines, bankruptcy, and two-front wars—hanging himself in 1644 CE as Beijing fell to Li Zicheng."
+      },
+      "primaryQuote": {
+        "zh": "「朕涼德藐躬，上干天咎，然皆諸臣誤朕。朕死，無面目見祖宗，自去冠冕，以髮覆面，任賊分裂，無傷百姓一人。」",
+        "en": "\"My virtue is slight and I have brought Heaven's wrath, though my ministers have failed me. Dying without face to meet my ancestors, I remove my crown and cover my face—let the rebels dismember my body, but harm not a single commoner.\"",
+        "source": {
+          "zh": "《明史・莊烈帝本紀》（崇禎遺詔，1644 CE）",
+          "en": "History of Ming (Mingshi), Chongzhen's Final Edict (1644 CE)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "山海關（今河北秦皇島）",
+            "en": "Shanhai Pass (modern Qinhuangdao, Hebei)"
+          },
+          "wiki": {
+            "zh": "山海關",
+            "en": "Shanhai_Pass"
+          },
+          "lat": 40.0094,
+          "lng": 119.7544
+        }
+      ],
+      "relatedIds": [
+        "p6-6",
+        "p6-7",
+        "p6-43"
+      ]
+    }
+  ]
+}

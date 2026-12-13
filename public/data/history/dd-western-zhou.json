@@ -1,0 +1,5321 @@
+{
+  "entries": [
+    {
+      "id": "dd-wzhou-1",
+      "sortYear": -1046,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "1046–1043 BCE",
+        "en": "1046–1043 BCE"
+      },
+      "dynasty": {
+        "zh": "周武王 姬發",
+        "en": "King Wu of Zhou (Ji Fa)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周武王",
+          "en": "King Wu of Zhou"
+        },
+        "wiki": {
+          "zh": "周武王",
+          "en": "King_Wu_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "牧野之戰克商、建立西周與分封諸侯",
+          "en": "Victory at Muye, Founding of Zhou & Early Feudalism"
+        },
+        "detail": {
+          "zh": "繼承周文王遺志，聯合西方諸侯於牧野滅商，定都鎬京並推行分封制，開創八百年周代基業。",
+          "en": "Defeated Shang at Muye, established the capital at Haojing, and initiated the fengjian feudal system."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "牧野之戰",
+              "en": "Battle of Muye"
+            },
+            "wiki": {
+              "zh": "牧野之戰",
+              "en": "Battle_of_Muye"
+            }
+          },
+          {
+            "label": {
+              "zh": "分封制",
+              "en": "Fengjian"
+            },
+            "wiki": {
+              "zh": "分封制",
+              "en": "Examples_of_feudalism"
+            }
+          },
+          {
+            "label": {
+              "zh": "武王克殷",
+              "en": "Zhou Conquest of Shang"
+            },
+            "wiki": {
+              "zh": "武王克殷",
+              "en": "Battle_of_Muye"
+            }
+          },
+          {
+            "label": {
+              "zh": "利簋",
+              "en": "Li Gui"
+            },
+            "wiki": {
+              "zh": "利簋",
+              "en": "Li_gui"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎬京",
+              "en": "Haojing"
+            },
+            "wiki": {
+              "zh": "鎬京",
+              "en": "Haojing"
+            }
+          },
+          {
+            "label": {
+              "zh": "天命靡常德政觀",
+              "en": "Mandate of Heaven"
+            },
+            "wiki": {
+              "zh": "天命",
+              "en": "Mandate_of_Heaven"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕國",
+              "en": "Yan (state)"
+            },
+            "wiki": {
+              "zh": "燕國",
+              "en": "Yan_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "尚書武成與洪範",
+              "en": "Shangshu"
+            },
+            "wiki": {
+              "zh": "尚書_(書)",
+              "en": "Shangshu"
+            }
+          },
+          {
+            "label": {
+              "zh": "宗法制",
+              "en": "Zongfa"
+            },
+            "wiki": {
+              "zh": "宗法",
+              "en": "Patriarchal_clan_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周",
+              "en": "Western Zhou"
+            },
+            "wiki": {
+              "zh": "西周",
+              "en": "Western_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "封建制度",
+              "en": "Fengjian"
+            },
+            "wiki": {
+              "zh": "封建制度_(中國)",
+              "en": "Fengjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "豐鎬",
+              "en": "Fenghao"
+            },
+            "wiki": {
+              "zh": "豐鎬",
+              "en": "Fenghao"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏商周斷代工程",
+              "en": "Xia–Shang–Zhou Chronology Project"
+            },
+            "wiki": {
+              "zh": "夏商周断代工程",
+              "en": "Xia–Shang–Zhou_Chronology_Project"
+            }
+          },
+          {
+            "label": {
+              "zh": "康侯簋",
+              "en": "Kang Hou Gui"
+            },
+            "wiki": {
+              "zh": "康侯簋",
+              "en": "Kang_Hou_gui"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "近東",
+          "en": "Near East"
+        },
+        "title": {
+          "zh": "古以色列聯合王國建立前夕（掃羅／大衛時代）",
+          "en": "Early Kingdom of Israel (Saul & David)"
+        },
+        "detail": {
+          "zh": "黎凡特地區以色列部落整合為王國，定都耶路撒冷。",
+          "en": "Israelite tribes consolidated into a monarchy in the Levant under Saul and David."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "以色列聯合王國",
+              "en": "United Monarchy of Israel"
+            },
+            "wiki": {
+              "zh": "以色列聯合王國",
+              "en": "Kingdom_of_Israel_(united_monarchy)"
+            }
+          },
+          {
+            "label": {
+              "zh": "掃羅王",
+              "en": "Saul"
+            },
+            "wiki": {
+              "zh": "掃羅王",
+              "en": "Saul"
+            }
+          },
+          {
+            "label": {
+              "zh": "大衛王",
+              "en": "David"
+            },
+            "wiki": {
+              "zh": "大衛王",
+              "en": "David"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶大與以色列統一",
+              "en": "United Monarchy"
+            },
+            "wiki": {
+              "zh": "以色列王國_(前期)",
+              "en": "United_Monarchy"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶太教",
+              "en": "Judaism"
+            },
+            "wiki": {
+              "zh": "猶太教",
+              "en": "Judaism"
+            }
+          },
+          {
+            "label": {
+              "zh": "非利士與以色列衝突",
+              "en": "Philistines"
+            },
+            "wiki": {
+              "zh": "非利士人",
+              "en": "Philistines"
+            }
+          },
+          {
+            "label": {
+              "zh": "大衛後裔",
+              "en": "Davidic line"
+            },
+            "wiki": {
+              "zh": "大衛後裔",
+              "en": "Davidic_line"
+            }
+          },
+          {
+            "label": {
+              "zh": "希伯來人",
+              "en": "Hebrews"
+            },
+            "wiki": {
+              "zh": "希伯來人",
+              "en": "Hebrews"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒母耳記",
+              "en": "Books of Samuel"
+            },
+            "wiki": {
+              "zh": "撒母耳記",
+              "en": "Books_of_Samuel"
+            }
+          },
+          {
+            "label": {
+              "zh": "彌賽亞",
+              "en": "messiah"
+            },
+            "wiki": {
+              "zh": "彌賽亞",
+              "en": "Messiah"
+            }
+          },
+          {
+            "label": {
+              "zh": "歷史書",
+              "en": "Historical books"
+            },
+            "wiki": {
+              "zh": "历史书_(圣经)",
+              "en": "Historical_books"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒母耳",
+              "en": "Samuel"
+            },
+            "wiki": {
+              "zh": "撒母耳",
+              "en": "Samuel"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶太教與基督教",
+              "en": "comparison of Judaism and Christianity"
+            },
+            "wiki": {
+              "zh": "犹太教与基督教",
+              "en": "Christianity_and_Judaism"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周成王",
+            "en": "King Cheng of Zhou"
+          },
+          "wiki": {
+            "zh": "周成王",
+            "en": "King_Cheng_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周武王",
+            "en": "King Wu of Zhou"
+          },
+          "wiki": {
+            "zh": "周武王",
+            "en": "King_Wu_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "大衛王",
+            "en": "David"
+          },
+          "wiki": {
+            "zh": "大衛王",
+            "en": "David"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "姜子牙",
+            "en": "Jiang Ziya"
+          },
+          "wiki": {
+            "zh": "姜子牙",
+            "en": "Jiang_Ziya"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "帝辛",
+            "en": "King Zhou of Shang"
+          },
+          "wiki": {
+            "zh": "帝辛",
+            "en": "Di_Xin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "掃羅王",
+            "en": "Saul"
+          },
+          "wiki": {
+            "zh": "掃羅王",
+            "en": "Saul"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "微子啟",
+            "en": "Weizi"
+          },
+          "wiki": {
+            "zh": "微子",
+            "en": "Weizi_of_Song"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "周公旦",
+            "en": "Duke of Zhou"
+          },
+          "wiki": {
+            "zh": "周公旦",
+            "en": "Duke_of_Zhou"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "〈何尊〉銘文「宅茲中國」反映武王克商後營建洛邑「天下之中」的政治構想。",
+        "en": "The He Zun bronze vessel records King Wu's vision of building a central capital at Luoyi ('Zhongguo')."
+      },
+      "impact": {
+        "zh": "牧野克商建立西周，首創大規模分封諸侯制度，以「天命」取代純粹神權，奠定中華古典政治文明基石。",
+        "en": "Defeated Shang at Muye to found the Western Zhou, inaugurating feudal enfeoffment and the Mandate of Heaven as the bedrock of classical Chinese statecraft."
+      },
+      "primaryQuote": {
+        "zh": "「天視自我民視，天聽自我民聽。」",
+        "en": "\"Heaven sees as my people see; Heaven hears as my people hear.\"",
+        "source": {
+          "zh": "《尚書・泰誓》",
+          "en": "Book of Documents (Shangshu), Great Declaration"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "牧野（今河南新鄉衛輝一帶）",
+            "en": "Muye (modern Weihui / Xinxiang, Henan)"
+          },
+          "wiki": {
+            "zh": "牧野之戰",
+            "en": "Battle_of_Muye"
+          },
+          "lat": 35.4,
+          "lng": 114.06
+        },
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "豐鎬",
+            "en": "Fenghao"
+          },
+          "wiki": {
+            "zh": "豐鎬",
+            "en": "Fenghao"
+          },
+          "lat": 34.21,
+          "lng": 108.72
+        }
+      ],
+      "relatedIds": [
+        "p1-6",
+        "dd-shang-30",
+        "p1-12"
+      ]
+    },
+    {
+      "id": "dd-wzhou-2",
+      "sortYear": -1042,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1042–1021 BCE",
+        "en": "1042–1021 BCE"
+      },
+      "dynasty": {
+        "zh": "周成王 姬誦",
+        "en": "King Cheng of Zhou (Ji Song)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周成王",
+          "en": "King Cheng of Zhou"
+        },
+        "wiki": {
+          "zh": "周成王",
+          "en": "King_Cheng_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "周公攝政、平定三監之亂與制禮作樂",
+          "en": "Regency of Duke of Zhou, Eastward Expansion & Rites"
+        },
+        "detail": {
+          "zh": "年幼即位由叔父周公旦攝政，平定武庚與三監之亂，營建東都成周（洛邑）並確立宗法禮樂制度。",
+          "en": "With Duke of Zhou as regent, crushed the Rebellion of the Three Guards, built Luoyi, and codified Zhou rites."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "三監之亂",
+              "en": "Rebellion of the Three Guards"
+            },
+            "wiki": {
+              "zh": "三監之亂",
+              "en": "Rebellion_of_the_Three_Guards"
+            }
+          },
+          {
+            "label": {
+              "zh": "禮樂制度",
+              "en": "Rites of Zhou"
+            },
+            "wiki": {
+              "zh": "周禮",
+              "en": "Rites_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "何尊",
+              "en": "He Zun (Earliest 'Zhongguo' Inscription)"
+            },
+            "wiki": {
+              "zh": "何尊",
+              "en": "He_zun"
+            }
+          },
+          {
+            "label": {
+              "zh": "成周",
+              "en": "Chengzhou (Luoyang)"
+            },
+            "wiki": {
+              "zh": "成周",
+              "en": "Wangcheng_(Zhou_dynasty)"
+            }
+          },
+          {
+            "label": {
+              "zh": "宗法制度",
+              "en": "Zongfa Kinship System"
+            },
+            "wiki": {
+              "zh": "宗法",
+              "en": "Zongfa"
+            }
+          },
+          {
+            "label": {
+              "zh": "何尊「宅茲中國」最早銘文",
+              "en": "He zun"
+            },
+            "wiki": {
+              "zh": "何尊",
+              "en": "He_zun"
+            }
+          },
+          {
+            "label": {
+              "zh": "周禮儀禮禮記三禮",
+              "en": "Three Rites"
+            },
+            "wiki": {
+              "zh": "儀禮",
+              "en": "Etiquette_and_Ceremonial"
+            }
+          },
+          {
+            "label": {
+              "zh": "雅樂與編鐘禮樂",
+              "en": "Yayue"
+            },
+            "wiki": {
+              "zh": "中國雅樂",
+              "en": "Yayue"
+            }
+          },
+          {
+            "label": {
+              "zh": "明堂",
+              "en": "Mingtang"
+            },
+            "wiki": {
+              "zh": "明堂",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "西周",
+              "en": "Western Zhou"
+            },
+            "wiki": {
+              "zh": "西周",
+              "en": "Western_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "東周",
+              "en": "Eastern Zhou"
+            },
+            "wiki": {
+              "zh": "東周",
+              "en": "Eastern_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "西虢國",
+              "en": "Western Guo"
+            },
+            "wiki": {
+              "zh": "西虢國",
+              "en": "Western_Guo"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐國",
+              "en": "Xu"
+            },
+            "wiki": {
+              "zh": "徐國",
+              "en": "Xu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "金文",
+              "en": "Chinese bronze inscriptions"
+            },
+            "wiki": {
+              "zh": "金文",
+              "en": "Chinese_bronze_inscriptions"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古埃及",
+          "en": "Ancient Egypt"
+        },
+        "title": {
+          "zh": "埃及第三中間期（塔尼斯第二十一王朝）",
+          "en": "Egypt's Third Intermediate Period"
+        },
+        "detail": {
+          "zh": "埃及南北分治，北方由塔尼斯法老統治，南方由底比斯阿蒙大祭司掌權。",
+          "en": "Egypt split between Tanis in the north and the High Priests of Amun at Thebes."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "埃及第三中間期",
+              "en": "Third Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第三中間時期",
+              "en": "Third_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "塔尼斯",
+              "en": "Tanis"
+            },
+            "wiki": {
+              "zh": "塔尼斯",
+              "en": "Tanis"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第二十一王朝",
+              "en": "Twenty-First Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第二十一王朝",
+              "en": "Twenty-first_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿蒙神神諭政治",
+              "en": "Amun"
+            },
+            "wiki": {
+              "zh": "阿蒙",
+              "en": "Amun"
+            }
+          },
+          {
+            "label": {
+              "zh": "鐵器時代",
+              "en": "Iron Age"
+            },
+            "wiki": {
+              "zh": "鐵器時代",
+              "en": "Iron_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "赫梯",
+              "en": "Hittites"
+            },
+            "wiki": {
+              "zh": "赫梯",
+              "en": "Hittites"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及",
+              "en": "Ancient Egypt"
+            },
+            "wiki": {
+              "zh": "古埃及",
+              "en": "Ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "庫施王國",
+              "en": "Kingdom of Kush"
+            },
+            "wiki": {
+              "zh": "庫施王國",
+              "en": "Kingdom_of_Kush"
+            }
+          },
+          {
+            "label": {
+              "zh": "史前時代",
+              "en": "prehistory"
+            },
+            "wiki": {
+              "zh": "史前時代",
+              "en": "Prehistory"
+            }
+          },
+          {
+            "label": {
+              "zh": "底比斯",
+              "en": "Thebes"
+            },
+            "wiki": {
+              "zh": "底比斯_(埃及)",
+              "en": "Thebes,_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "新王國時期",
+              "en": "Egyptian Empire"
+            },
+            "wiki": {
+              "zh": "新王國時期",
+              "en": "New_Kingdom_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十四王朝",
+              "en": "Fourteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十四王朝",
+              "en": "Fourteenth_Dynasty_of_Egypt"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "召公奭",
+            "en": "Duke of Shao"
+          },
+          "wiki": {
+            "zh": "召公奭",
+            "en": "Duke_of_Shao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周成王",
+            "en": "King Cheng of Zhou"
+          },
+          "wiki": {
+            "zh": "周成王",
+            "en": "King_Cheng_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "斯門代斯",
+            "en": "Smendes"
+          },
+          "wiki": {
+            "zh": "斯门代斯",
+            "en": "Smendes"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "普蘇森尼斯一世",
+            "en": "Psusennes I"
+          },
+          "wiki": {
+            "zh": "普苏森尼斯一世",
+            "en": "Psusennes_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周公旦",
+            "en": "Duke of Zhou"
+          },
+          "wiki": {
+            "zh": "周公旦",
+            "en": "Duke_of_Zhou"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "武庚",
+            "en": "Wu Geng"
+          },
+          "wiki": {
+            "zh": "武庚",
+            "en": "Wu_Geng"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "管叔鮮",
+            "en": "Guan Shu Xian"
+          },
+          "wiki": {
+            "zh": "管叔鮮",
+            "en": "Shu_Xian_of_Guan"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "周公「制禮作樂」與「天命靡常、惟德是輔」思想深刻塑造了後世儒家政治倫理。",
+        "en": "The Duke of Zhou's Mandate of Heaven doctrine became the cornerstone of Chinese political philosophy."
+      },
+      "impact": {
+        "zh": "在周公攝政下平定三監之亂、營建東都洛邑並「制禮作樂」，確立宗法分封與儒家日後尊奉的禮樂典範。",
+        "en": "Under the Duke of Zhou's regency, crushed the Three Guards rebellion, built Luoyi, and codified the ritual-music order later idealized by Confucius."
+      },
+      "primaryQuote": {
+        "zh": "「宅茲中國，自茲乂民。」",
+        "en": "\"I shall dwell in this central land (Zhongguo) and from here govern the people.\"",
+        "source": {
+          "zh": "何尊銘文（西周成王時期青銅器）",
+          "en": "He Zun Bronze Inscription (Reign of King Cheng)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "洛邑／成周（今河南洛陽）",
+            "en": "Luoyi / Chengzhou (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "成周",
+            "en": "Wangcheng_(Zhou_dynasty)"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "東周",
+            "en": "Eastern Zhou"
+          },
+          "wiki": {
+            "zh": "東周",
+            "en": "Eastern_Zhou"
+          },
+          "lat": 34.6586,
+          "lng": 112.4244
+        },
+        {
+          "name": {
+            "zh": "古埃及",
+            "en": "Ancient Egypt"
+          },
+          "wiki": {
+            "zh": "古埃及",
+            "en": "Ancient_Egypt"
+          },
+          "lat": 29.8,
+          "lng": 31.3
+        }
+      ],
+      "relatedIds": [
+        "p1-13",
+        "p1-16",
+        "p1-32"
+      ]
+    },
+    {
+      "id": "dd-wzhou-3",
+      "sortYear": -1020,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1020–996 BCE",
+        "en": "1020–996 BCE"
+      },
+      "dynasty": {
+        "zh": "周康王 姬釗",
+        "en": "King Kang of Zhou (Ji Zhao)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周康王",
+          "en": "King Kang of Zhou"
+        },
+        "wiki": {
+          "zh": "周康王",
+          "en": "King_Kang_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「成康之治」：西周初年刑措不用盛世",
+          "en": "Golden Age of Cheng and Kang"
+        },
+        "detail": {
+          "zh": "承繼成王遺業，北伐鬼方、撫綏諸侯，史稱「刑錯四十餘年不用」，為西周國力最安穩時期。",
+          "en": "Continued Cheng's peaceful governance and northern campaigns; classics praise 40+ years with few criminal punishments."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "成康之治",
+              "en": "Rule of Cheng and Kang"
+            },
+            "wiki": {
+              "zh": "成康之治",
+              "en": "King_Kang_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "大盂鼎",
+              "en": "Da Yu Ding"
+            },
+            "wiki": {
+              "zh": "大盂鼎",
+              "en": "Da_Yu_ding"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周金文",
+              "en": "Chinese Bronze Inscriptions"
+            },
+            "wiki": {
+              "zh": "金文",
+              "en": "Chinese_bronze_inscriptions"
+            }
+          },
+          {
+            "label": {
+              "zh": "井田制",
+              "en": "Well-Field System"
+            },
+            "wiki": {
+              "zh": "井田制",
+              "en": "Well-field_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "詩經周頌與大雅",
+              "en": "Classic of Poetry"
+            },
+            "wiki": {
+              "zh": "詩經",
+              "en": "Classic_of_Poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "大克鼎",
+              "en": "Da Ke ding"
+            },
+            "wiki": {
+              "zh": "大克鼎",
+              "en": "Da_Ke_ding"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐國",
+              "en": "Xu"
+            },
+            "wiki": {
+              "zh": "徐國",
+              "en": "Xu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "卣",
+              "en": "you"
+            },
+            "wiki": {
+              "zh": "卣",
+              "en": "You_(vessel)"
+            }
+          },
+          {
+            "label": {
+              "zh": "毛公鼎",
+              "en": "Mao Gong ding"
+            },
+            "wiki": {
+              "zh": "毛公鼎",
+              "en": "Mao_Gong_ding"
+            }
+          },
+          {
+            "label": {
+              "zh": "沈國",
+              "en": "Shěn"
+            },
+            "wiki": {
+              "zh": "沈國",
+              "en": "Shěn_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "虢季子白盤",
+              "en": "Guoji Zibai pan"
+            },
+            "wiki": {
+              "zh": "虢季子白盘",
+              "en": "Guoji_Zibai_pan"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "腓尼基字母向愛琴海傳播",
+          "en": "Spread of the Phoenician Alphabet"
+        },
+        "detail": {
+          "zh": "腓尼基商船活躍於地中海各港，將簡潔的拼音字母帶往希臘與北非。",
+          "en": "Phoenician traders carried their phonetic alphabet across Mediterranean ports."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "腓尼基字母",
+              "en": "Phoenician Alphabet"
+            },
+            "wiki": {
+              "zh": "腓尼基字母",
+              "en": "Phoenician_alphabet"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘字母起源",
+              "en": "Greek Alphabet"
+            },
+            "wiki": {
+              "zh": "希臘字母",
+              "en": "Greek_alphabet"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛琴海貿易",
+              "en": "Aegean Trade"
+            },
+            "wiki": {
+              "zh": "愛琴海",
+              "en": "Aegean_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "希拉姆一世",
+              "en": "Hiram I"
+            },
+            "wiki": {
+              "zh": "希拉姆一世",
+              "en": "Hiram_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "神杉林",
+              "en": "Cedars of God"
+            },
+            "wiki": {
+              "zh": "神杉林",
+              "en": "Cedars_of_God"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛琴海貿易復甦",
+              "en": "Aegean Sea"
+            },
+            "wiki": {
+              "zh": "愛琴海",
+              "en": "Aegean_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "腓尼基貿易",
+              "en": "Phoenicia"
+            },
+            "wiki": {
+              "zh": "腓尼基",
+              "en": "Phoenicia"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘語正寫法",
+              "en": "Greek orthography"
+            },
+            "wiki": {
+              "zh": "希臘語正寫法",
+              "en": "Greek_orthography"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿提卡希臘語",
+              "en": "Attic Greek"
+            },
+            "wiki": {
+              "zh": "阿提卡希臘語",
+              "en": "Attic_Greek"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊奧尼亞希臘語",
+              "en": "Ionic Greek"
+            },
+            "wiki": {
+              "zh": "伊奧尼亞希臘語",
+              "en": "Ionic_Greek"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘語",
+              "en": "Greek"
+            },
+            "wiki": {
+              "zh": "希臘語",
+              "en": "Greek_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘字母",
+              "en": "archaic Greek alphabets"
+            },
+            "wiki": {
+              "zh": "古希腊字母",
+              "en": "Archaic_Greek_alphabets"
+            }
+          },
+          {
+            "label": {
+              "zh": "Τ",
+              "en": "Τ"
+            },
+            "wiki": {
+              "zh": "Τ",
+              "en": "Tau"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘語音系",
+              "en": "Ancient Greek phonology"
+            },
+            "wiki": {
+              "zh": "古希臘語音系",
+              "en": "Ancient_Greek_phonology"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "召公奭",
+            "en": "Duke of Shao"
+          },
+          "wiki": {
+            "zh": "召公奭",
+            "en": "Duke_of_Shao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周夷王",
+            "en": "King Yi of Zhou"
+          },
+          "wiki": {
+            "zh": "周夷王",
+            "en": "King_Yi_of_Zhou_(Xie)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周康王",
+            "en": "King Kang of Zhou"
+          },
+          "wiki": {
+            "zh": "周康王",
+            "en": "King_Kang_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周成王",
+            "en": "King Cheng of Zhou"
+          },
+          "wiki": {
+            "zh": "周成王",
+            "en": "King_Cheng_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "所羅門",
+            "en": "Solomon"
+          },
+          "wiki": {
+            "zh": "所羅門",
+            "en": "Solomon"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "推羅王希蘭一世",
+            "en": "Hiram I"
+          },
+          "wiki": {
+            "zh": "希拉姆一世",
+            "en": "Hiram_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "畢公高",
+            "en": "Duke of Bi"
+          },
+          "wiki": {
+            "zh": "畢公高",
+            "en": "King_Kang_of_Zhou"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "〈大盂鼎〉銘文詳載康王訓誡貴族勿效法商人酗酒亡國，為西周金文重器。",
+        "en": "The Da Yu Ding inscription records King Kang warning nobles against Shang-style excess."
+      },
+      "impact": {
+        "zh": "與成王合稱「成康之治」，天下安寧、刑措四十餘年不用，成為中國歷史上第一個公認的盛世標杆。",
+        "en": "Co-authored the 'Reign of Cheng and Kang,' a benchmark golden age of peace where criminal punishments reportedly went unused for over forty years."
+      },
+      "primaryQuote": {
+        "zh": "「成康之際，天下安寧，刑錯四十餘年不用。」",
+        "en": "\"During the reigns of Cheng and Kang, the realm was at peace, and punishments were laid aside unused for more than forty years.\"",
+        "source": {
+          "zh": "《史記・周本紀》",
+          "en": "Records of the Grand Historian (Shiji), Basic Annals of Zhou"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "洛邑／成周（今河南洛陽）",
+            "en": "Luoyi / Chengzhou (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "成周",
+            "en": "Wangcheng_(Zhou_dynasty)"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "安迪基西拉島",
+            "en": "Antikythera"
+          },
+          "wiki": {
+            "zh": "安迪基西拉岛",
+            "en": "Antikythera"
+          },
+          "lat": 35.8642,
+          "lng": 23.305
+        }
+      ],
+      "relatedIds": [
+        "p1-36",
+        "p1-16",
+        "p1-41"
+      ]
+    },
+    {
+      "id": "dd-wzhou-4",
+      "sortYear": -995,
+      "categories": [
+        "politics",
+        "war",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "995–977 BCE",
+        "en": "995–977 BCE"
+      },
+      "dynasty": {
+        "zh": "周昭王 姬瑕",
+        "en": "King Zhao of Zhou (Ji Xia)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周昭王",
+          "en": "King Zhao of Zhou"
+        },
+        "wiki": {
+          "zh": "周昭王",
+          "en": "King_Zhao_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "南征荊楚與漢水覆舟身亡",
+          "en": "Southern Campaigns Against Chu & Death on the Han River"
+        },
+        "detail": {
+          "zh": "率周室主力六師南征荊楚以爭奪長江銅礦，結果全軍覆沒、昭王溺斃漢水，西周由盛轉衰。",
+          "en": "Led royal armies south against Chu for bronze resources; suffered catastrophic defeat and drowned in the Han River."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "周昭王南征",
+              "en": "King Zhao's Southern Campaigns"
+            },
+            "wiki": {
+              "zh": "周昭王",
+              "en": "King_Zhao_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "曾國與楚國",
+              "en": "Early State of Chu"
+            },
+            "wiki": {
+              "zh": "楚國",
+              "en": "Chu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "漢水",
+              "en": "Han River"
+            },
+            "wiki": {
+              "zh": "漢江_(中國)",
+              "en": "Han_River_(Hubei_and_Shaanxi)"
+            }
+          },
+          {
+            "label": {
+              "zh": "曾侯與隨州青銅器",
+              "en": "Zeng (state)"
+            },
+            "wiki": {
+              "zh": "曾國_(姬姓)",
+              "en": "Zeng_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "周室王權南下受挫",
+              "en": "King Zhao of Zhou"
+            },
+            "wiki": {
+              "zh": "周昭王",
+              "en": "King_Zhao_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "牆盤銘文記載",
+              "en": "Shi Qiang pan"
+            },
+            "wiki": {
+              "zh": "史墙盘",
+              "en": "Shi_Qiang_pan"
+            }
+          },
+          {
+            "label": {
+              "zh": "曾侯乙墓",
+              "en": "Tomb of Marquis Yi of Zeng"
+            },
+            "wiki": {
+              "zh": "曾侯乙墓",
+              "en": "Tomb_of_Marquis_Yi_of_Zeng"
+            }
+          },
+          {
+            "label": {
+              "zh": "楚文化",
+              "en": "Chu (state)"
+            },
+            "wiki": {
+              "zh": "楚文化",
+              "en": "Chu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "申國",
+              "en": "Shen Guo"
+            },
+            "wiki": {
+              "zh": "申國",
+              "en": "Shen_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄀國",
+              "en": "Ruo"
+            },
+            "wiki": {
+              "zh": "鄀国",
+              "en": "Ruo_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "郢",
+              "en": "Ying"
+            },
+            "wiki": {
+              "zh": "郢",
+              "en": "Ying_(Chu)"
+            }
+          },
+          {
+            "label": {
+              "zh": "曾侯乙編鐘",
+              "en": "Bianzhong of Marquis Yi of Zeng"
+            },
+            "wiki": {
+              "zh": "曾侯乙编钟",
+              "en": "Bianzhong_of_Marquis_Yi_of_Zeng"
+            }
+          },
+          {
+            "label": {
+              "zh": "江國",
+              "en": "Jiang"
+            },
+            "wiki": {
+              "zh": "江国",
+              "en": "Jiāng_(state)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東",
+          "en": "Middle East"
+        },
+        "title": {
+          "zh": "所羅門王建造耶路撒冷第一聖殿",
+          "en": "King Solomon Builds the First Temple"
+        },
+        "detail": {
+          "zh": "以色列王國在所羅門統治下商業興盛，於耶路撒冷興建第一聖殿。",
+          "en": "Under King Solomon, Israel prospered through trade and built the First Temple in Jerusalem."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "所羅門",
+              "en": "Solomon"
+            },
+            "wiki": {
+              "zh": "所羅門",
+              "en": "Solomon"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一聖殿 (所羅門聖殿)",
+              "en": "Solomon's Temple"
+            },
+            "wiki": {
+              "zh": "所羅門聖殿",
+              "en": "Solomon's_Temple"
+            }
+          },
+          {
+            "label": {
+              "zh": "耶路撒冷",
+              "en": "Jerusalem"
+            },
+            "wiki": {
+              "zh": "耶路撒冷",
+              "en": "Jerusalem"
+            }
+          },
+          {
+            "label": {
+              "zh": "示巴女王",
+              "en": "Queen of Sheba"
+            },
+            "wiki": {
+              "zh": "示巴女王",
+              "en": "Queen_of_Sheba"
+            }
+          },
+          {
+            "label": {
+              "zh": "約櫃安放聖殿",
+              "en": "Ark of the Covenant"
+            },
+            "wiki": {
+              "zh": "約櫃",
+              "en": "Ark_of_the_Covenant"
+            }
+          },
+          {
+            "label": {
+              "zh": "諺語",
+              "en": "Proverbs"
+            },
+            "wiki": {
+              "zh": "諺語",
+              "en": "Proverbs"
+            }
+          },
+          {
+            "label": {
+              "zh": "紅海以旬迦別商港",
+              "en": "Ezion-Geber"
+            },
+            "wiki": {
+              "zh": "以旬迦別",
+              "en": "Ezion-Geber"
+            }
+          },
+          {
+            "label": {
+              "zh": "耶路撒冷歷史",
+              "en": "history of Jerusalem"
+            },
+            "wiki": {
+              "zh": "耶路撒冷历史",
+              "en": "History_of_Jerusalem"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶太",
+              "en": "Judaea"
+            },
+            "wiki": {
+              "zh": "猶太_(羅馬行省)",
+              "en": "Judaea_(Roman_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "以色列歷史",
+              "en": "history of Israel"
+            },
+            "wiki": {
+              "zh": "以色列历史",
+              "en": "History_of_Israel"
+            }
+          },
+          {
+            "label": {
+              "zh": "耶路撒冷聖殿",
+              "en": "Temple in Jerusalem"
+            },
+            "wiki": {
+              "zh": "耶路撒冷聖殿",
+              "en": "Temple_in_Jerusalem"
+            }
+          },
+          {
+            "label": {
+              "zh": "西牆",
+              "en": "Western Wall"
+            },
+            "wiki": {
+              "zh": "西墙",
+              "en": "Western_Wall"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴勒斯坦地區",
+              "en": "Palestine"
+            },
+            "wiki": {
+              "zh": "巴勒斯坦地區",
+              "en": "Palestine_(region)"
+            }
+          },
+          {
+            "label": {
+              "zh": "希伯倫",
+              "en": "Hebron"
+            },
+            "wiki": {
+              "zh": "希伯伦",
+              "en": "Hebron"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周昭王",
+            "en": "King Zhao of Zhou"
+          },
+          "wiki": {
+            "zh": "周昭王",
+            "en": "King_Zhao_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周穆王",
+            "en": "King Mu of Zhou"
+          },
+          "wiki": {
+            "zh": "周穆王",
+            "en": "King_Mu_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "希蘭一世",
+            "en": "Hiram I"
+          },
+          "wiki": {
+            "zh": "希拉姆一世",
+            "en": "Hiram_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "所羅門",
+            "en": "Solomon"
+          },
+          "wiki": {
+            "zh": "所羅門",
+            "en": "Solomon"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "熊繹",
+            "en": "Xiong Yi"
+          },
+          "wiki": {
+            "zh": "熊繹",
+            "en": "Xiong_Yi_(11th_century_BC)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "昭王南征慘敗重創周天子直屬軍事力量，諸侯漸萌輕慢之心。",
+        "en": "The loss of the royal Six Armies permanently weakened Zhou military supremacy."
+      },
+      "impact": {
+        "zh": "南征荊楚覆沒漢水，重創周王室「西六師」主力，成為西周由全盛轉向戰略收縮的重大轉折。",
+        "en": "His catastrophic defeat and drowning on the Han River shattered the royal armies, halting Western Zhou southward expansion."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "曾侯乙墓",
+            "en": "Tomb of Marquis Yi of Zeng"
+          },
+          "wiki": {
+            "zh": "曾侯乙墓",
+            "en": "Tomb_of_Marquis_Yi_of_Zeng"
+          },
+          "lat": 31.7309,
+          "lng": 113.3449
+        },
+        {
+          "name": {
+            "zh": "郢",
+            "en": "Ying"
+          },
+          "wiki": {
+            "zh": "郢",
+            "en": "Ying_(Chu)"
+          },
+          "lat": 30.4228,
+          "lng": 112.1733
+        }
+      ],
+      "relatedIds": [
+        "p1-25",
+        "p1-6",
+        "p1-7"
+      ]
+    },
+    {
+      "id": "dd-wzhou-5",
+      "sortYear": -976,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "976–922 BCE",
+        "en": "976–922 BCE"
+      },
+      "dynasty": {
+        "zh": "周穆王 姬滿",
+        "en": "King Mu of Zhou (Ji Man)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周穆王",
+          "en": "King Mu of Zhou"
+        },
+        "wiki": {
+          "zh": "周穆王",
+          "en": "King_Mu_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "西巡崑崙傳說、征犬戎與《呂刑》法典",
+          "en": "Western Expeditions, Quanrong Campaigns & Legal Code"
+        },
+        "detail": {
+          "zh": "在位五十五年，傳說乘八駿西遊會西王母，並東征徐偃王、命呂侯制定《呂刑》以贖刑整頓財政。",
+          "en": "Reigned 55 years; legendary western travels inspired Mu Tianzi Zhuan, while he issued the Punishments of Lü legal code."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "穆天子傳",
+              "en": "Tale of King Mu, Son of Heaven"
+            },
+            "wiki": {
+              "zh": "穆天子傳",
+              "en": "Tale_of_King_Mu,_Son_of_Heaven"
+            }
+          },
+          {
+            "label": {
+              "zh": "呂刑",
+              "en": "Punishments of Lü (Book of Documents)"
+            },
+            "wiki": {
+              "zh": "周穆王",
+              "en": "King_Mu_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "犬戎",
+              "en": "Quanrong"
+            },
+            "wiki": {
+              "zh": "犬戎",
+              "en": "Quanrong"
+            }
+          },
+          {
+            "label": {
+              "zh": "西王母傳說",
+              "en": "Queen Mother of the West"
+            },
+            "wiki": {
+              "zh": "西王母",
+              "en": "Queen_Mother_of_the_West"
+            }
+          },
+          {
+            "label": {
+              "zh": "尚書呂刑五刑贖刑",
+              "en": "Book of Documents"
+            },
+            "wiki": {
+              "zh": "尚書_(書)",
+              "en": "Book_of_Documents"
+            }
+          },
+          {
+            "label": {
+              "zh": "周穆王",
+              "en": "King Mu of Zhou"
+            },
+            "wiki": {
+              "zh": "周穆王",
+              "en": "King_Mu_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐亞大草原",
+              "en": "Eurasian Steppe"
+            },
+            "wiki": {
+              "zh": "欧亚大草原",
+              "en": "Eurasian_Steppe"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐偃王之亂",
+              "en": "Xu (state)"
+            },
+            "wiki": {
+              "zh": "徐國",
+              "en": "Xu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "五刑",
+              "en": "Five Punishments"
+            },
+            "wiki": {
+              "zh": "五刑",
+              "en": "Five_Punishments"
+            }
+          },
+          {
+            "label": {
+              "zh": "東王公",
+              "en": "King Father of the East"
+            },
+            "wiki": {
+              "zh": "東王公",
+              "en": "King_Father_of_the_East"
+            }
+          },
+          {
+            "label": {
+              "zh": "九天玄女",
+              "en": "Xuan Nü"
+            },
+            "wiki": {
+              "zh": "九天玄女",
+              "en": "Jiutian_Xuannü"
+            }
+          },
+          {
+            "label": {
+              "zh": "斗姥元君",
+              "en": "Dǒumǔ"
+            },
+            "wiki": {
+              "zh": "斗姥元君",
+              "en": "Doumu"
+            }
+          },
+          {
+            "label": {
+              "zh": "驪山老母",
+              "en": "Lishan Laomu"
+            },
+            "wiki": {
+              "zh": "骊山老母",
+              "en": "Lishan_Laomu"
+            }
+          },
+          {
+            "label": {
+              "zh": "蟠桃",
+              "en": "flat peach"
+            },
+            "wiki": {
+              "zh": "蟠桃",
+              "en": "Flat_peach"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古埃及",
+          "en": "Ancient Egypt"
+        },
+        "title": {
+          "zh": "利比亞裔法老舍順克一世建立第二十二王朝",
+          "en": "Shoshenq I Founds Egypt's 22nd Dynasty"
+        },
+        "detail": {
+          "zh": "舍順克一世統一埃及並遠征迦南，短暫重振法老對外影響力。",
+          "en": "Libyan-descended pharaoh Shoshenq I reunited Egypt and campaigned in Canaan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "舍順克一世",
+              "en": "Shoshenq I"
+            },
+            "wiki": {
+              "zh": "舍顺克一世",
+              "en": "Shoshenq_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第二十二王朝",
+              "en": "Twenty-Second Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第二十二王朝",
+              "en": "Twenty-second_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶大王國與以色列王國分裂",
+              "en": "Divided Monarchy"
+            },
+            "wiki": {
+              "zh": "猶大王國",
+              "en": "Kingdom_of_Judah"
+            }
+          },
+          {
+            "label": {
+              "zh": "南北以色列王國分裂",
+              "en": "Kingdom of Judah"
+            },
+            "wiki": {
+              "zh": "猶大王國",
+              "en": "Kingdom_of_Judah"
+            }
+          },
+          {
+            "label": {
+              "zh": "利比亞沙漠",
+              "en": "Libyan Desert"
+            },
+            "wiki": {
+              "zh": "利比亚沙漠",
+              "en": "Libyan_Desert"
+            }
+          },
+          {
+            "label": {
+              "zh": "以色列王國",
+              "en": "Kingdom of Israel"
+            },
+            "wiki": {
+              "zh": "以色列王國_(後期)",
+              "en": "Kingdom_of_Israel_(Samaria)"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒馬利亞",
+              "en": "Samaria"
+            },
+            "wiki": {
+              "zh": "撒馬利亞_(古城)",
+              "en": "Samaria_(ancient_city)"
+            }
+          },
+          {
+            "label": {
+              "zh": "希伯來人",
+              "en": "Hebrews"
+            },
+            "wiki": {
+              "zh": "希伯來人",
+              "en": "Hebrews"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶大支派",
+              "en": "Tribe of Judah"
+            },
+            "wiki": {
+              "zh": "犹大支派",
+              "en": "Tribe_of_Judah"
+            }
+          },
+          {
+            "label": {
+              "zh": "以色列十二支派",
+              "en": "Tribes of Israel"
+            },
+            "wiki": {
+              "zh": "以色列十二支派",
+              "en": "Twelve_Tribes_of_Israel"
+            }
+          },
+          {
+            "label": {
+              "zh": "以色列歷史",
+              "en": "history of Israel"
+            },
+            "wiki": {
+              "zh": "以色列历史",
+              "en": "History_of_Israel"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞比央",
+              "en": "Abijah"
+            },
+            "wiki": {
+              "zh": "亞比央",
+              "en": "Abijah_of_Judah"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周穆王",
+            "en": "King Mu of Zhou"
+          },
+          "wiki": {
+            "zh": "周穆王",
+            "en": "King_Mu_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "徐偃王",
+            "en": "King Yan of Xu"
+          },
+          "wiki": {
+            "zh": "徐偃王"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "羅波安",
+            "en": "Rehoboam"
+          },
+          "wiki": {
+            "zh": "羅波安",
+            "en": "Rehoboam"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "耶羅波安一世",
+            "en": "Jeroboam I"
+          },
+          "wiki": {
+            "zh": "耶羅波安一世",
+            "en": "Jeroboam"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "舍順克一世",
+            "en": "Shoshenq I"
+          },
+          "wiki": {
+            "zh": "舍顺克一世",
+            "en": "Shoshenq_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "造父",
+            "en": "Zaofu"
+          },
+          "wiki": {
+            "zh": "造父_(赵氏先祖)",
+            "en": "Zaofu"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "〈牆盤〉與〈靜簋〉等金文證實穆王時期西周官僚與軍事制度高度成熟。",
+        "en": "Contemporary bronze inscriptions confirm sophisticated bureaucracy and military organization under King Mu."
+      },
+      "impact": {
+        "zh": "西巡拓展歐亞草原交流想像，並頒布《呂刑》確立贖刑與審慎用刑原則，豐富中國早期法制史。",
+        "en": "Expanded western steppe contacts and promulgated the 'Punishments of Lü,' introducing monetary redemption and judicial caution into early Chinese law."
+      },
+      "primaryQuote": {
+        "zh": "「五刑之疑有赦，五罰之疑有赦，其審克之。」",
+        "en": "\"Where there is doubt in the five punishments, grant pardon; where there is doubt in the five fines, grant pardon; examine every case with care.\"",
+        "source": {
+          "zh": "《尚書・呂刑》",
+          "en": "Book of Documents (Shangshu), Punishments of Lü"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "以色列王國",
+            "en": "Kingdom of Israel"
+          },
+          "wiki": {
+            "zh": "以色列王國_(後期)",
+            "en": "Kingdom_of_Israel_(Samaria)"
+          },
+          "lat": 32.2761,
+          "lng": 35.195
+        },
+        {
+          "name": {
+            "zh": "撒馬利亞",
+            "en": "Samaria"
+          },
+          "wiki": {
+            "zh": "撒馬利亞_(古城)",
+            "en": "Samaria_(ancient_city)"
+          },
+          "lat": 32.2761,
+          "lng": 35.195
+        }
+      ],
+      "relatedIds": [
+        "p1-25",
+        "p1-26",
+        "dd-shang-30"
+      ]
+    },
+    {
+      "id": "dd-wzhou-6",
+      "sortYear": -922,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "922–900 BCE",
+        "en": "922–900 BCE"
+      },
+      "dynasty": {
+        "zh": "周共王 姬繄扈",
+        "en": "King Gong of Zhou (Ji Yihu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周共王",
+          "en": "King Gong of Zhou"
+        },
+        "wiki": {
+          "zh": "周共王",
+          "en": "King_Gong_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "滅密國與土地交易金文興起",
+          "en": "Destruction of Mi & Emergence of Land Contracts"
+        },
+        "detail": {
+          "zh": "滅亡不臣的密國，但王室財政漸緊；同期青銅銘文開始大量出現貴族土地買賣與訴訟紀錄。",
+          "en": "Destroyed the state of Mi while royal finances tightened; bronzes increasingly record private aristocratic land transfers."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "周共王",
+              "en": "Wei Bronzes (Land Transactions)"
+            },
+            "wiki": {
+              "zh": "周共王",
+              "en": "King_Gong_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "井田制",
+              "en": "Western Zhou Land Tenure"
+            },
+            "wiki": {
+              "zh": "井田制",
+              "en": "Well-field_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "丘為",
+              "en": "Qiu Wei"
+            },
+            "wiki": {
+              "zh": "丘为",
+              "en": "Qiu_Wei"
+            }
+          },
+          {
+            "label": {
+              "zh": "井田制鬆動早期證據",
+              "en": "Well-field system"
+            },
+            "wiki": {
+              "zh": "井田制",
+              "en": "Well-field_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "金文",
+              "en": "Chinese bronze inscriptions"
+            },
+            "wiki": {
+              "zh": "金文",
+              "en": "Chinese_bronze_inscriptions"
+            }
+          },
+          {
+            "label": {
+              "zh": "渭河",
+              "en": "Wei He"
+            },
+            "wiki": {
+              "zh": "渭河",
+              "en": "Wei_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "散氏盤",
+              "en": "San Shi Pan"
+            },
+            "wiki": {
+              "zh": "散氏盤",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "中國青銅器",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          },
+          {
+            "label": {
+              "zh": "卣",
+              "en": "you"
+            },
+            "wiki": {
+              "zh": "卣",
+              "en": "You_(vessel)"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "大盂鼎",
+              "en": "Da Yu ding"
+            },
+            "wiki": {
+              "zh": "大盂鼎",
+              "en": "Da_Yu_ding"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐國",
+              "en": "Xu"
+            },
+            "wiki": {
+              "zh": "徐國",
+              "en": "Xu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "寶雞青銅器博物院",
+              "en": "Baoji Bronze Ware Museum"
+            },
+            "wiki": {
+              "zh": "宝鸡青铜器博物院",
+              "en": "Baoji_Bronzeware_Museum"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "新亞述帝國開始擴張（阿達德尼拉里二世）",
+          "en": "Rise of the Neo-Assyrian Empire"
+        },
+        "detail": {
+          "zh": "新亞述重整常備軍與鐵製武器，開啟稱霸近東三百年的帝國征程。",
+          "en": "Neo-Assyrian kings built an iron-armed standing army, launching three centuries of Near Eastern dominance."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "新亞述帝國",
+              "en": "Neo-Assyrian Empire"
+            },
+            "wiki": {
+              "zh": "新亚述帝国",
+              "en": "Neo-Assyrian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿達德尼拉里二世",
+              "en": "Adad-nirari II"
+            },
+            "wiki": {
+              "zh": "阿达德尼拉里二世",
+              "en": "Adad-nirari_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述軍事帝國",
+              "en": "Assyrian Military"
+            },
+            "wiki": {
+              "zh": "新亚述帝国",
+              "en": "Neo-Assyrian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞鐵器時代",
+              "en": "Iron Age Mesopotamia"
+            },
+            "wiki": {
+              "zh": "美索不達米亞",
+              "en": "Mesopotamia"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞",
+              "en": "Mesopotamia"
+            },
+            "wiki": {
+              "zh": "美索不達米亞",
+              "en": "Mesopotamia"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿卡德帝國",
+              "en": "Akkadian Empire"
+            },
+            "wiki": {
+              "zh": "阿卡德帝国",
+              "en": "Akkadian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞歷史",
+              "en": "history of Mesopotamia"
+            },
+            "wiki": {
+              "zh": "美索不达米亚历史",
+              "en": "History_of_Mesopotamia"
+            }
+          },
+          {
+            "label": {
+              "zh": "番紅花歷史",
+              "en": "history of saffron"
+            },
+            "wiki": {
+              "zh": "番紅花歷史",
+              "en": "History_of_saffron"
+            }
+          },
+          {
+            "label": {
+              "zh": "猶格-索托斯",
+              "en": "Yog-Sothoth"
+            },
+            "wiki": {
+              "zh": "猶格-索托斯",
+              "en": "Yog-Sothoth"
+            }
+          },
+          {
+            "label": {
+              "zh": "雅威",
+              "en": "Yahweh"
+            },
+            "wiki": {
+              "zh": "雅威",
+              "en": "Yahweh"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亞述那西爾帕二世",
+            "en": "Ashurnasirpal II"
+          },
+          "wiki": {
+            "zh": "阿淑尔纳西尔帕二世",
+            "en": "Ashurnasirpal_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周共王",
+            "en": "King Gong of Zhou"
+          },
+          "wiki": {
+            "zh": "周共王",
+            "en": "King_Gong_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周夷王",
+            "en": "King Yi of Zhou"
+          },
+          "wiki": {
+            "zh": "周夷王",
+            "en": "King_Yi_of_Zhou_(Xie)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "圖庫爾蒂-尼努爾塔二世",
+            "en": "Tukulti-Ninurta II"
+          },
+          "wiki": {
+            "zh": "图库尔蒂-尼努尔塔二世",
+            "en": "Tukulti-Ninurta_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙爾馬那塞爾三世",
+            "en": "Shalmaneser III"
+          },
+          "wiki": {
+            "zh": "沙尔马那塞尔三世",
+            "en": "Shalmaneser_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿淑爾納西爾帕二世",
+            "en": "Ashurnasirpal II"
+          },
+          "wiki": {
+            "zh": "阿淑尔纳西尔帕二世",
+            "en": "Ashurnasirpal_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿達德尼拉里二世",
+            "en": "Adad-nirari II"
+          },
+          "wiki": {
+            "zh": "阿达德尼拉里二世",
+            "en": "Adad-nirari_II"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "〈衛盉〉與〈裘衛盨〉銘文顯示西周中期「井田不鬻」原則已逐步鬆動。",
+        "en": "The Qiu Wei bronzes show early loosening of inalienable royal land grants."
+      },
+      "impact": {
+        "zh": "青銅銘文開始頻繁記載土地交換與訴訟，顯示西周井田與分封土地制度正悄然走向私有化與商品化。",
+        "en": "Bronze inscriptions from his reign record land transfers and lawsuits, revealing the quiet emergence of private land transactions within the feudal order."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "寶雞青銅器博物院",
+            "en": "Baoji Bronze Ware Museum"
+          },
+          "wiki": {
+            "zh": "宝鸡青铜器博物院",
+            "en": "Baoji_Bronzeware_Museum"
+          },
+          "lat": 34.3476,
+          "lng": 107.1939
+        },
+        {
+          "name": {
+            "zh": "阿卡德帝國",
+            "en": "Akkadian Empire"
+          },
+          "wiki": {
+            "zh": "阿卡德帝国",
+            "en": "Akkadian_Empire"
+          },
+          "lat": 33.1,
+          "lng": 44.1
+        }
+      ],
+      "relatedIds": [
+        "dd-shang-6",
+        "p1-36",
+        "p1-26"
+      ]
+    },
+    {
+      "id": "dd-wzhou-7",
+      "sortYear": -899,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "899–892 BCE",
+        "en": "899–892 BCE"
+      },
+      "dynasty": {
+        "zh": "周懿王 姬囏",
+        "en": "King Yi of Zhou (Ji Jian)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周懿王",
+          "en": "King Yi of Zhou"
+        },
+        "wiki": {
+          "zh": "周懿王",
+          "en": "King_Yi_of_Zhou_(Jian)"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "王室衰微、犬戎侵逼與遷居犬丘",
+          "en": "Royal Decline & Quanrong Incursions"
+        },
+        "detail": {
+          "zh": "在位期間周室威望下滑，遭西北犬戎侵擾而一度遷離鎬京至犬丘，詩人作刺詩諷喻時政。",
+          "en": "Faced Quanrong raids that forced a temporary move from Haojing; poets satirized waning royal prestige."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "周懿王",
+              "en": "King Yi of Zhou"
+            },
+            "wiki": {
+              "zh": "周懿王",
+              "en": "King_Yi_of_Zhou_(Jian)"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周中葉衰微",
+              "en": "Mid-Western Zhou Decline"
+            },
+            "wiki": {
+              "zh": "西周",
+              "en": "Western_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "詩經變風變雅萌芽",
+              "en": "Classic of Poetry"
+            },
+            "wiki": {
+              "zh": "詩經",
+              "en": "Classic_of_Poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "關中戎狄壓力加劇",
+              "en": "Quanrong"
+            },
+            "wiki": {
+              "zh": "犬戎",
+              "en": "Quanrong"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周禮器紋飾簡化",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          },
+          {
+            "label": {
+              "zh": "牆盤",
+              "en": "Shi Qiang pan"
+            },
+            "wiki": {
+              "zh": "史墙盘",
+              "en": "Shi_Qiang_pan"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "犬戎攻周之戰",
+              "en": "Battle of Mount Li"
+            },
+            "wiki": {
+              "zh": "犬戎攻周之戰",
+              "en": "Battle_of_Mount_Li"
+            }
+          },
+          {
+            "label": {
+              "zh": "東周",
+              "en": "Eastern Zhou"
+            },
+            "wiki": {
+              "zh": "東周",
+              "en": "Eastern_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦國",
+              "en": "Qin"
+            },
+            "wiki": {
+              "zh": "秦國",
+              "en": "Qin_(state)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "近東",
+          "en": "Near East"
+        },
+        "title": {
+          "zh": "亞述那西爾帕二世興建卡爾胡（尼姆魯德）王宮",
+          "en": "Ashurnasirpal II Builds Nimrud"
+        },
+        "detail": {
+          "zh": "新亞述國王建立宏偉新都尼姆魯德，浮雕記錄其鐵腕統治與攻城戰術。",
+          "en": "Assyria built the grand capital of Nimrud, adorned with reliefs of siege warfare."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "亞述那西爾帕二世",
+              "en": "Ashurnasirpal II"
+            },
+            "wiki": {
+              "zh": "阿淑尔纳西尔帕二世",
+              "en": "Ashurnasirpal_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼姆魯德 (卡爾胡)",
+              "en": "Nimrud"
+            },
+            "wiki": {
+              "zh": "尼姆魯德",
+              "en": "Nimrud"
+            }
+          },
+          {
+            "label": {
+              "zh": "拉瑪蘇浮雕",
+              "en": "Lamassu"
+            },
+            "wiki": {
+              "zh": "拉瑪蘇",
+              "en": "Lamassu"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述帝國心理威懾藝術",
+              "en": "Assyrian sculpture"
+            },
+            "wiki": {
+              "zh": "亞述雕塑",
+              "en": "Assyrian_sculpture"
+            }
+          },
+          {
+            "label": {
+              "zh": "腓尼基",
+              "en": "Phoenicia"
+            },
+            "wiki": {
+              "zh": "腓尼基",
+              "en": "Phoenicia"
+            }
+          },
+          {
+            "label": {
+              "zh": "以色列暗利王朝崛起",
+              "en": "Omri"
+            },
+            "wiki": {
+              "zh": "暗利",
+              "en": "Omri"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿淑爾納西爾帕二世雕像",
+              "en": "Statue of Ashurnasirpal II"
+            },
+            "wiki": {
+              "zh": "阿淑尔纳西尔帕二世雕像",
+              "en": "Statue_of_Ashurnasirpal_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "白色方尖碑",
+              "en": "White Obelisk"
+            },
+            "wiki": {
+              "zh": "白色方尖碑",
+              "en": "White_Obelisk"
+            }
+          },
+          {
+            "label": {
+              "zh": "黑色方尖碑",
+              "en": "Black Obelisk of Shalmaneser III"
+            },
+            "wiki": {
+              "zh": "黑色方尖碑",
+              "en": "Black_Obelisk_of_Shalmaneser_III"
+            }
+          },
+          {
+            "label": {
+              "zh": "艾加伊城王陵博物館",
+              "en": "Museum of the Royal Tombs in Aigai"
+            },
+            "wiki": {
+              "zh": "艾加伊城王陵博物館_(維爾吉納)",
+              "en": "Museum_of_the_Royal_Tombs_of_Aigai_(Vergina)"
+            }
+          },
+          {
+            "label": {
+              "zh": "新亞述帝國",
+              "en": "Neo-Assyrian Empire"
+            },
+            "wiki": {
+              "zh": "新亚述帝国",
+              "en": "Neo-Assyrian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述學",
+              "en": "Assyriology"
+            },
+            "wiki": {
+              "zh": "亞述學",
+              "en": "Assyriology"
+            }
+          },
+          {
+            "label": {
+              "zh": "特爾·阿斯瑪爾寶藏",
+              "en": "Tell Asmar Hoard"
+            },
+            "wiki": {
+              "zh": "特爾·阿斯瑪爾寶藏",
+              "en": "Tell_Asmar_Hoard"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亞述那西爾帕二世",
+            "en": "Ashurnasirpal II"
+          },
+          "wiki": {
+            "zh": "阿淑尔纳西尔帕二世",
+            "en": "Ashurnasirpal_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周孝王",
+            "en": "King Xiao of Zhou"
+          },
+          "wiki": {
+            "zh": "周孝王",
+            "en": "King_Xiao_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周宣王",
+            "en": "Xuan"
+          },
+          "wiki": {
+            "zh": "周宣王",
+            "en": "King_Xuan_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周懿王",
+            "en": "King Yi of Zhou"
+          },
+          "wiki": {
+            "zh": "周懿王",
+            "en": "King_Yi_of_Zhou_(Jian)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "暗利",
+            "en": "Omri"
+          },
+          "wiki": {
+            "zh": "暗利",
+            "en": "Omri"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙爾馬那塞爾三世",
+            "en": "Shalmaneser III"
+          },
+          "wiki": {
+            "zh": "沙尔马那塞尔三世",
+            "en": "Shalmaneser_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿哈布",
+            "en": "Ahab"
+          },
+          "wiki": {
+            "zh": "亞哈",
+            "en": "Ahab"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦仲",
+            "en": "Qin Zhong"
+          },
+          "wiki": {
+            "zh": "秦仲",
+            "en": "Qin_Zhong"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "秦襄公",
+            "en": "Duke Xiang of Qin"
+          },
+          "wiki": {
+            "zh": "秦襄公",
+            "en": "Duke_Xiang_of_Qin"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記》記「懿王之時，王室遂衰」，為西周中後期轉折點。",
+        "en": "The Shiji marks King Yi's reign as the clear onset of Western Zhou royal decline."
+      },
+      "impact": {
+        "zh": "犬戎逼近與詩人諷刺興起，反映西周王畿安全與分封威信同步下滑。",
+        "en": "Quanrong incursions and satirical court poetry reflected the twin decline of royal frontier security and feudal prestige."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "東周",
+            "en": "Eastern Zhou"
+          },
+          "wiki": {
+            "zh": "東周",
+            "en": "Eastern_Zhou"
+          },
+          "lat": 34.6586,
+          "lng": 112.4244
+        },
+        {
+          "name": {
+            "zh": "秦國",
+            "en": "Qin"
+          },
+          "wiki": {
+            "zh": "秦國",
+            "en": "Qin_(state)"
+          },
+          "lat": 33.0491,
+          "lng": 106.9936
+        }
+      ],
+      "relatedIds": [
+        "p1-26",
+        "dd-wzhou-9",
+        "dd-wzhou-8"
+      ]
+    },
+    {
+      "id": "dd-wzhou-8",
+      "sortYear": -891,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "environment"
+      ],
+      "year": {
+        "zh": "891–886 BCE",
+        "en": "891–886 BCE"
+      },
+      "dynasty": {
+        "zh": "周孝王 姬辟方",
+        "en": "King Xiao of Zhou (Ji Pifang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周孝王",
+          "en": "King Xiao of Zhou"
+        },
+        "wiki": {
+          "zh": "周孝王",
+          "en": "King_Xiao_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "叔奪侄位與封非子於秦邑（秦國之始）",
+          "en": "Usurpation & Enfeoffment of Feizi (Origin of Qin)"
+        },
+        "detail": {
+          "zh": "懿王之叔，奪位稱王；因嬴姓非子善於養馬，封其於秦地為附庸，種下六百年後秦統一中國的遠因。",
+          "en": "Seized the throne from his nephew's line; rewarded horse-breeder Feizi with the fief of Qin, founding the future imperial state."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "秦非子",
+              "en": "Feizi"
+            },
+            "wiki": {
+              "zh": "秦非子",
+              "en": "Feizi"
+            }
+          },
+          {
+            "label": {
+              "zh": "周孝王",
+              "en": "King Xiao of Zhou"
+            },
+            "wiki": {
+              "zh": "周孝王",
+              "en": "King_Xiao_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦國起源",
+              "en": "Founding of State of Qin"
+            },
+            "wiki": {
+              "zh": "秦國",
+              "en": "Qin_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦國",
+              "en": "Qin (state)"
+            },
+            "wiki": {
+              "zh": "秦國",
+              "en": "Qin_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "渭河",
+              "en": "Wei River"
+            },
+            "wiki": {
+              "zh": "渭河",
+              "en": "Wei_River"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "腓尼基人籌建西地中海殖民據點",
+          "en": "Phoenician Expansion Across the Mediterranean"
+        },
+        "detail": {
+          "zh": "腓尼基貿易網延伸至伊比利亞與北非，為迦太基建城鋪路。",
+          "en": "Phoenician trade networks extended to Iberia and North Africa, paving the way for Carthage."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "腓尼基殖民",
+              "en": "Phoenician Colonization"
+            },
+            "wiki": {
+              "zh": "腓尼基",
+              "en": "Phoenicia"
+            }
+          },
+          {
+            "label": {
+              "zh": "加的斯 (Gadir)",
+              "en": "Cádiz (Gadir)"
+            },
+            "wiki": {
+              "zh": "加的斯",
+              "en": "Cádiz"
+            }
+          },
+          {
+            "label": {
+              "zh": "西地中海航線",
+              "en": "Mediterranean Sea Trade"
+            },
+            "wiki": {
+              "zh": "地中海",
+              "en": "Mediterranean_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "塔爾提索斯",
+              "en": "Tartessos"
+            },
+            "wiki": {
+              "zh": "塔爾提索斯",
+              "en": "Tartessos"
+            }
+          },
+          {
+            "label": {
+              "zh": "腓尼基殖民據點網",
+              "en": "Phoenicia"
+            },
+            "wiki": {
+              "zh": "腓尼基",
+              "en": "Phoenicia"
+            }
+          },
+          {
+            "label": {
+              "zh": "加的斯",
+              "en": "Gadir"
+            },
+            "wiki": {
+              "zh": "加的斯",
+              "en": "Gadir"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰爾",
+              "en": "Tyre, Lebanon"
+            },
+            "wiki": {
+              "zh": "泰爾",
+              "en": "Tyre,_Lebanon"
+            }
+          },
+          {
+            "label": {
+              "zh": "迦太基",
+              "en": "Carthage"
+            },
+            "wiki": {
+              "zh": "迦太基",
+              "en": "Carthage"
+            }
+          },
+          {
+            "label": {
+              "zh": "地中海殖民",
+              "en": "Ancient maritime history"
+            },
+            "wiki": {
+              "zh": "古代航海史",
+              "en": "Ancient_maritime_history"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖瑪麗亞港",
+              "en": "El Puerto de Santa María"
+            },
+            "wiki": {
+              "zh": "圣玛丽亚港",
+              "en": "El_Puerto_de_Santa_María"
+            }
+          },
+          {
+            "label": {
+              "zh": "加的斯省",
+              "en": "Cádiz Province"
+            },
+            "wiki": {
+              "zh": "加的斯省",
+              "en": "Province_of_Cádiz"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖費爾南多",
+              "en": "San Fernando"
+            },
+            "wiki": {
+              "zh": "圣费尔南多",
+              "en": "San_Fernando,_Spain"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬拉加",
+              "en": "Málaga"
+            },
+            "wiki": {
+              "zh": "馬拉加",
+              "en": "Málaga"
+            }
+          },
+          {
+            "label": {
+              "zh": "休達",
+              "en": "Ceuta"
+            },
+            "wiki": {
+              "zh": "休達",
+              "en": "Ceuta"
+            }
+          },
+          {
+            "label": {
+              "zh": "桑盧卡爾-德巴拉梅達",
+              "en": "Sanlúcar de Barrameda"
+            },
+            "wiki": {
+              "zh": "桑卢卡尔-德巴拉梅达",
+              "en": "Sanlúcar_de_Barrameda"
+            }
+          },
+          {
+            "label": {
+              "zh": "古迦太基",
+              "en": "Ancient Carthage"
+            },
+            "wiki": {
+              "zh": "古迦太基",
+              "en": "Ancient_Carthage"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周夷王",
+            "en": "King Yi of Zhou (Xie)"
+          },
+          "wiki": {
+            "zh": "周夷王",
+            "en": "King_Yi_of_Zhou_(Xie)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周孝王",
+            "en": "King Xiao of Zhou"
+          },
+          "wiki": {
+            "zh": "周孝王",
+            "en": "King_Xiao_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周懿王",
+            "en": "King Yi of Zhou (Ji Jian)"
+          },
+          "wiki": {
+            "zh": "周懿王",
+            "en": "King_Yi_of_Zhou_(Ji_Jian)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦非子",
+            "en": "Feizi"
+          },
+          "wiki": {
+            "zh": "秦非子",
+            "en": "Feizi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "耶洗別",
+            "en": "Jezebel"
+          },
+          "wiki": {
+            "zh": "耶洗別",
+            "en": "Jezebel"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦仲",
+            "en": "Qin Zhong"
+          },
+          "wiki": {
+            "zh": "秦仲",
+            "en": "Qin_Zhong"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "孝王封非子於秦（今甘肅天水一帶），乃秦國歷史的正式起點。",
+        "en": "Granting Qin to Feizi in modern Gansu formally launched the state of Qin."
+      },
+      "impact": {
+        "zh": "因養馬有功封嬴非子於秦邑，無意間埋下日後統一六國的秦國基業種子。",
+        "en": "Granted the fief of Qin to Feizi for horse-breeding service, unwittingly planting the seed of the state that would unify China centuries later."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "聖瑪麗亞港",
+            "en": "El Puerto de Santa María"
+          },
+          "wiki": {
+            "zh": "圣玛丽亚港",
+            "en": "El_Puerto_de_Santa_María"
+          },
+          "lat": 36.6015,
+          "lng": -6.2381
+        },
+        {
+          "name": {
+            "zh": "加的斯省",
+            "en": "Cádiz Province"
+          },
+          "wiki": {
+            "zh": "加的斯省",
+            "en": "Province_of_Cádiz"
+          },
+          "lat": 36.5,
+          "lng": -5.75
+        }
+      ],
+      "relatedIds": [
+        "dd-wzhou-7",
+        "p1-7",
+        "dd-wzhou-3"
+      ]
+    },
+    {
+      "id": "dd-wzhou-9",
+      "sortYear": -885,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "885–878 BCE",
+        "en": "885–878 BCE"
+      },
+      "dynasty": {
+        "zh": "周夷王 姬燮",
+        "en": "King Yi of Zhou (Ji Xie)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周夷王",
+          "en": "King Yi of Zhou"
+        },
+        "wiki": {
+          "zh": "周夷王",
+          "en": "King_Yi_of_Zhou_(Xie)"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「下堂見諸侯」與烹殺齊哀公",
+          "en": "Declining Royal Protocol & Execution of Duke Ai of Qi"
+        },
+        "detail": {
+          "zh": "懿王之子復位，因得諸侯擁立而須下堂迎見，天子威儀大損；曾烹殺齊哀公並伐太原戎。",
+          "en": "Restored his branch with feudal backing, eroding royal protocol by stepping down from the hall to greet lords."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "周夷王",
+              "en": "King Yi of Zhou (Xie)"
+            },
+            "wiki": {
+              "zh": "周夷王",
+              "en": "King_Yi_of_Zhou_(Xie)"
+            }
+          },
+          {
+            "label": {
+              "zh": "烹齊哀公",
+              "en": "Execution of Duke Ai of Qi"
+            },
+            "wiki": {
+              "zh": "齊哀公",
+              "en": "Duke_Ai_of_Qi"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周",
+              "en": "Decline of Zhou Royal Authority"
+            },
+            "wiki": {
+              "zh": "西周",
+              "en": "Western_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "楚國熊渠自封三子為王",
+              "en": "Xiong Qu"
+            },
+            "wiki": {
+              "zh": "熊渠",
+              "en": "Xiong_Qu"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周君臣禮制動搖",
+              "en": "King Yi of Zhou (Ji Xie)"
+            },
+            "wiki": {
+              "zh": "周夷王",
+              "en": "King_Yi_of_Zhou_(Ji_Xie)"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周中期青銅銘文紀事",
+              "en": "Chinese bronze inscriptions"
+            },
+            "wiki": {
+              "zh": "金文",
+              "en": "Chinese_bronze_inscriptions"
+            }
+          },
+          {
+            "label": {
+              "zh": "楚國",
+              "en": "Chu (state)"
+            },
+            "wiki": {
+              "zh": "楚國",
+              "en": "Chu_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄂國",
+              "en": "E"
+            },
+            "wiki": {
+              "zh": "鄂国",
+              "en": "E_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "犬戎攻周之戰",
+              "en": "Battle of Mount Li"
+            },
+            "wiki": {
+              "zh": "犬戎攻周之戰",
+              "en": "Battle_of_Mount_Li"
+            }
+          },
+          {
+            "label": {
+              "zh": "東周",
+              "en": "Eastern Zhou"
+            },
+            "wiki": {
+              "zh": "東周",
+              "en": "Eastern_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "齊國",
+              "en": "Qi"
+            },
+            "wiki": {
+              "zh": "齊國",
+              "en": "Qi_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦國",
+              "en": "Qin"
+            },
+            "wiki": {
+              "zh": "秦國",
+              "en": "Qin_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "西虢國",
+              "en": "Western Guo"
+            },
+            "wiki": {
+              "zh": "西虢國",
+              "en": "Western_Guo"
+            }
+          },
+          {
+            "label": {
+              "zh": "尊王攘夷",
+              "en": "Sonnō jōi"
+            },
+            "wiki": {
+              "zh": "尊王攘夷",
+              "en": "Sonnō_jōi"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "亞述沙爾馬那塞爾三世與卡爾卡戰役前夕",
+          "en": "Shalmaneser III's Western Campaigns"
+        },
+        "detail": {
+          "zh": "新亞述進逼敘利亞與以色列聯盟，近東列國組成聯軍抗衡。",
+          "en": "Shalmaneser III pressed into Syria, prompting regional coalitions to resist Assyria."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "沙爾馬那塞爾三世",
+              "en": "Shalmaneser III"
+            },
+            "wiki": {
+              "zh": "沙尔马那塞尔三世",
+              "en": "Shalmaneser_III"
+            }
+          },
+          {
+            "label": {
+              "zh": "黑色方尖碑",
+              "en": "Black Obelisk of Shalmaneser III"
+            },
+            "wiki": {
+              "zh": "黑色方尖碑",
+              "en": "Black_Obelisk_of_Shalmaneser_III"
+            }
+          },
+          {
+            "label": {
+              "zh": "新亞述帝國",
+              "en": "Neo-Assyrian Empire"
+            },
+            "wiki": {
+              "zh": "新亚述帝国",
+              "en": "Neo-Assyrian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述對大馬士革用兵",
+              "en": "Aram-Damascus"
+            },
+            "wiki": {
+              "zh": "亞蘭大馬士革",
+              "en": "Aram-Damascus"
+            }
+          },
+          {
+            "label": {
+              "zh": "近東首見雙峰駝雕刻",
+              "en": "Bactrian camel"
+            },
+            "wiki": {
+              "zh": "双峰骆驼",
+              "en": "Bactrian_camel"
+            }
+          },
+          {
+            "label": {
+              "zh": "白色方尖碑",
+              "en": "White Obelisk"
+            },
+            "wiki": {
+              "zh": "白色方尖碑",
+              "en": "White_Obelisk"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述雕塑",
+              "en": "Assyrian sculpture"
+            },
+            "wiki": {
+              "zh": "亞述雕塑",
+              "en": "Assyrian_sculpture"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙姆什·阿達德五世石碑",
+              "en": "Stela of Shamshi-Adad V"
+            },
+            "wiki": {
+              "zh": "沙姆什·阿达德五世石碑",
+              "en": "Stela_of_Shamshi-Adad_V"
+            }
+          },
+          {
+            "label": {
+              "zh": "克婁巴特拉方尖碑",
+              "en": "Cleopatra's Needle"
+            },
+            "wiki": {
+              "zh": "克娄巴特拉方尖碑_(纽约)",
+              "en": "Cleopatra's_Needle_(New_York_City)"
+            }
+          },
+          {
+            "label": {
+              "zh": "波波里方尖碑",
+              "en": "Boboli obelisk"
+            },
+            "wiki": {
+              "zh": "波波里方尖碑",
+              "en": "Boboli_obelisk"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩押人",
+              "en": "Moab"
+            },
+            "wiki": {
+              "zh": "摩押人",
+              "en": "Moab"
+            }
+          },
+          {
+            "label": {
+              "zh": "方尖碑",
+              "en": "obelisk"
+            },
+            "wiki": {
+              "zh": "方尖碑",
+              "en": "Obelisk"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周厲王",
+            "en": "King Li of Zhou"
+          },
+          "wiki": {
+            "zh": "周厉王",
+            "en": "King_Li_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周夷王",
+            "en": "King Yi of Zhou (Xie)"
+          },
+          "wiki": {
+            "zh": "周夷王",
+            "en": "King_Yi_of_Zhou_(Xie)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周宣王",
+            "en": "Xuan"
+          },
+          "wiki": {
+            "zh": "周宣王",
+            "en": "King_Xuan_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙爾馬那塞爾三世",
+            "en": "Shalmaneser III"
+          },
+          "wiki": {
+            "zh": "沙尔马那塞尔三世",
+            "en": "Shalmaneser_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "熊渠",
+            "en": "Xiong Qu"
+          },
+          "wiki": {
+            "zh": "熊渠",
+            "en": "Xiong_Qu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "耶戶",
+            "en": "Jehu"
+          },
+          "wiki": {
+            "zh": "耶戶",
+            "en": "Jehu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "齊哀公",
+            "en": "Duke Ai of Qi"
+          },
+          "wiki": {
+            "zh": "齊哀公",
+            "en": "Duke_Ai_of_Qi"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "《禮記》以「天子不下堂而見諸侯，下堂而見諸侯，天子之失禮也，由夷王以下」評價其象徵意義。",
+        "en": "The Book of Rites singles out King Yi's lowered court protocol as the loss of Zhou royal majesty."
+      },
+      "impact": {
+        "zh": "「下堂見諸侯」與烹殺齊哀公標誌禮樂等級鬆動，天子與大諸侯之間的權力天平開始傾斜。",
+        "en": "Descending the hall to greet lords as equals—and boiling Duke Ai of Qi—signaled the unraveling of Zhou ritual hierarchy."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "東周",
+            "en": "Eastern Zhou"
+          },
+          "wiki": {
+            "zh": "東周",
+            "en": "Eastern_Zhou"
+          },
+          "lat": 34.6586,
+          "lng": 112.4244
+        },
+        {
+          "name": {
+            "zh": "齊國",
+            "en": "Qi"
+          },
+          "wiki": {
+            "zh": "齊國",
+            "en": "Qi_(state)"
+          },
+          "lat": 36.865,
+          "lng": 118.34
+        }
+      ],
+      "relatedIds": [
+        "dd-wzhou-7",
+        "p1-26",
+        "dd-wzhou-10"
+      ]
+    },
+    {
+      "id": "dd-wzhou-10",
+      "sortYear": -877,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "877–841 BCE",
+        "en": "877–841 BCE"
+      },
+      "dynasty": {
+        "zh": "周厲王 姬胡",
+        "en": "King Li of Zhou (Ji Hu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周厲王",
+          "en": "King Li of Zhou"
+        },
+        "wiki": {
+          "zh": "周厉王",
+          "en": "King_Li_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「專利」苛政、國人暴動與共和行政（841 BCE）",
+          "en": "Economic Monopoly, Guoren Uprising & Gonghe Regency (841 BCE)"
+        },
+        "detail": {
+          "zh": "強行壟斷山林川澤收益並以衛巫監謗，激起 841 BCE 鎬京「國人暴動」流亡彘地；中國歷史從此進入確切紀年。",
+          "en": "Monopolized natural resources and policed speech, sparking the 841 BCE uprising in Haojing and the Gonghe Regency—China's first exact historical year."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "國人暴動",
+              "en": "Guoren Uprising"
+            },
+            "wiki": {
+              "zh": "周厉王",
+              "en": "King_Li_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "共和行政",
+              "en": "Gonghe Regency"
+            },
+            "wiki": {
+              "zh": "共和行政",
+              "en": "Gonghe_Regency"
+            }
+          },
+          {
+            "label": {
+              "zh": "國語_",
+              "en": "Stopping People's Speech (Guoyu)"
+            },
+            "wiki": {
+              "zh": "國語_(書)",
+              "en": "Guoyu_(book)"
+            }
+          },
+          {
+            "label": {
+              "zh": "周厲王",
+              "en": "King Li of Zhou"
+            },
+            "wiki": {
+              "zh": "周厉王",
+              "en": "King_Li_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "國語",
+              "en": "Guoyu (book)"
+            },
+            "wiki": {
+              "zh": "國語_(書)",
+              "en": "Guoyu_(book)"
+            }
+          },
+          {
+            "label": {
+              "zh": "即位",
+              "en": "enthronement"
+            },
+            "wiki": {
+              "zh": "即位",
+              "en": "Enthronement"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "滑國",
+              "en": "Hua"
+            },
+            "wiki": {
+              "zh": "滑國",
+              "en": "Hua_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "左傳",
+              "en": "Zuo Zhuan"
+            },
+            "wiki": {
+              "zh": "左傳",
+              "en": "Zuo_Zhuan"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "北非／近東",
+          "en": "North Africa / Near East"
+        },
+        "title": {
+          "zh": "卡爾卡戰役（853 BCE）與迦太基建城前夕",
+          "en": "Battle of Qarqar (853 BCE)"
+        },
+        "detail": {
+          "zh": "亞述與敘利亞—以色列十二國聯軍於卡爾卡交鋒，開啟近東鐵器大戰時代。",
+          "en": "Assyria clashed with a twelve-king Levantine coalition at Qarqar."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "卡爾卡戰役 (853 BCE)",
+              "en": "Battle of Qarqar"
+            },
+            "wiki": {
+              "zh": "瓜達爾卡納爾島戰役",
+              "en": "Guadalcanal_campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "新亞述帝國",
+              "en": "Neo-Assyrian Empire"
+            },
+            "wiki": {
+              "zh": "新亚述帝国",
+              "en": "Neo-Assyrian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "腓尼基城邦",
+              "en": "Phoenicia"
+            },
+            "wiki": {
+              "zh": "腓尼基",
+              "en": "Phoenicia"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿哈布與本哈達二世結盟",
+              "en": "Ahab"
+            },
+            "wiki": {
+              "zh": "亞哈",
+              "en": "Ahab"
+            }
+          },
+          {
+            "label": {
+              "zh": "迦太基",
+              "en": "Carthage"
+            },
+            "wiki": {
+              "zh": "迦太基",
+              "en": "Carthage"
+            }
+          },
+          {
+            "label": {
+              "zh": "公民大會",
+              "en": "Ecclesia (ancient Greece)"
+            },
+            "wiki": {
+              "zh": "公民大會",
+              "en": "Ecclesia_(ancient_Greece)"
+            }
+          },
+          {
+            "label": {
+              "zh": "城邦",
+              "en": "Polis"
+            },
+            "wiki": {
+              "zh": "希臘城邦",
+              "en": "Polis"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰納魯河戰役",
+              "en": "Battle of the Tenaru"
+            },
+            "wiki": {
+              "zh": "泰纳鲁河战役",
+              "en": "Battle_of_the_Tenaru"
+            }
+          },
+          {
+            "label": {
+              "zh": "東所羅門海戰",
+              "en": "Battle of the Eastern Solomons"
+            },
+            "wiki": {
+              "zh": "東所羅門海戰",
+              "en": "Battle_of_the_Eastern_Solomons"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃斯佩蘭斯海角海戰",
+              "en": "Battle of Cape Esperance"
+            },
+            "wiki": {
+              "zh": "埃斯佩兰斯海角海战",
+              "en": "Battle_of_Cape_Esperance"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓜達爾卡納爾海戰",
+              "en": "Naval Battle of Guadalcanal"
+            },
+            "wiki": {
+              "zh": "瓜達爾卡納爾海戰",
+              "en": "Naval_Battle_of_Guadalcanal"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃德森嶺戰役",
+              "en": "Battle of Edson's Ridge"
+            },
+            "wiki": {
+              "zh": "埃德森岭战役",
+              "en": "Battle_of_Edson's_Ridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "所羅門群島戰役",
+              "en": "Solomon Islands Campaign"
+            },
+            "wiki": {
+              "zh": "索羅門群島戰役",
+              "en": "Solomon_Islands_campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩沃島海戰",
+              "en": "Battle of Savo Island"
+            },
+            "wiki": {
+              "zh": "薩沃島海戰",
+              "en": "Battle_of_Savo_Island"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "共伯和",
+            "en": "Gongbo He"
+          },
+          "wiki": {
+            "zh": "共伯和",
+            "en": "He,_Earl_of_Gong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "召穆公",
+            "en": "Duke Mu of Shao"
+          },
+          "wiki": {
+            "zh": "召穆公",
+            "en": "Duke_Mu_of_Shao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周厲王",
+            "en": "King Li of Zhou"
+          },
+          "wiki": {
+            "zh": "周厉王",
+            "en": "King_Li_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周宣王",
+            "en": "King Xuan of Zhou"
+          },
+          "wiki": {
+            "zh": "周宣王",
+            "en": "King_Xuan_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周平王",
+            "en": "King Ping of Zhou"
+          },
+          "wiki": {
+            "zh": "周平王",
+            "en": "King_Ping_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "榮夷公",
+            "en": "Duke Yi of Rong"
+          },
+          "wiki": {
+            "zh": "榮夷公",
+            "en": "King_Li_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙爾馬那塞爾三世",
+            "en": "Shalmaneser III"
+          },
+          "wiki": {
+            "zh": "沙尔马那塞尔三世",
+            "en": "Shalmaneser_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿哈布",
+            "en": "Ahab"
+          },
+          "wiki": {
+            "zh": "亞哈",
+            "en": "Ahab"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鄭桓公",
+            "en": "Duke Huan of Zheng"
+          },
+          "wiki": {
+            "zh": "鄭桓公",
+            "en": "Duke_Huan_of_Zheng"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "衛武公",
+            "en": "Duke Wu of Wey"
+          },
+          "wiki": {
+            "zh": "衛武公",
+            "en": "Duke_Wu_of_Wey"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "司馬遷《史記・十二諸侯年表》以共和元年（841 BCE）為中國歷史精確編年的起點。",
+        "en": "Sima Qian's Records of the Grand Historian begins China's unbroken exact chronology in 841 BCE."
+      },
+      "impact": {
+        "zh": "「專利」與「止謗」引發國人暴動，催生公元前 841 年「共和行政」，成為中國歷史確切紀年的開端。",
+        "en": "His resource monopolies and suppression of speech triggered the Capital Uprising and the 841 BCE Gonghe Regency—the starting point of China's exact annual chronology."
+      },
+      "primaryQuote": {
+        "zh": "「防民之口，甚於防川。」",
+        "en": "\"Stopping the mouths of the people is more dangerous than damming a river.\"",
+        "source": {
+          "zh": "《國語・周語上》（召公諫厲王）",
+          "en": "Discourses of the States (Guoyu), Duke of Shao to King Li"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "泰納魯河戰役",
+            "en": "Battle of the Tenaru"
+          },
+          "wiki": {
+            "zh": "泰纳鲁河战役",
+            "en": "Battle_of_the_Tenaru"
+          },
+          "lat": -9.4222,
+          "lng": 160.0668
+        },
+        {
+          "name": {
+            "zh": "東所羅門海戰",
+            "en": "Battle of the Eastern Solomons"
+          },
+          "wiki": {
+            "zh": "東所羅門海戰",
+            "en": "Battle_of_the_Eastern_Solomons"
+          },
+          "lat": -8.3852,
+          "lng": 162.7349
+        }
+      ],
+      "relatedIds": [
+        "p1-9",
+        "p1-26",
+        "dd-wzhou-9"
+      ]
+    },
+    {
+      "id": "dd-wzhou-11",
+      "sortYear": -827,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "827–782 BCE",
+        "en": "827–782 BCE"
+      },
+      "dynasty": {
+        "zh": "周宣王 姬靜",
+        "en": "King Xuan of Zhou (Ji Jing)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周宣王",
+          "en": "King Xuan of Zhou"
+        },
+        "wiki": {
+          "zh": "周宣王",
+          "en": "King_Xuan_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「宣王中興」、北伐玁狁與晚年千畝之敗",
+          "en": "Xuan Restoration, Northern Campaigns & Late Defeats"
+        },
+        "detail": {
+          "zh": "共和行政十四年後即位，任尹吉甫北伐玁狁、南征淮夷一度中興；晚年連敗於姜戎，並干涉魯國繼承動搖禮制。",
+          "en": "Revived Zhou fortunes by repelling the Xianyun and Huaiyi, though late defeats by Jiangrong tribes drained royal strength."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "宣王中興",
+              "en": "King Xuan of Zhou"
+            },
+            "wiki": {
+              "zh": "宣王中興",
+              "en": "King_Xuan_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "兮甲盤",
+              "en": "Xi Jia Pan"
+            },
+            "wiki": {
+              "zh": "兮甲盤",
+              "en": "Xi_Jinping"
+            }
+          },
+          {
+            "label": {
+              "zh": "毛公鼎",
+              "en": "Mao Gong Ding"
+            },
+            "wiki": {
+              "zh": "毛公鼎",
+              "en": "Mao_Gong_ding"
+            }
+          },
+          {
+            "label": {
+              "zh": "千畝之戰",
+              "en": "Battle of Qianmu"
+            },
+            "wiki": {
+              "zh": "千畝之戰",
+              "en": "King_Xuan_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "詩經大雅江漢常武",
+              "en": "Classic of Poetry"
+            },
+            "wiki": {
+              "zh": "詩經",
+              "en": "Classic_of_Poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "虢季子白盤",
+              "en": "Guoji Zibai basin"
+            },
+            "wiki": {
+              "zh": "虢季子白盘",
+              "en": "Guoji_Zibai_pan"
+            }
+          },
+          {
+            "label": {
+              "zh": "周朝",
+              "en": "Zhou dynasty"
+            },
+            "wiki": {
+              "zh": "周朝",
+              "en": "Zhou_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐國",
+              "en": "Xu"
+            },
+            "wiki": {
+              "zh": "徐國",
+              "en": "Xu_(state)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "迦太基建城（約 814 BCE）與荷馬史詩成形",
+          "en": "Founding of Carthage (c. 814 BCE) & Homeric Age"
+        },
+        "detail": {
+          "zh": "腓尼基人在北非建立迦太基城；希臘進入古風時代前夕，荷馬史詩口傳定型。",
+          "en": "Phoenicians founded Carthage in North Africa as early Greek city-states and Homeric epics emerged."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "迦太基",
+              "en": "Carthage"
+            },
+            "wiki": {
+              "zh": "迦太基",
+              "en": "Carthage"
+            }
+          },
+          {
+            "label": {
+              "zh": "荷馬史詩",
+              "en": "Homeric Epics"
+            },
+            "wiki": {
+              "zh": "荷马",
+              "en": "Homer"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧德賽",
+              "en": "Odyssey"
+            },
+            "wiki": {
+              "zh": "奧德賽",
+              "en": "Odyssey"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊特魯里亞文明",
+              "en": "Etruscan Civilization"
+            },
+            "wiki": {
+              "zh": "伊特魯里亞文明",
+              "en": "Etruscan_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "迦太基北非貿易帝國崛起",
+              "en": "Ancient Carthage"
+            },
+            "wiki": {
+              "zh": "古迦太基",
+              "en": "Ancient_Carthage"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊利亞德與奧德賽成書",
+              "en": "Homeric Question"
+            },
+            "wiki": {
+              "zh": "伊利亞特",
+              "en": "Iliad"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘古風時期序幕",
+              "en": "Archaic Greece"
+            },
+            "wiki": {
+              "zh": "古風時期",
+              "en": "Archaic_Greece"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃涅阿斯",
+              "en": "Aeneas"
+            },
+            "wiki": {
+              "zh": "埃涅阿斯",
+              "en": "Aeneas"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿伽門農",
+              "en": "Agamemnon"
+            },
+            "wiki": {
+              "zh": "阿伽門農",
+              "en": "Agamemnon"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧德修斯",
+              "en": "Odysseus"
+            },
+            "wiki": {
+              "zh": "奧德修斯",
+              "en": "Odysseus"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘神話",
+              "en": "Greek mythology"
+            },
+            "wiki": {
+              "zh": "希臘神話",
+              "en": "Greek_mythology"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三次馬其頓戰爭",
+              "en": "Third Macedonian War"
+            },
+            "wiki": {
+              "zh": "第三次馬其頓戰爭",
+              "en": "Third_Macedonian_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿喀琉斯",
+              "en": "Achilles"
+            },
+            "wiki": {
+              "zh": "阿喀琉斯",
+              "en": "Achilles"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐墨魯斯",
+              "en": "Eumaeus"
+            },
+            "wiki": {
+              "zh": "欧墨鲁斯",
+              "en": "Eumaeus"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周宣王",
+            "en": "King Xuan of Zhou"
+          },
+          "wiki": {
+            "zh": "周宣王",
+            "en": "King_Xuan_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "狄多女王",
+            "en": "Dido"
+          },
+          "wiki": {
+            "zh": "狄多",
+            "en": "Dido"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "尹吉甫",
+            "en": "Yin Jifu"
+          },
+          "wiki": {
+            "zh": "尹吉甫",
+            "en": "Yin_Jifu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "荷馬",
+            "en": "Homer"
+          },
+          "wiki": {
+            "zh": "荷馬",
+            "en": "Homer"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "仲山甫",
+            "en": "Zhong Shanfu"
+          },
+          "wiki": {
+            "zh": "仲山甫",
+            "en": ""
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "秦仲",
+            "en": "Qin Zhong"
+          },
+          "wiki": {
+            "zh": "秦仲",
+            "en": "Qin_Zhong"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "秦襄公",
+            "en": "Duke Xiang of Qin"
+          },
+          "wiki": {
+            "zh": "秦襄公",
+            "en": "Duke_Xiang_of_Qin"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "〈毛公鼎〉與〈虢季子白盤〉等晚周銘文重器多鑄於宣王時期，記錄中興武功與賞賜。",
+        "en": "Masterpiece bronzes like the Mao Gong Ding date to King Xuan's reign."
+      },
+      "impact": {
+        "zh": "北伐玁狁、南平淮夷實現「宣王中興」，但晚年千畝之敗與干涉諸侯繼承耗盡王室最後元氣。",
+        "en": "Temporarily revived royal fortunes in the 'Xuan Restoration,' yet late military defeats and meddling in vassal successions exhausted the dynasty's last reserves."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        }
+      ],
+      "relatedIds": [
+        "p1-25",
+        "p1-8",
+        "p1-39"
+      ]
+    },
+    {
+      "id": "dd-wzhou-12",
+      "sortYear": -781,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "781–771 BCE",
+        "en": "781–771 BCE"
+      },
+      "dynasty": {
+        "zh": "周幽王 姬宮湦",
+        "en": "King You of Zhou (Ji Gongsheng)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "周幽王",
+          "en": "King You of Zhou"
+        },
+        "wiki": {
+          "zh": "周幽王",
+          "en": "King_You_of_Zhou"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "廢申后立褒姒、犬戎破鎬京與西周滅亡",
+          "en": "Fall of Haojing to Quanrong & End of Western Zhou"
+        },
+        "detail": {
+          "zh": "寵信褒姒、廢黜申后與太子宜臼，引發申侯聯合犬戎攻破鎬京，幽王戰死驪山，西周覆亡。",
+          "en": "Deposed Queen Shen for Bao Si; Marquess Shen allied with Quanrong nomads to sack Haojing in 771 BCE, ending Western Zhou."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "烽火戲諸侯",
+              "en": "Bao Si"
+            },
+            "wiki": {
+              "zh": "褒姒",
+              "en": "Bao_Si"
+            }
+          },
+          {
+            "label": {
+              "zh": "犬戎破鎬京",
+              "en": "Sack of Haojing (771 BC)"
+            },
+            "wiki": {
+              "zh": "犬戎",
+              "en": "Quanrong"
+            }
+          },
+          {
+            "label": {
+              "zh": "平王東遷",
+              "en": "Eastern Relocation of King Ping"
+            },
+            "wiki": {
+              "zh": "周平王",
+              "en": "King_Ping_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "詩經·十月之交",
+              "en": "Classic of Poetry (776 BC Eclipse)"
+            },
+            "wiki": {
+              "zh": "詩經",
+              "en": "Classic_of_Poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "詩經日食確切紀年 (776 BCE)",
+              "en": "Classic of Poetry"
+            },
+            "wiki": {
+              "zh": "詩經",
+              "en": "Classic_of_Poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "西周終結與平王東遷",
+              "en": "King You of Zhou"
+            },
+            "wiki": {
+              "zh": "周幽王",
+              "en": "King_You_of_Zhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄭國東遷新鄭",
+              "en": "Zheng (state)"
+            },
+            "wiki": {
+              "zh": "鄭國",
+              "en": "Zheng_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "渭河平原",
+              "en": "Guanzhong"
+            },
+            "wiki": {
+              "zh": "渭河平原",
+              "en": "Guanzhong"
+            }
+          },
+          {
+            "label": {
+              "zh": "四書五經",
+              "en": "Four Books and Five Classics"
+            },
+            "wiki": {
+              "zh": "四書五經",
+              "en": "Four_Books_and_Five_Classics"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國雅樂",
+              "en": "yayue"
+            },
+            "wiki": {
+              "zh": "中國雅樂",
+              "en": "Yayue"
+            }
+          },
+          {
+            "label": {
+              "zh": "十三經",
+              "en": "Thirteen Classics"
+            },
+            "wiki": {
+              "zh": "十三經",
+              "en": "Thirteen_Classics"
+            }
+          },
+          {
+            "label": {
+              "zh": "汲冢書",
+              "en": "Jizhong discovery"
+            },
+            "wiki": {
+              "zh": "汲冢書",
+              "en": "Jizhong_discovery"
+            }
+          },
+          {
+            "label": {
+              "zh": "毛詩",
+              "en": "Mao Commentary"
+            },
+            "wiki": {
+              "zh": "毛詩",
+              "en": "Mao_Commentary"
+            }
+          },
+          {
+            "label": {
+              "zh": "關雎",
+              "en": "Guan ju"
+            },
+            "wiki": {
+              "zh": "關雎",
+              "en": "Guan_ju"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古希臘",
+          "en": "Ancient Greece"
+        },
+        "title": {
+          "zh": "首屆古代奧林匹克運動會（776 BCE）",
+          "en": "First Ancient Olympic Games (776 BCE)"
+        },
+        "detail": {
+          "zh": "古希臘在奧林匹亞舉行首屆奧運會，成為希臘紀元與泛希臘文化認同的標誌。",
+          "en": "The inaugural Ancient Olympic Games at Olympia in 776 BCE became the anchor of Greek chronology."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "古代奧林匹克運動會",
+              "en": "Ancient Olympic Games"
+            },
+            "wiki": {
+              "zh": "古代奧林匹克運動會",
+              "en": "Ancient_Olympic_Games"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧林匹亞",
+              "en": "Olympia, Greece"
+            },
+            "wiki": {
+              "zh": "奧林匹亞",
+              "en": "Olympia,_Greece"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘城邦",
+              "en": "Polis (Greek City-States)"
+            },
+            "wiki": {
+              "zh": "希臘城邦",
+              "en": "Polis"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬建城傳說前夜",
+              "en": "Founding of Rome"
+            },
+            "wiki": {
+              "zh": "罗马的建立",
+              "en": "Founding_of_Rome"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘奧林匹亞神聖休戰",
+              "en": "Olympic Truce"
+            },
+            "wiki": {
+              "zh": "奧林匹克休戰",
+              "en": "Olympic_Truce"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧林匹亞紀年法",
+              "en": "Olympiad"
+            },
+            "wiki": {
+              "zh": "奧林匹亞周期",
+              "en": "Olympiad"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘泛希臘宗教認同",
+              "en": "Panhellenic Games"
+            },
+            "wiki": {
+              "zh": "泛希臘運動會",
+              "en": "Panhellenic_Games"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘藝術",
+              "en": "ancient Greek art"
+            },
+            "wiki": {
+              "zh": "古希臘藝術",
+              "en": "Ancient_Greek_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧林匹克聖火",
+              "en": "Olympic flame"
+            },
+            "wiki": {
+              "zh": "奧林匹克聖火",
+              "en": "Olympic_flame"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘宗教",
+              "en": "Ancient Greek religion"
+            },
+            "wiki": {
+              "zh": "古希臘宗教",
+              "en": "Ancient_Greek_religion"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧林匹亞宙斯神廟",
+              "en": "Temple of Zeus in Olympia"
+            },
+            "wiki": {
+              "zh": "奧林匹亞宙斯神廟",
+              "en": "Temple_of_Zeus,_Olympia"
+            }
+          },
+          {
+            "label": {
+              "zh": "地峽運動會",
+              "en": "Isthmian Games"
+            },
+            "wiki": {
+              "zh": "地峡运动会",
+              "en": "Isthmian_Games"
+            }
+          },
+          {
+            "label": {
+              "zh": "皮提亞運動會",
+              "en": "Pythian Games"
+            },
+            "wiki": {
+              "zh": "皮提亞運動會",
+              "en": "Pythian_Games"
+            }
+          },
+          {
+            "label": {
+              "zh": "古希臘",
+              "en": "Ancient Greece"
+            },
+            "wiki": {
+              "zh": "古希臘",
+              "en": "Ancient_Greece"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "周宣王",
+            "en": "Xuan"
+          },
+          "wiki": {
+            "zh": "周宣王",
+            "en": "King_Xuan_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周平王",
+            "en": "King Ping of Zhou"
+          },
+          "wiki": {
+            "zh": "周平王",
+            "en": "King_Ping_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周幽王",
+            "en": "King You of Zhou"
+          },
+          "wiki": {
+            "zh": "周幽王",
+            "en": "King_You_of_Zhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鄭桓公",
+            "en": "Duke Huan of Zheng"
+          },
+          "wiki": {
+            "zh": "鄭桓公",
+            "en": "Duke_Huan_of_Zheng"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "伯陽父",
+            "en": "Boyangfu"
+          },
+          "wiki": {
+            "zh": "伯陽父",
+            "en": ""
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "秦仲",
+            "en": "Qin Zhong"
+          },
+          "wiki": {
+            "zh": "秦仲",
+            "en": "Qin_Zhong"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "秦襄公",
+            "en": "Duke Xiang of Qin"
+          },
+          "wiki": {
+            "zh": "秦襄公",
+            "en": "Duke_Xiang_of_Qin"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "褒姒",
+            "en": "Bao Si"
+          },
+          "wiki": {
+            "zh": "褒姒",
+            "en": "Bao_Si"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "清華簡《繫年》指出「烽火戲諸侯」或為後世演義，實情應為幽王主動伐申而遭申侯聯戎反噬。",
+        "en": "The Tsinghua Bamboo Slips suggest the 'beacon fires' tale was later lore; the real trigger was a political war with Marquess Shen."
+      },
+      "impact": {
+        "zh": "廢嫡立庶激怒申侯，引犬戎攻破鎬京，西周滅亡並迫使周室東遷，徹底改寫中國從統一封邦走向列國爭霸的軌道。",
+        "en": "Deposing his queen provoked the Marquess of Shen and Quanrong to sack Haojing, ending Western Zhou and shifting China from unified feudalism to multi-state rivalry."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鎬京（今陝西西安西）",
+            "en": "Haojing (west of modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "鎬京",
+            "en": "Haojing"
+          },
+          "lat": 34.2333,
+          "lng": 108.75
+        },
+        {
+          "name": {
+            "zh": "奧林匹亞宙斯神廟",
+            "en": "Temple of Zeus in Olympia"
+          },
+          "wiki": {
+            "zh": "奧林匹亞宙斯神廟",
+            "en": "Temple_of_Zeus,_Olympia"
+          },
+          "lat": 37.6379,
+          "lng": 21.63
+        },
+        {
+          "name": {
+            "zh": "地峽運動會",
+            "en": "Isthmian Games"
+          },
+          "wiki": {
+            "zh": "地峡运动会",
+            "en": "Isthmian_Games"
+          },
+          "lat": 37.9153,
+          "lng": 22.9925
+        }
+      ],
+      "relatedIds": [
+        "p1-9",
+        "p1-8",
+        "dd-wzhou-7"
+      ]
+    }
+  ]
+}

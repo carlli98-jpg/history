@@ -1,0 +1,6100 @@
+{
+  "entries": [
+    {
+      "id": "dd-jin-1",
+      "sortYear": 265,
+      "categories": [
+        "politics",
+        "economy",
+        "science",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "265–290 CE",
+        "en": "265–290 CE"
+      },
+      "dynasty": {
+        "zh": "西晉・晉武帝 司馬炎",
+        "en": "Emperor Wu of Jin (Sima Yan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉武帝",
+          "en": "Emperor Wu of Jin"
+        },
+        "wiki": {
+          "zh": "晉武帝",
+          "en": "Emperor_Wu_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "建立西晉、滅吳統一中國（280 CE）與大封宗室",
+          "en": "Founding of Western Jin, Reunification & Enfeoffment of Princes"
+        },
+        "detail": {
+          "zh": "代魏建晉並於 280 CE 滅吳終結三國分裂，迎來「太康之治」；惟大封同姓諸王掌兵、放任世族奢靡，種下八王之亂禍根。",
+          "en": "Founded Jin and reunited China in 280 CE; however, granting military commands to royal princes sowed the seeds of civil war."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "太康之治",
+              "en": "Emperor Wu of Jin"
+            },
+            "wiki": {
+              "zh": "太康之治",
+              "en": "History_of_the_Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉滅吳之戰",
+              "en": "Conquest of Wu by Jin (280 AD)"
+            },
+            "wiki": {
+              "zh": "晉滅吳之戰",
+              "en": "Conquest_of_Wu_by_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "占田課田制",
+              "en": "Land Allocation System of Western Jin"
+            },
+            "wiki": {
+              "zh": "占田制",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "西晉",
+              "en": "Enfeoffment of Sima Princes"
+            },
+            "wiki": {
+              "zh": "西晉",
+              "en": "Western_Jin_Dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰始律與晉律",
+              "en": "Jin dynasty (266–420)"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "裴秀製圖六體地圖學",
+              "en": "Pei Xiu"
+            },
+            "wiki": {
+              "zh": "裴秀",
+              "en": "Pei_Xiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王叔和脈經",
+              "en": "Wang Shuhe"
+            },
+            "wiki": {
+              "zh": "王叔和",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "石崇王愷鬥富",
+              "en": "Shi Chong"
+            },
+            "wiki": {
+              "zh": "石崇",
+              "en": "Shi_Chong"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉",
+              "en": "Eastern Jin dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "五胡十六國",
+              "en": "Sixteen Kingdoms"
+            },
+            "wiki": {
+              "zh": "五胡十六國",
+              "en": "Sixteen_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國",
+              "en": "Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "三國",
+              "en": "Three_Kingdoms"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "戴克里先建立「四帝共治制」（284–293 CE）",
+          "en": "Diocletian's Tetrarchy Reforms"
+        },
+        "detail": {
+          "zh": "戴克里先結束羅馬三世紀危機，推行四帝共治與行政財稅改革。",
+          "en": "Diocletian stabilized Rome by dividing imperial administration into the Tetrarchy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "四帝共治制",
+              "en": "Tetrarchy"
+            },
+            "wiki": {
+              "zh": "四帝共治制",
+              "en": "Tetrarchy"
+            }
+          },
+          {
+            "label": {
+              "zh": "戴克里先改革",
+              "en": "Diocletian"
+            },
+            "wiki": {
+              "zh": "戴克里先",
+              "en": "Diocletian"
+            }
+          },
+          {
+            "label": {
+              "zh": "多米那特制",
+              "en": "Dominate (Roman Empire)"
+            },
+            "wiki": {
+              "zh": "多米那特制",
+              "en": "Dominate"
+            }
+          },
+          {
+            "label": {
+              "zh": "最高限價敕令對抗通膨",
+              "en": "Edict on Maximum Prices"
+            },
+            "wiki": {
+              "zh": "限制最高價格法",
+              "en": "Edict_on_Maximum_Prices"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼科米底亞東方帝都",
+              "en": "Nicomedia"
+            },
+            "wiki": {
+              "zh": "尼科米底亞",
+              "en": "Nicomedia"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國進入多米那特制",
+              "en": "Dominate"
+            },
+            "wiki": {
+              "zh": "多米那特制",
+              "en": "Dominate"
+            }
+          },
+          {
+            "label": {
+              "zh": "戴克里先宮",
+              "en": "Diocletian's Palace"
+            },
+            "wiki": {
+              "zh": "戴克里先宫",
+              "en": "Diocletian's_Palace"
+            }
+          },
+          {
+            "label": {
+              "zh": "上潘諾尼亞",
+              "en": "Pannonia Superior"
+            },
+            "wiki": {
+              "zh": "上潘诺尼亚",
+              "en": "Pannonia_Superior"
+            }
+          },
+          {
+            "label": {
+              "zh": "匈人",
+              "en": "Huns"
+            },
+            "wiki": {
+              "zh": "匈人",
+              "en": "Huns"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "君士坦提烏斯一世",
+            "en": "Constantius Chlorus"
+          },
+          "wiki": {
+            "zh": "君士坦提烏斯一世",
+            "en": "Constantius_Chlorus"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "戴克里先",
+            "en": "Diocletian"
+          },
+          "wiki": {
+            "zh": "戴克里先",
+            "en": "Diocletian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉武帝",
+            "en": "Emperor Wu of Jin"
+          },
+          "wiki": {
+            "zh": "晉武帝",
+            "en": "Emperor_Wu_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "裴秀",
+            "en": "Pei Xiu"
+          },
+          "wiki": {
+            "zh": "裴秀",
+            "en": "Pei_Xiu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馬克西米努斯·戴扎",
+            "en": "Maximinus Daza"
+          },
+          "wiki": {
+            "zh": "馬克西米努斯·戴扎",
+            "en": "Maximinus_Daza"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馬克西米安",
+            "en": "Maximian"
+          },
+          "wiki": {
+            "zh": "馬克西米安",
+            "en": "Maximian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "杜預",
+            "en": "Du Yu"
+          },
+          "wiki": {
+            "zh": "杜預",
+            "en": "Du_Yu"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "王濬",
+            "en": "Wang Jun"
+          },
+          "wiki": {
+            "zh": "王濬",
+            "en": "Wang_Jun_(Jin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "何法倪",
+            "en": "Empress He Fani"
+          },
+          "wiki": {
+            "zh": "何法倪",
+            "en": "He_Fani"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "劉喬",
+            "en": "Liu Qiao (Jin dynasty)"
+          },
+          "wiki": {
+            "zh": "劉喬_(西晉)",
+            "en": "Liu_Qiao_(Jin_dynasty)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "280 CE 西晉戶籍僅約 1,600 萬人，足見漢末三國百年戰亂造成的人口浩劫。",
+        "en": "Western Jin's 280 CE census recorded ~16 million people, reflecting a century of devastating wars."
+      },
+      "impact": {
+        "zh": "滅吳統一中國（280 CE）並推行占田制迎來「太康之治」，但大封宗室諸王握重兵卻埋下八王之亂的結構性禍根。",
+        "en": "Reunified China in 280 CE and enacted land reforms in the brief 'Taikang Prosperity,' yet armed princely fiefs sowed the seeds of the War of the Eight Princes."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "上潘諾尼亞",
+            "en": "Pannonia Superior"
+          },
+          "wiki": {
+            "zh": "上潘诺尼亚",
+            "en": "Pannonia_Superior"
+          },
+          "lat": 48.1136,
+          "lng": 16.8658
+        }
+      ],
+      "relatedIds": [
+        "dd-sk-1",
+        "dd-tk-11",
+        "p3-33"
+      ]
+    },
+    {
+      "id": "dd-jin-2",
+      "sortYear": 290,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "290–306 CE",
+        "en": "290–306 CE"
+      },
+      "dynasty": {
+        "zh": "西晉・晉惠帝 司馬衷",
+        "en": "Emperor Hui of Jin (Sima Zhong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉惠帝",
+          "en": "Emperor Hui of Jin"
+        },
+        "wiki": {
+          "zh": "晉惠帝",
+          "en": "Emperor_Hui_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「何不食肉糜」、賈南風亂政與八王之亂（291–306 CE）",
+          "en": "War of the Eight Princes (291–306 CE)"
+        },
+        "detail": {
+          "zh": "智力遲鈍留下「何不食肉糜」典故；皇后賈南風干政引發長達十六年的八王之亂，徹底掏空西晉國力，五胡趁機起兵。",
+          "en": "Intellectually impaired emperor whose reign erupted into the 16-year War of the Eight Princes, opening northern China to steppe rebellions."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "八王之亂",
+              "en": "War of the Eight Princes"
+            },
+            "wiki": {
+              "zh": "八王之亂",
+              "en": "War_of_the_Eight_Princes"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉惠帝",
+              "en": "Why Not Eat Minced Meat?"
+            },
+            "wiki": {
+              "zh": "晉惠帝",
+              "en": "Emperor_Hui_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "門閥政治",
+              "en": "Aristocratic Clan Politics"
+            },
+            "wiki": {
+              "zh": "門閥",
+              "en": "Nine-rank_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Western Jin"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Western_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "清談",
+              "en": "Qingtan"
+            },
+            "wiki": {
+              "zh": "清談",
+              "en": "Qingtan"
+            }
+          },
+          {
+            "label": {
+              "zh": "世說新語",
+              "en": "A New Account of the Tales of the World"
+            },
+            "wiki": {
+              "zh": "世說新語",
+              "en": "A_New_Account_of_the_Tales_of_the_World"
+            }
+          },
+          {
+            "label": {
+              "zh": "西晉",
+              "en": "Western Jin dynasty"
+            },
+            "wiki": {
+              "zh": "西晉",
+              "en": "Western_Jin_Dynasty"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "君士坦丁大帝於約克稱帝（306 CE）",
+          "en": "Constantine the Great Acclaimed Emperor (306 CE)"
+        },
+        "detail": {
+          "zh": "四帝共治內戰爆發，君士坦丁崛起並將改變羅馬宗教命運。",
+          "en": "Constantine rose to power in Britain in 306 CE amid Roman civil wars."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "君士坦丁稱帝 (306 CE)",
+              "en": "Constantine the Great"
+            },
+            "wiki": {
+              "zh": "君士坦丁大帝",
+              "en": "Constantine_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "四帝共治內戰",
+              "en": "Civil Wars of the Tetrarchy"
+            },
+            "wiki": {
+              "zh": "四帝內戰",
+              "en": "Civil_wars_of_the_Tetrarchy"
+            }
+          },
+          {
+            "label": {
+              "zh": "約克 (Eboracum)",
+              "en": "Eboracum (York)"
+            },
+            "wiki": {
+              "zh": "埃伯拉肯",
+              "en": "Eboracum"
+            }
+          },
+          {
+            "label": {
+              "zh": "戴克里先大迫害",
+              "en": "Diocletianic Persecution"
+            },
+            "wiki": {
+              "zh": "戴克里先迫害",
+              "en": "Diocletianic_Persecution"
+            }
+          },
+          {
+            "label": {
+              "zh": "特里爾羅馬帝都",
+              "en": "Trier"
+            },
+            "wiki": {
+              "zh": "特里尔",
+              "en": "Trier"
+            }
+          },
+          {
+            "label": {
+              "zh": "米爾維安大橋戰役",
+              "en": "Battle of the Milvian Bridge"
+            },
+            "wiki": {
+              "zh": "米尔维安大桥战役",
+              "en": "Battle_of_the_Milvian_Bridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "上潘諾尼亞",
+              "en": "Pannonia Superior"
+            },
+            "wiki": {
+              "zh": "上潘诺尼亚",
+              "en": "Pannonia_Superior"
+            }
+          },
+          {
+            "label": {
+              "zh": "四帝內戰",
+              "en": "Civil wars of the Tetrarchy"
+            },
+            "wiki": {
+              "zh": "四帝內戰",
+              "en": "Civil_wars_of_the_Tetrarchy"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "司馬穎",
+            "en": "Sima Ying"
+          },
+          "wiki": {
+            "zh": "司馬穎",
+            "en": "Sima_Ying"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬顒",
+            "en": "Sima Yong"
+          },
+          "wiki": {
+            "zh": "司馬顒",
+            "en": "Sima_Yong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine the Great"
+          },
+          "wiki": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉惠帝",
+            "en": "Emperor Hui of Jin"
+          },
+          "wiki": {
+            "zh": "晉惠帝",
+            "en": "Emperor_Hui_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "賈南風",
+            "en": "Jia Nanfeng"
+          },
+          "wiki": {
+            "zh": "賈南風",
+            "en": "Jia_Nanfeng"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬越",
+            "en": "Sima Yue"
+          },
+          "wiki": {
+            "zh": "司馬越",
+            "en": "Sima_Yue"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "張華",
+            "en": "Zhang Hua"
+          },
+          "wiki": {
+            "zh": "張華",
+            "en": "Zhang_Hua"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "陸機",
+            "en": "Lu Ji"
+          },
+          "wiki": {
+            "zh": "陸機",
+            "en": "Lu_Ji_(Shiheng)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "司馬冏",
+            "en": "Sima Jiong"
+          },
+          "wiki": {
+            "zh": "司馬冏",
+            "en": "Sima_Jiong"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "張方",
+            "en": "Zhang Fang"
+          },
+          "wiki": {
+            "zh": "張方",
+            "en": "Zhang_Fang"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "八王之亂令中原精銳盡喪，直接引爆永嘉之亂與近三百年南北分裂。",
+        "en": "The War of the Eight Princes shattered Jin's military, triggering three centuries of north-south division."
+      },
+      "impact": {
+        "zh": "賈南風亂政引爆長達十六年的八王之亂，徹底摧毀西晉國力與中原防線，直接導向五胡入華與永嘉南渡。",
+        "en": "Empress Jia's intrigues triggered the 16-year War of the Eight Princes, gutting Western Jin's army and opening northern China to steppe conquest."
+      },
+      "primaryQuote": {
+        "zh": "「何不食肉糜？」",
+        "en": "\"Why don't they eat minced meat porridge?\"",
+        "source": {
+          "zh": "《晉書・惠帝紀》",
+          "en": "Book of Jin (Jinshu), Annals of Emperor Hui"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "米爾維安大橋戰役",
+            "en": "Battle of the Milvian Bridge"
+          },
+          "wiki": {
+            "zh": "米尔维安大桥战役",
+            "en": "Battle_of_the_Milvian_Bridge"
+          },
+          "lat": 41.9356,
+          "lng": 12.4669
+        },
+        {
+          "name": {
+            "zh": "上潘諾尼亞",
+            "en": "Pannonia Superior"
+          },
+          "wiki": {
+            "zh": "上潘诺尼亚",
+            "en": "Pannonia_Superior"
+          },
+          "lat": 48.1136,
+          "lng": 16.8658
+        }
+      ],
+      "relatedIds": [
+        "dd-sk-3",
+        "dd-sk-2",
+        "dd-sk-7"
+      ]
+    },
+    {
+      "id": "dd-jin-3",
+      "sortYear": 306,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "306–313 CE",
+        "en": "306–313 CE"
+      },
+      "dynasty": {
+        "zh": "西晉・晉懷帝 司馬熾",
+        "en": "Emperor Huai of Jin (Sima Chi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉懷帝",
+          "en": "Emperor Huai of Jin"
+        },
+        "wiki": {
+          "zh": "晋怀帝",
+          "en": "Emperor_Huai_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "永嘉之亂（311 CE）、洛陽陷落與被俘遇害",
+          "en": "Disaster of Yongjia (311 CE) & Capture of Luoyang"
+        },
+        "detail": {
+          "zh": "力圖挽救危局卻回天乏術；311 CE 漢趙（匈奴）大軍攻破洛陽屠城，俘虜懷帝至平陽行酒辱殺，史稱「永嘉之亂」。",
+          "en": "Captured when Xiongnu-led Han-Zhao forces sacked Luoyang in 311 CE (Disaster of Yongjia) and later executed in captivity."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "永嘉之亂",
+              "en": "Disaster of Yongjia"
+            },
+            "wiki": {
+              "zh": "永嘉之亂",
+              "en": "Disaster_of_Yongjia"
+            }
+          },
+          {
+            "label": {
+              "zh": "衣冠南渡",
+              "en": "Southward Migration of Northern Elites"
+            },
+            "wiki": {
+              "zh": "衣冠南渡",
+              "en": "Disaster_of_Yongjia"
+            }
+          },
+          {
+            "label": {
+              "zh": "漢趙政權",
+              "en": "Han-Zhao"
+            },
+            "wiki": {
+              "zh": "漢趙",
+              "en": "Han-Zhao"
+            }
+          },
+          {
+            "label": {
+              "zh": "西晉洛陽宮闕焚毀",
+              "en": "Emperor Huai of Jin"
+            },
+            "wiki": {
+              "zh": "晉懷帝",
+              "en": "Emperor_Huai_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "北方五胡政權建立",
+              "en": "Sixteen Kingdoms"
+            },
+            "wiki": {
+              "zh": "五胡十六國",
+              "en": "Sixteen_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "佛教在亂世快速弘傳",
+              "en": "Chinese Buddhism"
+            },
+            "wiki": {
+              "zh": "漢傳佛教",
+              "en": "Chinese_Buddhism"
+            }
+          },
+          {
+            "label": {
+              "zh": "洛陽伽藍記",
+              "en": "Record of Buddhist Monasteries in Luoyang"
+            },
+            "wiki": {
+              "zh": "洛陽伽藍記",
+              "en": "A_record_of_Buddhist_monasteries_in_Luoyang"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉",
+              "en": "Eastern Jin dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "前秦",
+              "en": "Former Qin"
+            },
+            "wiki": {
+              "zh": "前秦",
+              "en": "Former_Qin"
+            }
+          },
+          {
+            "label": {
+              "zh": "鮮卑",
+              "en": "Xianbei"
+            },
+            "wiki": {
+              "zh": "鮮卑",
+              "en": "Xianbei"
+            }
+          },
+          {
+            "label": {
+              "zh": "五胡亂華",
+              "en": "Wu Hu uprising"
+            },
+            "wiki": {
+              "zh": "五胡乱华",
+              "en": "Upheaval_of_the_Five_Barbarians"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉書",
+              "en": "Book of Jin"
+            },
+            "wiki": {
+              "zh": "晉書",
+              "en": "Book_of_Jin"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "《米蘭敕令》賦予基督教合法地位（313 CE）",
+          "en": "Edict of Milan Legalizes Christianity (313 CE)"
+        },
+        "detail": {
+          "zh": "君士坦丁大帝頒布《米蘭敕令》，結束羅馬對基督徒的迫害。",
+          "en": "Constantine issued the Edict of Milan in 313 CE, granting religious toleration to Christians."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "米蘭敕令",
+              "en": "Edict of Milan"
+            },
+            "wiki": {
+              "zh": "米蘭敕令_(君士坦丁)",
+              "en": "Edict_of_Milan"
+            }
+          },
+          {
+            "label": {
+              "zh": "米爾維安大橋戰役 (312 CE)",
+              "en": "Battle of the Milvian Bridge"
+            },
+            "wiki": {
+              "zh": "米尔维安大桥战役",
+              "en": "Battle_of_the_Milvian_Bridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "基督教合法化",
+              "en": "Early Christianity in Roman Empire"
+            },
+            "wiki": {
+              "zh": "米兰敕令_(君士坦丁)",
+              "en": "Edict_of_Milan"
+            }
+          },
+          {
+            "label": {
+              "zh": "李錫尼",
+              "en": "Licinius"
+            },
+            "wiki": {
+              "zh": "李錫尼",
+              "en": "Licinius"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖彼得大教堂初建",
+              "en": "Old St. Peter's Basilica"
+            },
+            "wiki": {
+              "zh": "舊聖伯多祿大殿",
+              "en": "Old_St._Peter's_Basilica"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國教政聯盟開端",
+              "en": "State church of the Roman Empire"
+            },
+            "wiki": {
+              "zh": "東羅馬帝國",
+              "en": "Byzantine_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "基督教歷史",
+              "en": "history of Christianity"
+            },
+            "wiki": {
+              "zh": "基督教歷史",
+              "en": "History_of_Christianity"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿里烏教派",
+              "en": "Arianism"
+            },
+            "wiki": {
+              "zh": "阿里烏教派",
+              "en": "Arianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "非三位一體派",
+              "en": "nontrinitarianism"
+            },
+            "wiki": {
+              "zh": "非三位一體派",
+              "en": "Nontrinitarianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "早期基督教",
+              "en": "Early Christianity"
+            },
+            "wiki": {
+              "zh": "早期基督教",
+              "en": "Early_Christianity"
+            }
+          },
+          {
+            "label": {
+              "zh": "基督徒",
+              "en": "Christian"
+            },
+            "wiki": {
+              "zh": "基督徒",
+              "en": "Christians"
+            }
+          },
+          {
+            "label": {
+              "zh": "異端",
+              "en": "heresy"
+            },
+            "wiki": {
+              "zh": "異端",
+              "en": "Heresy"
+            }
+          },
+          {
+            "label": {
+              "zh": "新教",
+              "en": "Protestantism"
+            },
+            "wiki": {
+              "zh": "新教",
+              "en": "Protestantism"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉聰",
+            "en": "Liu Cong"
+          },
+          "wiki": {
+            "zh": "劉聰",
+            "en": "Liu_Cong_(Han-Zhao)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine the Great"
+          },
+          "wiki": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉懷帝",
+            "en": "Emperor Huai of Jin"
+          },
+          "wiki": {
+            "zh": "晉懷帝",
+            "en": "Emperor_Huai_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李錫尼",
+            "en": "Licinius"
+          },
+          "wiki": {
+            "zh": "李錫尼",
+            "en": "Licinius"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王衍",
+            "en": "Wang Yan (Jin dynasty)"
+          },
+          "wiki": {
+            "zh": "王衍_(西晋)",
+            "en": "Wang_Yan_(Jin_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "石勒",
+            "en": "Shi Le"
+          },
+          "wiki": {
+            "zh": "石勒",
+            "en": "Shi_Le"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "苻堅",
+            "en": "Fú Jiān"
+          },
+          "wiki": {
+            "zh": "苻堅",
+            "en": "Fu_Jian_(337–385)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王猛",
+            "en": "Wang Meng"
+          },
+          "wiki": {
+            "zh": "王猛",
+            "en": "Wang_Meng_(Former_Qin)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "永嘉之亂引發中原士族大規模「衣冠南渡」，徹底加速江南開發。",
+        "en": "The Disaster of Yongjia triggered mass northern migration that transformed southern China."
+      },
+      "impact": {
+        "zh": "311 年永嘉之亂洛陽陷落、帝王被俘，標誌中原衣冠士族大規模南遷，深刻重塑中國南北人口與文化重心。",
+        "en": "The 311 CE Disaster of Yongjia saw Luoyang sacked and the emperor captured, driving northern elites south and permanently shifting China's demographic center."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        }
+      ],
+      "relatedIds": [
+        "dd-sk-3",
+        "dd-sk-1",
+        "dd-sk-5"
+      ]
+    },
+    {
+      "id": "dd-jin-4",
+      "sortYear": 313,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "science",
+        "society",
+        "environment"
+      ],
+      "year": {
+        "zh": "313–316 CE",
+        "en": "313–316 CE"
+      },
+      "dynasty": {
+        "zh": "西晉・晉愍帝 司馬鄴",
+        "en": "Emperor Min of Jin (Sima Ye)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉愍帝",
+          "en": "Emperor Min of Jin"
+        },
+        "wiki": {
+          "zh": "晉愍帝",
+          "en": "Emperor_Min_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "長安苦撐四年、降漢趙與西晉覆亡（316 CE）",
+          "en": "Last Stand at Chang'an & Fall of Western Jin (316 CE)"
+        },
+        "detail": {
+          "zh": "在殘破長安即位苦撐，城中斷糧至人相食；316 CE 劉曜攻破長安，愍帝肉袒出降後遇害，西晉滅亡。",
+          "en": "Held out in devastated Chang'an until famine forced his surrender to Liu Yao in 316 CE, ending Western Jin."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "西晉滅亡 (316 CE)",
+              "en": "Fall of Western Jin"
+            },
+            "wiki": {
+              "zh": "西晉",
+              "en": "Western_Jin_Dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉愍帝",
+              "en": "Siege of Chang'an (316 AD)"
+            },
+            "wiki": {
+              "zh": "晉愍帝",
+              "en": "Emperor_Min_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "十六國時代序幕",
+              "en": "Sixteen Kingdoms"
+            },
+            "wiki": {
+              "zh": "五胡十六國",
+              "en": "Sixteen_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "西晉五十二年滅亡",
+              "en": "Western Jin"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Western_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "祖逖渡江中流擊楫",
+              "en": "Zu Ti"
+            },
+            "wiki": {
+              "zh": "祖逖",
+              "en": "Zu_Ti"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Eastern Jin"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "流民",
+              "en": "Refugee"
+            },
+            "wiki": {
+              "zh": "流民",
+              "en": "Vagrancy"
+            }
+          },
+          {
+            "label": {
+              "zh": "渭河平原",
+              "en": "Guanzhong"
+            },
+            "wiki": {
+              "zh": "渭河平原",
+              "en": "Guanzhong"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉",
+              "en": "Eastern Jin dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "乞活軍",
+              "en": "Qihuo"
+            },
+            "wiki": {
+              "zh": "乞活軍",
+              "en": "Qihuo"
+            }
+          },
+          {
+            "label": {
+              "zh": "前秦",
+              "en": "Former Qin"
+            },
+            "wiki": {
+              "zh": "前秦",
+              "en": "Former_Qin"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "印度",
+          "en": "India"
+        },
+        "title": {
+          "zh": "印度笈多王朝建立（約 320 CE）前夕",
+          "en": "Eve of India's Gupta Golden Age"
+        },
+        "detail": {
+          "zh": "北印度即將迎來旃陀羅笈多一世建立的笈多王朝黃金時代。",
+          "en": "Northern India was about to enter the classical Gupta golden age."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "笈多帝國興起",
+              "en": "Gupta Empire"
+            },
+            "wiki": {
+              "zh": "笈多王朝",
+              "en": "Gupta_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "笈多王朝",
+              "en": "Golden Age of India"
+            },
+            "wiki": {
+              "zh": "笈多王朝",
+              "en": "Gupta_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "華氏城",
+              "en": "Pataliputra"
+            },
+            "wiki": {
+              "zh": "巴連弗邑",
+              "en": "Pataliputra"
+            }
+          },
+          {
+            "label": {
+              "zh": "十進制位值法數學發展",
+              "en": "Indian mathematics"
+            },
+            "wiki": {
+              "zh": "印度数学",
+              "en": "Indian_mathematics"
+            }
+          },
+          {
+            "label": {
+              "zh": "迦梨陀娑梵文戲劇前奏",
+              "en": "Sanskrit literature"
+            },
+            "wiki": {
+              "zh": "梵语文学",
+              "en": "Sanskrit_literature"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿旃陀石窟藝術發展",
+              "en": "Ajanta Caves"
+            },
+            "wiki": {
+              "zh": "阿旃陀石窟",
+              "en": "Ajanta_Caves"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩揭陀",
+              "en": "Magadha"
+            },
+            "wiki": {
+              "zh": "摩揭陀",
+              "en": "Magadha"
+            }
+          },
+          {
+            "label": {
+              "zh": "普西亞布蒂王朝",
+              "en": "Pushyabhuti dynasty"
+            },
+            "wiki": {
+              "zh": "普西亞布蒂王朝",
+              "en": "Pushyabhuti_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "嚈噠",
+              "en": "Hephthalites"
+            },
+            "wiki": {
+              "zh": "嚈噠",
+              "en": "Hephthalites"
+            }
+          },
+          {
+            "label": {
+              "zh": "孔雀王朝",
+              "en": "Maurya empire"
+            },
+            "wiki": {
+              "zh": "孔雀王朝",
+              "en": "Maurya_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉曜",
+            "en": "Liu Yao"
+          },
+          "wiki": {
+            "zh": "劉曜",
+            "en": "Liu_Yao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬睿",
+            "en": "Emperor Yuan of Jin"
+          },
+          "wiki": {
+            "zh": "司馬睿",
+            "en": "Emperor_Yuan_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "旃陀羅笈多一世",
+            "en": "Chandragupta I"
+          },
+          "wiki": {
+            "zh": "旃陀羅笈多一世",
+            "en": "Chandragupta_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉愍帝",
+            "en": "Emperor Min of Jin"
+          },
+          "wiki": {
+            "zh": "晉愍帝",
+            "en": "Emperor_Min_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王導",
+            "en": "Wang Dao"
+          },
+          "wiki": {
+            "zh": "王導",
+            "en": "Wang_Dao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王猛",
+            "en": "Wang Meng"
+          },
+          "wiki": {
+            "zh": "王猛",
+            "en": "Wang_Meng_(Former_Qin)"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "祖逖",
+            "en": "Zu Ti"
+          },
+          "wiki": {
+            "zh": "祖逖",
+            "en": "Zu_Ti"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "西晉滅亡後，琅邪王司馬睿在建康即位延續晉室，史稱東晉。",
+        "en": "Western Jin's fall prompted Sima Rui to re-establish the dynasty in Nanjing as Eastern Jin."
+      },
+      "impact": {
+        "zh": "於長安苦撐四年終降漢趙，西晉覆亡，中國進入近三百年南北分裂與胡漢大融合時期。",
+        "en": "Held out in Chang'an for four years before surrendering in 316 CE, ending Western Jin and initiating nearly three centuries of north-south division."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "長安（今陝西西安）",
+            "en": "Chang'an (modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "長安",
+            "en": "Chang'an"
+          },
+          "lat": 34.2658,
+          "lng": 108.9541
+        },
+        {
+          "name": {
+            "zh": "孔雀王朝",
+            "en": "Maurya empire"
+          },
+          "wiki": {
+            "zh": "孔雀王朝",
+            "en": "Maurya_Empire"
+          },
+          "lat": 25.61,
+          "lng": 85.1414
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-5",
+        "dd-sk-4",
+        "dd-sk-3"
+      ]
+    },
+    {
+      "id": "dd-jin-5",
+      "sortYear": 317,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "317–323 CE",
+        "en": "317–323 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉元帝 司馬睿",
+        "en": "Emperor Yuan of Jin (Sima Rui)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉元帝",
+          "en": "Emperor Yuan of Jin"
+        },
+        "wiki": {
+          "zh": "晉元帝",
+          "en": "Emperor_Yuan_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "建立東晉定都建康與「王與馬，共天下」",
+          "en": "Founding of Eastern Jin & Wang Clan Co-Rule"
+        },
+        "detail": {
+          "zh": "在王導、王敦兄弟全力扶持下於建康（南京）重建晉朝，形成門閥世族與皇室共治的「王與馬，共天下」格局；晚年遭王敦之亂鬱卒。",
+          "en": "Re-established Jin at Jiankang with Wang Dao and Wang Dun, inaugurating aristocratic co-rule ('Wang and Sima share All-under-Heaven')."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "王與馬共天下",
+              "en": "Wang Dao"
+            },
+            "wiki": {
+              "zh": "王導",
+              "en": "Wang_Dao"
+            }
+          },
+          {
+            "label": {
+              "zh": "建康",
+              "en": "Jiankang (Nanjing)"
+            },
+            "wiki": {
+              "zh": "建康",
+              "en": "Nanjing"
+            }
+          },
+          {
+            "label": {
+              "zh": "祖逖",
+              "en": "Dancing at the Rooster's Crow"
+            },
+            "wiki": {
+              "zh": "祖逖",
+              "en": "Zu_Ti"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉建立",
+              "en": "Eastern Jin Dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "葛洪抱朴子與肘後備急方",
+              "en": "Ge Hong"
+            },
+            "wiki": {
+              "zh": "葛洪",
+              "en": "Ge_Hong"
+            }
+          },
+          {
+            "label": {
+              "zh": "建康秦淮河都市繁榮",
+              "en": "Jiankang"
+            },
+            "wiki": {
+              "zh": "建康城",
+              "en": "Jiankang"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉偏安江南百年",
+              "en": "Eastern Jin"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "門閥制度",
+              "en": "Aristocracy"
+            },
+            "wiki": {
+              "zh": "門閥制度",
+              "en": "Aristocracy"
+            }
+          },
+          {
+            "label": {
+              "zh": "抱朴子",
+              "en": "Baopuzi"
+            },
+            "wiki": {
+              "zh": "抱朴子",
+              "en": "Baopuzi"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "印度",
+          "en": "India"
+        },
+        "title": {
+          "zh": "笈多王朝建立（320 CE）",
+          "en": "Founding of the Gupta Empire (320 CE)"
+        },
+        "detail": {
+          "zh": "旃陀羅笈多一世建立笈多王朝，開創印度數學、天文與梵文文學盛世。",
+          "en": "Chandragupta I founded the Gupta Empire, ushering in India's classical golden age."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "笈多王朝",
+              "en": "Gupta Empire"
+            },
+            "wiki": {
+              "zh": "笈多王朝",
+              "en": "Gupta_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "印度數學與天文學",
+              "en": "Indian Mathematics"
+            },
+            "wiki": {
+              "zh": "印度数学",
+              "en": "Indian_mathematics"
+            }
+          },
+          {
+            "label": {
+              "zh": "那爛陀寺前史",
+              "en": "Nalanda"
+            },
+            "wiki": {
+              "zh": "那爛陀寺",
+              "en": "Nalanda_Mahavihara"
+            }
+          },
+          {
+            "label": {
+              "zh": "梵語古典文學",
+              "en": "Sanskrit Literature"
+            },
+            "wiki": {
+              "zh": "梵语文学",
+              "en": "Sanskrit_literature"
+            }
+          },
+          {
+            "label": {
+              "zh": "德里鐵柱防鏽冶金奇蹟",
+              "en": "Iron pillar of Delhi"
+            },
+            "wiki": {
+              "zh": "德里鐵柱",
+              "en": "Iron_pillar_of_Delhi"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿育吠陀",
+              "en": "Ayurveda"
+            },
+            "wiki": {
+              "zh": "阿育吠陀",
+              "en": "Ayurveda"
+            }
+          },
+          {
+            "label": {
+              "zh": "旃陀羅笈多一世",
+              "en": "Chandragupta I"
+            },
+            "wiki": {
+              "zh": "旃陀罗·笈多一世",
+              "en": "Chandragupta_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿旃陀石窟",
+              "en": "Ajanta Caves"
+            },
+            "wiki": {
+              "zh": "阿旃陀石窟",
+              "en": "Ajanta_Caves"
+            }
+          },
+          {
+            "label": {
+              "zh": "孔雀王朝",
+              "en": "Maurya empire"
+            },
+            "wiki": {
+              "zh": "孔雀王朝",
+              "en": "Maurya_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩揭陀",
+              "en": "Magadha"
+            },
+            "wiki": {
+              "zh": "摩揭陀",
+              "en": "Magadha"
+            }
+          },
+          {
+            "label": {
+              "zh": "普西亞布蒂王朝",
+              "en": "Pushyabhuti dynasty"
+            },
+            "wiki": {
+              "zh": "普西亞布蒂王朝",
+              "en": "Pushyabhuti_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "佛教歷史",
+              "en": "history of Buddhism"
+            },
+            "wiki": {
+              "zh": "佛教历史",
+              "en": "History_of_Buddhism"
+            }
+          },
+          {
+            "label": {
+              "zh": "波羅王朝",
+              "en": "Pala Empire"
+            },
+            "wiki": {
+              "zh": "波罗王朝",
+              "en": "Pala_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩訶菩提寺",
+              "en": "Mahabodhi Temple"
+            },
+            "wiki": {
+              "zh": "摩訶菩提寺",
+              "en": "Mahabodhi_Temple"
+            }
+          },
+          {
+            "label": {
+              "zh": "太陽王朝",
+              "en": "Solar dynasty"
+            },
+            "wiki": {
+              "zh": "太阳王朝",
+              "en": "Solar_dynasty"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "戴淵",
+            "en": "Dai Yuan (Jin dynasty)"
+          },
+          "wiki": {
+            "zh": "戴淵",
+            "en": "Dai_Yuan_(Jin_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "旃陀羅·笈多二世",
+            "en": "Chandragupta II"
+          },
+          "wiki": {
+            "zh": "旃陀罗·笈多二世",
+            "en": "Chandragupta_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "旃陀羅笈多一世",
+            "en": "Chandragupta I"
+          },
+          "wiki": {
+            "zh": "旃陀羅笈多一世",
+            "en": "Chandragupta_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉元帝",
+            "en": "Emperor Yuan of Jin"
+          },
+          "wiki": {
+            "zh": "晉元帝",
+            "en": "Emperor_Yuan_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉明帝",
+            "en": "Emperor Ming of Jin"
+          },
+          "wiki": {
+            "zh": "晉明帝",
+            "en": "Emperor_Ming_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王導",
+            "en": "Wang Dao"
+          },
+          "wiki": {
+            "zh": "王導",
+            "en": "Wang_Dao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "葛洪",
+            "en": "Ge Hong"
+          },
+          "wiki": {
+            "zh": "葛洪",
+            "en": "Ge_Hong"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "郭璞",
+            "en": "Guo Pu"
+          },
+          "wiki": {
+            "zh": "郭璞",
+            "en": "Guo_Pu"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "祖約",
+            "en": "Zu Yue"
+          },
+          "wiki": {
+            "zh": "祖約",
+            "en": "Zu_Yue"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "祖逖",
+            "en": "Zu Ti"
+          },
+          "wiki": {
+            "zh": "祖逖",
+            "en": "Zu_Ti"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "祖逖「聞雞起舞」「中流擊楫」北伐收復黃河以南即在元帝時期。",
+        "en": "General Zu Ti's patriotic northern expedition took place during Yuan's reign."
+      },
+      "impact": {
+        "zh": "在王導等僑姓士族擁戴下於建康建立東晉，形成「王與馬，共天下」門閥共治格局，延續華夏正統於江南。",
+        "en": "Founded Eastern Jin at Jiankang with Wang Dao's backing ('The Wangs and Simas share the realm'), preserving imperial continuity in the south."
+      },
+      "primaryQuote": {
+        "zh": "「王與馬，共天下。」",
+        "en": "\"The Wang clan and the Sima clan share the empire together.\"",
+        "source": {
+          "zh": "《晉書・王敦傳》",
+          "en": "Book of Jin (Jinshu), Biography of Wang Dun"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "孔雀王朝",
+            "en": "Maurya empire"
+          },
+          "wiki": {
+            "zh": "孔雀王朝",
+            "en": "Maurya_Empire"
+          },
+          "lat": 25.61,
+          "lng": 85.1414
+        },
+        {
+          "name": {
+            "zh": "摩訶菩提寺",
+            "en": "Mahabodhi Temple"
+          },
+          "wiki": {
+            "zh": "摩訶菩提寺",
+            "en": "Mahabodhi_Temple"
+          },
+          "lat": 24.696,
+          "lng": 84.9914
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-4",
+        "p4-22",
+        "p4-4"
+      ]
+    },
+    {
+      "id": "dd-jin-6",
+      "sortYear": 323,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "323–325 CE",
+        "en": "323–325 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉明帝 司馬紹",
+        "en": "Emperor Ming of Jin (Sima Shao)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉明帝",
+          "en": "Emperor Ming of Jin"
+        },
+        "wiki": {
+          "zh": "晉明帝",
+          "en": "Emperor_Ming_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "平定王敦之亂與英年早逝",
+          "en": "Suppression of Wang Dun's Revolt"
+        },
+        "detail": {
+          "zh": "果敢英明，親率兵馬平定權臣王敦二次叛亂並穩定門閥關係，惜在位僅三年即病逝。",
+          "en": "Decisively crushed warlord Wang Dun's rebellion and stabilized the young court, but died after only three years."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "王敦之亂",
+              "en": "Wang Dun's Insurrection"
+            },
+            "wiki": {
+              "zh": "王敦",
+              "en": "Wang_Dun"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉明帝",
+              "en": "Emperor Ming of Jin"
+            },
+            "wiki": {
+              "zh": "晉明帝",
+              "en": "Emperor_Ming_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "溫嶠",
+              "en": "Wen Jiao"
+            },
+            "wiki": {
+              "zh": "溫嶠",
+              "en": "Wen_Jiao"
+            }
+          },
+          {
+            "label": {
+              "zh": "王敦兩次舉兵清君側",
+              "en": "Wang Dun"
+            },
+            "wiki": {
+              "zh": "王敦",
+              "en": "Wang_Dun"
+            }
+          },
+          {
+            "label": {
+              "zh": "郭璞",
+              "en": "Guo Pu"
+            },
+            "wiki": {
+              "zh": "郭璞",
+              "en": "Guo_Pu"
+            }
+          },
+          {
+            "label": {
+              "zh": "山海經注",
+              "en": "Classic of Mountains and Seas"
+            },
+            "wiki": {
+              "zh": "山海經",
+              "en": "Classic_of_Mountains_and_Seas"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "尼西亞公會議召開（325 CE）",
+          "en": "First Council of Nicaea (325 CE)"
+        },
+        "detail": {
+          "zh": "君士坦丁大帝召開首屆基督教大公會議，制定《尼西亞信經》。",
+          "en": "Constantine convened the First Council of Nicaea to unify Christian doctrine."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第一次尼西亞公會議",
+              "en": "First Council of Nicaea"
+            },
+            "wiki": {
+              "zh": "第一次尼西亞公會議",
+              "en": "First_Council_of_Nicaea"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼西亞信經",
+              "en": "Nicene Creed"
+            },
+            "wiki": {
+              "zh": "尼西亞信經",
+              "en": "Nicene_Creed"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿里烏教派爭議",
+              "en": "Arianism"
+            },
+            "wiki": {
+              "zh": "亞流派",
+              "en": "Arianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "大公會議",
+              "en": "Ecumenical Council"
+            },
+            "wiki": {
+              "zh": "大公會議",
+              "en": "Ecumenical_council"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞歷山大阿塔納修斯",
+              "en": "Athanasius of Alexandria"
+            },
+            "wiki": {
+              "zh": "亞他那修",
+              "en": "Athanasius_of_Alexandria"
+            }
+          },
+          {
+            "label": {
+              "zh": "三位一體",
+              "en": "Holy Trinity"
+            },
+            "wiki": {
+              "zh": "三位一體",
+              "en": "Trinity"
+            }
+          },
+          {
+            "label": {
+              "zh": "非三位一體派",
+              "en": "nontrinitarianism"
+            },
+            "wiki": {
+              "zh": "非三位一體派",
+              "en": "Nontrinitarianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "信經",
+              "en": "Christian creed"
+            },
+            "wiki": {
+              "zh": "信經",
+              "en": "Christian_creed"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次君士坦丁堡公會議",
+              "en": "First Council of Constantinople"
+            },
+            "wiki": {
+              "zh": "第一次君士坦丁堡公會議",
+              "en": "First_Council_of_Constantinople"
+            }
+          },
+          {
+            "label": {
+              "zh": "道成肉身",
+              "en": "incarnation"
+            },
+            "wiki": {
+              "zh": "道成肉身",
+              "en": "Incarnation_(Christianity)"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖靈",
+              "en": "Holy Spirit"
+            },
+            "wiki": {
+              "zh": "聖靈",
+              "en": "Holy_Spirit"
+            }
+          },
+          {
+            "label": {
+              "zh": "基督教歷史",
+              "en": "history of Christianity"
+            },
+            "wiki": {
+              "zh": "基督教歷史",
+              "en": "History_of_Christianity"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine the Great"
+          },
+          "wiki": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉成帝",
+            "en": "Emperor Cheng of Jin"
+          },
+          "wiki": {
+            "zh": "晉成帝",
+            "en": "Emperor_Cheng_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉明帝",
+            "en": "Emperor Ming of Jin"
+          },
+          "wiki": {
+            "zh": "晉明帝",
+            "en": "Emperor_Ming_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "溫嶠",
+            "en": "Wen Jiao"
+          },
+          "wiki": {
+            "zh": "溫嶠",
+            "en": "Wen_Jiao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王導",
+            "en": "Wang Dao"
+          },
+          "wiki": {
+            "zh": "王導",
+            "en": "Wang_Dao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郗鑒",
+            "en": "Chi Jian"
+          },
+          "wiki": {
+            "zh": "郗鑒",
+            "en": "Xi_Jian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "庾亮",
+            "en": "Yu Liang"
+          },
+          "wiki": {
+            "zh": "庾亮",
+            "en": "Yu_Liang"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "亞他那修",
+            "en": "Athanasius of Alexandria"
+          },
+          "wiki": {
+            "zh": "亞他那修",
+            "en": "Athanasius_of_Alexandria"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "王敦",
+            "en": "Wang Dun"
+          },
+          "wiki": {
+            "zh": "王敦",
+            "en": "Wang_Dun"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "蘇峻",
+            "en": "Su Jun"
+          },
+          "wiki": {
+            "zh": "蘇峻",
+            "en": "Su_Jun"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "幼年對「舉頭見日，不見長安」的應答展現其早慧與故國情懷。",
+        "en": "Remembered for his witty childhood reply comparing the distance of the sun and Chang'an."
+      },
+      "impact": {
+        "zh": "果斷平定王敦叛亂、暫穩東晉朝局，唯英年早逝未能徹底扭轉門閥尾大不掉之勢。",
+        "en": "Crushed Wang Dun's rebellion to stabilize Eastern Jin, though his early death left aristocratic power unchecked."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-7",
+        "p4-1",
+        "dd-jin-5"
+      ]
+    },
+    {
+      "id": "dd-jin-7",
+      "sortYear": 325,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "325–342 CE",
+        "en": "325–342 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉成帝 司馬衍",
+        "en": "Emperor Cheng of Jin (Sima Yan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉成帝",
+          "en": "Emperor Cheng of Jin"
+        },
+        "wiki": {
+          "zh": "晉成帝",
+          "en": "Emperor_Cheng_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "蘇峻之亂、陶侃平叛與「土斷」戶籍改革",
+          "en": "Su Jun's Revolt & Land/Tax Registration"
+        },
+        "detail": {
+          "zh": "五歲即位，遭蘇峻攻破建康劫持；賴陶侃、溫嶠平叛復位，並推行咸和土斷整頓南渡僑民稅籍。",
+          "en": "Kidnapped during Su Jun's revolt; rescued by Tao Kan and Wen Jiao, then reformed tax registers for northern refugees."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "蘇峻之亂",
+              "en": "Su Jun's Rebellion"
+            },
+            "wiki": {
+              "zh": "蘇峻之亂",
+              "en": "Su_Jun"
+            }
+          },
+          {
+            "label": {
+              "zh": "咸和土斷",
+              "en": "Tuduan Household Registration"
+            },
+            "wiki": {
+              "zh": "土斷",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "僑置郡縣",
+              "en": "Immigrant Commanderies of Eastern Jin"
+            },
+            "wiki": {
+              "zh": "晋朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "陶侃運甓勵志",
+              "en": "Tao Kan"
+            },
+            "wiki": {
+              "zh": "陶侃",
+              "en": "Tao_Kan"
+            }
+          },
+          {
+            "label": {
+              "zh": "庾氏外戚執政",
+              "en": "Yu Liang"
+            },
+            "wiki": {
+              "zh": "庾亮",
+              "en": "Yu_Liang"
+            }
+          },
+          {
+            "label": {
+              "zh": "石頭城軍事要塞",
+              "en": "Stone City (Nanjing)"
+            },
+            "wiki": {
+              "zh": "石頭城",
+              "en": "Stone_City_(Nanjing)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "拜占庭",
+          "en": "Byzantium"
+        },
+        "title": {
+          "zh": "君士坦丁堡正式定都（330 CE）",
+          "en": "Dedication of Constantinople (330 CE)"
+        },
+        "detail": {
+          "zh": "君士坦丁大帝將帝國新都定於博斯普魯斯海峽的君士坦丁堡，延續逾千年。",
+          "en": "Constantine inaugurated Constantinople as Rome's New Rome in 330 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "君士坦丁堡",
+              "en": "Constantinople"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡",
+              "en": "Constantinople"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭帝國前身",
+              "en": "Byzantine Empire"
+            },
+            "wiki": {
+              "zh": "拜占庭帝國",
+              "en": "Byzantine_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "博斯普魯斯海峽",
+              "en": "Bosphorus"
+            },
+            "wiki": {
+              "zh": "博斯普魯斯海峽",
+              "en": "Bosphorus"
+            }
+          },
+          {
+            "label": {
+              "zh": "新羅馬",
+              "en": "New Rome"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡",
+              "en": "New_Rome"
+            }
+          },
+          {
+            "label": {
+              "zh": "金角灣與黑海貿易樞紐",
+              "en": "Golden Horn"
+            },
+            "wiki": {
+              "zh": "金角湾_(伊斯坦布尔)",
+              "en": "Golden_Horn"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖索菲亞教堂初建前身",
+              "en": "Hagia Sophia"
+            },
+            "wiki": {
+              "zh": "阿亞索菲亞",
+              "en": "Hagia_Sophia"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖使徒教堂",
+              "en": "Church of the Holy Apostles"
+            },
+            "wiki": {
+              "zh": "圣使徒教堂",
+              "en": "Church_of_the_Holy_Apostles"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉赫奈宮",
+              "en": "Palace of Blachernae"
+            },
+            "wiki": {
+              "zh": "布拉赫奈宫",
+              "en": "Palace_of_Blachernae"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭羅馬人",
+              "en": "Byzantines"
+            },
+            "wiki": {
+              "zh": "拜占庭罗马人",
+              "en": "Byzantines"
+            }
+          },
+          {
+            "label": {
+              "zh": "獨裁者",
+              "en": "autokrator"
+            },
+            "wiki": {
+              "zh": "独裁者_(头衔)",
+              "en": "Autokrator"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭藝術",
+              "en": "Byzantine art"
+            },
+            "wiki": {
+              "zh": "拜占庭藝術",
+              "en": "Byzantine_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "雙帝問題",
+              "en": "two emperor problem"
+            },
+            "wiki": {
+              "zh": "雙帝問題",
+              "en": "Problem_of_two_emperors"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭",
+              "en": "Byzantium"
+            },
+            "wiki": {
+              "zh": "拜占庭",
+              "en": "Byzantium"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭政府機構和貴族頭銜",
+              "en": "Byzantine aristocracy and bureaucracy"
+            },
+            "wiki": {
+              "zh": "拜占庭政府机构和贵族头衔",
+              "en": "Byzantine_bureaucracy_and_aristocracy"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine the Great"
+          },
+          "wiki": {
+            "zh": "君士坦丁大帝",
+            "en": "Constantine_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉成帝",
+            "en": "Emperor Cheng of Jin"
+          },
+          "wiki": {
+            "zh": "晉成帝",
+            "en": "Emperor_Cheng_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "溫嶠",
+            "en": "Wen Jiao"
+          },
+          "wiki": {
+            "zh": "溫嶠",
+            "en": "Wen_Jiao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "郗鑒",
+            "en": "Chi Jian"
+          },
+          "wiki": {
+            "zh": "郗鑒",
+            "en": "Xi_Jian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陶侃",
+            "en": "Tao Kan"
+          },
+          "wiki": {
+            "zh": "陶侃",
+            "en": "Tao_Kan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "庾亮",
+            "en": "Yu Liang"
+          },
+          "wiki": {
+            "zh": "庾亮",
+            "en": "Yu_Liang"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "蘇峻",
+            "en": "Su Jun"
+          },
+          "wiki": {
+            "zh": "蘇峻",
+            "en": "Su_Jun"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "王導於成帝時期卒，東晉權力逐步由王氏轉向庾氏、桓氏等世族。",
+        "en": "Power gradually shifted from the Wang clan toward the Yu and Huan families."
+      },
+      "impact": {
+        "zh": "平定蘇峻之亂後推行早期「土斷」整頓僑置戶籍，開始將南渡人口納入江南正規稅役體系。",
+        "en": "After suppressing Su Jun's revolt, initiated 'tuduan' household registration reforms to integrate northern refugees into southern taxation."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "布拉赫奈宮",
+            "en": "Palace of Blachernae"
+          },
+          "wiki": {
+            "zh": "布拉赫奈宫",
+            "en": "Palace_of_Blachernae"
+          },
+          "lat": 41.0339,
+          "lng": 28.9403
+        },
+        {
+          "name": {
+            "zh": "拜占庭",
+            "en": "Byzantium"
+          },
+          "wiki": {
+            "zh": "拜占庭",
+            "en": "Byzantium"
+          },
+          "lat": 41.0134,
+          "lng": 28.9836
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-6",
+        "p4-1",
+        "dd-sk-6"
+      ]
+    },
+    {
+      "id": "dd-jin-8",
+      "sortYear": 342,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "342–344 CE",
+        "en": "342–344 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉康帝 司馬岳",
+        "en": "Emperor Kang of Jin (Sima Yue)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉康帝",
+          "en": "Emperor Kang of Jin"
+        },
+        "wiki": {
+          "zh": "晉康帝",
+          "en": "Emperor_Kang_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "兄終弟及與外戚庾氏掌權",
+          "en": "Brief Reign Under the Yu Consort Clan"
+        },
+        "detail": {
+          "zh": "成帝之弟，由外戚庾冰擁立，在位僅兩年病逝，期間庾翼籌劃北伐未果。",
+          "en": "Brother of Emperor Cheng backed by the Yu clan; died after two years while plans for northern campaigns stalled."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "晉康帝",
+              "en": "Emperor Kang of Jin"
+            },
+            "wiki": {
+              "zh": "晉康帝",
+              "en": "Emperor_Kang_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "庾冰輔政",
+              "en": "Yu Clan Regency"
+            },
+            "wiki": {
+              "zh": "庾冰",
+              "en": "Yu_Bing_(Eastern_Jin)"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉門閥制衡",
+              "en": "Eastern Jin Aristocracy"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "何充與庾冰門閥平衡",
+              "en": "He Chong"
+            },
+            "wiki": {
+              "zh": "何沖",
+              "en": "He_Chong"
+            }
+          },
+          {
+            "label": {
+              "zh": "江南農墾水利擴展",
+              "en": "Jiangnan"
+            },
+            "wiki": {
+              "zh": "江南",
+              "en": "Jiangnan"
+            }
+          },
+          {
+            "label": {
+              "zh": "干寶",
+              "en": "Gan Bao"
+            },
+            "wiki": {
+              "zh": "干寶",
+              "en": "Gan_Bao"
+            }
+          },
+          {
+            "label": {
+              "zh": "搜神記",
+              "en": "In Search of the Supernatural"
+            },
+            "wiki": {
+              "zh": "搜神記",
+              "en": "In_Search_of_the_Supernatural"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉滅成漢之戰",
+              "en": "Conquest of Cheng Han by Jin"
+            },
+            "wiki": {
+              "zh": "晉滅成漢之戰",
+              "en": "Conquest_of_Cheng-Han_by_Jin"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "波斯／羅馬",
+          "en": "Persia / Rome"
+        },
+        "title": {
+          "zh": "薩珊沙普爾二世與羅馬拉鋸戰",
+          "en": "Roman–Persian Wars Under Shapur II"
+        },
+        "detail": {
+          "zh": "波斯與羅馬在美索不達米亞邊境展開漫長圍城戰。",
+          "en": "Sasanian Persia and Rome waged prolonged border sieges in Mesopotamia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "沙普爾二世",
+              "en": "Shapur II"
+            },
+            "wiki": {
+              "zh": "沙普尔二世",
+              "en": "Shapur_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬—薩珊戰爭",
+              "en": "Roman–Persian Wars"
+            },
+            "wiki": {
+              "zh": "羅馬-波斯戰爭",
+              "en": "Roman–Persian_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞邊境要塞戰",
+              "en": "Siege of Nisibis"
+            },
+            "wiki": {
+              "zh": "埃本-埃美爾要塞戰役",
+              "en": "Battle_of_Fort_Ében-Émael"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩珊波斯宗教正統化",
+              "en": "Sasanian Empire"
+            },
+            "wiki": {
+              "zh": "薩珊帝國",
+              "en": "Sasanian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拉伯部落同盟",
+              "en": "Lakhmids"
+            },
+            "wiki": {
+              "zh": "拉赫姆王國",
+              "en": "Lakhmids"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞美尼亞基督教",
+              "en": "Armenian Apostolic Church"
+            },
+            "wiki": {
+              "zh": "亞美尼亞使徒教會",
+              "en": "Armenian_Apostolic_Church"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿爾薩息王朝",
+              "en": "Arsacid dynasty of Armenia"
+            },
+            "wiki": {
+              "zh": "阿尔萨息王朝_(亚美尼亚)",
+              "en": "Arsacid_dynasty_of_Armenia"
+            }
+          },
+          {
+            "label": {
+              "zh": "安息帝國",
+              "en": "Parthian Empire"
+            },
+            "wiki": {
+              "zh": "安息帝國",
+              "en": "Parthian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊比利亞阿爾薩息王朝",
+              "en": "Arsacid dynasty of Iberia"
+            },
+            "wiki": {
+              "zh": "伊比利亞阿爾薩息王朝",
+              "en": "Arsacid_dynasty_of_Iberia"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯",
+              "en": "Persian Empire"
+            },
+            "wiki": {
+              "zh": "阿契美尼德王朝",
+              "en": "Persian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞",
+              "en": "Mesopotamia"
+            },
+            "wiki": {
+              "zh": "美索不達米亞_(羅馬行省)",
+              "en": "Mesopotamia_(Roman_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞美尼亞王國",
+              "en": "Kingdom of Armenia"
+            },
+            "wiki": {
+              "zh": "亞美尼亞王國",
+              "en": "Kingdom_of_Armenia_(antiquity)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "何充",
+            "en": "He Chong"
+          },
+          "wiki": {
+            "zh": "何充",
+            "en": "He_Chong_(Jin_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬奕",
+            "en": "Emperor Fei of Jin"
+          },
+          "wiki": {
+            "zh": "司馬奕",
+            "en": "Emperor_Fei_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "君士坦提烏斯二世",
+            "en": "Constantius II"
+          },
+          "wiki": {
+            "zh": "君士坦提烏斯二世",
+            "en": "Constantius_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "庾冰",
+            "en": "Yu Bing"
+          },
+          "wiki": {
+            "zh": "庾冰",
+            "en": "Yu_Bing_(Eastern_Jin)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉康帝",
+            "en": "Emperor Kang of Jin"
+          },
+          "wiki": {
+            "zh": "晉康帝",
+            "en": "Emperor_Kang_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉成帝",
+            "en": "Emperor Cheng of Jin"
+          },
+          "wiki": {
+            "zh": "晉成帝",
+            "en": "Emperor_Cheng_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉簡文帝",
+            "en": "Emperor Jianwen of Jin"
+          },
+          "wiki": {
+            "zh": "晉簡文帝",
+            "en": "Emperor_Jianwen_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙普爾二世",
+            "en": "Shapur II"
+          },
+          "wiki": {
+            "zh": "沙普尔二世",
+            "en": "Shapur_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "褚蒜子",
+            "en": "Empress Chu Suanzi"
+          },
+          "wiki": {
+            "zh": "褚蒜子",
+            "en": "Empress_Chu_Suanzi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桓溫",
+            "en": "Huan Wen"
+          },
+          "wiki": {
+            "zh": "桓溫",
+            "en": "Huan_Wen"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "康帝早逝後，年僅兩歲的幼子司馬聃即位，外戚褚太后臨朝。",
+        "en": "His early death left two-year-old Emperor Mu on the throne."
+      },
+      "impact": {
+        "zh": "在位兩年由外戚庾氏執政，體現東晉「王、庾、桓、謝」四大士族輪流掌權的門閥政治生態。",
+        "en": "His brief reign under the Yu consort clan exemplified Eastern Jin's rotation of power among great aristocratic houses."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "阿爾薩息王朝",
+            "en": "Arsacid dynasty of Armenia"
+          },
+          "wiki": {
+            "zh": "阿尔萨息王朝_(亚美尼亚)",
+            "en": "Arsacid_dynasty_of_Armenia"
+          },
+          "lat": 40.98,
+          "lng": 44.21
+        },
+        {
+          "name": {
+            "zh": "安息帝國",
+            "en": "Parthian Empire"
+          },
+          "wiki": {
+            "zh": "安息帝國",
+            "en": "Parthian_Empire"
+          },
+          "lat": 33.0936,
+          "lng": 44.5808
+        }
+      ],
+      "relatedIds": [
+        "dd-sk-8",
+        "dd-jin-12",
+        "dd-jin-10"
+      ]
+    },
+    {
+      "id": "dd-jin-9",
+      "sortYear": 344,
+      "categories": [
+        "war",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "344–361 CE",
+        "en": "344–361 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉穆帝 司馬聃",
+        "en": "Emperor Mu of Jin (Sima Dan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉穆帝",
+          "en": "Emperor Mu of Jin"
+        },
+        "wiki": {
+          "zh": "晉穆帝",
+          "en": "Emperor_Mu_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "桓溫滅成漢與北伐、王羲之寫《蘭亭集序》（353 CE）",
+          "en": "Huan Wen's Expeditions & Wang Xizhi's Lantingji Xu (353 CE)"
+        },
+        "detail": {
+          "zh": "兩歲登基；大將桓溫西滅成漢、北伐收復洛陽威震朝野；353 CE 王羲之於會稽寫下「天下第一行書」《蘭亭集序》。",
+          "en": "General Huan Wen conquered Cheng-Han and briefly recovered Luoyang; in 353 CE calligrapher Wang Xizhi composed the Lantingji Xu."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "蘭亭集序",
+              "en": "Lantingji Xu"
+            },
+            "wiki": {
+              "zh": "蘭亭集序",
+              "en": "Lantingji_Xu"
+            }
+          },
+          {
+            "label": {
+              "zh": "桓溫滅成漢 (347 CE)",
+              "en": "Huan Wen's Conquest of Cheng-Han"
+            },
+            "wiki": {
+              "zh": "桓溫北伐",
+              "en": "Huan_Wen's_Northern_Expeditions"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘭亭雅集 (353 CE)",
+              "en": "Orchid Pavilion Gathering"
+            },
+            "wiki": {
+              "zh": "蘭亭集序",
+              "en": "Lantingji_Xu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王羲之書法",
+              "en": "Chinese Calligraphy"
+            },
+            "wiki": {
+              "zh": "中國書法",
+              "en": "Chinese_calligraphy"
+            }
+          },
+          {
+            "label": {
+              "zh": "桓溫三次北伐",
+              "en": "Huan Wen"
+            },
+            "wiki": {
+              "zh": "桓溫",
+              "en": "Huan_Wen"
+            }
+          },
+          {
+            "label": {
+              "zh": "王獻之書法二王並稱",
+              "en": "Wang Xianzhi"
+            },
+            "wiki": {
+              "zh": "王獻之",
+              "en": "Wang_Xianzhi_(calligrapher)"
+            }
+          },
+          {
+            "label": {
+              "zh": "行書",
+              "en": "Semi-cursive script"
+            },
+            "wiki": {
+              "zh": "行書",
+              "en": "Semi-cursive_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "女史箴圖",
+              "en": "Admonitions Scroll"
+            },
+            "wiki": {
+              "zh": "女史箴圖",
+              "en": "Admonitions_Scroll"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉",
+              "en": "Eastern Jin dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "前燕",
+              "en": "Former Yan"
+            },
+            "wiki": {
+              "zh": "前燕",
+              "en": "Former_Yan"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "羅馬皇帝叛教者尤利安崛起",
+          "en": "Rise of Julian the Apostate in Rome"
+        },
+        "detail": {
+          "zh": "尤利安於斯特拉斯堡大破阿勒曼尼人，成為羅馬最後一位非基督教皇帝。",
+          "en": "Julian defeated the Alemanni in Gaul and briefly tried to revive Roman paganism."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "叛教者尤利安",
+              "en": "Julian (Emperor)"
+            },
+            "wiki": {
+              "zh": "尤利安",
+              "en": "Julian_(emperor)"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯特拉斯堡戰役 (357 CE)",
+              "en": "Battle of Strasbourg"
+            },
+            "wiki": {
+              "zh": "斯特拉斯堡戰役",
+              "en": "Battle_of_Strasbourg"
+            }
+          },
+          {
+            "label": {
+              "zh": "古典多神教復興嘗試",
+              "en": "Late Antiquity"
+            },
+            "wiki": {
+              "zh": "古典时代晚期",
+              "en": "Late_antiquity"
+            }
+          },
+          {
+            "label": {
+              "zh": "新柏拉圖主義",
+              "en": "Neoplatonism"
+            },
+            "wiki": {
+              "zh": "新柏拉圖主義",
+              "en": "Neoplatonism"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖安東尼",
+              "en": "Anthony the Great"
+            },
+            "wiki": {
+              "zh": "聖安東尼_(基督教聖人)",
+              "en": "Anthony_the_Great"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "尤利安",
+            "en": "Julian (Emperor)"
+          },
+          "wiki": {
+            "zh": "尤利安",
+            "en": "Julian_(emperor)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉穆帝",
+            "en": "Emperor Mu of Jin"
+          },
+          "wiki": {
+            "zh": "晉穆帝",
+            "en": "Emperor_Mu_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "苻健",
+            "en": "Fú Jiàn"
+          },
+          "wiki": {
+            "zh": "苻健",
+            "en": "Fu_Jian_(317–355)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "苻雄",
+            "en": "Fu Xiong"
+          },
+          "wiki": {
+            "zh": "苻雄",
+            "en": "Fu_Xiong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "謝安",
+            "en": "Xie An"
+          },
+          "wiki": {
+            "zh": "謝安",
+            "en": "Xie_An"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桓溫",
+            "en": "Huan Wen"
+          },
+          "wiki": {
+            "zh": "桓溫",
+            "en": "Huan_Wen"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "王獻之",
+            "en": "Wang Xianzhi"
+          },
+          "wiki": {
+            "zh": "王獻之",
+            "en": "Wang_Xianzhi_(calligrapher)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王羲之",
+            "en": "Wang Xizhi"
+          },
+          "wiki": {
+            "zh": "王羲之",
+            "en": "Wang_Xizhi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "顧愷之",
+            "en": "Gu Kaizhi"
+          },
+          "wiki": {
+            "zh": "顧愷之",
+            "en": "Gu_Kaizhi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "朱序",
+            "en": "Zhu Xu"
+          },
+          "wiki": {
+            "zh": "朱序",
+            "en": "Zhu_Xu_(Jin_dynasty)"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "王猛",
+            "en": "Wang Meng"
+          },
+          "wiki": {
+            "zh": "王猛",
+            "en": "Wang_Meng_(Former_Qin)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "東晉山水詩、清談玄學與書法藝術在永和年間達致高峰。",
+        "en": "Eastern Jin calligraphy, Neo-Daoism, and landscape aesthetics blossomed in the Yonghe era."
+      },
+      "impact": {
+        "zh": "桓溫滅成漢並兩度北伐重振南朝士氣，同期王羲之於 353 年書成《蘭亭集序》，將魏晉書法與江南文化推向巔峰。",
+        "en": "Huan Wen's northern campaigns revived southern morale while Wang Xizhi composed the 353 CE Orchid Pavilion Preface, crowning Jin calligraphic culture."
+      },
+      "primaryQuote": {
+        "zh": "「永和九年，歲在癸丑，暮春之初，會于會稽山陰之蘭亭，修禊事也。」",
+        "en": "\"In the ninth year of Yonghe, at the start of late spring, we gathered at the Orchid Pavilion in Shanyin of Kuaiji for the purification rite.\"",
+        "source": {
+          "zh": "王羲之《蘭亭集序》（353 CE）",
+          "en": "Wang Xizhi, Preface to the Poems Collected from the Orchid Pavilion (353 CE)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        }
+      ],
+      "relatedIds": [
+        "p4-2",
+        "dd-jin-11",
+        "dd-sk-16"
+      ]
+    },
+    {
+      "id": "dd-jin-10",
+      "sortYear": 361,
+      "categories": [
+        "politics",
+        "economy",
+        "science",
+        "law",
+        "religion"
+      ],
+      "year": {
+        "zh": "361–365 CE",
+        "en": "361–365 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉哀帝 司馬丕",
+        "en": "Emperor Ai of Jin (Sima Pi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉哀帝",
+          "en": "Emperor Ai of Jin"
+        },
+        "wiki": {
+          "zh": "晉哀帝",
+          "en": "Emperor_Ai_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "迷信服丹中毒、庚戌土斷與桓溫專權",
+          "en": "Elixir Poisoning & Huan Wen's Dominance"
+        },
+        "detail": {
+          "zh": "成帝長子，推行「庚戌土斷」充實國庫，但因沉迷道教長生丹藥中毒失能，朝政為褚太后與桓溫所控。",
+          "en": "Oversaw the 364 CE tax-register reform before becoming incapacitated from toxic Daoist longevity elixirs."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "庚戌土斷 (364 CE)",
+              "en": "Gengxu Tuduan Reform"
+            },
+            "wiki": {
+              "zh": "桓温",
+              "en": "Huan_Wen"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏晉服石風氣",
+              "en": "Five Minerals Powder (Wushisan)"
+            },
+            "wiki": {
+              "zh": "五石散",
+              "en": "Cold-Food_Powder"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉哀帝",
+              "en": "Emperor Ai of Jin"
+            },
+            "wiki": {
+              "zh": "晉哀帝",
+              "en": "Emperor_Ai_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "五石散服食風潮",
+              "en": "Cold-Food Powder"
+            },
+            "wiki": {
+              "zh": "寒石散",
+              "en": "Cold-Food_Powder"
+            }
+          },
+          {
+            "label": {
+              "zh": "桓溫",
+              "en": "Huan Wen"
+            },
+            "wiki": {
+              "zh": "桓溫",
+              "en": "Huan_Wen"
+            }
+          },
+          {
+            "label": {
+              "zh": "煉丹術",
+              "en": "Chinese alchemy"
+            },
+            "wiki": {
+              "zh": "外丹術",
+              "en": "Waidan"
+            }
+          },
+          {
+            "label": {
+              "zh": "桓溫北伐",
+              "en": "Huan Wen's expeditions"
+            },
+            "wiki": {
+              "zh": "桓溫北伐",
+              "en": "Huan_Wen's_Northern_Expeditions"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉滅成漢之戰",
+              "en": "Conquest of Cheng Han by Jin"
+            },
+            "wiki": {
+              "zh": "晉滅成漢之戰",
+              "en": "Conquest_of_Cheng-Han_by_Jin"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "瓦倫提尼安與瓦倫斯東西分治羅馬（364 CE）",
+          "en": "Valentinian & Valens Divide Roman Rule (364 CE)"
+        },
+        "detail": {
+          "zh": "羅馬帝國正式以東西兩帝分治防禦邊疆，匈人西遷陰影逼近歐洲。",
+          "en": "Rome split into western and eastern courts to defend against mounting frontier pressures."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "瓦倫提尼安王朝",
+              "en": "Valentinianic Dynasty"
+            },
+            "wiki": {
+              "zh": "瓦伦提尼安王朝",
+              "en": "Valentinianic_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬東西分治 (364 CE)",
+              "en": "Western and Eastern Roman Empires"
+            },
+            "wiki": {
+              "zh": "羅馬帝國",
+              "en": "Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿米安努斯史學",
+              "en": "Ammianus Marcellinus"
+            },
+            "wiki": {
+              "zh": "阿米阿努斯·馬爾切利努斯",
+              "en": "Ammianus_Marcellinus"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦倫提尼安一世",
+              "en": "Valentinian I"
+            },
+            "wiki": {
+              "zh": "瓦倫提尼安一世",
+              "en": "Valentinian_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德人內遷色雷斯前奏",
+              "en": "Valens"
+            },
+            "wiki": {
+              "zh": "瓦伦斯",
+              "en": "Valens"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國分裂",
+              "en": "Western Roman Empire"
+            },
+            "wiki": {
+              "zh": "西羅馬帝國",
+              "en": "Western_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿伯里圖斯戰役",
+              "en": "Battle of Abritus"
+            },
+            "wiki": {
+              "zh": "阿伯里圖斯戰役",
+              "en": "Battle_of_Abritus"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "司馬奕",
+            "en": "Emperor Fei of Jin"
+          },
+          "wiki": {
+            "zh": "司馬奕",
+            "en": "Emperor_Fei_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬昱",
+            "en": "Emperor Jianwen of Jin"
+          },
+          "wiki": {
+            "zh": "司馬昱",
+            "en": "Emperor_Jianwen_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉哀帝",
+            "en": "Emperor Ai of Jin"
+          },
+          "wiki": {
+            "zh": "晉哀帝",
+            "en": "Emperor_Ai_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉簡文帝",
+            "en": "Emperor Jianwen of Jin"
+          },
+          "wiki": {
+            "zh": "晉簡文帝",
+            "en": "Emperor_Jianwen_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "殷浩",
+            "en": "Yin Hao"
+          },
+          "wiki": {
+            "zh": "殷浩",
+            "en": "Yin_Hao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦倫提尼安一世",
+            "en": "Valentinian I"
+          },
+          "wiki": {
+            "zh": "瓦倫提尼安一世",
+            "en": "Valentinian_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦倫斯",
+            "en": "Valens"
+          },
+          "wiki": {
+            "zh": "瓦伦斯",
+            "en": "Valens"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桓溫",
+            "en": "Huan Wen"
+          },
+          "wiki": {
+            "zh": "桓溫",
+            "en": "Huan_Wen"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "阿米安努斯·馬爾切利努斯",
+            "en": "Ammianus Marcellinus"
+          },
+          "wiki": {
+            "zh": "阿米阿努斯·馬爾切利努斯",
+            "en": "Ammianus_Marcellinus"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王珣",
+            "en": "Wang Xun"
+          },
+          "wiki": {
+            "zh": "王珣",
+            "en": "Wang_Xun_(calligrapher)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "魏晉服食五石散與金丹風氣盛行，哀帝為首例因服丹早逝之帝王。",
+        "en": "Emperor Ai was one of the earliest Chinese monarchs felled by toxic immortality elixirs."
+      },
+      "impact": {
+        "zh": "桓溫主持「庚戌土斷」大幅充實東晉財賦與兵源，成為東晉中期國力回升的關鍵制度改革。",
+        "en": "Huan Wen's Gengxu household reform sharply boosted Eastern Jin's fiscal and military base."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "阿伯里圖斯戰役",
+            "en": "Battle of Abritus"
+          },
+          "wiki": {
+            "zh": "阿伯里圖斯戰役",
+            "en": "Battle_of_Abritus"
+          },
+          "lat": 43.51,
+          "lng": 26.54
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-8",
+        "dd-jin-12",
+        "dd-jin-11"
+      ]
+    },
+    {
+      "id": "dd-jin-11",
+      "sortYear": 365,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "365–371 CE",
+        "en": "365–371 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・廢帝／海西公 司馬奕",
+        "en": "Emperor Fei of Jin (Sima Yi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "司馬奕",
+          "en": "Emperor Fei of Jin"
+        },
+        "wiki": {
+          "zh": "司馬奕",
+          "en": "Emperor_Fei_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "桓溫枋頭之敗與誣廢海西公",
+          "en": "Deposed by Huan Wen After Northern Defeat"
+        },
+        "detail": {
+          "zh": "桓溫第三次北伐前燕慘敗於枋頭，為重樹威信遂捏造宮闈流言廢黜司馬奕為海西公，改立司馬昱。",
+          "en": "After Huan Wen's northern campaign failed at Fangtou, the warlord fabricated palace scandals to depose Sima Yi in 371 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "枋頭之戰 (369 CE)",
+              "en": "Battle of Fangtou"
+            },
+            "wiki": {
+              "zh": "枋頭之戰",
+              "en": "Battle_of_Fangtou"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉廢帝司馬奕",
+              "en": "Emperor Fei of Jin"
+            },
+            "wiki": {
+              "zh": "晉廢帝",
+              "en": "Emperor_Fei_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "前燕慕容垂",
+              "en": "Murong Chui"
+            },
+            "wiki": {
+              "zh": "慕容垂",
+              "en": "Murong_Chui"
+            }
+          },
+          {
+            "label": {
+              "zh": "桓溫廢帝立威",
+              "en": "Sima Yi (Emperor Fei)"
+            },
+            "wiki": {
+              "zh": "桓溫北伐",
+              "en": "Huan_Wen's_Northern_Expeditions"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Eastern Jin"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "釋道安",
+              "en": "Dao An"
+            },
+            "wiki": {
+              "zh": "釋道安",
+              "en": "Dao'an"
+            }
+          },
+          {
+            "label": {
+              "zh": "王獻之",
+              "en": "Wang Xianzhi"
+            },
+            "wiki": {
+              "zh": "王獻之",
+              "en": "Wang_Xianzhi_(calligrapher)"
+            }
+          },
+          {
+            "label": {
+              "zh": "五胡十六國",
+              "en": "Sixteen Kingdoms"
+            },
+            "wiki": {
+              "zh": "五胡十六國",
+              "en": "Sixteen_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉",
+              "en": "Eastern Jin dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "前燕",
+              "en": "Former Yan"
+            },
+            "wiki": {
+              "zh": "前燕",
+              "en": "Former_Yan"
+            }
+          },
+          {
+            "label": {
+              "zh": "前秦",
+              "en": "Former Qin"
+            },
+            "wiki": {
+              "zh": "前秦",
+              "en": "Former_Qin"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "匈人西遷衝擊東哥德王國（370s CE）",
+          "en": "Huns Enter Europe & Trigger Migration Period"
+        },
+        "detail": {
+          "zh": "來自草原的匈人擊潰阿蘭人與東哥德人，引爆歐洲民族大遷徙。",
+          "en": "The Huns smashed the Ostrogoths, launching Europe's Great Migration Period."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "匈人西遷",
+              "en": "Huns"
+            },
+            "wiki": {
+              "zh": "匈人",
+              "en": "Huns"
+            }
+          },
+          {
+            "label": {
+              "zh": "民族大遷徙",
+              "en": "Migration Period"
+            },
+            "wiki": {
+              "zh": "民族大遷徙",
+              "en": "Migration_Period"
+            }
+          },
+          {
+            "label": {
+              "zh": "東哥德人",
+              "en": "Ostrogoths"
+            },
+            "wiki": {
+              "zh": "東哥德人",
+              "en": "Ostrogoths"
+            }
+          },
+          {
+            "label": {
+              "zh": "西哥德人請求渡過多瑙河",
+              "en": "Visigoths"
+            },
+            "wiki": {
+              "zh": "西哥特人",
+              "en": "Visigoths"
+            }
+          },
+          {
+            "label": {
+              "zh": "西哥特王國",
+              "en": "Visigothic Kingdom"
+            },
+            "wiki": {
+              "zh": "西哥特王國",
+              "en": "Visigothic_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "游牧帝國",
+              "en": "nomadic empire"
+            },
+            "wiki": {
+              "zh": "游牧帝国",
+              "en": "Nomadic_empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次猶太–羅馬戰爭",
+              "en": "First Jewish-Roman War"
+            },
+            "wiki": {
+              "zh": "第一次猶太–羅馬戰爭",
+              "en": "First_Jewish–Roman_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "可薩人",
+              "en": "Khazars"
+            },
+            "wiki": {
+              "zh": "可萨人",
+              "en": "Khazars"
+            }
+          },
+          {
+            "label": {
+              "zh": "達契亞人",
+              "en": "Dacians"
+            },
+            "wiki": {
+              "zh": "達契亞人",
+              "en": "Dacians"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "慕容垂",
+            "en": "Murong Chui"
+          },
+          "wiki": {
+            "zh": "慕容垂",
+            "en": "Murong_Chui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "慕容暐",
+            "en": "Murong Wei"
+          },
+          "wiki": {
+            "zh": "慕容暐",
+            "en": "Murong_Wei"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉廢帝",
+            "en": "Emperor Fei of Jin"
+          },
+          "wiki": {
+            "zh": "晉廢帝",
+            "en": "Emperor_Fei_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "東哥德人",
+            "en": "Ermanaric"
+          },
+          "wiki": {
+            "zh": "東哥德人",
+            "en": "Ostrogoths"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦倫斯",
+            "en": "Valens"
+          },
+          "wiki": {
+            "zh": "瓦伦斯",
+            "en": "Valens"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "苻堅",
+            "en": "Fú Jiān"
+          },
+          "wiki": {
+            "zh": "苻堅",
+            "en": "Fu_Jian_(337–385)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "謝安",
+            "en": "Xie An"
+          },
+          "wiki": {
+            "zh": "謝安",
+            "en": "Xie_An"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桓溫",
+            "en": "Huan Wen"
+          },
+          "wiki": {
+            "zh": "桓溫",
+            "en": "Huan_Wen"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "劉牢之",
+            "en": "Liu Laozhi"
+          },
+          "wiki": {
+            "zh": "劉牢之",
+            "en": "Liu_Laozhi"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "王猛",
+            "en": "Wang Meng"
+          },
+          "wiki": {
+            "zh": "王猛",
+            "en": "Wang_Meng_(Former_Qin)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "司馬奕被廢後隱居吳縣，深知韜晦之道，竟得以安享天年。",
+        "en": "Living quietly in exile in Wu, Sima Yi survived peacefully to old age."
+      },
+      "impact": {
+        "zh": "桓溫枋頭北伐失利後誣廢海西公以立威，揭示東晉權臣已具隨時廢立皇帝的實力。",
+        "en": "Deposed by Huan Wen after the Fangtou defeat, demonstrating that military strongmen could now unmake emperors at will."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        }
+      ],
+      "relatedIds": [
+        "dd-sk-15",
+        "p4-2",
+        "dd-sk-18"
+      ]
+    },
+    {
+      "id": "dd-jin-12",
+      "sortYear": 371,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "371–372 CE",
+        "en": "371–372 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉簡文帝 司馬昱",
+        "en": "Emperor Jianwen of Jin (Sima Yu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉簡文帝",
+          "en": "Emperor Jianwen of Jin"
+        },
+        "wiki": {
+          "zh": "晉簡文帝",
+          "en": "Emperor_Jianwen_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "清談名士登基、在位八月憂懼而終",
+          "en": "Scholarly Puppet Emperor Under Huan Wen"
+        },
+        "detail": {
+          "zh": "擅長玄學清談，五十二歲被桓溫擁立為傀儡皇帝，終日憂心桓溫篡位，僅八個月即病逝。",
+          "en": "Refined Neo-Daoist scholar installed by Huan Wen; died after eight anxious months fearing usurpation."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "魏晉清談",
+              "en": "Qingtan (Pure Conversation)"
+            },
+            "wiki": {
+              "zh": "清談",
+              "en": "Qingtan"
+            }
+          },
+          {
+            "label": {
+              "zh": "世說新語",
+              "en": "A New Account of the Tales of the World"
+            },
+            "wiki": {
+              "zh": "世說新語",
+              "en": "A_New_Account_of_the_Tales_of_the_World"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉簡文帝",
+              "en": "Emperor Jianwen of Jin"
+            },
+            "wiki": {
+              "zh": "晉簡文帝",
+              "en": "Emperor_Jianwen_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏晉玄學清談風尚",
+              "en": "Qingtan"
+            },
+            "wiki": {
+              "zh": "清談",
+              "en": "Qingtan"
+            }
+          },
+          {
+            "label": {
+              "zh": "謝安王坦之新亭會",
+              "en": "Wang Tanzhi"
+            },
+            "wiki": {
+              "zh": "王坦之",
+              "en": "Wang_Tanzhi"
+            }
+          },
+          {
+            "label": {
+              "zh": "玄言詩",
+              "en": "Xuanyan poetry"
+            },
+            "wiki": {
+              "zh": "玄言詩",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "謝安",
+              "en": "Xie An"
+            },
+            "wiki": {
+              "zh": "謝安",
+              "en": "Xie_An"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "東晉",
+              "en": "Eastern Jin dynasty"
+            },
+            "wiki": {
+              "zh": "東晉",
+              "en": "Eastern_Jin"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "朝鮮半島",
+          "en": "Korea"
+        },
+        "title": {
+          "zh": "高句麗與百濟正式引入佛教（372 CE）",
+          "en": "Buddhism Officially Enters Goguryeo (372 CE)"
+        },
+        "detail": {
+          "zh": "前秦苻堅遣僧順道攜佛經佛像赴高句麗，佛教傳入朝鮮半島。",
+          "en": "Former Qin sent Buddhist monks and scriptures to Goguryeo in 372 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "佛教傳入朝鮮半島 (372 CE)",
+              "en": "Korean Buddhism"
+            },
+            "wiki": {
+              "zh": "佛教_(朝鮮半島)",
+              "en": "Korean_Buddhism"
+            }
+          },
+          {
+            "label": {
+              "zh": "高句麗小獸林王",
+              "en": "Sosurim of Goguryeo"
+            },
+            "wiki": {
+              "zh": "小兽林王",
+              "en": "Sosurim_of_Goguryeo"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮三國時代",
+              "en": "Three Kingdoms of Korea"
+            },
+            "wiki": {
+              "zh": "朝鮮三國時代",
+              "en": "Three_Kingdoms_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "百濟與日本文化橋樑",
+              "en": "Baekje"
+            },
+            "wiki": {
+              "zh": "百濟",
+              "en": "Baekje"
+            }
+          },
+          {
+            "label": {
+              "zh": "原三國時代",
+              "en": "Proto–Three Kingdoms of Korea"
+            },
+            "wiki": {
+              "zh": "原三國時代",
+              "en": "Proto–Three_Kingdoms_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "百濟語",
+              "en": "Baekje"
+            },
+            "wiki": {
+              "zh": "百濟語",
+              "en": "Baekje_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮半島歷史",
+              "en": "history of Korea"
+            },
+            "wiki": {
+              "zh": "朝鮮半島歷史",
+              "en": "History_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮半島",
+              "en": "Korean Peninsula"
+            },
+            "wiki": {
+              "zh": "朝鮮_(地區)",
+              "en": "Korean_Peninsula"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮首都",
+              "en": "capital of Korea"
+            },
+            "wiki": {
+              "zh": "朝鲜首都",
+              "en": "Capital_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "新羅語",
+              "en": "Sillan"
+            },
+            "wiki": {
+              "zh": "古朝鮮語",
+              "en": "Silla_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "高句麗",
+              "en": "Goguryeo"
+            },
+            "wiki": {
+              "zh": "高句麗",
+              "en": "Goguryeo"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "好太王",
+            "en": "Gwanggaeto the Great"
+          },
+          "wiki": {
+            "zh": "好太王",
+            "en": "Gwanggaeto_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "小獸林王",
+            "en": "Sosurim of Goguryeo"
+          },
+          "wiki": {
+            "zh": "小兽林王",
+            "en": "Sosurim_of_Goguryeo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉簡文帝",
+            "en": "Emperor Jianwen of Jin"
+          },
+          "wiki": {
+            "zh": "晉簡文帝",
+            "en": "Emperor_Jianwen_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "殷浩",
+            "en": "Yin Hao"
+          },
+          "wiki": {
+            "zh": "殷浩",
+            "en": "Yin_Hao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王坦之",
+            "en": "Wang Tanzhi"
+          },
+          "wiki": {
+            "zh": "王坦之",
+            "en": "Wang_Tanzhi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "謝安",
+            "en": "Xie An"
+          },
+          "wiki": {
+            "zh": "謝安",
+            "en": "Xie_An"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "近肖古王",
+            "en": "Geunchogo"
+          },
+          "wiki": {
+            "zh": "近肖古王",
+            "en": "Geunchogo_of_Baekje"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桓溫",
+            "en": "Huan Wen"
+          },
+          "wiki": {
+            "zh": "桓溫",
+            "en": "Huan_Wen"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "褚蒜子",
+            "en": "Empress Chu Suanzi"
+          },
+          "wiki": {
+            "zh": "褚蒜子",
+            "en": "Chu_Suanzi"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "臨終得謝安、王坦之斡旋，改詔由太子司馬曜即位，粉碎桓溫受禪圖謀。",
+        "en": "Xie An's maneuvering at Jianwen's deathbed thwarted Huan Wen's bid for the throne."
+      },
+      "impact": {
+        "zh": "清談名士被推上帝位、在位八月即終，成為魏晉玄學清談文化與現實強權政治強烈反差的象徵。",
+        "en": "A famed Xuanxue conversationalist placed on the throne for eight anxious months, symbolizing the gulf between salon philosophy and realpolitik."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "朝鮮半島",
+            "en": "Korean Peninsula"
+          },
+          "wiki": {
+            "zh": "朝鮮半島",
+            "en": "Korean_Peninsula"
+          },
+          "lat": 37.5,
+          "lng": 127.0
+        },
+        {
+          "name": {
+            "zh": "高句麗",
+            "en": "Goguryeo"
+          },
+          "wiki": {
+            "zh": "高句麗",
+            "en": "Goguryeo"
+          },
+          "lat": 41.04,
+          "lng": 126.67
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-8",
+        "dd-jin-10",
+        "dd-jin-11"
+      ]
+    },
+    {
+      "id": "dd-jin-13",
+      "sortYear": 372,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "372–396 CE",
+        "en": "372–396 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉孝武帝 司馬曜",
+        "en": "Emperor Xiaowu of Jin (Sima Yao)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉孝武帝",
+          "en": "Emperor Xiaowu of Jin"
+        },
+        "wiki": {
+          "zh": "晋孝武帝",
+          "en": "Emperor_Xiaowu_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "淝水之戰大破前秦（383 CE）與遭張貴人悶殺",
+          "en": "Battle of Fei River (383 CE) & Palace Murder"
+        },
+        "detail": {
+          "zh": "謝安、謝玄率北府兵於 383 CE 淝水之戰以少勝多大破苻堅，保住江南偏安；晚年嗜酒戲言廢寵妃，被張貴人以被悶殺。",
+          "en": "His ministers Xie An and Xie Xuan routed Former Qin at Fei River (383 CE); later suffocated in bed by a slighted concubine."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "淝水之戰",
+              "en": "Battle of Fei River"
+            },
+            "wiki": {
+              "zh": "淝水之戰",
+              "en": "Battle_of_Fei_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "北府兵",
+              "en": "Beifu Army"
+            },
+            "wiki": {
+              "zh": "北府兵",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "顧愷之繪畫",
+              "en": "Gu Kaizhi"
+            },
+            "wiki": {
+              "zh": "顧愷之",
+              "en": "Gu_Kaizhi"
+            }
+          },
+          {
+            "label": {
+              "zh": "慧遠廬山東林寺白蓮社",
+              "en": "Huiyuan (Buddhist)"
+            },
+            "wiki": {
+              "zh": "慧遠",
+              "en": "Huiyuan_(Buddhist)"
+            }
+          },
+          {
+            "label": {
+              "zh": "淨土宗",
+              "en": "Pure Land Buddhism"
+            },
+            "wiki": {
+              "zh": "淨土宗",
+              "en": "Pure_Land_Buddhism"
+            }
+          },
+          {
+            "label": {
+              "zh": "廬山",
+              "en": "Mount Lu"
+            },
+            "wiki": {
+              "zh": "廬山",
+              "en": "Mount_Lu"
+            }
+          },
+          {
+            "label": {
+              "zh": "極樂世界",
+              "en": "Sukhavati"
+            },
+            "wiki": {
+              "zh": "極樂世界",
+              "en": "Sukhavati"
+            }
+          },
+          {
+            "label": {
+              "zh": "念佛",
+              "en": "nianfo"
+            },
+            "wiki": {
+              "zh": "念佛",
+              "en": "Nianfo"
+            }
+          },
+          {
+            "label": {
+              "zh": "南無阿彌陀佛",
+              "en": "Namo amitabha"
+            },
+            "wiki": {
+              "zh": "南無阿彌陀佛",
+              "en": "Namo_amitabha"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿彌陀佛",
+              "en": "Amitābha Buddha"
+            },
+            "wiki": {
+              "zh": "阿彌陀佛",
+              "en": "Amitābha"
+            }
+          },
+          {
+            "label": {
+              "zh": "大勢至菩薩",
+              "en": "Mahāsthāmaprāpta"
+            },
+            "wiki": {
+              "zh": "大勢至菩薩",
+              "en": "Mahasthamaprapta"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "阿德里安堡戰役（378 CE）與羅馬永久東西分裂（395 CE）",
+          "en": "Battle of Adrianople (378 CE) & Permanent Split of Rome (395 CE)"
+        },
+        "detail": {
+          "zh": "狄奧多西一世定基督教為羅馬國教；395 CE 羅馬帝國永久分裂為東西羅馬。",
+          "en": "Theodosius made Christianity Rome's state religion; upon his death in 395 CE, Rome split permanently."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "阿德里安堡戰役 (378 CE)",
+              "en": "Battle of Adrianople"
+            },
+            "wiki": {
+              "zh": "阿德里安堡戰役",
+              "en": "Battle_of_Adrianople"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國永久分裂 (395 CE)",
+              "en": "Division of the Roman Empire"
+            },
+            "wiki": {
+              "zh": "西羅馬帝國",
+              "en": "Western_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞薩洛尼基敕令 (380 CE)",
+              "en": "Edict of Thessalonica"
+            },
+            "wiki": {
+              "zh": "薩洛尼卡敕令",
+              "en": "Edict_of_Thessalonica"
+            }
+          },
+          {
+            "label": {
+              "zh": "東西羅馬從此永不復合",
+              "en": "Theodosius I"
+            },
+            "wiki": {
+              "zh": "狄奧多西一世",
+              "en": "Theodosius_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖傑羅姆翻譯拉丁文通俗聖經",
+              "en": "Vulgate"
+            },
+            "wiki": {
+              "zh": "武加大译本",
+              "en": "Vulgate"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖安波羅修",
+              "en": "Ambrose"
+            },
+            "wiki": {
+              "zh": "安波羅修",
+              "en": "Ambrose"
+            }
+          },
+          {
+            "label": {
+              "zh": "狄奧多西王朝",
+              "en": "Theodosian dynasty"
+            },
+            "wiki": {
+              "zh": "狄奥多西王朝",
+              "en": "Theodosian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙隆之戰",
+              "en": "Battle of the Maureaco Fields"
+            },
+            "wiki": {
+              "zh": "沙隆之戰",
+              "en": "Battle_of_the_Catalaunian_Plains"
+            }
+          },
+          {
+            "label": {
+              "zh": "東哥德王國",
+              "en": "Ostrogothic Kingdom"
+            },
+            "wiki": {
+              "zh": "東哥德王國",
+              "en": "Ostrogothic_Kingdom"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "晉孝武帝",
+            "en": "Emperor Xiaowu of Jin"
+          },
+          "wiki": {
+            "zh": "晋孝武帝",
+            "en": "Emperor_Xiaowu_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "格拉提安",
+            "en": "Gratian"
+          },
+          "wiki": {
+            "zh": "格拉提安",
+            "en": "Gratian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "狄奧多西一世",
+            "en": "Theodosius I"
+          },
+          "wiki": {
+            "zh": "狄奧多西一世",
+            "en": "Theodosius_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦倫丁尼安三世",
+            "en": "Valentinian III"
+          },
+          "wiki": {
+            "zh": "瓦伦丁尼安三世",
+            "en": "Valentinian_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦倫提尼安二世",
+            "en": "Valentinian II"
+          },
+          "wiki": {
+            "zh": "瓦伦提尼安二世",
+            "en": "Valentinian_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "苻堅",
+            "en": "Fu Jian"
+          },
+          "wiki": {
+            "zh": "苻堅",
+            "en": "Fu_Jian_(337–385)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "謝安",
+            "en": "Xie An"
+          },
+          "wiki": {
+            "zh": "謝安",
+            "en": "Xie_An"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "謝玄",
+            "en": "Xie Xuan"
+          },
+          "wiki": {
+            "zh": "謝玄",
+            "en": "Xie_Xuan"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "慧遠",
+            "en": "Huiyuan (Buddhist)"
+          },
+          "wiki": {
+            "zh": "慧遠",
+            "en": "Huiyuan_(Buddhist)"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "聖傑羅姆",
+            "en": "Jerome"
+          },
+          "wiki": {
+            "zh": "聖傑羅姆",
+            "en": "Jerome"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "顧愷之",
+            "en": "Gu Kaizhi"
+          },
+          "wiki": {
+            "zh": "顧愷之",
+            "en": "Gu_Kaizhi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "劉牢之",
+            "en": "Liu Laozhi"
+          },
+          "wiki": {
+            "zh": "劉牢之",
+            "en": "Liu_Laozhi"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "淝水之戰留下「投鞭斷流」「風聲鶴唳」「草木皆兵」等眾多成語。",
+        "en": "The Battle of Fei River generated famous idioms including 'mistaking wind and cranes for enemy troops.'"
+      },
+      "impact": {
+        "zh": "383 年淝水之戰以少勝多大破前秦百萬大軍，保全江南衣冠文明並確立隨後兩百年南北對峙格局。",
+        "en": "Victory at the 383 CE Battle of Fei River against Former Qin's vast army saved southern civilization and locked in two centuries of north-south division."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "淝水（今安徽壽縣一帶）",
+            "en": "Fei River (modern Shou County, Anhui)"
+          },
+          "wiki": {
+            "zh": "淝水之戰",
+            "en": "Battle_of_Fei_River"
+          },
+          "lat": 32.576,
+          "lng": 116.784
+        },
+        {
+          "name": {
+            "zh": "沙隆之戰",
+            "en": "Battle of the Maureaco Fields"
+          },
+          "wiki": {
+            "zh": "沙隆之戰",
+            "en": "Battle_of_the_Catalaunian_Plains"
+          },
+          "lat": 49.0,
+          "lng": 4.5
+        },
+        {
+          "name": {
+            "zh": "東哥德王國",
+            "en": "Ostrogothic Kingdom"
+          },
+          "wiki": {
+            "zh": "東哥德王國",
+            "en": "Ostrogothic_Kingdom"
+          },
+          "lat": 44.4167,
+          "lng": 12.2
+        }
+      ],
+      "relatedIds": [
+        "dd-sk-18",
+        "p4-2",
+        "p4-13"
+      ]
+    },
+    {
+      "id": "dd-jin-14",
+      "sortYear": 396,
+      "categories": [
+        "war",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "396–418 CE",
+        "en": "396–418 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉安帝 司馬德宗",
+        "en": "Emperor An of Jin (Sima Dezong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉安帝",
+          "en": "Emperor An of Jin"
+        },
+        "wiki": {
+          "zh": "晉安帝",
+          "en": "Emperor_An_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "孫恩盧循之亂、桓玄篡晉與劉裕北伐滅南燕後秦",
+          "en": "Huan Xuan's Usurpation & Rise of General Liu Yu"
+        },
+        "detail": {
+          "zh": "生而瘖啞不能自理，歷經孫恩起義與桓玄篡位；北府將領劉裕平定桓玄並北伐收復洛陽長安，418 CE 劉裕遣人縊殺安帝。",
+          "en": "Severely disabled emperor whose reign saw Huan Xuan's brief usurpation and general Liu Yu's sweeping northern reconquests before Liu Yu had him strangled."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "孫恩盧循之亂",
+              "en": "Sun En's Rebellion"
+            },
+            "wiki": {
+              "zh": "孫恩盧循之亂",
+              "en": "Sun_En"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉裕北伐",
+              "en": "Liu Yu's Northern Expeditions"
+            },
+            "wiki": {
+              "zh": "刘裕",
+              "en": "Emperor_Wu_of_Liu_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "佛國記",
+              "en": "A Record of Buddhistic Kingdoms (Faxian)"
+            },
+            "wiki": {
+              "zh": "法显",
+              "en": "Faxian"
+            }
+          },
+          {
+            "label": {
+              "zh": "陶淵明歸去來兮辭與桃花源記",
+              "en": "Tao Yuanming"
+            },
+            "wiki": {
+              "zh": "陶淵明",
+              "en": "Tao_Yuanming"
+            }
+          },
+          {
+            "label": {
+              "zh": "法顯陸去海回求法十五載",
+              "en": "Faxian"
+            },
+            "wiki": {
+              "zh": "法显",
+              "en": "Faxian"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉裕滅南燕後秦收復洛陽長安",
+              "en": "Emperor Wu of Liu Song"
+            },
+            "wiki": {
+              "zh": "劉裕",
+              "en": "Emperor_Wu_of_Liu_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "天師道孫恩海上起義",
+              "en": "Sun En"
+            },
+            "wiki": {
+              "zh": "孫恩",
+              "en": "Sun_En"
+            }
+          },
+          {
+            "label": {
+              "zh": "桃花源記",
+              "en": "Peach Blossom Spring"
+            },
+            "wiki": {
+              "zh": "桃花源",
+              "en": "Tao_Hua_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "西哥德王阿拉里克洗劫羅馬城（410 CE）",
+          "en": "Sack of Rome by Visigoths (410 CE)"
+        },
+        "detail": {
+          "zh": "羅馬城八百年來首次遭外敵攻陷，西羅馬帝國加速崩潰。",
+          "en": "Alaric's Visigoths sacked Rome in 410 CE, the city's first fall in 800 years."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "羅馬之劫",
+              "en": "Sack of Rome (410)"
+            },
+            "wiki": {
+              "zh": "罗马之劫_(410年)",
+              "en": "Sack_of_Rome_(410)"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拉里克一世",
+              "en": "Alaric I"
+            },
+            "wiki": {
+              "zh": "阿拉里克一世",
+              "en": "Alaric_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "上帝之城",
+              "en": "The City of God (Augustine)"
+            },
+            "wiki": {
+              "zh": "上帝之城",
+              "en": "The_City_of_God"
+            }
+          },
+          {
+            "label": {
+              "zh": "西羅馬帝國衰落",
+              "en": "Fall of the Western Roman Empire"
+            },
+            "wiki": {
+              "zh": "罗马帝国的衰落",
+              "en": "Fall_of_the_Western_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬撤軍不列顛 (410 CE)",
+              "en": "End of Roman rule in Britain"
+            },
+            "wiki": {
+              "zh": "西羅馬帝國撤離不列顛",
+              "en": "End_of_Roman_rule_in_Britain"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖耶柔米",
+              "en": "Jerome"
+            },
+            "wiki": {
+              "zh": "耶柔米",
+              "en": "Jerome"
+            }
+          },
+          {
+            "label": {
+              "zh": "凱撒內戰",
+              "en": "Caesar's Civil War"
+            },
+            "wiki": {
+              "zh": "凯撒内战",
+              "en": "Caesar's_civil_war"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙達戰役",
+              "en": "Battle of Munda"
+            },
+            "wiki": {
+              "zh": "蒙達戰役",
+              "en": "Battle_of_Munda"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈斯蒙尼王朝",
+              "en": "Hasmonean dynasty"
+            },
+            "wiki": {
+              "zh": "哈斯蒙尼王朝",
+              "en": "Hasmonean_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿萊西亞之戰",
+              "en": "Battle of Alesia"
+            },
+            "wiki": {
+              "zh": "阿萊西亞之戰",
+              "en": "Battle_of_Alesia"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞伯拉罕",
+              "en": "Abraham"
+            },
+            "wiki": {
+              "zh": "亞伯拉罕",
+              "en": "Abraham"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉裕",
+            "en": "Emperor Wu of Liu Song"
+          },
+          "wiki": {
+            "zh": "劉裕",
+            "en": "Emperor_Wu_of_Liu_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉安帝",
+            "en": "Emperor An of Jin"
+          },
+          "wiki": {
+            "zh": "晉安帝",
+            "en": "Emperor_An_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "桓玄",
+            "en": "Huan Xuan"
+          },
+          "wiki": {
+            "zh": "桓玄",
+            "en": "Huan_Xuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿拉里克一世",
+            "en": "Alaric I"
+          },
+          "wiki": {
+            "zh": "阿拉里克一世",
+            "en": "Alaric_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "斯提里科",
+            "en": "Stilicho"
+          },
+          "wiki": {
+            "zh": "斯提里科",
+            "en": "Stilicho"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "沈林子",
+            "en": "Shen Linzi"
+          },
+          "wiki": {
+            "zh": "沈林子",
+            "en": "Shen_Linzi"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "聖奧古斯丁",
+            "en": "Augustine of Hippo"
+          },
+          "wiki": {
+            "zh": "聖奧古斯丁",
+            "en": "Augustine_of_Hippo"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "法顯",
+            "en": "Faxian"
+          },
+          "wiki": {
+            "zh": "法显",
+            "en": "Faxian"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "陶淵明",
+            "en": "Tao Yuanming"
+          },
+          "wiki": {
+            "zh": "陶淵明",
+            "en": "Tao_Yuanming"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "盧循",
+            "en": "Lu Xun"
+          },
+          "wiki": {
+            "zh": "盧循",
+            "en": "Lu_Xun_(Jin_dynasty)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "高僧法顯於 399–412 CE 西行天竺取經著《佛國記》，陶淵明亦於同期歸隱寫下《桃花源記》。",
+        "en": "Monk Faxian traveled to India (399–412 CE) and poet Tao Yuanming retired to compose Peach Blossom Spring."
+      },
+      "impact": {
+        "zh": "經歷孫恩盧循起義與桓玄篡晉後，寒門將領劉裕崛起並兩次北伐滅南燕後秦，徹底終結東晉高門士族壟斷軍權的時代。",
+        "en": "Amid uprisings and Huan Xuan's usurpation, commoner-born general Liu Yu rose to reconquer Shandong and Chang'an, ending aristocratic military monopoly."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "長安（今陝西西安）",
+            "en": "Chang'an (modern Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "長安",
+            "en": "Chang'an"
+          },
+          "lat": 34.2658,
+          "lng": 108.9541
+        },
+        {
+          "name": {
+            "zh": "蒙達戰役",
+            "en": "Battle of Munda"
+          },
+          "wiki": {
+            "zh": "蒙達戰役",
+            "en": "Battle_of_Munda"
+          },
+          "lat": 37.55,
+          "lng": -4.85
+        },
+        {
+          "name": {
+            "zh": "阿萊西亞之戰",
+            "en": "Battle of Alesia"
+          },
+          "wiki": {
+            "zh": "阿萊西亞之戰",
+            "en": "Battle_of_Alesia"
+          },
+          "lat": 47.5372,
+          "lng": 4.5003
+        }
+      ],
+      "relatedIds": [
+        "dd-ns-1",
+        "p4-13",
+        "dd-jin-15"
+      ]
+    },
+    {
+      "id": "dd-jin-15",
+      "sortYear": 419,
+      "categories": [
+        "politics",
+        "society",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "419–420 CE",
+        "en": "419–420 CE"
+      },
+      "dynasty": {
+        "zh": "東晉・晉恭帝 司馬德文",
+        "en": "Emperor Gong of Jin (Sima Dewen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "晉恭帝",
+          "en": "Emperor Gong of Jin"
+        },
+        "wiki": {
+          "zh": "晉恭帝",
+          "en": "Emperor_Gong_of_Jin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "禪讓劉裕、東晉滅亡與南北朝時代開啟（420 CE）",
+          "en": "Abdication to Liu Yu & Dawn of Northern and Southern Dynasties"
+        },
+        "detail": {
+          "zh": "僅充當過渡傀儡一年餘，420 CE 被迫禪位於劉裕（劉宋建立），次年遭劉裕派人悶殺，打破禪讓後善終慣例。",
+          "en": "Puppet emperor who abdicated to Liu Yu in 420 CE, ending Jin and launching the Southern Dynasties; murdered a year later."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "劉宋建立 (420 CE)",
+              "en": "Liu Song Dynasty"
+            },
+            "wiki": {
+              "zh": "劉宋",
+              "en": "Liu_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "南北朝時代",
+              "en": "Northern and Southern Dynasties"
+            },
+            "wiki": {
+              "zh": "南北朝",
+              "en": "Northern_and_Southern_dynasties"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉恭帝",
+              "en": "Emperor Gong of Jin"
+            },
+            "wiki": {
+              "zh": "晉恭帝",
+              "en": "Emperor_Gong_of_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "南朝宋齊梁陳開端",
+              "en": "Southern dynasties"
+            },
+            "wiki": {
+              "zh": "南北朝",
+              "en": "Southern_dynasties"
+            }
+          },
+          {
+            "label": {
+              "zh": "山水詩",
+              "en": "Shanshui poetry"
+            },
+            "wiki": {
+              "zh": "山水诗",
+              "en": "Shanshui_poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "謝靈運",
+              "en": "Xie Lingyun"
+            },
+            "wiki": {
+              "zh": "謝靈運",
+              "en": "Xie_Lingyun"
+            }
+          },
+          {
+            "label": {
+              "zh": "南梁",
+              "en": "Liang dynasty"
+            },
+            "wiki": {
+              "zh": "南梁",
+              "en": "Liang_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "晉朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "晉朝",
+              "en": "Jin_dynasty_(266–420)"
+            }
+          },
+          {
+            "label": {
+              "zh": "1千紀",
+              "en": "1st millennium"
+            },
+            "wiki": {
+              "zh": "1千纪",
+              "en": "1st_millennium"
+            }
+          },
+          {
+            "label": {
+              "zh": "五胡十六國",
+              "en": "Sixteen Kingdoms"
+            },
+            "wiki": {
+              "zh": "五胡十六國",
+              "en": "Sixteen_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "北齊",
+              "en": "Northern Qi"
+            },
+            "wiki": {
+              "zh": "北齊",
+              "en": "Northern_Qi"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "西哥德人在高盧建立托洛薩王國（418 CE）",
+          "en": "Visigothic Kingdom in Gaul"
+        },
+        "detail": {
+          "zh": "日耳曼蠻族王國開始在西羅馬帝國腹地紮根建國。",
+          "en": "Germanic kingdoms began taking permanent root inside Western Roman territory."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "西哥德王國",
+              "en": "Visigothic Kingdom"
+            },
+            "wiki": {
+              "zh": "西哥德王國",
+              "en": "Visigothic_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "圖盧茲 (托洛薩)",
+              "en": "Toulouse"
+            },
+            "wiki": {
+              "zh": "圖盧茲",
+              "en": "Toulouse"
+            }
+          },
+          {
+            "label": {
+              "zh": "聯盟",
+              "en": "Foederati"
+            },
+            "wiki": {
+              "zh": "联盟_(古罗马)",
+              "en": "Foederati"
+            }
+          },
+          {
+            "label": {
+              "zh": "汪達爾人與蘇維匯人據西班牙",
+              "en": "Honorius (emperor)"
+            },
+            "wiki": {
+              "zh": "弗拉維烏斯·霍諾留",
+              "en": "Honorius_(emperor)"
+            }
+          },
+          {
+            "label": {
+              "zh": "上帝之城",
+              "en": "The City of God"
+            },
+            "wiki": {
+              "zh": "上帝之城",
+              "en": "The_City_of_God"
+            }
+          },
+          {
+            "label": {
+              "zh": "科洛米耶",
+              "en": "Colomiers"
+            },
+            "wiki": {
+              "zh": "科洛米耶",
+              "en": "Colomiers"
+            }
+          },
+          {
+            "label": {
+              "zh": "拉蒙維爾-聖阿涅",
+              "en": "Ramonville-Saint-Agne"
+            },
+            "wiki": {
+              "zh": "拉蒙维尔-圣阿涅",
+              "en": "Ramonville-Saint-Agne"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉尼亞克",
+              "en": "Blagnac"
+            },
+            "wiki": {
+              "zh": "布拉尼亚克",
+              "en": "Blagnac"
+            }
+          },
+          {
+            "label": {
+              "zh": "米雷",
+              "en": "Muret"
+            },
+            "wiki": {
+              "zh": "米雷",
+              "en": "Muret"
+            }
+          },
+          {
+            "label": {
+              "zh": "富瓦",
+              "en": "Foix"
+            },
+            "wiki": {
+              "zh": "富瓦",
+              "en": "Foix"
+            }
+          },
+          {
+            "label": {
+              "zh": "利勒茹爾丹",
+              "en": "L'Isle-Jourdain"
+            },
+            "wiki": {
+              "zh": "利勒茹尔丹",
+              "en": "L'Isle-Jourdain,_Gers"
+            }
+          },
+          {
+            "label": {
+              "zh": "加里代什",
+              "en": "Garidech"
+            },
+            "wiki": {
+              "zh": "加里代什",
+              "en": "Garidech"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉裕",
+            "en": "Emperor Wu of Liu Song"
+          },
+          "wiki": {
+            "zh": "劉裕",
+            "en": "Emperor_Wu_of_Liu_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉恭帝",
+            "en": "Emperor Gong of Jin"
+          },
+          "wiki": {
+            "zh": "晉恭帝",
+            "en": "Emperor_Gong_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "西哥德王國",
+            "en": "Wallia"
+          },
+          "wiki": {
+            "zh": "西哥德王國",
+            "en": "Visigothic_Kingdom"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿陶爾夫",
+            "en": "Ataulf"
+          },
+          "wiki": {
+            "zh": "阿陶尔夫",
+            "en": "Ataulf"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "霍諾留",
+            "en": "Honorius (Emperor)"
+          },
+          "wiki": {
+            "zh": "霍諾留",
+            "en": "Honorius_(emperor)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陶淵明",
+            "en": "Tao Yuanming"
+          },
+          "wiki": {
+            "zh": "陶淵明",
+            "en": "Tao_Yuanming"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "劉裕弒殺遜帝開創惡例，使日後南朝宋齊梁陳易代皆伴隨血腥屠戮前朝宗室。",
+        "en": "Liu Yu's murder of the abdicated emperor set a grim precedent of killing deposed royal houses throughout the Southern Dynasties."
+      },
+      "impact": {
+        "zh": "420 年禪讓劉裕終結東晉，開啟南朝宋齊梁陳更迭與北魏對峙的南北朝時代。",
+        "en": "Abdicated to Liu Yu in 420 CE, ending Eastern Jin and launching the Southern and Northern Dynasties era."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "科洛米耶",
+            "en": "Colomiers"
+          },
+          "wiki": {
+            "zh": "科洛米耶",
+            "en": "Colomiers"
+          },
+          "lat": 43.6128,
+          "lng": 1.3358
+        },
+        {
+          "name": {
+            "zh": "拉蒙維爾-聖阿涅",
+            "en": "Ramonville-Saint-Agne"
+          },
+          "wiki": {
+            "zh": "拉蒙维尔-圣阿涅",
+            "en": "Ramonville-Saint-Agne"
+          },
+          "lat": 43.5461,
+          "lng": 1.4756
+        }
+      ],
+      "relatedIds": [
+        "dd-ns-1",
+        "dd-ns-26",
+        "dd-ns-24"
+      ]
+    }
+  ]
+}

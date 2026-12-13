@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+import HistoryTimeline from '../components/HistoryTimeline.jsx';
+
+const title = '中外歷史同步年表｜history.3hk.fyi';
+const description =
+  '史前 20,000 BCE – 2026 CE 中外歷史同步對照年表，支援全庫檢索、歷史人物索引與雙語維基百科即時解析。';
+---
+
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://history.3hk.fyi/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('theme');
+        if (
+          saved === 'dark' ||
+          (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch {}
+    </script>
+  </head>
+  <body class="m-0 p-0 overflow-x-hidden bg-[#F3F0FA] dark:bg-[#190F33] text-slate-900 dark:text-slate-100 font-sans antialiased">
+    <HistoryTimeline client:only="react" />
+  </body>
+</html>

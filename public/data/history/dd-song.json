@@ -1,0 +1,7852 @@
+{
+  "entries": [
+    {
+      "id": "dd-song-1",
+      "sortYear": 960,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "960–976 CE",
+        "en": "960–976 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋太祖 趙匡胤",
+        "en": "Emperor Taizu of Song (Zhao Kuangyin)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋太祖",
+          "en": "Emperor Taizu of Song"
+        },
+        "wiki": {
+          "zh": "宋太祖",
+          "en": "Emperor_Taizu_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "陳橋兵變建宋、杯酒釋兵權與重文輕武國策",
+          "en": "Founds Song Dynasty, Releases Generals' Power & Civil Supremacy"
+        },
+        "detail": {
+          "zh": "960 CE 黃袍加身建北宋定都開封，透過「杯酒釋兵權」和平收回禁軍兵權終結藩鎮割據，先後滅南平、後蜀、南漢、南唐，確立文官治國與不殺士大夫傳統。",
+          "en": "Founded Song in 960 CE, peacefully retired his generals over wine to end warlordism, unified most of southern China, and established civilian supremacy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "陳橋兵變",
+              "en": "Chenqiao Mutiny"
+            },
+            "wiki": {
+              "zh": "陳橋兵變",
+              "en": "Chenqiao_mutiny"
+            }
+          },
+          {
+            "label": {
+              "zh": "杯酒釋兵權",
+              "en": "Cup of Wine Relieving Military Power"
+            },
+            "wiki": {
+              "zh": "杯酒釋兵權",
+              "en": "Emperor_Taizu_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "北宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "北宋",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "重文輕武",
+              "en": "Civilian dominance in Song China"
+            },
+            "wiki": {
+              "zh": "重文輕武",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋刑統中國首部刊印法典",
+              "en": "Song Xing Tong"
+            },
+            "wiki": {
+              "zh": "王通_(隋朝)",
+              "en": "Wang_Tong_(philosopher)"
+            }
+          },
+          {
+            "label": {
+              "zh": "趙匡胤",
+              "en": "Emperor Taizu of Song"
+            },
+            "wiki": {
+              "zh": "趙匡胤",
+              "en": "Emperor_Taizu_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "書院",
+              "en": "Academies of Classical Learning"
+            },
+            "wiki": {
+              "zh": "書院",
+              "en": "Academies_of_Classical_Learning"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳麓書院",
+              "en": "Yuelu Academy"
+            },
+            "wiki": {
+              "zh": "嶽麓書院",
+              "en": "Yuelu_Academy"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝皇室",
+              "en": "House of Zhao"
+            },
+            "wiki": {
+              "zh": "宋朝皇室",
+              "en": "House_of_Zhao"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "奧托一世建立神聖羅馬帝國（962 CE）",
+          "en": "Founding of Holy Roman Empire (962 CE)"
+        },
+        "detail": {
+          "zh": "德意志國王奧托一世在羅馬加冕，神聖羅馬帝國延續逾八百年。",
+          "en": "Otto I was crowned Holy Roman Emperor in 962 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy Roman Empire"
+            },
+            "wiki": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧托王朝",
+              "en": "Ottonian dynasty"
+            },
+            "wiki": {
+              "zh": "奥托王朝",
+              "en": "Ottonian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "法蒂瑪王朝",
+              "en": "Fatimid Caliphate"
+            },
+            "wiki": {
+              "zh": "法蒂玛哈里发国",
+              "en": "Fatimid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭馬其頓文藝復興",
+              "en": "Macedonian Renaissance"
+            },
+            "wiki": {
+              "zh": "馬其頓復興",
+              "en": "Macedonian_Renaissance"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "House of Hohenstaufen"
+            },
+            "wiki": {
+              "zh": "霍亨斯陶芬王朝",
+              "en": "Hohenstaufen"
+            }
+          },
+          {
+            "label": {
+              "zh": "士瓦本公國",
+              "en": "Duchy of Swabia"
+            },
+            "wiki": {
+              "zh": "士瓦本公國",
+              "en": "Duchy_of_Swabia"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利公國",
+              "en": "Duchy of Austria"
+            },
+            "wiki": {
+              "zh": "奧地利公國",
+              "en": "Duchy_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy Roman Emperor"
+            },
+            "wiki": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy_Roman_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "大空位時代",
+              "en": "Interregnum of the Holy Roman Empire (1245–1273)"
+            },
+            "wiki": {
+              "zh": "大空位時代",
+              "en": "Interregnum_(Holy_Roman_Empire)"
+            }
+          },
+          {
+            "label": {
+              "zh": "維特爾斯巴赫王朝",
+              "en": "House of Wittelsbach"
+            },
+            "wiki": {
+              "zh": "維特爾斯巴赫王朝",
+              "en": "House_of_Wittelsbach"
+            }
+          },
+          {
+            "label": {
+              "zh": "帝國鷹",
+              "en": "Reichsadler"
+            },
+            "wiki": {
+              "zh": "帝國鷹_(德國)",
+              "en": "Reichsadler"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "奧托一世",
+            "en": "Otto the Great"
+          },
+          "wiki": {
+            "zh": "奥托一世_(神圣罗马帝国)",
+            "en": "Otto_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宋太宗",
+            "en": "Emperor Taizong of Song"
+          },
+          "wiki": {
+            "zh": "宋太宗",
+            "en": "Emperor_Taizong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "潘美",
+            "en": "Pan Mei"
+          },
+          "wiki": {
+            "zh": "潘美",
+            "en": "Pan_Mei"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙匡胤",
+            "en": "Emperor Taizu of Song"
+          },
+          "wiki": {
+            "zh": "趙匡胤",
+            "en": "Emperor_Taizu_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙普",
+            "en": "Zhao Pu"
+          },
+          "wiki": {
+            "zh": "趙普",
+            "en": "Zhao_Pu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹彬",
+            "en": "Cao Bin"
+          },
+          "wiki": {
+            "zh": "曹彬",
+            "en": "Cao_Bin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "石守信",
+            "en": "Shi Shouxin"
+          },
+          "wiki": {
+            "zh": "石守信",
+            "en": "Shi_Shouxin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "趙弘殷",
+            "en": "Zhao Hongyin"
+          },
+          "wiki": {
+            "zh": "趙弘殷",
+            "en": "Zhao_Hongyin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "范質",
+            "en": "Fan Zhi"
+          },
+          "wiki": {
+            "zh": "范質",
+            "en": "Fan_Zhi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "昭憲太后",
+            "en": "Empress Dowager Du"
+          },
+          "wiki": {
+            "zh": "昭憲太后",
+            "en": "Empress_Dowager_Du"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "太祖暴崩留下千古謎案「燭影斧聲」，旋由弟趙光義繼位。",
+        "en": "His sudden death in 976 CE sparked the enduring 'Candlelight and Axe Shadow' mystery."
+      },
+      "impact": {
+        "zh": "「杯酒釋兵權」和平收回節度使兵權、確立「重文輕武」與「不殺士大夫」祖訓，徹底終結中晚唐以來兩百年武人干政，開啟宋代文治與商業文明高峰。",
+        "en": "Dissolved warlord power peacefully over wine ('Cup of Wine'), ending two centuries of military coups and inaugurating Song's era of civilian governance and commercial vitality."
+      },
+      "primaryQuote": {
+        "zh": "「臥榻之側，豈容他人鼾睡！」",
+        "en": "\"How can I allow another man to snore beside my own couch!\"",
+        "source": {
+          "zh": "《續資治通鑑長編・卷十六》",
+          "en": "Extended Continuation to Zizhi Tongjian (Xu Zizhi Tongjian Changbian), Vol. 16"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "奧地利公國",
+            "en": "Duchy of Austria"
+          },
+          "wiki": {
+            "zh": "奧地利公國",
+            "en": "Duchy_of_Austria"
+          },
+          "lat": 48.2167,
+          "lng": 16.3667
+        }
+      ],
+      "relatedIds": [
+        "dd-fd-13",
+        "p5-2",
+        "dd-fd-11"
+      ]
+    },
+    {
+      "id": "dd-song-2",
+      "sortYear": 976,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "976–997 CE",
+        "en": "976–997 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋太宗 趙炅",
+        "en": "Emperor Taizong of Song (Zhao Jiong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋太宗",
+          "en": "Emperor Taizong of Song"
+        },
+        "wiki": {
+          "zh": "宋太宗",
+          "en": "Emperor_Taizong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "滅北漢結束五代十國、高粱河敗遼與廣開科舉",
+          "en": "Ends Five Dynasties, Failed Liao Campaigns & Expanded Exams"
+        },
+        "detail": {
+          "zh": "納吳越、滅北漢（979）完成中原與南方統一，大擴科舉並編《太平御覽》；惟兩次北伐遼朝收復燕雲均遭慘敗（高粱河、雍熙北伐），北宋轉守勢。",
+          "en": "Annexed Wuyue and Northern Han (979) and massively expanded civil exams, but two failed invasions of Liao locked Song into a defensive posture."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "高粱河之戰",
+              "en": "Battle of Gaoliang River"
+            },
+            "wiki": {
+              "zh": "高梁河之战",
+              "en": "Battle_of_Gaoliang_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "北漢滅亡",
+              "en": "Northern Han"
+            },
+            "wiki": {
+              "zh": "北漢",
+              "en": "Northern_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "科舉制度",
+              "en": "Imperial examination"
+            },
+            "wiki": {
+              "zh": "科舉制度",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "太平御覽",
+              "en": "Taiping Yulan"
+            },
+            "wiki": {
+              "zh": "太平御覽",
+              "en": "Taiping_Yulan"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋四大書",
+              "en": "Four Great Books of Song"
+            },
+            "wiki": {
+              "zh": "宋四大書",
+              "en": "Four_Great_Books_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "雍熙北伐",
+              "en": "Yongxi Northern Expedition"
+            },
+            "wiki": {
+              "zh": "雍熙北伐",
+              "en": "Northern_Wei"
+            }
+          },
+          {
+            "label": {
+              "zh": "太平廣記",
+              "en": "Taiping Guangji"
+            },
+            "wiki": {
+              "zh": "太平廣記",
+              "en": "Taiping_Guangji"
+            }
+          },
+          {
+            "label": {
+              "zh": "開寶藏",
+              "en": "Kaibao Canon"
+            },
+            "wiki": {
+              "zh": "開寶藏",
+              "en": "Kaibao_Canon"
+            }
+          },
+          {
+            "label": {
+              "zh": "進士",
+              "en": "jinshi"
+            },
+            "wiki": {
+              "zh": "進士",
+              "en": "Jinshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮科舉制度",
+              "en": "Gwageo"
+            },
+            "wiki": {
+              "zh": "朝鮮科舉制度",
+              "en": "Gwageo"
+            }
+          },
+          {
+            "label": {
+              "zh": "狀元",
+              "en": "zhuangyuan"
+            },
+            "wiki": {
+              "zh": "狀元",
+              "en": "Zhuangyuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "越南科舉制度",
+              "en": "Khoa bảng Việt Nam"
+            },
+            "wiki": {
+              "zh": "越南科举制度",
+              "en": "Confucian_court_examination_system_in_Vietnam"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "法國卡佩王朝建立（987）、基輔羅斯受洗（988）",
+          "en": "Capetian France (987) & Christianization of Kievan Rus' (988)"
+        },
+        "detail": {
+          "zh": "雨果·卡佩建立法蘭西卡佩王朝；弗拉基米爾大公令羅斯皈依東正教。",
+          "en": "Hugh Capet founded France's Capetian dynasty (987) and Vladimir Christianized Kievan Rus' (988)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "卡佩王朝",
+              "en": "Capetian dynasty"
+            },
+            "wiki": {
+              "zh": "卡佩家族",
+              "en": "Capetian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "基輔羅斯受洗",
+              "en": "Christianization of Kievan Rus'"
+            },
+            "wiki": {
+              "zh": "基輔羅斯的基督教化",
+              "en": "Christianization_of_Kievan_Rus'"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭帝國",
+              "en": "Byzantine Empire"
+            },
+            "wiki": {
+              "zh": "拜占庭帝國",
+              "en": "Byzantine_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭巴西爾二世盛世",
+              "en": "Basil II"
+            },
+            "wiki": {
+              "zh": "巴西尔二世",
+              "en": "Basil_II"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉赫奈宮",
+              "en": "Palace of Blachernae"
+            },
+            "wiki": {
+              "zh": "布拉赫奈宫",
+              "en": "Palace_of_Blachernae"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭羅馬人",
+              "en": "Byzantines"
+            },
+            "wiki": {
+              "zh": "拜占庭罗马人",
+              "en": "Byzantines"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭藝術",
+              "en": "Byzantine art"
+            },
+            "wiki": {
+              "zh": "拜占庭藝術",
+              "en": "Byzantine_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "雙帝問題",
+              "en": "two emperor problem"
+            },
+            "wiki": {
+              "zh": "雙帝問題",
+              "en": "Problem_of_two_emperors"
+            }
+          },
+          {
+            "label": {
+              "zh": "仲裁官",
+              "en": "Mesazon"
+            },
+            "wiki": {
+              "zh": "仲裁官",
+              "en": "Mesazon"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜占庭",
+              "en": "Byzantium"
+            },
+            "wiki": {
+              "zh": "拜占庭",
+              "en": "Byzantium"
+            }
+          },
+          {
+            "label": {
+              "zh": "督軍",
+              "en": "katepano"
+            },
+            "wiki": {
+              "zh": "督军_(拜占庭)",
+              "en": "Katepano"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "巴西爾二世",
+            "en": "Basil II"
+          },
+          "wiki": {
+            "zh": "巴西尔二世",
+            "en": "Basil_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "弗拉基米爾一世",
+            "en": "Vladimir the Great"
+          },
+          "wiki": {
+            "zh": "弗拉基米爾一世",
+            "en": "Vladimir_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙光義",
+            "en": "Emperor Taizong of Song"
+          },
+          "wiki": {
+            "zh": "趙光義",
+            "en": "Emperor_Taizong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "寇準",
+            "en": "Kou Zhun"
+          },
+          "wiki": {
+            "zh": "寇準",
+            "en": "Kou_Zhun"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "楊業",
+            "en": "Yang Ye"
+          },
+          "wiki": {
+            "zh": "楊業",
+            "en": "Yang_Ye"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "雨果·卡佩",
+            "en": "Hugh Capet"
+          },
+          "wiki": {
+            "zh": "雨果·卡佩",
+            "en": "Hugh_Capet"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "太宗大幅提高進士錄取名額，徹底塑造宋代「滿朝朱紫貴，盡是讀書人」的文官社會。",
+        "en": "Taizong's huge expansion of jinshi degrees created Song's scholar-official civilization."
+      },
+      "impact": {
+        "zh": "滅北漢結束五代十國分裂、大幅擴張科舉取士規模並編修《太平御覽》等類書，奠定宋代士大夫政治基石，但北伐幽州失利確立宋遼對峙格局。",
+        "en": "Finished reunifying China proper and vastly expanded civil examinations, though defeats at Gaoliang River locked in Northern Song's northern border."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "太原／晉陽（今山西太原）",
+            "en": "Taiyuan / Jinyang (modern Taiyuan, Shanxi)"
+          },
+          "wiki": {
+            "zh": "太原市",
+            "en": "Taiyuan"
+          },
+          "lat": 37.8706,
+          "lng": 112.5489
+        },
+        {
+          "name": {
+            "zh": "布拉赫奈宮",
+            "en": "Palace of Blachernae"
+          },
+          "wiki": {
+            "zh": "布拉赫奈宫",
+            "en": "Palace_of_Blachernae"
+          },
+          "lat": 41.0339,
+          "lng": 28.9403
+        },
+        {
+          "name": {
+            "zh": "拜占庭",
+            "en": "Byzantium"
+          },
+          "wiki": {
+            "zh": "拜占庭",
+            "en": "Byzantium"
+          },
+          "lat": 41.0134,
+          "lng": 28.9836
+        }
+      ],
+      "relatedIds": [
+        "dd-ns-20",
+        "dd-ns-31",
+        "dd-sk-21"
+      ]
+    },
+    {
+      "id": "dd-song-3",
+      "sortYear": 997,
+      "categories": [
+        "politics",
+        "economy",
+        "society",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "997–1022 CE",
+        "en": "997–1022 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋真宗 趙恆",
+        "en": "Emperor Zhenzong of Song (Zhao Heng)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋真宗",
+          "en": "Emperor Zhenzong of Song"
+        },
+        "wiki": {
+          "zh": "宋真宗",
+          "en": "Emperor_Zhenzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "澶淵之盟（1005 CE）、引進占城稻與最早紙幣交子萌芽",
+          "en": "Treaty of Chanyuan (1005 CE), Champa Rice & Birth of Paper Money"
+        },
+        "detail": {
+          "zh": "在寇準力促下親征澶州並與遼締結「澶淵之盟」，以歲幣換取宋遼逾百年和平與邊貿繁榮；引進早熟占城稻大增糧產，四川民間出現世上最早紙幣「交子」。",
+          "en": "Signed the 1005 CE Treaty of Chanyuan securing a century of Song–Liao peace; introduced fast-ripening Champa rice as Sichuan merchants pioneered paper money (jiaozi)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "澶淵之盟",
+              "en": "Treaty of Chanyuan"
+            },
+            "wiki": {
+              "zh": "澶渊之盟",
+              "en": "Treaty_of_Chanyuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "交子",
+              "en": "Jiaozi (currency)"
+            },
+            "wiki": {
+              "zh": "交子",
+              "en": "Jiaozi_(currency)"
+            }
+          },
+          {
+            "label": {
+              "zh": "占城稻",
+              "en": "Champa rice"
+            },
+            "wiki": {
+              "zh": "占城稻",
+              "en": "Champa_rice"
+            }
+          },
+          {
+            "label": {
+              "zh": "景德鎮瓷器",
+              "en": "Jingdezhen porcelain"
+            },
+            "wiki": {
+              "zh": "景德鎮瓷器",
+              "en": "Jingdezhen_porcelain"
+            }
+          },
+          {
+            "label": {
+              "zh": "范寬",
+              "en": "Fan Kuan"
+            },
+            "wiki": {
+              "zh": "范寬",
+              "en": "Fan_Kuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "谿山行旅圖",
+              "en": "Travelers among Mountains and Streams"
+            },
+            "wiki": {
+              "zh": "谿山行旅圖",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "景德鎮市",
+              "en": "Jingdezhen"
+            },
+            "wiki": {
+              "zh": "景德鎮市",
+              "en": "Jingdezhen"
+            }
+          },
+          {
+            "label": {
+              "zh": "青花瓷",
+              "en": "blue and white ceramic"
+            },
+            "wiki": {
+              "zh": "青花瓷",
+              "en": "Blue_and_white_pottery"
+            }
+          },
+          {
+            "label": {
+              "zh": "龍泉青瓷",
+              "en": "Longquan celadon"
+            },
+            "wiki": {
+              "zh": "龍泉青瓷",
+              "en": "Longquan_celadon"
+            }
+          },
+          {
+            "label": {
+              "zh": "梅瓶",
+              "en": "Meiping"
+            },
+            "wiki": {
+              "zh": "梅瓶",
+              "en": "Meiping"
+            }
+          },
+          {
+            "label": {
+              "zh": "釉上彩",
+              "en": "overglazing"
+            },
+            "wiki": {
+              "zh": "釉上彩",
+              "en": "Overglaze_decoration"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓷器",
+              "en": "porcelain"
+            },
+            "wiki": {
+              "zh": "瓷器",
+              "en": "Porcelain"
+            }
+          },
+          {
+            "label": {
+              "zh": "朝鮮陶瓷",
+              "en": "Korean pottery and porcelain"
+            },
+            "wiki": {
+              "zh": "朝鮮陶瓷",
+              "en": "Korean_pottery_and_porcelain"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美洲／日本",
+          "en": "Americas / Japan"
+        },
+        "title": {
+          "zh": "維京人抵達北美紐芬蘭（約 1000）、日本《源氏物語》",
+          "en": "Vikings Reach North America (c. 1000) & Tale of Genji"
+        },
+        "detail": {
+          "zh": "萊夫·艾瑞克森抵達美洲文蘭；日本紫式部創作長篇小說《源氏物語》。",
+          "en": "Leif Erikson reached North America while Murasaki Shikibu wrote The Tale of Genji in Japan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "維京人抵達北美",
+              "en": "Norse colonization of North America"
+            },
+            "wiki": {
+              "zh": "諾斯人殖民北美",
+              "en": "Norse_colonization_of_North_America"
+            }
+          },
+          {
+            "label": {
+              "zh": "源氏物語",
+              "en": "The Tale of Genji"
+            },
+            "wiki": {
+              "zh": "源氏物語",
+              "en": "The_Tale_of_Genji"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘭塞奧茲牧草地",
+              "en": "L'Anse aux Meadows"
+            },
+            "wiki": {
+              "zh": "蘭塞奧茲牧草地",
+              "en": "L'Anse_aux_Meadows"
+            }
+          },
+          {
+            "label": {
+              "zh": "維京人跨大西洋抵文蘭",
+              "en": "Vinland"
+            },
+            "wiki": {
+              "zh": "文蘭_(紐芬蘭)",
+              "en": "Vinland"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊本·西那醫典時代",
+              "en": "Avicenna"
+            },
+            "wiki": {
+              "zh": "伊本·西那",
+              "en": "Avicenna"
+            }
+          },
+          {
+            "label": {
+              "zh": "紫式部",
+              "en": "Murasaki Shikibu"
+            },
+            "wiki": {
+              "zh": "紫式部",
+              "en": "Murasaki_Shikibu"
+            }
+          },
+          {
+            "label": {
+              "zh": "格陵蘭",
+              "en": "Greenland"
+            },
+            "wiki": {
+              "zh": "格陵蘭",
+              "en": "Greenland"
+            }
+          },
+          {
+            "label": {
+              "zh": "格陵蘭島的諾斯人定居點",
+              "en": "Norse settlements in Greenland"
+            },
+            "wiki": {
+              "zh": "格陵兰岛的诺斯人定居点",
+              "en": "Norse_settlements_in_Greenland"
+            }
+          },
+          {
+            "label": {
+              "zh": "美國購買格陵蘭的提議",
+              "en": "proposed United States acquisition of Greenland"
+            },
+            "wiki": {
+              "zh": "美國購買格陵蘭的提議",
+              "en": "Proposed_United_States_acquisition_of_Greenland"
+            }
+          },
+          {
+            "label": {
+              "zh": "西格陵蘭語",
+              "en": "Kalaallisut"
+            },
+            "wiki": {
+              "zh": "西格陵兰语",
+              "en": "West_Greenlandic"
+            }
+          },
+          {
+            "label": {
+              "zh": "庫亞塔",
+              "en": "Kujataa"
+            },
+            "wiki": {
+              "zh": "庫亞塔",
+              "en": "Kujataa"
+            }
+          },
+          {
+            "label": {
+              "zh": "格陵蘭東殖民地",
+              "en": "Eastern Settlement"
+            },
+            "wiki": {
+              "zh": "格陵蘭東殖民地",
+              "en": "Eastern_Settlement"
+            }
+          },
+          {
+            "label": {
+              "zh": "格陵蘭諾爾斯語",
+              "en": "Greenlandic Norse"
+            },
+            "wiki": {
+              "zh": "格陵蘭諾爾斯語",
+              "en": "Greenlandic_Norse"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "趙恆",
+            "en": "Emperor Zhenzong of Song"
+          },
+          "wiki": {
+            "zh": "宋真宗",
+            "en": "Emperor_Zhenzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "寇準",
+            "en": "Kou Zhun"
+          },
+          "wiki": {
+            "zh": "寇準",
+            "en": "Kou_Zhun"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "紫式部",
+            "en": "Murasaki Shikibu"
+          },
+          "wiki": {
+            "zh": "紫式部",
+            "en": "Murasaki_Shikibu"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "伊本·西那",
+            "en": "Avicenna"
+          },
+          "wiki": {
+            "zh": "伊本·西那",
+            "en": "Avicenna"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "萊夫·埃里克松",
+            "en": "Leif Erikson"
+          },
+          "wiki": {
+            "zh": "萊夫·埃里克松",
+            "en": "Leif_Erikson"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "王旦",
+            "en": "Wang Dan (Song dynasty)"
+          },
+          "wiki": {
+            "zh": "王旦",
+            "en": "Wang_Dan_(Song_dynasty)"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "真宗晚年大搞封禪泰山與「天書」崇道耗費國庫，惟景德鎮亦於其景德年間（1004）得名。",
+        "en": "Porcelain capital Jingdezhen took its name from Zhenzong's Jingde era (1004–1007)."
+      },
+      "impact": {
+        "zh": "1005 年訂立「澶淵之盟」換取宋遼百餘年和平與邊貿繁榮，同年引進早熟占城稻並見證四川「交子」萌芽，促成宋代人口破億與貨幣革命。",
+        "en": "Signed the 1005 CE Chanyuan Treaty securing a century of Song-Liao peace, while introducing Champa rice and witnessing the birth of jiaozi—the world's first paper currency."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "景德鎮市",
+            "en": "Jingdezhen"
+          },
+          "wiki": {
+            "zh": "景德鎮市",
+            "en": "Jingdezhen"
+          },
+          "lat": 29.2942,
+          "lng": 117.2036
+        },
+        {
+          "name": {
+            "zh": "龍泉青瓷",
+            "en": "Longquan celadon"
+          },
+          "wiki": {
+            "zh": "龍泉青瓷",
+            "en": "Longquan_celadon"
+          },
+          "lat": 28.075,
+          "lng": 119.1208
+        }
+      ],
+      "relatedIds": [
+        "p5-39",
+        "p4-49",
+        "p5-21"
+      ]
+    },
+    {
+      "id": "dd-song-4",
+      "sortYear": 1022,
+      "categories": [
+        "politics",
+        "culture",
+        "science",
+        "society",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1022–1063 CE",
+        "en": "1022–1063 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋仁宗 趙禎",
+        "en": "Emperor Renzong of Song (Zhao Zhen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋仁宗",
+          "en": "Emperor Renzong of Song"
+        },
+        "wiki": {
+          "zh": "宋仁宗",
+          "en": "Emperor_Renzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「仁宗盛治」、慶曆新政、畢昇活字印刷與唐宋八大家雲集",
+          "en": "Renzong's Cultural Zenith, Movable Type & Golden Age of Literature"
+        },
+        "detail": {
+          "zh": "在位四十二年寬厚納諫，官辦「交子務」、畢昇發明泥活字印刷術，范仲淹推行慶曆新政，歐陽修、蘇軾、王安石、司馬光、包拯名臣輩出；對西夏戰後締結慶曆和議。",
+          "en": "Reigned 42 years over China's literary and technological summit—Bi Sheng's movable type, state paper money, and icons like Fan Zhongyan, Bao Zheng, and Su Shi."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "仁宗盛治",
+              "en": "Reign of Emperor Renzong"
+            },
+            "wiki": {
+              "zh": "宋仁宗",
+              "en": "Emperor_Renzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "慶曆新政",
+              "en": "Qingli Reforms"
+            },
+            "wiki": {
+              "zh": "慶曆新政",
+              "en": "Qingli_Reforms"
+            }
+          },
+          {
+            "label": {
+              "zh": "活字印刷術",
+              "en": "Movable type"
+            },
+            "wiki": {
+              "zh": "活字印刷術",
+              "en": "Movable_type"
+            }
+          },
+          {
+            "label": {
+              "zh": "唐宋八大家",
+              "en": "Eight Masters of the Tang and Song"
+            },
+            "wiki": {
+              "zh": "唐宋八大家",
+              "en": "Eight_Masters_of_the_Tang_and_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "范仲淹",
+              "en": "Fan Zhongyan"
+            },
+            "wiki": {
+              "zh": "范仲淹",
+              "en": "Fan_Zhongyan"
+            }
+          },
+          {
+            "label": {
+              "zh": "包青天開封府法治形象",
+              "en": "Bao Zheng"
+            },
+            "wiki": {
+              "zh": "包拯",
+              "en": "Bao_Zheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "武經總要火藥配方首次公開",
+              "en": "Wujing Zongyao"
+            },
+            "wiki": {
+              "zh": "武經總要",
+              "en": "Wujing_Zongyao"
+            }
+          },
+          {
+            "label": {
+              "zh": "畢昇膠泥活字印刷",
+              "en": "Bi Sheng"
+            },
+            "wiki": {
+              "zh": "畢昇",
+              "en": "Bi_Sheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐陽修",
+              "en": "Ouyang Xiu"
+            },
+            "wiki": {
+              "zh": "歐陽修",
+              "en": "Ouyang_Xiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "印刷",
+              "en": "printing"
+            },
+            "wiki": {
+              "zh": "印刷",
+              "en": "Printing"
+            }
+          },
+          {
+            "label": {
+              "zh": "十國春秋",
+              "en": "Spring and Autumn of the Ten States"
+            },
+            "wiki": {
+              "zh": "十国春秋",
+              "en": "Spring_and_Autumn_Annals_of_the_Ten_Kingdoms"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "基督教東西教會大分裂（1054 CE）",
+          "en": "East–West Schism of Christianity (1054 CE)"
+        },
+        "detail": {
+          "zh": "羅馬天主教與君士坦丁堡東正教正式決裂。",
+          "en": "Roman Catholicism and Eastern Orthodoxy formally split in 1054 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "東西教會大分裂",
+              "en": "East–West Schism"
+            },
+            "wiki": {
+              "zh": "東西教會大分裂",
+              "en": "East–West_Schism"
+            }
+          },
+          {
+            "label": {
+              "zh": "天主教會",
+              "en": "Catholic Church"
+            },
+            "wiki": {
+              "zh": "天主教會",
+              "en": "Catholic_Church"
+            }
+          },
+          {
+            "label": {
+              "zh": "東正教",
+              "en": "Eastern Orthodox Church"
+            },
+            "wiki": {
+              "zh": "東正教",
+              "en": "Eastern_Orthodox_Church"
+            }
+          },
+          {
+            "label": {
+              "zh": "格里高利教會改革前奏",
+              "en": "Gregorian Reform"
+            },
+            "wiki": {
+              "zh": "额我略改革",
+              "en": "Gregorian_Reform"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊本·海賽姆光學書",
+              "en": "Ibn al-Haytham"
+            },
+            "wiki": {
+              "zh": "伊本·海什木",
+              "en": "Ibn_al-Haytham"
+            }
+          },
+          {
+            "label": {
+              "zh": "宗主教",
+              "en": "patriarch"
+            },
+            "wiki": {
+              "zh": "宗主教",
+              "en": "Patriarch"
+            }
+          },
+          {
+            "label": {
+              "zh": "大公教會",
+              "en": "catholicity"
+            },
+            "wiki": {
+              "zh": "大公教會",
+              "en": "Catholicity"
+            }
+          },
+          {
+            "label": {
+              "zh": "君士坦丁堡普世牧首",
+              "en": "Ecumenical Patriarch of Constantinople"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡普世牧首",
+              "en": "Ecumenical_Patriarch_of_Constantinople"
+            }
+          },
+          {
+            "label": {
+              "zh": "東方基督教",
+              "en": "Eastern Christianity"
+            },
+            "wiki": {
+              "zh": "東方基督教",
+              "en": "Eastern_Christianity"
+            }
+          },
+          {
+            "label": {
+              "zh": "君士坦丁堡普世牧首區",
+              "en": "Ecumenical Patriarchate of Constantinople"
+            },
+            "wiki": {
+              "zh": "君士坦丁堡普世牧首区",
+              "en": "Ecumenical_Patriarchate_of_Constantinople"
+            }
+          },
+          {
+            "label": {
+              "zh": "安提阿牧首",
+              "en": "Patriarch of Antioch"
+            },
+            "wiki": {
+              "zh": "安提阿牧首",
+              "en": "Patriarch_of_Antioch"
+            }
+          },
+          {
+            "label": {
+              "zh": "使徒統緒",
+              "en": "apostolic succession"
+            },
+            "wiki": {
+              "zh": "使徒統緒",
+              "en": "Apostolic_succession"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宋神宗",
+            "en": "Emperor Shenzong of Song"
+          },
+          "wiki": {
+            "zh": "宋神宗",
+            "en": "Emperor_Shenzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙禎",
+            "en": "Emperor Renzong of Song"
+          },
+          "wiki": {
+            "zh": "宋仁宗",
+            "en": "Emperor_Renzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "狄青",
+            "en": "Di Qing"
+          },
+          "wiki": {
+            "zh": "狄青",
+            "en": "Di_Qing"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "包拯",
+            "en": "Bao Zheng"
+          },
+          "wiki": {
+            "zh": "包拯",
+            "en": "Bao_Zheng"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "歐陽修",
+            "en": "Ouyang Xiu"
+          },
+          "wiki": {
+            "zh": "歐陽修",
+            "en": "Ouyang_Xiu"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "蘇軾",
+            "en": "Su Shi"
+          },
+          "wiki": {
+            "zh": "蘇軾",
+            "en": "Su_Shi"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "伊本·海賽姆",
+            "en": "Ibn al-Haytham"
+          },
+          "wiki": {
+            "zh": "伊本·海什木",
+            "en": "Ibn_al-Haytham"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "畢昇",
+            "en": "Bi Sheng"
+          },
+          "wiki": {
+            "zh": "畢昇",
+            "en": "Bi_Sheng"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "范仲淹",
+            "en": "Fan Zhongyan"
+          },
+          "wiki": {
+            "zh": "范仲淹",
+            "en": "Fan_Zhongyan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "郭皇后",
+            "en": "Empress Guo"
+          },
+          "wiki": {
+            "zh": "郭皇后_(宋仁宗)",
+            "en": "Empress_Guo_(Renzong)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "仁宗駕崩時連敵國遼道宗亦痛哭「四十二年不識兵革矣」，為宋代聲望最高君主。",
+        "en": "Even Liao's emperor wept at Renzong's death for 42 years of peace."
+      },
+      "impact": {
+        "zh": "在位 42 年寬仁納諫締造「仁宗盛治」，范仲淹、歐陽修、蘇軾、司馬光與發明活字印刷的畢昇同出此朝，將中華古典文化與科技推上高峰。",
+        "en": "His 42-year 'Renzong Golden Age' fostered Fan Zhongyan, Su Shi, Ouyang Xiu, and Bi Sheng's movable-type printing—a pinnacle of Chinese humanities and technology."
+      },
+      "primaryQuote": {
+        "zh": "「先天下之憂而憂，後天下之樂而樂。」（范仲淹慶曆新政名言）",
+        "en": "\"Be the first to worry about the world's troubles, and the last to enjoy its pleasures.\"",
+        "source": {
+          "zh": "范仲淹《岳陽樓記》（慶曆六年）",
+          "en": "Fan Zhongyan, Memorial to Yueyang Tower (1046 CE)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "君士坦丁堡普世牧首區",
+            "en": "Ecumenical Patriarchate of Constantinople"
+          },
+          "wiki": {
+            "zh": "君士坦丁堡普世牧首区",
+            "en": "Ecumenical_Patriarchate_of_Constantinople"
+          },
+          "lat": 41.0292,
+          "lng": 28.9517
+        }
+      ],
+      "relatedIds": [
+        "p5-10",
+        "p5-1",
+        "p5-16"
+      ]
+    },
+    {
+      "id": "dd-song-5",
+      "sortYear": 1063,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1063–1067 CE",
+        "en": "1063–1067 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋英宗 趙曙",
+        "en": "Emperor Yingzong of Song (Zhao Shu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋英宗",
+          "en": "Emperor Yingzong of Song"
+        },
+        "wiki": {
+          "zh": "宋英宗",
+          "en": "Emperor_Yingzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "濮議禮制之爭與命司馬光編撰《資治通鑑》",
+          "en": "Grand Commission of the Zizhi Tongjian"
+        },
+        "detail": {
+          "zh": "仁宗養子即位，在位僅四年多且體弱多病，朝堂爆發「濮議」禮法爭論；下詔命司馬光設立書局編纂編年體巨著《資治通鑑》。",
+          "en": "Reigned four years amid ritual debates over his birth father; commissioned Sima Guang to compile the monumental Zizhi Tongjian."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "濮議",
+              "en": "Pu Controversy"
+            },
+            "wiki": {
+              "zh": "濮議",
+              "en": "Emperor_Yingzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "資治通鑑",
+              "en": "Zizhi Tongjian"
+            },
+            "wiki": {
+              "zh": "資治通鑑",
+              "en": "Zizhi_Tongjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "北宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "北宋",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋英宗",
+              "en": "Emperor Yingzong of Song"
+            },
+            "wiki": {
+              "zh": "宋英宗",
+              "en": "Emperor_Yingzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝",
+              "en": "Northern Song"
+            },
+            "wiki": {
+              "zh": "宋朝",
+              "en": "Northern_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "理學",
+              "en": "Neo-Confucianism"
+            },
+            "wiki": {
+              "zh": "宋明理學",
+              "en": "Neo-Confucianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "周敦頤",
+              "en": "Zhou Dunyi"
+            },
+            "wiki": {
+              "zh": "周敦頤",
+              "en": "Zhou_Dunyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "資治通鑑綱目",
+              "en": "Zizhi Tongjian Gangmu"
+            },
+            "wiki": {
+              "zh": "資治通鑑綱目",
+              "en": "Zizhi_Tongjian_Gangmu"
+            }
+          },
+          {
+            "label": {
+              "zh": "續資治通鑑",
+              "en": "Xu Zizhi Tongjian"
+            },
+            "wiki": {
+              "zh": "續資治通鑑",
+              "en": "Xu_Zizhi_Tongjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "續資治通鑑長編",
+              "en": "Xu Zizhi Tongjian Changbian"
+            },
+            "wiki": {
+              "zh": "續資治通鑑長編",
+              "en": "Xu_Zizhi_Tongjian_Changbian"
+            }
+          },
+          {
+            "label": {
+              "zh": "欽定越史通鑑綱目",
+              "en": "Khâm định Việt sử Thông giám cương mục"
+            },
+            "wiki": {
+              "zh": "欽定越史通鑑綱目",
+              "en": "Khâm_định_Việt_sử_Thông_giám_cương_mục"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋滅北漢之戰",
+              "en": "Conquest of Northern Han by Song"
+            },
+            "wiki": {
+              "zh": "宋灭北汉之战",
+              "en": "Song_conquest_of_Northern_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "高梁河之戰",
+              "en": "Battle of Gaoliang River"
+            },
+            "wiki": {
+              "zh": "高梁河之战",
+              "en": "Battle_of_Gaoliang_River"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "諾曼征服英格蘭（黑斯廷斯戰役，1066 CE）",
+          "en": "Norman Conquest of England (1066 CE)"
+        },
+        "detail": {
+          "zh": "諾曼第公爵征服者威廉入主英格蘭，徹底重塑英國語言與封建制度。",
+          "en": "William the Conqueror won the Battle of Hastings in 1066 CE, reshaping England."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "諾曼征服",
+              "en": "Norman Conquest"
+            },
+            "wiki": {
+              "zh": "诺曼征服英格兰",
+              "en": "Norman_Conquest"
+            }
+          },
+          {
+            "label": {
+              "zh": "黑斯廷斯戰役",
+              "en": "Battle of Hastings"
+            },
+            "wiki": {
+              "zh": "黑斯廷斯戰役",
+              "en": "Battle_of_Hastings"
+            }
+          },
+          {
+            "label": {
+              "zh": "貝葉掛毯",
+              "en": "Bayeux Tapestry"
+            },
+            "wiki": {
+              "zh": "貝葉掛毯",
+              "en": "Bayeux_Tapestry"
+            }
+          },
+          {
+            "label": {
+              "zh": "末日審判書土地普查前奏",
+              "en": "Domesday Book"
+            },
+            "wiki": {
+              "zh": "末日审判书",
+              "en": "Domesday_Book"
+            }
+          },
+          {
+            "label": {
+              "zh": "倫敦塔興建",
+              "en": "Tower of London"
+            },
+            "wiki": {
+              "zh": "倫敦塔",
+              "en": "Tower_of_London"
+            }
+          },
+          {
+            "label": {
+              "zh": "白塔",
+              "en": "White Tower"
+            },
+            "wiki": {
+              "zh": "白塔_(倫敦塔)",
+              "en": "White_Tower_(Tower_of_London)"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次男爵戰爭",
+              "en": "First Barons' War"
+            },
+            "wiki": {
+              "zh": "第一次男爵战争",
+              "en": "First_Barons'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "倫敦塔橋",
+              "en": "Tower Bridge"
+            },
+            "wiki": {
+              "zh": "倫敦塔橋",
+              "en": "Tower_Bridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "溫莎城堡",
+              "en": "Windsor Castle"
+            },
+            "wiki": {
+              "zh": "溫莎城堡",
+              "en": "Windsor_Castle"
+            }
+          },
+          {
+            "label": {
+              "zh": "諾曼第王朝",
+              "en": "House of Normandy"
+            },
+            "wiki": {
+              "zh": "诺曼底王朝",
+              "en": "House_of_Normandy"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亨利一世",
+            "en": "Henry I of England"
+          },
+          "wiki": {
+            "zh": "亨利一世_(英格兰)",
+            "en": "Henry_I_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "哈羅德·戈德溫森",
+            "en": "Harold Godwinson"
+          },
+          "wiki": {
+            "zh": "哈罗德·戈德温森",
+            "en": "Harold_Godwinson"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "哈羅德二世",
+            "en": "Harold Godwinson"
+          },
+          "wiki": {
+            "zh": "哈罗德·戈德温森",
+            "en": "Harold_Godwinson"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "富弼",
+            "en": "Fu Bi"
+          },
+          "wiki": {
+            "zh": "富弼",
+            "en": "Fu_Bi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "征服者威廉",
+            "en": "William the Conqueror"
+          },
+          "wiki": {
+            "zh": "征服者威廉",
+            "en": "William_the_Conqueror"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瑪蒂爾達皇后",
+            "en": "Empress Matilda"
+          },
+          "wiki": {
+            "zh": "玛蒂尔达皇后",
+            "en": "Empress_Matilda"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙曙",
+            "en": "Emperor Yingzong of Song"
+          },
+          "wiki": {
+            "zh": "趙曙",
+            "en": "Emperor_Yingzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "韓琦",
+            "en": "Han Qi"
+          },
+          "wiki": {
+            "zh": "韓琦",
+            "en": "Han_Qi_(Song_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬光",
+            "en": "Sima Guang"
+          },
+          "wiki": {
+            "zh": "司馬光",
+            "en": "Sima_Guang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "顯貴者埃德加",
+            "en": "Edgar Ætheling"
+          },
+          "wiki": {
+            "zh": "显贵者埃德加",
+            "en": "Edgar_Ætheling"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "英宗早逝後，雄心勃勃的青年宋神宗繼位並引爆熙寧變法。",
+        "en": "His early death brought the ambitious young Emperor Shenzong to the throne."
+      },
+      "impact": {
+        "zh": "命司馬光開設書局編撰《資治通鑑》，並因「濮議」之爭展現北宋朝廷台諫與皇權公開辯論的制度張力。",
+        "en": "Commissioned Sima Guang to compile the monumental Zizhi Tongjian while navigating intense constitutional debate over imperial ritual."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "高梁河之戰",
+            "en": "Battle of Gaoliang River"
+          },
+          "wiki": {
+            "zh": "高梁河之战",
+            "en": "Battle_of_Gaoliang_River"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "白塔",
+            "en": "White Tower"
+          },
+          "wiki": {
+            "zh": "白塔_(倫敦塔)",
+            "en": "White_Tower_(Tower_of_London)"
+          },
+          "lat": 51.5081,
+          "lng": -0.076
+        }
+      ],
+      "relatedIds": [
+        "dd-lxj-11",
+        "p5-10",
+        "p5-5"
+      ]
+    },
+    {
+      "id": "dd-song-6",
+      "sortYear": 1067,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "culture",
+        "science",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1067–1085 CE",
+        "en": "1067–1085 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋神宗 趙頊",
+        "en": "Emperor Shenzong of Song (Zhao Xu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋神宗",
+          "en": "Emperor Shenzong of Song"
+        },
+        "wiki": {
+          "zh": "宋神宗",
+          "en": "Emperor_Shenzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "王安石變法（熙寧新法）、元豐改制與《資治通鑑》成書",
+          "en": "Wang Anshi's New Policies & Completion of Zizhi Tongjian"
+        },
+        "detail": {
+          "zh": "銳意扭轉積貧積弱，全力支持王安石推行青苗法、募役法、保甲法等新法，引發新舊黨爭；同期沈括著《夢溪筆談》、司馬光成《資治通鑑》，並進行元豐官制改革。",
+          "en": "Backed Wang Anshi's sweeping economic and military New Policies to overcome fiscal strain; Shen Kuo wrote Dream Pool Essays and Sima Guang finished Zizhi Tongjian."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "王安石變法",
+              "en": "New Policies (Song dynasty)"
+            },
+            "wiki": {
+              "zh": "王安石變法",
+              "en": "New_Policies_(Song_dynasty)"
+            }
+          },
+          {
+            "label": {
+              "zh": "元豐改制",
+              "en": "Yuanfeng Reforms"
+            },
+            "wiki": {
+              "zh": "元豐改制",
+              "en": "Emperor_Shenzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "夢溪筆談",
+              "en": "Dream Pool Essays"
+            },
+            "wiki": {
+              "zh": "夢溪筆談",
+              "en": "Dream_Pool_Essays"
+            }
+          },
+          {
+            "label": {
+              "zh": "資治通鑑",
+              "en": "Zizhi Tongjian"
+            },
+            "wiki": {
+              "zh": "資治通鑑",
+              "en": "Zizhi_Tongjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋神宗",
+              "en": "Emperor Shenzong of Song"
+            },
+            "wiki": {
+              "zh": "宋神宗",
+              "en": "Emperor_Shenzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇軾赤壁賦與宋詞豪放派",
+              "en": "Su Shi"
+            },
+            "wiki": {
+              "zh": "蘇軾",
+              "en": "Su_Shi"
+            }
+          },
+          {
+            "label": {
+              "zh": "青苗法",
+              "en": "Wang Anshi"
+            },
+            "wiki": {
+              "zh": "青苗法",
+              "en": "Wang_Anshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "資治通鑑綱目",
+              "en": "Zizhi Tongjian Gangmu"
+            },
+            "wiki": {
+              "zh": "資治通鑑綱目",
+              "en": "Zizhi_Tongjian_Gangmu"
+            }
+          },
+          {
+            "label": {
+              "zh": "續資治通鑑",
+              "en": "Xu Zizhi Tongjian"
+            },
+            "wiki": {
+              "zh": "續資治通鑑",
+              "en": "Xu_Zizhi_Tongjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "續資治通鑑長編",
+              "en": "Xu Zizhi Tongjian Changbian"
+            },
+            "wiki": {
+              "zh": "續資治通鑑長編",
+              "en": "Xu_Zizhi_Tongjian_Changbian"
+            }
+          },
+          {
+            "label": {
+              "zh": "欽定越史通鑑綱目",
+              "en": "Khâm định Việt sử Thông giám cương mục"
+            },
+            "wiki": {
+              "zh": "欽定越史通鑑綱目",
+              "en": "Khâm_định_Việt_sử_Thông_giám_cương_mục"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／歐洲",
+          "en": "Middle East / Europe"
+        },
+        "title": {
+          "zh": "曼齊刻爾特戰役（1071 CE）塞爾柱大破拜占庭",
+          "en": "Battle of Manzikert (1071 CE)"
+        },
+        "detail": {
+          "zh": "塞爾柱突厥控制安納托利亞，間接催生十餘年後的十字軍東征。",
+          "en": "Seljuk Turks defeated Byzantium at Manzikert, paving the way for the Crusades."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "曼齊刻爾特戰役",
+              "en": "Battle of Manzikert"
+            },
+            "wiki": {
+              "zh": "曼齐刻尔特战役",
+              "en": "Battle_of_Manzikert"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞爾柱帝國",
+              "en": "Seljuk Empire"
+            },
+            "wiki": {
+              "zh": "塞尔柱帝国",
+              "en": "Seljuk_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "敘任權鬥爭",
+              "en": "Investiture Controversy"
+            },
+            "wiki": {
+              "zh": "敘任權鬥爭",
+              "en": "Investiture_Controversy"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐瑪爾·海亞姆波斯代數與曆法",
+              "en": "Omar Khayyam"
+            },
+            "wiki": {
+              "zh": "奥马尔·海亚姆",
+              "en": "Omar_Khayyam"
+            }
+          },
+          {
+            "label": {
+              "zh": "末日審判書",
+              "en": "Domesday Book"
+            },
+            "wiki": {
+              "zh": "末日审判书",
+              "en": "Domesday_Book"
+            }
+          },
+          {
+            "label": {
+              "zh": "沃爾姆斯宗教協定",
+              "en": "Concordat of Worms"
+            },
+            "wiki": {
+              "zh": "沃尔姆斯宗教协定",
+              "en": "Concordat_of_Worms"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇特里會議",
+              "en": "Council of Sutri"
+            },
+            "wiki": {
+              "zh": "苏特里会议",
+              "en": "Council_of_Sutri"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡諾莎之行",
+              "en": "Road to Canossa"
+            },
+            "wiki": {
+              "zh": "卡诺莎之行",
+              "en": "Road_to_Canossa"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy Roman Empire"
+            },
+            "wiki": {
+              "zh": "神聖羅馬帝國",
+              "en": "Holy_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "教宗國",
+              "en": "Papal States"
+            },
+            "wiki": {
+              "zh": "教宗國",
+              "en": "Papal_States"
+            }
+          },
+          {
+            "label": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy Roman Emperor"
+            },
+            "wiki": {
+              "zh": "神聖羅馬皇帝",
+              "en": "Holy_Roman_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "意大利王國",
+              "en": "Kingdom of Italy"
+            },
+            "wiki": {
+              "zh": "意大利王國_(神聖羅馬帝國)",
+              "en": "Kingdom_of_Italy_(Holy_Roman_Empire)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亨利五世",
+            "en": "Henry V"
+          },
+          "wiki": {
+            "zh": "亨利五世_(神聖羅馬帝國)",
+            "en": "Henry_V,_Holy_Roman_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "亨利四世",
+            "en": "Henry IV"
+          },
+          "wiki": {
+            "zh": "亨利四世_(神聖羅馬帝國)",
+            "en": "Henry_IV,_Holy_Roman_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "巴斯加二世",
+            "en": "Paschal II"
+          },
+          "wiki": {
+            "zh": "巴斯加二世",
+            "en": "Pope_Paschal_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙頊",
+            "en": "Emperor Shenzong of Song"
+          },
+          "wiki": {
+            "zh": "宋神宗",
+            "en": "Emperor_Shenzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "額我略七世",
+            "en": "Gregory VII"
+          },
+          "wiki": {
+            "zh": "額我略七世",
+            "en": "Pope_Gregory_VII"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿爾普·阿爾斯蘭",
+            "en": "Alp Arslan"
+          },
+          "wiki": {
+            "zh": "阿爾普·阿爾斯蘭",
+            "en": "Alp_Arslan"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "蘇軾",
+            "en": "Su Shi"
+          },
+          "wiki": {
+            "zh": "蘇軾",
+            "en": "Su_Shi"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "歐瑪爾·海亞姆",
+            "en": "Omar Khayyam"
+          },
+          "wiki": {
+            "zh": "奥马尔·海亚姆",
+            "en": "Omar_Khayyam"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "沈括",
+            "en": "Shen Kuo"
+          },
+          "wiki": {
+            "zh": "沈括",
+            "en": "Shen_Kuo"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "司馬光",
+            "en": "Sima Guang"
+          },
+          "wiki": {
+            "zh": "司馬光",
+            "en": "Sima_Guang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王安石",
+            "en": "Wang Anshi"
+          },
+          "wiki": {
+            "zh": "王安石",
+            "en": "Wang_Anshi"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "永樂城之戰敗於西夏重挫神宗壯志，年僅三十八歲抑鬱病逝。",
+        "en": "A bitter defeat by Western Xia at Yongle broke Shenzong's health at age 38."
+      },
+      "impact": {
+        "zh": "力挺王安石推行熙寧變法（青苗法、募役法、保甲法等）試圖化解「三冗」積弊，雖在短期充實國庫卻引爆長達數十年的新舊黨爭。",
+        "en": "Backed Wang Anshi's sweeping New Policies to solve fiscal and military deficits—boosting revenue but sparking decades of bitter factional polarization."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "意大利王國",
+            "en": "Kingdom of Italy"
+          },
+          "wiki": {
+            "zh": "意大利王國_(神聖羅馬帝國)",
+            "en": "Kingdom_of_Italy_(Holy_Roman_Empire)"
+          },
+          "lat": 44.0,
+          "lng": 11.0
+        }
+      ],
+      "relatedIds": [
+        "p5-40",
+        "p5-2",
+        "p5-5"
+      ]
+    },
+    {
+      "id": "dd-song-7",
+      "sortYear": 1085,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1085–1100 CE",
+        "en": "1085–1100 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋哲宗 趙煦",
+        "en": "Emperor Zhezong of Song (Zhao Xu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋哲宗",
+          "en": "Emperor Zhezong of Song"
+        },
+        "wiki": {
+          "zh": "宋哲宗",
+          "en": "Emperor_Zhezong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "元祐更化與紹聖紹述、黨爭白熱化與大勝西夏",
+          "en": "Oscillating Reform Politics & Victories Over Western Xia"
+        },
+        "detail": {
+          "zh": "年幼時祖母高太后啟用司馬光全面廢除新法（元祐更化）；親政後反彈推行「紹聖紹述」打擊舊黨，卻在西北對西夏屢獲大勝收復河湟，惜二十四歲早逝。",
+          "en": "Under Empress Dowager Gao, Sima Guang reversed Wang Anshi's reforms; upon ruling personally, Zhezong restored them and beat back Western Xia before dying at 24."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "元祐更化",
+              "en": "Yuanyou Restoration"
+            },
+            "wiki": {
+              "zh": "元祐更化",
+              "en": "Emperor_Zhezong"
+            }
+          },
+          {
+            "label": {
+              "zh": "新舊黨爭",
+              "en": "New Policies factionalism"
+            },
+            "wiki": {
+              "zh": "新舊黨爭",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋夏戰爭",
+              "en": "Song–Xia wars"
+            },
+            "wiki": {
+              "zh": "宋夏戰爭",
+              "en": "Song–Xia_wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇頌水運儀象台世界最早天文鐘",
+              "en": "Su Song"
+            },
+            "wiki": {
+              "zh": "蘇頌",
+              "en": "Su_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋哲宗",
+              "en": "Emperor Zhezong of Song"
+            },
+            "wiki": {
+              "zh": "宋哲宗",
+              "en": "Emperor_Zhezong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "李清照誕生時代",
+              "en": "Li Qingzhao"
+            },
+            "wiki": {
+              "zh": "李清照",
+              "en": "Li_Qingzhao"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃庭堅",
+              "en": "Huang Tingjian"
+            },
+            "wiki": {
+              "zh": "黃庭堅",
+              "en": "Huang_Tingjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "米芾",
+              "en": "Mi Fu"
+            },
+            "wiki": {
+              "zh": "米芾",
+              "en": "Mi_Fu"
+            }
+          },
+          {
+            "label": {
+              "zh": "營造法式",
+              "en": "Yingzao Fashi"
+            },
+            "wiki": {
+              "zh": "營造法式",
+              "en": "Yingzao_Fashi"
+            }
+          },
+          {
+            "label": {
+              "zh": "西夏",
+              "en": "Western Xia"
+            },
+            "wiki": {
+              "zh": "西夏",
+              "en": "Western_Xia"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／歐洲",
+          "en": "Middle East / Europe"
+        },
+        "title": {
+          "zh": "第一次十字軍東征攻克耶路撒冷（1099 CE）、牛津大學萌芽",
+          "en": "First Crusade Captures Jerusalem (1099 CE)"
+        },
+        "detail": {
+          "zh": "歐洲十字軍東征建立耶路撒冷王國；英格蘭牛津開始出現學者講學。",
+          "en": "The First Crusade seized Jerusalem in 1099 CE as teaching began at Oxford."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第一次十字軍東征",
+              "en": "First Crusade"
+            },
+            "wiki": {
+              "zh": "第一次十字軍東征",
+              "en": "First_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "耶路撒冷王國",
+              "en": "Kingdom of Jerusalem"
+            },
+            "wiki": {
+              "zh": "耶路撒冷王國",
+              "en": "Kingdom_of_Jerusalem"
+            }
+          },
+          {
+            "label": {
+              "zh": "牛津大學",
+              "en": "University of Oxford"
+            },
+            "wiki": {
+              "zh": "牛津大學",
+              "en": "University_of_Oxford"
+            }
+          },
+          {
+            "label": {
+              "zh": "教宗克萊蒙會議號召十字軍",
+              "en": "Council of Clermont"
+            },
+            "wiki": {
+              "zh": "克莱芒会议",
+              "en": "Council_of_Clermont"
+            }
+          },
+          {
+            "label": {
+              "zh": "十字軍東征",
+              "en": "Crusades"
+            },
+            "wiki": {
+              "zh": "十字軍東征",
+              "en": "Crusades"
+            }
+          },
+          {
+            "label": {
+              "zh": "第四次十字軍東征",
+              "en": "Fourth Crusade"
+            },
+            "wiki": {
+              "zh": "第四次十字軍東征",
+              "en": "Fourth_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次十字軍東征",
+              "en": "Second Crusade"
+            },
+            "wiki": {
+              "zh": "第二次十字軍東征",
+              "en": "Second_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三次十字軍東征",
+              "en": "Third Crusade"
+            },
+            "wiki": {
+              "zh": "第三次十字軍東征",
+              "en": "Third_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿斯卡隆戰役",
+              "en": "Battle of Ascalon"
+            },
+            "wiki": {
+              "zh": "阿斯卡隆戰役",
+              "en": "Battle_of_Ascalon"
+            }
+          },
+          {
+            "label": {
+              "zh": "諸爵十字軍",
+              "en": "Barons' Crusade"
+            },
+            "wiki": {
+              "zh": "諸爵十字軍",
+              "en": "Barons'_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "第五次十字軍東征",
+              "en": "Fifth Crusade"
+            },
+            "wiki": {
+              "zh": "第五次十字軍東征",
+              "en": "Fifth_Crusade"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宋神宗",
+            "en": "Emperor Shenzong of Song"
+          },
+          "wiki": {
+            "zh": "宋神宗",
+            "en": "Emperor_Shenzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "布永的戈弗雷",
+            "en": "Godfrey of Bouillon"
+          },
+          "wiki": {
+            "zh": "布永的戈弗雷",
+            "en": "Godfrey_of_Bouillon"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "提爾的威廉",
+            "en": "William of Tyre"
+          },
+          "wiki": {
+            "zh": "提尔的威廉",
+            "en": "William_of_Tyre"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "章惇",
+            "en": "Zhang Dun"
+          },
+          "wiki": {
+            "zh": "章惇",
+            "en": "Zhang_Dun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙煦",
+            "en": "Emperor Zhezong"
+          },
+          "wiki": {
+            "zh": "趙煦",
+            "en": "Emperor_Zhezong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鮑德溫二世",
+            "en": "Baldwin II of Jerusalem"
+          },
+          "wiki": {
+            "zh": "鮑德溫二世_(耶路撒冷)",
+            "en": "Baldwin_II_of_Jerusalem"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "教宗烏爾巴諾二世",
+            "en": "Pope Urban II"
+          },
+          "wiki": {
+            "zh": "教宗烏爾巴諾二世",
+            "en": "Pope_Urban_II"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "蘇頌",
+            "en": "Su Song"
+          },
+          "wiki": {
+            "zh": "蘇頌",
+            "en": "Su_Song"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "司馬光",
+            "en": "Sima Guang"
+          },
+          "wiki": {
+            "zh": "司馬光",
+            "en": "Sima_Guang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "夏毅宗",
+            "en": "Emperor Yizong of Western Xia"
+          },
+          "wiki": {
+            "zh": "夏毅宗",
+            "en": "Emperor_Yizong_of_Western_Xia"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "蘇軾、黃庭堅等元祐名士屢遭貶謫嶺南海南，卻將中原文化遠播南疆。",
+        "en": "Banished statesmen like Su Shi spread literati culture to Guangdong and Hainan."
+      },
+      "impact": {
+        "zh": "親政後重啟新法並在西北大破西夏收復失地，但新舊黨爭全面意識形態化嚴重消耗北宋政治互信。",
+        "en": "Revived reform policies and won major victories against Western Xia, though partisan vendettas deeply eroded court cohesion."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "西夏",
+            "en": "Western Xia"
+          },
+          "wiki": {
+            "zh": "西夏",
+            "en": "Western_Xia"
+          },
+          "lat": 38.4181,
+          "lng": 106.2241
+        },
+        {
+          "name": {
+            "zh": "阿斯卡隆戰役",
+            "en": "Battle of Ascalon"
+          },
+          "wiki": {
+            "zh": "阿斯卡隆戰役",
+            "en": "Battle_of_Ascalon"
+          },
+          "lat": 31.6706,
+          "lng": 34.5581
+        }
+      ],
+      "relatedIds": [
+        "dd-lxj-13",
+        "p5-12",
+        "p5-10"
+      ]
+    },
+    {
+      "id": "dd-song-8",
+      "sortYear": 1100,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1100–1126 CE",
+        "en": "1100–1126 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋徽宗 趙佶",
+        "en": "Emperor Huizong of Song (Zhao Ji)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋徽宗",
+          "en": "Emperor Huizong of Song"
+        },
+        "wiki": {
+          "zh": "宋徽宗",
+          "en": "Emperor_Huizong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "瘦金體書畫絕藝、蔡京童貫亂政、海上之盟與靖康前夜",
+          "en": "Artistic Genius, Corrupt Ministers & Disastrous Alliance with Jin"
+        },
+        "detail": {
+          "zh": "創「瘦金體」與工筆花鳥畫、主持畫院（《清明上河圖》《千里江山圖》問世），藝術造詣無雙；政治卻寵信蔡京童貫大徵花石綱激起方臘起義，聯金滅遼反引金兵南下，倉皇禪位。",
+          "en": "Supreme calligrapher, painter, and arts patron whose corrupt court and ill-fated alliance with Jurchen Jin against Liao invited the catastrophic 1126–1127 invasion."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "瘦金體",
+              "en": "Slender Gold calligraphy"
+            },
+            "wiki": {
+              "zh": "宋徽宗",
+              "en": "Emperor_Huizong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "清明上河圖",
+              "en": "Along the River During the Qingming Festival"
+            },
+            "wiki": {
+              "zh": "清明上河圖",
+              "en": "Along_the_River_During_the_Qingming_Festival"
+            }
+          },
+          {
+            "label": {
+              "zh": "海上之盟",
+              "en": "Alliance Conducted at Sea"
+            },
+            "wiki": {
+              "zh": "海上之盟",
+              "en": "Alliance_Conducted_at_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "花石綱",
+              "en": "Huashigang"
+            },
+            "wiki": {
+              "zh": "花石綱",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "汝官哥定鈞五大名窯",
+              "en": "Five Great Kilns"
+            },
+            "wiki": {
+              "zh": "中国五大名窑",
+              "en": "Five_Great_Kilns"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋徽宗宣和畫院與瑞鶴圖",
+              "en": "Emperor Huizong of Song"
+            },
+            "wiki": {
+              "zh": "宋徽宗",
+              "en": "Emperor_Huizong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "李誡營造法式建築官書",
+              "en": "Yingzao Fashi"
+            },
+            "wiki": {
+              "zh": "營造法式",
+              "en": "Yingzao_Fashi"
+            }
+          },
+          {
+            "label": {
+              "zh": "王希孟",
+              "en": "A Thousand Li of Rivers and Mountains"
+            },
+            "wiki": {
+              "zh": "王希孟",
+              "en": "Wang_Ximeng"
+            }
+          },
+          {
+            "label": {
+              "zh": "汝窯",
+              "en": "Ru ware"
+            },
+            "wiki": {
+              "zh": "汝窯",
+              "en": "Ru_ware"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝文化",
+              "en": "culture of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝文化",
+              "en": "Culture_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "五牛圖",
+              "en": "Five Oxen"
+            },
+            "wiki": {
+              "zh": "五牛圖",
+              "en": "Five_Oxen"
+            }
+          },
+          {
+            "label": {
+              "zh": "富春山居圖",
+              "en": "Dwelling in the Fuchun Mountains"
+            },
+            "wiki": {
+              "zh": "富春山居图",
+              "en": "Dwelling_in_the_Fuchun_Mountains"
+            }
+          },
+          {
+            "label": {
+              "zh": "秋庭戲嬰圖",
+              "en": "Children Playing in an Autumn Garden"
+            },
+            "wiki": {
+              "zh": "秋庭戲嬰圖",
+              "en": "Children_Playing_in_an_Autumn_Garden"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國畫",
+              "en": "Chinese painting"
+            },
+            "wiki": {
+              "zh": "中國畫",
+              "en": "Chinese_painting"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "東南亞",
+          "en": "Southeast Asia"
+        },
+        "title": {
+          "zh": "柬埔寨高棉帝國興建吳哥窟（約 1113–1150 CE）",
+          "en": "Construction of Angkor Wat in Cambodia"
+        },
+        "detail": {
+          "zh": "蘇利耶跋摩二世於吳哥建造宏偉石造神廟吳哥窟。",
+          "en": "King Suryavarman II built Angkor Wat in the Khmer Empire."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "吳哥窟",
+              "en": "Angkor Wat"
+            },
+            "wiki": {
+              "zh": "吳哥窟",
+              "en": "Angkor_Wat"
+            }
+          },
+          {
+            "label": {
+              "zh": "高棉帝國",
+              "en": "Khmer Empire"
+            },
+            "wiki": {
+              "zh": "高棉帝國",
+              "en": "Khmer_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "沃爾姆斯宗教協定",
+              "en": "Concordat of Worms"
+            },
+            "wiki": {
+              "zh": "沃尔姆斯宗教协定",
+              "en": "Concordat_of_Worms"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙托萊多翻譯學派興起",
+              "en": "Toledo School of Translators"
+            },
+            "wiki": {
+              "zh": "托莱多翻译院",
+              "en": "Toledo_School_of_Translators"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴肯寺",
+              "en": "Phnom Bakheng"
+            },
+            "wiki": {
+              "zh": "巴肯寺",
+              "en": "Phnom_Bakheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴戎寺",
+              "en": "Bayon"
+            },
+            "wiki": {
+              "zh": "巴戎寺",
+              "en": "Bayon"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴孔寺",
+              "en": "Bakong"
+            },
+            "wiki": {
+              "zh": "巴孔寺",
+              "en": "Bakong"
+            }
+          },
+          {
+            "label": {
+              "zh": "女王宮",
+              "en": "Banteay Srei"
+            },
+            "wiki": {
+              "zh": "女王宫",
+              "en": "Banteay_Srei"
+            }
+          },
+          {
+            "label": {
+              "zh": "吳哥古蹟",
+              "en": "Angkor"
+            },
+            "wiki": {
+              "zh": "吴哥古迹",
+              "en": "Angkor"
+            }
+          },
+          {
+            "label": {
+              "zh": "塔布蘢寺",
+              "en": "Ta Prohm"
+            },
+            "wiki": {
+              "zh": "塔布茏寺",
+              "en": "Ta_Prohm"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖劍寺",
+              "en": "Preah Khan"
+            },
+            "wiki": {
+              "zh": "圣剑寺",
+              "en": "Preah_Khan"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "蘇耶跋摩二世",
+            "en": "Suryavarman II"
+          },
+          "wiki": {
+            "zh": "蘇耶跋摩二世",
+            "en": "Suryavarman_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙佶",
+            "en": "Emperor Huizong of Song"
+          },
+          "wiki": {
+            "zh": "趙佶",
+            "en": "Emperor_Huizong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張擇端",
+            "en": "Zhang Zeduan"
+          },
+          "wiki": {
+            "zh": "張擇端",
+            "en": "Zhang_Zeduan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "李誡",
+            "en": "Li Jie (architect)"
+          },
+          "wiki": {
+            "zh": "李誡_(唐朝)",
+            "en": "Li_Jie_(Song_dynasty)"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王希孟",
+            "en": "Wang Ximeng"
+          },
+          "wiki": {
+            "zh": "王希孟",
+            "en": "Wang_Ximeng"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "蔡京",
+            "en": "Cai Jing"
+          },
+          "wiki": {
+            "zh": "蔡京",
+            "en": "Cai_Jing"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "1127 CE 靖康之變與欽宗同被金軍擄往東北五國城，悲慘客死異鄉。",
+        "en": "Captured with his son Qinzong in 1127, Huizong died in Manchurian captivity in 1135."
+      },
+      "impact": {
+        "zh": "以瘦金體書法與宣和畫院締造宋代美學巔峰，卻因寵信蔡京童貫、「花石綱」民怨與誤判聯金滅遼而將北宋推向靖康絕境。",
+        "en": "Elevated calligraphy and court painting to unmatched refinement, yet corrupt ministers and a disastrous alliance with Jin brought Northern Song to ruin."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "巴肯寺",
+            "en": "Phnom Bakheng"
+          },
+          "wiki": {
+            "zh": "巴肯寺",
+            "en": "Phnom_Bakheng"
+          },
+          "lat": 13.4238,
+          "lng": 103.856
+        },
+        {
+          "name": {
+            "zh": "巴戎寺",
+            "en": "Bayon"
+          },
+          "wiki": {
+            "zh": "巴戎寺",
+            "en": "Bayon"
+          },
+          "lat": 13.4413,
+          "lng": 103.8587
+        }
+      ],
+      "relatedIds": [
+        "p5-39",
+        "p5-22",
+        "p5-36"
+      ]
+    },
+    {
+      "id": "dd-song-9",
+      "sortYear": 1126,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1126–1127 CE",
+        "en": "1126–1127 CE"
+      },
+      "dynasty": {
+        "zh": "北宋・宋欽宗 趙桓",
+        "en": "Emperor Qinzong of Song (Zhao Huan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋欽宗",
+          "en": "Emperor Qinzong of Song"
+        },
+        "wiki": {
+          "zh": "宋欽宗",
+          "en": "Emperor_Qinzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "靖康之變（1127 CE）、開封陷落與北宋覆亡",
+          "en": "Jingkang Incident (1127 CE) & Fall of Northern Song"
+        },
+        "detail": {
+          "zh": "金軍圍攻開封臨危受禪，卻在主戰李綱與主和派間優柔寡斷；1127 CE 開封城破，徽欽二帝與三千皇室宗親盡遭金軍北俘，史稱「靖康之變」，北宋亡。",
+          "en": "Wavered between resistance and appeasement as Jurchen armies besieged Kaifeng; captured with Huizong in the 1127 CE Jingkang Incident, ending Northern Song."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "靖康之變",
+              "en": "Jingkang incident"
+            },
+            "wiki": {
+              "zh": "靖康之變",
+              "en": "Jingkang_incident"
+            }
+          },
+          {
+            "label": {
+              "zh": "北宋滅亡",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝",
+              "en": "Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宗澤大呼過河抗金",
+              "en": "Zong Ze"
+            },
+            "wiki": {
+              "zh": "宗澤",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "李清照",
+              "en": "Li Qingzhao"
+            },
+            "wiki": {
+              "zh": "李清照",
+              "en": "Li_Qingzhao"
+            }
+          },
+          {
+            "label": {
+              "zh": "東京夢華錄",
+              "en": "Dongjing Meng Hua Lu"
+            },
+            "wiki": {
+              "zh": "东京梦华录",
+              "en": "Dongjing_Meng_Hua_Lu"
+            }
+          },
+          {
+            "label": {
+              "zh": "唃廝囉國",
+              "en": "Tsongkha"
+            },
+            "wiki": {
+              "zh": "唃厮啰国",
+              "en": "Tsongkha"
+            }
+          },
+          {
+            "label": {
+              "zh": "金朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "金朝",
+              "en": "Jin_dynasty_(1115–1234)"
+            }
+          },
+          {
+            "label": {
+              "zh": "海上之盟",
+              "en": "Alliance on the Sea"
+            },
+            "wiki": {
+              "zh": "海上之盟",
+              "en": "Alliance_Conducted_at_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝文化",
+              "en": "culture of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝文化",
+              "en": "Culture_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋金戰爭",
+              "en": "Jurchen campaigns against the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋金战争",
+              "en": "Jin–Song_wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋夏戰爭",
+              "en": "Song–Xia wars"
+            },
+            "wiki": {
+              "zh": "宋夏戰爭",
+              "en": "Song–Xia_wars"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "歐洲十二世紀文藝復興與波隆那大學興盛",
+          "en": "Twelfth-Century Renaissance in Europe"
+        },
+        "detail": {
+          "zh": "阿拉伯譯介的亞里士多德著作回流西歐，大學與經院哲學興起。",
+          "en": "European universities and scholasticism blossomed via Arabic-to-Latin translations."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "十二世紀文藝復興",
+              "en": "Renaissance of the 12th century"
+            },
+            "wiki": {
+              "zh": "十二世紀文藝復興",
+              "en": "Renaissance_of_the_12th_century"
+            }
+          },
+          {
+            "label": {
+              "zh": "波隆那大學",
+              "en": "University of Bologna"
+            },
+            "wiki": {
+              "zh": "波隆那大學",
+              "en": "University_of_Bologna"
+            }
+          },
+          {
+            "label": {
+              "zh": "經院哲學",
+              "en": "Scholasticism"
+            },
+            "wiki": {
+              "zh": "經院哲學",
+              "en": "Scholasticism"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德式教堂聖但尼修道院前奏",
+              "en": "Gothic architecture"
+            },
+            "wiki": {
+              "zh": "哥德式建築",
+              "en": "Gothic_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德式藝術",
+              "en": "Gothic art"
+            },
+            "wiki": {
+              "zh": "哥德式藝術",
+              "en": "Gothic_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德復興式建築",
+              "en": "Gothic Revival"
+            },
+            "wiki": {
+              "zh": "哥德復興式建築",
+              "en": "Gothic_Revival_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭哥德式建築",
+              "en": "English Gothic architecture"
+            },
+            "wiki": {
+              "zh": "英格兰哥特式建筑",
+              "en": "English_Gothic_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "飛扶壁",
+              "en": "flying buttress"
+            },
+            "wiki": {
+              "zh": "飞扶壁",
+              "en": "Flying_buttress"
+            }
+          },
+          {
+            "label": {
+              "zh": "垂直哥德式建築",
+              "en": "Perpendicular Gothic"
+            },
+            "wiki": {
+              "zh": "垂直哥特式建筑",
+              "en": "Perpendicular_Gothic"
+            }
+          },
+          {
+            "label": {
+              "zh": "神廟遺址聖母堂",
+              "en": "Santa Maria sopra Minerva"
+            },
+            "wiki": {
+              "zh": "神庙遗址圣母堂",
+              "en": "Santa_Maria_sopra_Minerva"
+            }
+          },
+          {
+            "label": {
+              "zh": "威尼斯哥德式建築",
+              "en": "Venetian Gothic architecture"
+            },
+            "wiki": {
+              "zh": "威尼斯哥德式建築",
+              "en": "Venetian_Gothic_architecture"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "李綱",
+            "en": "Li Gang"
+          },
+          "wiki": {
+            "zh": "李綱",
+            "en": "Li_Gang_(Song_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙桓",
+            "en": "Emperor Qinzong"
+          },
+          "wiki": {
+            "zh": "趙桓",
+            "en": "Emperor_Qinzong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宗澤",
+            "en": "Zong Ze"
+          },
+          "wiki": {
+            "zh": "宗澤",
+            "en": ""
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "彼得·阿伯拉爾",
+            "en": "Peter Abelard"
+          },
+          "wiki": {
+            "zh": "皮埃尔·阿伯拉尔",
+            "en": "Peter_Abelard"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "岳飛",
+            "en": "Yue Fei"
+          },
+          "wiki": {
+            "zh": "岳飛",
+            "en": "Yue_Fei"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "韓世忠",
+            "en": "Han Shizhong"
+          },
+          "wiki": {
+            "zh": "韓世忠",
+            "en": "Han_Shizhong"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "靖康之恥成為南宋一百五十年主戰派與主和派政治撕裂的集體創傷。",
+        "en": "The humiliation of Jingkang defined Southern Song politics and patriotism for 150 years."
+      },
+      "impact": {
+        "zh": "1127 年「靖康之變」金軍攻破開封、俘虜徽欽二帝北去，北宋覆亡並使中國經濟與文化重心徹底南移江南。",
+        "en": "The 1127 CE Jingkang Incident saw Jin capture Kaifeng and both emperors, ending Northern Song and permanently shifting China's center of gravity south."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "汴京／開封（今河南開封）",
+            "en": "Bianjing / Kaifeng (modern Kaifeng, Henan)"
+          },
+          "wiki": {
+            "zh": "開封市",
+            "en": "Kaifeng"
+          },
+          "lat": 34.7972,
+          "lng": 114.3072
+        },
+        {
+          "name": {
+            "zh": "西夏",
+            "en": "Western Xia"
+          },
+          "wiki": {
+            "zh": "西夏",
+            "en": "Western_Xia"
+          },
+          "lat": 38.4181,
+          "lng": 106.2241
+        },
+        {
+          "name": {
+            "zh": "神廟遺址聖母堂",
+            "en": "Santa Maria sopra Minerva"
+          },
+          "wiki": {
+            "zh": "神庙遗址圣母堂",
+            "en": "Santa_Maria_sopra_Minerva"
+          },
+          "lat": 41.8981,
+          "lng": 12.4783
+        }
+      ],
+      "relatedIds": [
+        "p5-38",
+        "p5-45",
+        "dd-song-10"
+      ]
+    },
+    {
+      "id": "dd-song-10",
+      "sortYear": 1127,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1127–1162 CE",
+        "en": "1127–1162 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋高宗 趙構",
+        "en": "Emperor Gaozong of Song (Zhao Gou)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋高宗",
+          "en": "Emperor Gaozong of Song"
+        },
+        "wiki": {
+          "zh": "宋高宗",
+          "en": "Emperor_Gaozong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "建立南宋定都臨安、紹興和議與冤殺岳飛",
+          "en": "Founds Southern Song at Hangzhou, Shaoxing Treaty & Execution of Yue Fei"
+        },
+        "detail": {
+          "zh": "靖康後於商丘稱帝、南渡定都臨安（杭州）保住半壁江山；為防武將坐大及二帝還朝，任秦檜與金訂立「紹興和議」（1141）並以「莫須有」冤殺抗金名將岳飛，1162 CE 內禪。",
+          "en": "Re-established Song in Hangzhou; fearing generals and his captured relatives' return, backed Qin Hui's 1141 peace with Jin and executed patriotic general Yue Fei."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "南宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "南宋",
+              "en": "南宋"
+            }
+          },
+          {
+            "label": {
+              "zh": "紹興和議",
+              "en": "Treaty of Shaoxing"
+            },
+            "wiki": {
+              "zh": "紹興和議",
+              "en": "Treaty_of_Shaoxing"
+            }
+          },
+          {
+            "label": {
+              "zh": "杭州市",
+              "en": "Lin'an"
+            },
+            "wiki": {
+              "zh": "杭州市",
+              "en": "Hangzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "郾城之戰",
+              "en": "Battle of Yancheng"
+            },
+            "wiki": {
+              "zh": "郾城之戰",
+              "en": "Battle_of_Yancheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳家軍郾城朱仙鎮大捷",
+              "en": "Yue Fei"
+            },
+            "wiki": {
+              "zh": "岳飛",
+              "en": "Yue_Fei"
+            }
+          },
+          {
+            "label": {
+              "zh": "市舶司海上絲路泉州廣州興盛",
+              "en": "Maritime Silk Road"
+            },
+            "wiki": {
+              "zh": "海上絲綢之路",
+              "en": "Maritime_Silk_Road"
+            }
+          },
+          {
+            "label": {
+              "zh": "臨安杭州成為百萬人口商都",
+              "en": "Hangzhou"
+            },
+            "wiki": {
+              "zh": "杭州市",
+              "en": "Hangzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "滿江紅",
+              "en": "Man Jiang Hong"
+            },
+            "wiki": {
+              "zh": "滿江紅",
+              "en": "Man_Jiang_Hong"
+            }
+          },
+          {
+            "label": {
+              "zh": "杭州岳王廟",
+              "en": "Yue Fei Temple"
+            },
+            "wiki": {
+              "zh": "杭州岳王庙",
+              "en": "Yue_Fei_Temple"
+            }
+          },
+          {
+            "label": {
+              "zh": "西湖",
+              "en": "West Lake"
+            },
+            "wiki": {
+              "zh": "西湖",
+              "en": "West_Lake"
+            }
+          },
+          {
+            "label": {
+              "zh": "杭州城牆",
+              "en": "Hangzhou City Wall"
+            },
+            "wiki": {
+              "zh": "杭州城墙",
+              "en": "Hangzhou_City_Wall"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／歐洲",
+          "en": "Middle East / Europe"
+        },
+        "title": {
+          "zh": "第二次十字軍東征（1147）與英國金雀花王朝建立（1154）",
+          "en": "Second Crusade (1147) & Plantagenet England (1154)"
+        },
+        "detail": {
+          "zh": "亨利二世建立橫跨英法的安茹帝國並奠定普通法基礎。",
+          "en": "Henry II founded England's Plantagenet dynasty and strengthened common law."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第二次十字軍東征",
+              "en": "Second Crusade"
+            },
+            "wiki": {
+              "zh": "第二次十字軍東征",
+              "en": "Second_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "金雀花王朝",
+              "en": "House of Plantagenet"
+            },
+            "wiki": {
+              "zh": "金雀花王朝",
+              "en": "House_of_Plantagenet"
+            }
+          },
+          {
+            "label": {
+              "zh": "安茹帝國",
+              "en": "Angevin Empire"
+            },
+            "wiki": {
+              "zh": "安茹帝国",
+              "en": "Angevin_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "亨利二世",
+              "en": "Henry II of England"
+            },
+            "wiki": {
+              "zh": "亨利二世_(英格兰)",
+              "en": "Henry_II_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿基坦的埃莉諾宮廷騎士文學",
+              "en": "Eleanor of Aquitaine"
+            },
+            "wiki": {
+              "zh": "阿基坦的埃莉諾",
+              "en": "Eleanor_of_Aquitaine"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊德里西世界地圖",
+              "en": "Muhammad al-Idrisi"
+            },
+            "wiki": {
+              "zh": "穆罕默德·伊德里西",
+              "en": "Muhammad_al-Idrisi"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德式建築",
+              "en": "Gothic architecture"
+            },
+            "wiki": {
+              "zh": "哥德式建築",
+              "en": "Gothic_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "約克王朝",
+              "en": "House of York"
+            },
+            "wiki": {
+              "zh": "約克王朝",
+              "en": "House_of_York"
+            }
+          },
+          {
+            "label": {
+              "zh": "玫瑰戰爭",
+              "en": "Wars of the Roses"
+            },
+            "wiki": {
+              "zh": "玫瑰戰爭",
+              "en": "Wars_of_the_Roses"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom of England"
+            },
+            "wiki": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "百年戰爭",
+              "en": "Hundred Years' War"
+            },
+            "wiki": {
+              "zh": "百年戰爭",
+              "en": "Hundred_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "法蘭西王國",
+              "en": "Kingdom of France"
+            },
+            "wiki": {
+              "zh": "法蘭西王國",
+              "en": "Kingdom_of_France"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亨利三世",
+            "en": "Henry III of England"
+          },
+          "wiki": {
+            "zh": "亨利三世_(英格蘭)",
+            "en": "Henry_III_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "亨利二世",
+            "en": "Henry II of England"
+          },
+          "wiki": {
+            "zh": "亨利二世_(英格兰)",
+            "en": "Henry_II_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "兀朮",
+            "en": "Wuzhu"
+          },
+          "wiki": {
+            "zh": "兀朮",
+            "en": "Wuzhu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宋高宗",
+            "en": "Emperor Gaozong of Song"
+          },
+          "wiki": {
+            "zh": "宋高宗",
+            "en": "Emperor_Gaozong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦檜",
+            "en": "Qin Hui"
+          },
+          "wiki": {
+            "zh": "秦檜",
+            "en": "Qin_Hui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙構",
+            "en": "Emperor Gaozong of Song"
+          },
+          "wiki": {
+            "zh": "趙構",
+            "en": "Emperor_Gaozong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "路易七世",
+            "en": "Louis VII of France"
+          },
+          "wiki": {
+            "zh": "路易七世_(法蘭西)",
+            "en": "Louis_VII_of_France"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "岳飛",
+            "en": "Yue Fei"
+          },
+          "wiki": {
+            "zh": "岳飛",
+            "en": "Yue_Fei"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "韓世忠",
+            "en": "Han Shizhong"
+          },
+          "wiki": {
+            "zh": "韓世忠",
+            "en": "Han_Shizhong"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "阿基坦的埃莉諾",
+            "en": "Eleanor of Aquitaine"
+          },
+          "wiki": {
+            "zh": "阿基坦的埃莉諾",
+            "en": "Eleanor_of_Aquitaine"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "南宋憑藉江南稻作、海外市舶貿易與造船技術，經濟總量反超北宋。",
+        "en": "Southern Song thrived economically through Jiangnan agriculture and booming maritime trade."
+      },
+      "impact": {
+        "zh": "於臨安重建南宋延續趙氏百五十年文脈與海上絲路繁榮，但為求偏安簽訂紹興和議並以「莫須有」冤殺岳飛，留下千古爭議。",
+        "en": "Rebuilt Southern Song at Hangzhou and fostered booming maritime trade, yet his peace treaty with Jin and execution of Yue Fei left an indelible historical scar."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "泉州（今福建泉州）",
+            "en": "Quanzhou (modern Quanzhou, Fujian)"
+          },
+          "wiki": {
+            "zh": "泉州市",
+            "en": "Quanzhou"
+          },
+          "lat": 24.8741,
+          "lng": 118.6757
+        },
+        {
+          "name": {
+            "zh": "杭州岳王廟",
+            "en": "Yue Fei Temple"
+          },
+          "wiki": {
+            "zh": "杭州岳王庙",
+            "en": "Yue_Fei_Temple"
+          },
+          "lat": 30.2541,
+          "lng": 120.1302
+        },
+        {
+          "name": {
+            "zh": "西湖",
+            "en": "West Lake"
+          },
+          "wiki": {
+            "zh": "西湖",
+            "en": "West_Lake"
+          },
+          "lat": 30.2375,
+          "lng": 120.1408
+        }
+      ],
+      "relatedIds": [
+        "p5-3",
+        "dd-lxj-27",
+        "dd-song-9"
+      ]
+    },
+    {
+      "id": "dd-song-11",
+      "sortYear": 1162,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1162–1189 CE",
+        "en": "1162–1189 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋孝宗 趙昚",
+        "en": "Emperor Xiaozong of Song (Zhao Shen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋孝宗",
+          "en": "Emperor Xiaozong of Song"
+        },
+        "wiki": {
+          "zh": "宋孝宗",
+          "en": "Emperor_Xiaozong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「乾淳之治」、平反岳飛與隆興北伐",
+          "en": "Qianchun Golden Age, Rehabilitation of Yue Fei & Northern Expedition"
+        },
+        "detail": {
+          "zh": "高宗養子（回歸太祖一脈），即位即為岳飛平反昭雪並發動隆興北伐；雖未復中原，卻與金世宗訂立平等的隆興和議，江南呈現「乾淳之治」盛景，為南宋最賢明君主。",
+          "en": "Rehabilitated Yue Fei, negotiated more honorable peace terms with Jin, and presided over Southern Song's prosperous Qianchun era."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "宋孝宗",
+              "en": "Reign of Emperor Xiaozong"
+            },
+            "wiki": {
+              "zh": "宋孝宗",
+              "en": "Emperor_Xiaozong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "隆興北伐",
+              "en": "Longxing Northern Expedition"
+            },
+            "wiki": {
+              "zh": "宋孝宗",
+              "en": "Emperor_Xiaozong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "程朱理學",
+              "en": "Neo-Confucianism"
+            },
+            "wiki": {
+              "zh": "程朱理學",
+              "en": "Cheng–Zhu_school"
+            }
+          },
+          {
+            "label": {
+              "zh": "朱熹四書集注與白鹿洞書院",
+              "en": "Zhu Xi"
+            },
+            "wiki": {
+              "zh": "朱熹",
+              "en": "Zhu_Xi"
+            }
+          },
+          {
+            "label": {
+              "zh": "鵝湖之會朱陸理學心學辯論",
+              "en": "Goose Lake Meeting"
+            },
+            "wiki": {
+              "zh": "鵝湖之會",
+              "en": "The_Wild_Goose_Lake"
+            }
+          },
+          {
+            "label": {
+              "zh": "辛棄疾陸游愛國詞詩巔峰",
+              "en": "Xin Qiji"
+            },
+            "wiki": {
+              "zh": "辛棄疾",
+              "en": "Xin_Qiji"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋紙幣會子全國流通",
+              "en": "Huizi (currency)"
+            },
+            "wiki": {
+              "zh": "會子",
+              "en": "Huizi_(currency)"
+            }
+          },
+          {
+            "label": {
+              "zh": "陸游",
+              "en": "Lu You"
+            },
+            "wiki": {
+              "zh": "陸游",
+              "en": "Lu_You"
+            }
+          },
+          {
+            "label": {
+              "zh": "白鹿洞書院",
+              "en": "White Deer Grotto Academy"
+            },
+            "wiki": {
+              "zh": "白鹿洞書院",
+              "en": "White_Deer_Grotto_Academy"
+            }
+          },
+          {
+            "label": {
+              "zh": "二程",
+              "en": "Cheng brothers"
+            },
+            "wiki": {
+              "zh": "二程",
+              "en": "Cheng_brothers"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋明理學",
+              "en": "Neo-Confucianism"
+            },
+            "wiki": {
+              "zh": "宋明理學",
+              "en": "Neo-Confucianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "四書五經",
+              "en": "Four Books and Five Classics"
+            },
+            "wiki": {
+              "zh": "四書五經",
+              "en": "Four_Books_and_Five_Classics"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／日本",
+          "en": "Middle East / Japan"
+        },
+        "title": {
+          "zh": "薩拉丁收復耶路撒冷（1187）、日本源平合戰（1185）",
+          "en": "Saladin Recaptures Jerusalem (1187) & Japan's Genpei War"
+        },
+        "detail": {
+          "zh": "阿尤布王朝薩拉丁擊敗十字軍；日本源賴朝擊敗平氏準備建立鎌倉幕府。",
+          "en": "Saladin retook Jerusalem in 1187 while Minamoto Yoritomo won Japan's Genpei War."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "哈丁戰役",
+              "en": "Battle of Hattin"
+            },
+            "wiki": {
+              "zh": "哈丁战役",
+              "en": "Battle_of_Hattin"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿尤布王朝",
+              "en": "Ayyubid dynasty"
+            },
+            "wiki": {
+              "zh": "阿尤布王朝",
+              "en": "Ayyubid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "源平合戰",
+              "en": "Genpei War"
+            },
+            "wiki": {
+              "zh": "源平合戰",
+              "en": "Genpei_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩拉丁騎士精神與耶路撒冷寬容",
+              "en": "Saladin"
+            },
+            "wiki": {
+              "zh": "薩拉丁",
+              "en": "Saladin"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本壇之浦海戰武家時代開幕",
+              "en": "Battle of Dan-no-ura"
+            },
+            "wiki": {
+              "zh": "壇之浦之戰",
+              "en": "Battle_of_Dan-no-ura"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊本·魯世德亞里士多德注釋",
+              "en": "Averroes"
+            },
+            "wiki": {
+              "zh": "伊本·魯世德",
+              "en": "Averroes"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉幕府",
+              "en": "Kamakura shogunate"
+            },
+            "wiki": {
+              "zh": "鎌倉幕府",
+              "en": "Kamakura_shogunate"
+            }
+          },
+          {
+            "label": {
+              "zh": "一之谷之戰",
+              "en": "Battle of Ichi-no-Tani"
+            },
+            "wiki": {
+              "zh": "一之谷之戰",
+              "en": "Battle_of_Ichi-no-Tani"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura period"
+            },
+            "wiki": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura_period"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宋理宗",
+            "en": "Emperor Lizong of Song"
+          },
+          "wiki": {
+            "zh": "宋理宗",
+            "en": "Emperor_Lizong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙昚",
+            "en": "Emperor Xiaozong of Song"
+          },
+          "wiki": {
+            "zh": "趙昚",
+            "en": "Emperor_Xiaozong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "薩拉丁",
+            "en": "Saladin"
+          },
+          "wiki": {
+            "zh": "薩拉丁",
+            "en": "Saladin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "呂祖謙",
+            "en": "Lü Zuqian"
+          },
+          "wiki": {
+            "zh": "呂祖謙",
+            "en": "Lü_Zuqian"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "朱熹",
+            "en": "Zhu Xi"
+          },
+          "wiki": {
+            "zh": "朱熹",
+            "en": "Zhu_Xi"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "真德秀",
+            "en": "Zhen Dexiu"
+          },
+          "wiki": {
+            "zh": "真德秀",
+            "en": "Zhen_Dexiu"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "程顥",
+            "en": "Cheng Hao"
+          },
+          "wiki": {
+            "zh": "程顥",
+            "en": "Cheng_Hao"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "陸九淵",
+            "en": "Lu Jiuyuan"
+          },
+          "wiki": {
+            "zh": "陸九淵",
+            "en": "Lu_Jiuyuan"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "伊本·魯世德",
+            "en": "Averroes"
+          },
+          "wiki": {
+            "zh": "伊本·魯世德",
+            "en": "Averroes"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "辛棄疾",
+            "en": "Xin Qiji"
+          },
+          "wiki": {
+            "zh": "辛棄疾",
+            "en": "Xin_Qiji"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "陸游",
+            "en": "Lu You"
+          },
+          "wiki": {
+            "zh": "陸游",
+            "en": "Lu_You"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "理學大家朱熹與愛國詞人辛棄疾、陸游皆活躍於孝宗朝。",
+        "en": "Neo-Confucian philosopher Zhu Xi and poets Xin Qiji and Lu You flourished in Xiaozong's reign."
+      },
+      "impact": {
+        "zh": "平反岳飛、整飭吏治與財賦締造南宋最穩定的「乾淳之治」，雖隆興北伐未竟全功，仍使南宋經濟與理學文化臻於鼎盛。",
+        "en": "Rehabilitated Yue Fei and presided over Southern Song's peak 'Qian-Chun Prosperity,' cementing southern commercial and Neo-Confucian vitality."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "鎌倉幕府",
+            "en": "Kamakura shogunate"
+          },
+          "wiki": {
+            "zh": "鎌倉幕府",
+            "en": "Kamakura_shogunate"
+          },
+          "lat": 35.3167,
+          "lng": 139.55
+        },
+        {
+          "name": {
+            "zh": "一之谷之戰",
+            "en": "Battle of Ichi-no-Tani"
+          },
+          "wiki": {
+            "zh": "一之谷之戰",
+            "en": "Battle_of_Ichi-no-Tani"
+          },
+          "lat": 34.6403,
+          "lng": 135.1053
+        }
+      ],
+      "relatedIds": [
+        "p5-26",
+        "p5-5",
+        "p5-16"
+      ]
+    },
+    {
+      "id": "dd-song-12",
+      "sortYear": 1189,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1189–1194 CE",
+        "en": "1189–1194 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋光宗 趙惇",
+        "en": "Emperor Guangzong of Song (Zhao Dun)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋光宗",
+          "en": "Emperor Guangzong of Song"
+        },
+        "wiki": {
+          "zh": "宋光宗",
+          "en": "Emperor_Guangzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "李鳳娘專政、不朝太上皇與「紹熙內禪」",
+          "en": "Mental Illness, Empress Li's Dominance & Forced Abdication"
+        },
+        "detail": {
+          "zh": "受制於悍妻李皇后且患嚴重精神疾病，與太上皇孝宗失和竟拒往奔喪；1194 CE 趙汝愚與韓侂冑發動政變迫其內禪。",
+          "en": "Dominated by Empress Li and afflicted by mental illness, he refused to attend Xiaozong's funeral and was forced to abdicate in 1194 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "紹熙內禪",
+              "en": "Shaoxi Abdication"
+            },
+            "wiki": {
+              "zh": "宋光宗",
+              "en": "Emperor_Guangzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "南宋",
+              "en": "南宋"
+            }
+          },
+          {
+            "label": {
+              "zh": "杭州市",
+              "en": "Hangzhou"
+            },
+            "wiki": {
+              "zh": "杭州市",
+              "en": "Hangzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋內禪平穩過渡機制",
+              "en": "Emperor Guangzong of Song"
+            },
+            "wiki": {
+              "zh": "宋光宗",
+              "en": "Emperor_Guangzong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝",
+              "en": "Southern Song"
+            },
+            "wiki": {
+              "zh": "宋朝",
+              "en": "Southern_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "四書",
+              "en": "Four Books"
+            },
+            "wiki": {
+              "zh": "四書五經",
+              "en": "Four_Books_and_Five_Classics"
+            }
+          },
+          {
+            "label": {
+              "zh": "程朱理學",
+              "en": "Cheng–Zhu school"
+            },
+            "wiki": {
+              "zh": "程朱理學",
+              "en": "Cheng–Zhu_school"
+            }
+          },
+          {
+            "label": {
+              "zh": "金朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "金朝",
+              "en": "Jin_dynasty_(1115–1234)"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "崖門海戰",
+              "en": "Battle of Yamen"
+            },
+            "wiki": {
+              "zh": "崖门海战",
+              "en": "Battle_of_Yamen"
+            }
+          },
+          {
+            "label": {
+              "zh": "靖康之變",
+              "en": "Jingkang Incident"
+            },
+            "wiki": {
+              "zh": "靖康之變",
+              "en": "Jingkang_incident"
+            }
+          },
+          {
+            "label": {
+              "zh": "杭州岳王廟",
+              "en": "Yue Fei Temple"
+            },
+            "wiki": {
+              "zh": "杭州岳王庙",
+              "en": "Yue_Fei_Temple"
+            }
+          },
+          {
+            "label": {
+              "zh": "紹興和議",
+              "en": "Treaty of Shaoxing"
+            },
+            "wiki": {
+              "zh": "紹興和議",
+              "en": "Treaty_of_Shaoxing"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝文化",
+              "en": "culture of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝文化",
+              "en": "Culture_of_the_Song_dynasty"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／日本",
+          "en": "Middle East / Japan"
+        },
+        "title": {
+          "zh": "第三次十字軍東征（獅心王理查）與鎌倉幕府成立（1192）",
+          "en": "Third Crusade & Kamakura Shogunate (1192)"
+        },
+        "detail": {
+          "zh": "獅心王理查與薩拉丁對陣；源賴朝受封征夷大將軍開啟日本武家幕府七百年。",
+          "en": "Richard the Lionheart fought Saladin while Minamoto Yoritomo established Japan's Kamakura Shogunate."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第三次十字軍東征",
+              "en": "Third Crusade"
+            },
+            "wiki": {
+              "zh": "第三次十字軍東征",
+              "en": "Third_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉幕府",
+              "en": "Kamakura shogunate"
+            },
+            "wiki": {
+              "zh": "鎌倉幕府",
+              "en": "Kamakura_shogunate"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿卡圍城戰",
+              "en": "Siege of Acre (1189–1191)"
+            },
+            "wiki": {
+              "zh": "阿卡圍城戰_(1189年—1191年)",
+              "en": "Siege_of_Acre_(1189–1191)"
+            }
+          },
+          {
+            "label": {
+              "zh": "源賴朝受封征夷大將軍開創幕府七百年",
+              "en": "Minamoto no Yoritomo"
+            },
+            "wiki": {
+              "zh": "源賴朝",
+              "en": "Minamoto_no_Yoritomo"
+            }
+          },
+          {
+            "label": {
+              "zh": "理查一世",
+              "en": "Richard I of England"
+            },
+            "wiki": {
+              "zh": "理查一世",
+              "en": "Richard_I_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura period"
+            },
+            "wiki": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "清和源氏",
+              "en": "Seiwa Genji"
+            },
+            "wiki": {
+              "zh": "清和源氏",
+              "en": "Seiwa_Genji"
+            }
+          },
+          {
+            "label": {
+              "zh": "承久之亂",
+              "en": "Jōkyū War"
+            },
+            "wiki": {
+              "zh": "承久之亂",
+              "en": "Jōkyū_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "北條氏",
+              "en": "Hōjō clan"
+            },
+            "wiki": {
+              "zh": "北條氏",
+              "en": "Hōjō_clan"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "北條政子",
+            "en": "Hōjō Masako"
+          },
+          "wiki": {
+            "zh": "北条政子",
+            "en": "Hōjō_Masako"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "後白河天皇",
+            "en": "Emperor Go-Shirakawa"
+          },
+          "wiki": {
+            "zh": "後白河天皇",
+            "en": "Emperor_Go-Shirakawa"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "後鳥羽天皇",
+            "en": "Go-Toba"
+          },
+          "wiki": {
+            "zh": "後鳥羽天皇",
+            "en": "Emperor_Go-Toba"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "源實朝",
+            "en": "Minamoto no Sanetomo"
+          },
+          "wiki": {
+            "zh": "源實朝",
+            "en": "Minamoto_no_Sanetomo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "源賴朝",
+            "en": "Minamoto no Yoritomo"
+          },
+          "wiki": {
+            "zh": "源賴朝",
+            "en": "Minamoto_no_Yoritomo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "理查一世",
+            "en": "Richard I of England"
+          },
+          "wiki": {
+            "zh": "理查一世",
+            "en": "Richard_I_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙惇",
+            "en": "Emperor Guangzong of Song"
+          },
+          "wiki": {
+            "zh": "趙惇",
+            "en": "Emperor_Guangzong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙汝愚",
+            "en": "Zhao Ruyu"
+          },
+          "wiki": {
+            "zh": "趙汝愚",
+            "en": ""
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "源賴政",
+            "en": "Minamoto no Yorimasa"
+          },
+          "wiki": {
+            "zh": "源賴政",
+            "en": "Minamoto_no_Yorimasa"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "葉適",
+            "en": "Ye Shi"
+          },
+          "wiki": {
+            "zh": "葉適",
+            "en": "Ye_Shi"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "光宗之世開啟南宋權相輪番專政的局面。",
+        "en": "His incapacity ushered in decades of dominant chief councilors in Southern Song."
+      },
+      "impact": {
+        "zh": "因不朝太上皇孝宗引發「紹熙內禪」，成為南宋大臣透過太皇太后合法逼宮和平更迭皇帝的罕見憲政案例。",
+        "en": "His refusal to attend his retired father led ministers to engineer a peaceful forced abdication—a rare constitutional maneuver in imperial China."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "崖門海戰",
+            "en": "Battle of Yamen"
+          },
+          "wiki": {
+            "zh": "崖门海战",
+            "en": "Battle_of_Yamen"
+          },
+          "lat": 22.27,
+          "lng": 113.08
+        },
+        {
+          "name": {
+            "zh": "杭州岳王廟",
+            "en": "Yue Fei Temple"
+          },
+          "wiki": {
+            "zh": "杭州岳王庙",
+            "en": "Yue_Fei_Temple"
+          },
+          "lat": 30.2541,
+          "lng": 120.1302
+        }
+      ],
+      "relatedIds": [
+        "dd-lxj-18",
+        "p5-21",
+        "p5-32"
+      ]
+    },
+    {
+      "id": "dd-song-13",
+      "sortYear": 1194,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1194–1224 CE",
+        "en": "1194–1224 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋寧宗 趙擴",
+        "en": "Emperor Ningzong of Song (Zhao Kuo)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋寧宗",
+          "en": "Emperor Ningzong of Song"
+        },
+        "wiki": {
+          "zh": "宋宁宗",
+          "en": "Emperor_Ningzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "慶元黨禁、韓侂冑開禧北伐失敗與史彌遠專權",
+          "en": "Failed Kaixi Northern Expedition & Shi Miyuan's Dictatorship"
+        },
+        "detail": {
+          "zh": "先由韓侂冑掌權禁理學並發動開禧北伐（1206）慘敗被殺，後轉由史彌遠專政二十六年；同期北方蒙古成吉思汗崛起改變東亞命運。",
+          "en": "Saw Han Tuozhou's disastrous 1206 war against Jin followed by Shi Miyuan's 26-year dominance as Genghis Khan rose in the north."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "慶元黨禁",
+              "en": "Qingyuan Factional Ban"
+            },
+            "wiki": {
+              "zh": "慶元黨禁",
+              "en": "Han_Tuozhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "開禧北伐",
+              "en": "Kaixi Northern Expedition"
+            },
+            "wiki": {
+              "zh": "開禧北伐",
+              "en": "Han_Tuozhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "南宋",
+              "en": "南宋"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋朝",
+              "en": "Southern Song"
+            },
+            "wiki": {
+              "zh": "宋朝",
+              "en": "Southern_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋江南棉紡與海外瓷貿",
+              "en": "Economy of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋朝经济",
+              "en": "Economy_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋寧宗",
+              "en": "Emperor Ningzong"
+            },
+            "wiki": {
+              "zh": "宋寧宗",
+              "en": "Emperor_Ningzong"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬遠",
+              "en": "Ma Yuan (painter)"
+            },
+            "wiki": {
+              "zh": "馬遠",
+              "en": "Ma_Yuan_(painter)"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏圭",
+              "en": "Xia Gui"
+            },
+            "wiki": {
+              "zh": "夏圭",
+              "en": "Xia_Gui"
+            }
+          },
+          {
+            "label": {
+              "zh": "金朝",
+              "en": "Jin dynasty"
+            },
+            "wiki": {
+              "zh": "金朝",
+              "en": "Jin_dynasty_(1115–1234)"
+            }
+          },
+          {
+            "label": {
+              "zh": "靖康之變",
+              "en": "Jingkang Incident"
+            },
+            "wiki": {
+              "zh": "靖康之變",
+              "en": "Jingkang_incident"
+            }
+          },
+          {
+            "label": {
+              "zh": "海上之盟",
+              "en": "Alliance on the Sea"
+            },
+            "wiki": {
+              "zh": "海上之盟",
+              "en": "Alliance_Conducted_at_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen Prefectures"
+            },
+            "wiki": {
+              "zh": "燕雲十六州",
+              "en": "Sixteen_Prefectures"
+            }
+          },
+          {
+            "label": {
+              "zh": "唃廝囉國",
+              "en": "Tsongkha"
+            },
+            "wiki": {
+              "zh": "唃厮啰国",
+              "en": "Tsongkha"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋夏戰爭",
+              "en": "Song–Xia wars"
+            },
+            "wiki": {
+              "zh": "宋夏戰爭",
+              "en": "Song–Xia_wars"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞／英國",
+          "en": "Eurasia / England"
+        },
+        "title": {
+          "zh": "成吉思汗建大蒙古國（1206）、第四次十字軍（1204）與英國《大憲章》（1215）",
+          "en": "Genghis Khan (1206), Fourth Crusade (1204) & Magna Carta (1215)"
+        },
+        "detail": {
+          "zh": "鐵木真統一蒙古草原；英國約翰王簽署《大憲章》確立王在法下原則。",
+          "en": "Genghis Khan united the Mongols (1206) and England's King John sealed Magna Carta (1215)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "大憲章",
+              "en": "Magna Carta"
+            },
+            "wiki": {
+              "zh": "大憲章",
+              "en": "Magna_Carta"
+            }
+          },
+          {
+            "label": {
+              "zh": "第四次十字軍東征",
+              "en": "Fourth Crusade"
+            },
+            "wiki": {
+              "zh": "第四次十字軍東征",
+              "en": "Fourth_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "成吉思汗統一蒙古諸部",
+              "en": "Genghis Khan"
+            },
+            "wiki": {
+              "zh": "成吉思汗",
+              "en": "Genghis_Khan"
+            }
+          },
+          {
+            "label": {
+              "zh": "斐波那契計算書引入阿拉伯數字至歐洲",
+              "en": "Fibonacci"
+            },
+            "wiki": {
+              "zh": "斐波那契",
+              "en": "Fibonacci"
+            }
+          },
+          {
+            "label": {
+              "zh": "劍橋大學",
+              "en": "University of Cambridge"
+            },
+            "wiki": {
+              "zh": "劍橋大學",
+              "en": "University_of_Cambridge"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙兀國",
+              "en": "Khamag Mongol"
+            },
+            "wiki": {
+              "zh": "蒙兀國",
+              "en": "Khamag_Mongol"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "窩闊台汗國",
+              "en": "House of Ögedei"
+            },
+            "wiki": {
+              "zh": "窩闊台汗國",
+              "en": "House_of_Ögedei"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "史彌遠",
+            "en": "Shi Miyuan"
+          },
+          "wiki": {
+            "zh": "史彌遠",
+            "en": "Shi_Miyuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "成吉思汗",
+            "en": "Genghis Khan"
+          },
+          "wiki": {
+            "zh": "成吉思汗",
+            "en": "Genghis_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "無地王約翰",
+            "en": "John, King of England"
+          },
+          "wiki": {
+            "zh": "约翰_(英格兰国王)",
+            "en": "John,_King_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙擴",
+            "en": "Emperor Ningzong"
+          },
+          "wiki": {
+            "zh": "趙擴",
+            "en": "Emperor_Ningzong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "金章宗",
+            "en": "Emperor Zhangzong of Jin"
+          },
+          "wiki": {
+            "zh": "金章宗",
+            "en": "Emperor_Zhangzong_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿里不哥",
+            "en": "Ariq Böke"
+          },
+          "wiki": {
+            "zh": "阿里不哥",
+            "en": "Ariq_Böke"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "韓侂冑",
+            "en": "Han Tuozhou"
+          },
+          "wiki": {
+            "zh": "韓侂冑",
+            "en": "Han_Tuozhou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "也速該",
+            "en": "Yesugei"
+          },
+          "wiki": {
+            "zh": "也速該",
+            "en": "Yesugei"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "斐波那契",
+            "en": "Fibonacci"
+          },
+          "wiki": {
+            "zh": "斐波那契",
+            "en": "Fibonacci"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "木華黎",
+            "en": "Muqali"
+          },
+          "wiki": {
+            "zh": "木华黎",
+            "en": "Muqali"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1206 CE 成吉思汗稱大汗後，金、西夏與南宋先後面臨蒙古鐵騎的降維打擊。",
+        "en": "Genghis Khan's 1206 unification set in motion the Mongol conquests of Xia, Jin, and Song."
+      },
+      "impact": {
+        "zh": "經歷慶元黨禁與開禧北伐失敗後，相權長期集中於史彌遠之手，南宋對外愈趨保守。",
+        "en": "After the failed Kaixi northern campaign, court power consolidated under chief councilor Shi Miyuan as Southern Song turned defensive."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        }
+      ],
+      "relatedIds": [
+        "dd-lxj-25",
+        "dd-lxj-27",
+        "dd-lxj-16"
+      ]
+    },
+    {
+      "id": "dd-song-14",
+      "sortYear": 1224,
+      "categories": [
+        "war",
+        "culture",
+        "science",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1224–1264 CE",
+        "en": "1224–1264 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋理宗 趙昀",
+        "en": "Emperor Lizong of Song (Zhao Yun)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋理宗",
+          "en": "Emperor Lizong of Song"
+        },
+        "wiki": {
+          "zh": "宋理宗",
+          "en": "Emperor_Lizong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "聯蒙滅金（1234）、端平入洛失敗、釣魚城抗蒙與尊朱熹理學",
+          "en": "Mongol Alliance Ends Jin (1234), Diaoyu Fortress & Neo-Confucian Orthodoxy"
+        },
+        "detail": {
+          "zh": "史彌遠矯詔擁立；1234 CE 聯蒙滅金卻在端平入洛挑起宋蒙大戰，幸賴孟珙、余玠與合州釣魚城（1259 擊斃蒙哥大汗）苦撐數十年；確立程朱理學為官方正統。",
+          "en": "Allied with Mongols to topple Jin in 1234, triggering a 45-year Song–Mongol war; elevated Cheng-Zhu Neo-Confucianism as state orthodoxy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "釣魚城之戰",
+              "en": "Battle of Diaoyucheng"
+            },
+            "wiki": {
+              "zh": "釣魚城之戰",
+              "en": "Siege_of_Diaoyucheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "端平入洛",
+              "en": "Duanping Northern Expedition"
+            },
+            "wiki": {
+              "zh": "端平入洛",
+              "en": "Emperor_Lizong"
+            }
+          },
+          {
+            "label": {
+              "zh": "蔡州之戰",
+              "en": "Siege of Caizhou"
+            },
+            "wiki": {
+              "zh": "蔡州之戰",
+              "en": "Siege_of_Caizhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋慈洗冤集錄世界最早法醫學專著",
+              "en": "Song Ci"
+            },
+            "wiki": {
+              "zh": "宋慈",
+              "en": "Song_Ci"
+            }
+          },
+          {
+            "label": {
+              "zh": "釣魚城堅守三十六年斃蒙哥汗",
+              "en": "Siege of Diaoyu Castle"
+            },
+            "wiki": {
+              "zh": "釣魚城之戰",
+              "en": "Siege_of_Diaoyu_Castle"
+            }
+          },
+          {
+            "label": {
+              "zh": "程朱理學定為官方正統",
+              "en": "Emperor Lizong"
+            },
+            "wiki": {
+              "zh": "宋理宗",
+              "en": "Emperor_Lizong"
+            }
+          },
+          {
+            "label": {
+              "zh": "洗冤集錄",
+              "en": "Collected Cases of Injustice Rectified"
+            },
+            "wiki": {
+              "zh": "洗冤集錄",
+              "en": "Collected_Cases_of_Injustice_Rectified"
+            }
+          },
+          {
+            "label": {
+              "zh": "法醫學",
+              "en": "Forensic medicine"
+            },
+            "wiki": {
+              "zh": "法醫學",
+              "en": "Medical_jurisprudence"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋金戰爭",
+              "en": "Jurchen campaigns against the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋金战争",
+              "en": "Jin–Song_wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋元戰爭",
+              "en": "Mongol conquest of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋元戰爭",
+              "en": "Mongol_conquest_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "三峰山之戰",
+              "en": "Battle of Sanfengshan"
+            },
+            "wiki": {
+              "zh": "三峰山之戰",
+              "en": "Battle_of_Sanfengshan"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙金戰爭",
+              "en": "Mongol conquest of the Jin dynasty"
+            },
+            "wiki": {
+              "zh": "蒙金戰爭",
+              "en": "Mongol_conquest_of_the_Jin_dynasty"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞",
+          "en": "Eurasia"
+        },
+        "title": {
+          "zh": "蒙古西征滅基輔羅斯（1240）與巴格達陷落（1258）",
+          "en": "Mongol Conquests of Rus' (1240) & Baghdad (1258)"
+        },
+        "detail": {
+          "zh": "拔都橫掃東歐、旭烈兀攻陷巴格達終結阿拔斯哈里發王朝。",
+          "en": "Batu overran Eastern Europe and Hulagu sacked Baghdad, ending the Abbasid Caliphate."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "蒙古西征",
+              "en": "Mongol invasion of Europe"
+            },
+            "wiki": {
+              "zh": "蒙古入侵歐洲",
+              "en": "Mongol_invasion_of_Europe"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴格達之戰",
+              "en": "Siege of Baghdad (1258)"
+            },
+            "wiki": {
+              "zh": "巴格達之戰",
+              "en": "Siege_of_Baghdad_(1258)"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿拔斯王朝滅亡",
+              "en": "Abbasid Caliphate"
+            },
+            "wiki": {
+              "zh": "阿拔斯王朝",
+              "en": "Abbasid_Caliphate"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古拔都西征建立金帳汗國",
+              "en": "Golden Horde"
+            },
+            "wiki": {
+              "zh": "欽察汗國",
+              "en": "Golden_Horde"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖托馬斯·阿奎那經院哲學時代",
+              "en": "Thomas Aquinas"
+            },
+            "wiki": {
+              "zh": "托馬斯·阿奎那",
+              "en": "Thomas_Aquinas"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯",
+              "en": "Persian Empire"
+            },
+            "wiki": {
+              "zh": "阿契美尼德王朝",
+              "en": "Persian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "河中地區",
+              "en": "Transoxiana"
+            },
+            "wiki": {
+              "zh": "河中地区",
+              "en": "Transoxiana"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵歐洲",
+              "en": "Mongol invasion of Europe"
+            },
+            "wiki": {
+              "zh": "蒙古入侵歐洲",
+              "en": "Mongol_invasion_of_Europe"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗歷史",
+              "en": "history of Iran"
+            },
+            "wiki": {
+              "zh": "伊朗歷史",
+              "en": "History_of_Iran"
+            }
+          },
+          {
+            "label": {
+              "zh": "克爾曼王朝",
+              "en": "Qutlugh-Khanids"
+            },
+            "wiki": {
+              "zh": "克爾曼王朝",
+              "en": "Qutlugh-Khanids"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴赫里王朝",
+              "en": "Bahri dynasty"
+            },
+            "wiki": {
+              "zh": "巴赫里王朝",
+              "en": "Bahri_Mamluks"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩非帝國",
+              "en": "Safavid Iran"
+            },
+            "wiki": {
+              "zh": "薩非帝國",
+              "en": "Safavid_Iran"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "窩闊台",
+            "en": "Ögedei Khan"
+          },
+          "wiki": {
+            "zh": "窩闊台",
+            "en": "Ögedei_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "賈似道",
+            "en": "Jia Sidao"
+          },
+          "wiki": {
+            "zh": "賈似道",
+            "en": "Jia_Sidao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙昀",
+            "en": "Emperor Lizong"
+          },
+          "wiki": {
+            "zh": "趙昀",
+            "en": "Emperor_Lizong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "金哀宗",
+            "en": "Emperor Aizong of Jin"
+          },
+          "wiki": {
+            "zh": "金哀宗",
+            "en": "Emperor_Aizong_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "托馬斯·阿奎那",
+            "en": "Thomas Aquinas"
+          },
+          "wiki": {
+            "zh": "托馬斯·阿奎那",
+            "en": "Thomas_Aquinas"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "宋慈",
+            "en": "Song Ci"
+          },
+          "wiki": {
+            "zh": "宋慈",
+            "en": "Song_Ci"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "孟珙",
+            "en": "Meng Gong"
+          },
+          "wiki": {
+            "zh": "孟珙",
+            "en": ""
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1259 CE 四川釣魚城之戰令蒙古大汗蒙哥陣亡，直接扭轉蒙古西征歐洲與中東進程。",
+        "en": "Mongke Khan's death at Sichuan's Diaoyu Fortress in 1259 halted Mongol advances in the Middle East."
+      },
+      "impact": {
+        "zh": "將朱熹理學正式尊為官學（深刻影響往後七百年東亞科舉與倫理），並憑釣魚城堅守重創蒙古大汗蒙哥，唯聯蒙滅金後已面臨蒙古全面南下。",
+        "en": "Canonized Zhu Xi's Neo-Confucianism as state orthodoxy for the next 700 years and saw Diaoyu Fortress halt Möngke Khan, though Mongol pressure grew relentless."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "波斯",
+            "en": "Persian Empire"
+          },
+          "wiki": {
+            "zh": "波斯",
+            "en": "Persian_Empire"
+          },
+          "lat": 33.0,
+          "lng": 53.0
+        },
+        {
+          "name": {
+            "zh": "克爾曼王朝",
+            "en": "Qutlugh-Khanids"
+          },
+          "wiki": {
+            "zh": "克爾曼王朝",
+            "en": "Qutlugh-Khanids"
+          },
+          "lat": 30.2869,
+          "lng": 57.0692
+        }
+      ],
+      "relatedIds": [
+        "dd-lxj-28",
+        "p5-6",
+        "p5-24"
+      ]
+    },
+    {
+      "id": "dd-song-15",
+      "sortYear": 1264,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1264–1274 CE",
+        "en": "1264–1274 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋度宗 趙禥",
+        "en": "Emperor Duzong of Song (Zhao Qi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋度宗",
+          "en": "Emperor Duzong of Song"
+        },
+        "wiki": {
+          "zh": "宋度宗",
+          "en": "Emperor_Duzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "賈似道專政與襄樊六年血戰陷落（1273 CE）",
+          "en": "Jia Sidao's Dominance & Fall of Xiangyang (1273 CE)"
+        },
+        "detail": {
+          "zh": "沉迷酒色將軍政盡委權相賈似道；長江門戶襄陽、樊城苦守六年後於 1273 CE 遭忽必烈回回砲攻陷，南宋國門洞開。",
+          "en": "Left governance to Jia Sidao while the vital Yangtze fortress of Xiangyang fell in 1273 CE after a six-year siege using counterweight trebuchets."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "襄樊之戰",
+              "en": "Battle of Xiangyang"
+            },
+            "wiki": {
+              "zh": "襄樊之戰",
+              "en": "Battle_of_Xiangyang"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "南宋",
+              "en": "南宋"
+            }
+          },
+          {
+            "label": {
+              "zh": "公田法",
+              "en": "Public Land Law"
+            },
+            "wiki": {
+              "zh": "公田法",
+              "en": "Jia_Sidao"
+            }
+          },
+          {
+            "label": {
+              "zh": "回回砲投石機技術投入襄樊戰場",
+              "en": "Counterweight trebuchet"
+            },
+            "wiki": {
+              "zh": "重力拋石機",
+              "en": "Counterweight_trebuchet"
+            }
+          },
+          {
+            "label": {
+              "zh": "賈似道",
+              "en": "Jia Sidao"
+            },
+            "wiki": {
+              "zh": "賈似道",
+              "en": "Jia_Sidao"
+            }
+          },
+          {
+            "label": {
+              "zh": "泉州港蒲壽庚海貿勢力",
+              "en": "Pu Shougeng"
+            },
+            "wiki": {
+              "zh": "蒲壽庚",
+              "en": "Pu_Shougeng"
+            }
+          },
+          {
+            "label": {
+              "zh": "泉州",
+              "en": "Quanzhou"
+            },
+            "wiki": {
+              "zh": "泉州市",
+              "en": "Quanzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "市舶司",
+              "en": "Shibosi"
+            },
+            "wiki": {
+              "zh": "市舶司",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "崖門海戰",
+              "en": "Battle of Yamen"
+            },
+            "wiki": {
+              "zh": "崖门海战",
+              "en": "Battle_of_Yamen"
+            }
+          },
+          {
+            "label": {
+              "zh": "蔡州之戰",
+              "en": "Siege of Caizhou"
+            },
+            "wiki": {
+              "zh": "蔡州之戰",
+              "en": "Siege_of_Caizhou"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞",
+          "en": "Eurasia"
+        },
+        "title": {
+          "zh": "馬可·波羅啟程赴中國（1271）、元軍第一次征日（1274）",
+          "en": "Marco Polo Departs for China (1271) & First Mongol Invasion of Japan (1274)"
+        },
+        "detail": {
+          "zh": "威尼斯商人馬可·波羅踏上絲路東行；同年忽必烈首度跨海攻日遇風暴折返。",
+          "en": "Marco Polo departed Venice for Kublai's court as the first Mongol fleet struck Japan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬可·波羅遊記",
+              "en": "The Travels of Marco Polo"
+            },
+            "wiki": {
+              "zh": "馬可·波羅遊記",
+              "en": "The_Travels_of_Marco_Polo"
+            }
+          },
+          {
+            "label": {
+              "zh": "文永之役",
+              "en": "Mongol invasions of Japan"
+            },
+            "wiki": {
+              "zh": "文永之役",
+              "en": "Mongol_invasions_of_Japan"
+            }
+          },
+          {
+            "label": {
+              "zh": "絲綢之路",
+              "en": "Silk Road"
+            },
+            "wiki": {
+              "zh": "絲綢之路",
+              "en": "Silk_Road"
+            }
+          },
+          {
+            "label": {
+              "zh": "威尼斯商人馬可·波羅啟程東遊",
+              "en": "Marco Polo"
+            },
+            "wiki": {
+              "zh": "馬可·波羅",
+              "en": "Marco_Polo"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古治世",
+              "en": "Pax Mongolica"
+            },
+            "wiki": {
+              "zh": "蒙古治世",
+              "en": "Pax_Mongolica"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國宗教史",
+              "en": "history of religion in China"
+            },
+            "wiki": {
+              "zh": "中国宗教史",
+              "en": "History_of_religion_in_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "海上絲綢之路",
+              "en": "Maritime Silk Road"
+            },
+            "wiki": {
+              "zh": "海上絲綢之路",
+              "en": "Maritime_Silk_Road"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵高麗",
+              "en": "Mongol invasions of Korea"
+            },
+            "wiki": {
+              "zh": "蒙古入侵高丽",
+              "en": "Mongol_invasions_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "西域",
+              "en": "Western Regions"
+            },
+            "wiki": {
+              "zh": "西域",
+              "en": "Western_Regions"
+            }
+          },
+          {
+            "label": {
+              "zh": "東亞史",
+              "en": "history of East Asia"
+            },
+            "wiki": {
+              "zh": "東亞史",
+              "en": "History_of_East_Asia"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宋度宗",
+            "en": "Emperor Duzong of Song"
+          },
+          "wiki": {
+            "zh": "宋度宗",
+            "en": "Emperor_Duzong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宋恭帝",
+            "en": "Emperor Gong of Song"
+          },
+          "wiki": {
+            "zh": "宋恭帝",
+            "en": "Emperor_Gong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宋理宗",
+            "en": "Emperor Lizong of Song"
+          },
+          "wiki": {
+            "zh": "宋理宗",
+            "en": "Emperor_Lizong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張世傑",
+            "en": "Zhang Shijie"
+          },
+          "wiki": {
+            "zh": "張世傑",
+            "en": "Zhang_Shijie"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "賈似道",
+            "en": "Jia Sidao"
+          },
+          "wiki": {
+            "zh": "賈似道",
+            "en": "Jia_Sidao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙禥",
+            "en": "Emperor Duzong"
+          },
+          "wiki": {
+            "zh": "趙禥",
+            "en": "Emperor_Duzong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "呂文煥",
+            "en": "Lü Wenhuan"
+          },
+          "wiki": {
+            "zh": "呂文煥",
+            "en": "Lü_Wenhuan"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馬可·波羅",
+            "en": "Marco Polo"
+          },
+          "wiki": {
+            "zh": "馬可·波羅",
+            "en": "Marco_Polo"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "伯顏",
+            "en": "Bayan of the Baarin"
+          },
+          "wiki": {
+            "zh": "伯顏_(八鄰部)",
+            "en": "Bayan_of_the_Baarin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "阿里海牙",
+            "en": "Ariq Qaya"
+          },
+          "wiki": {
+            "zh": "阿里海牙",
+            "en": "Sewinch_Qaya"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "襄陽城破後僅一年度宗病逝，留下四歲幼子面對元軍順江東下。",
+        "en": "Duzong died a year after Xiangyang's fall, leaving a four-year-old heir to face Yuan armies."
+      },
+      "impact": {
+        "zh": "襄陽樊城血戰六年終於 1273 年陷落，長江天險從此門戶洞開，南宋亡國已成定局。",
+        "en": "The fall of Xiangyang after a six-year siege in 1273 CE breached the Yangtze defense line, sealing Southern Song's fate."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "崖門海戰",
+            "en": "Battle of Yamen"
+          },
+          "wiki": {
+            "zh": "崖门海战",
+            "en": "Battle_of_Yamen"
+          },
+          "lat": 22.27,
+          "lng": 113.08
+        },
+        {
+          "name": {
+            "zh": "蔡州之戰",
+            "en": "Siege of Caizhou"
+          },
+          "wiki": {
+            "zh": "蔡州之戰",
+            "en": "Siege_of_Caizhou"
+          },
+          "lat": 32.9395,
+          "lng": 114.3622
+        }
+      ],
+      "relatedIds": [
+        "dd-yuan-1",
+        "dd-song-16",
+        "p5-7"
+      ]
+    },
+    {
+      "id": "dd-song-16",
+      "sortYear": 1274,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "1274–1276 CE",
+        "en": "1274–1276 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋恭帝 趙顯",
+        "en": "Emperor Gong of Song (Zhao Xian)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋恭帝",
+          "en": "Emperor Gong of Song"
+        },
+        "wiki": {
+          "zh": "宋恭帝",
+          "en": "Emperor_Gong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "臨安開城降元（1276 CE）與日後赴藏出家譯經",
+          "en": "Surrender of Hangzhou (1276 CE) & Later Life as Tibetan Monk"
+        },
+        "detail": {
+          "zh": "四歲即位由謝太皇太后垂簾；1276 CE 元將伯顏兵臨臨安，謝太后奉表降元；恭帝北遷後赴吐蕃薩迦寺出家成為知名藏傳佛學譯師（合尊法師）。",
+          "en": "Enthroned at four; his grandmother surrendered Hangzhou to Yuan general Bayan in 1276 CE. Spared, he later became a respected Tibetan Buddhist translator."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "宋恭帝",
+              "en": "Fall of Lin'an"
+            },
+            "wiki": {
+              "zh": "宋恭帝",
+              "en": "Emperor_Gong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋元戰爭",
+              "en": "Mongol conquest of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋元戰爭",
+              "en": "Mongol_conquest_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋",
+              "en": "Song dynasty"
+            },
+            "wiki": {
+              "zh": "南宋",
+              "en": "南宋"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋恭帝赴薩迦寺出家成合尊法師",
+              "en": "Emperor Gong of Song"
+            },
+            "wiki": {
+              "zh": "宋恭帝",
+              "en": "Emperor_Gong_of_Song"
+            }
+          },
+          {
+            "label": {
+              "zh": "文天祥過零丁洋人生自古誰無死",
+              "en": "Wen Tianxiang"
+            },
+            "wiki": {
+              "zh": "文天祥",
+              "en": "Wen_Tianxiang"
+            }
+          },
+          {
+            "label": {
+              "zh": "崖門海戰",
+              "en": "Battle of Yamen"
+            },
+            "wiki": {
+              "zh": "崖门海战",
+              "en": "Battle_of_Yamen"
+            }
+          },
+          {
+            "label": {
+              "zh": "紹興和議",
+              "en": "Treaty of Shaoxing"
+            },
+            "wiki": {
+              "zh": "紹興和議",
+              "en": "Treaty_of_Shaoxing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中東／歐洲",
+          "en": "Middle East / Europe"
+        },
+        "title": {
+          "zh": "馬穆魯克蘇丹拜巴爾斯穩固埃及敘利亞",
+          "en": "Mamluk Sultanate Under Baibars"
+        },
+        "detail": {
+          "zh": "埃及馬穆魯克王朝成為少數在艾因賈魯特擊退蒙古的伊斯蘭強權。",
+          "en": "Egypt's Mamluk Sultanate stood as a bulwark against Mongol expansion in the Levant."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬穆魯克蘇丹國",
+              "en": "Mamluk Sultanate"
+            },
+            "wiki": {
+              "zh": "馬穆魯克蘇丹國",
+              "en": "Mamluk_Sultanate"
+            }
+          },
+          {
+            "label": {
+              "zh": "開羅",
+              "en": "Cairo"
+            },
+            "wiki": {
+              "zh": "開羅",
+              "en": "Cairo"
+            }
+          },
+          {
+            "label": {
+              "zh": "十字軍國家",
+              "en": "Crusader states"
+            },
+            "wiki": {
+              "zh": "十字軍國家",
+              "en": "Crusader_states"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜巴爾",
+              "en": "Baibars"
+            },
+            "wiki": {
+              "zh": "拜巴爾",
+              "en": "Baibars"
+            }
+          },
+          {
+            "label": {
+              "zh": "十字軍東征時代步入尾聲",
+              "en": "Crusades"
+            },
+            "wiki": {
+              "zh": "十字軍東征",
+              "en": "Crusades"
+            }
+          },
+          {
+            "label": {
+              "zh": "耶路撒冷王國",
+              "en": "Kingdom of Jerusalem"
+            },
+            "wiki": {
+              "zh": "耶路撒冷王國",
+              "en": "Kingdom_of_Jerusalem"
+            }
+          },
+          {
+            "label": {
+              "zh": "第五次十字軍東征",
+              "en": "Fifth Crusade"
+            },
+            "wiki": {
+              "zh": "第五次十字軍東征",
+              "en": "Fifth_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三次十字軍東征",
+              "en": "Third Crusade"
+            },
+            "wiki": {
+              "zh": "第三次十字軍東征",
+              "en": "Third_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "安條克公國",
+              "en": "Principality of Antioch"
+            },
+            "wiki": {
+              "zh": "安條克公國",
+              "en": "Principality_of_Antioch"
+            }
+          },
+          {
+            "label": {
+              "zh": "第四次十字軍東征",
+              "en": "Fourth Crusade"
+            },
+            "wiki": {
+              "zh": "第四次十字軍東征",
+              "en": "Fourth_Crusade"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿尤布王朝",
+              "en": "Ayyubid dynasty"
+            },
+            "wiki": {
+              "zh": "阿尤布王朝",
+              "en": "Ayyubid_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次十字軍東征",
+              "en": "First Crusade"
+            },
+            "wiki": {
+              "zh": "第一次十字軍東征",
+              "en": "First_Crusade"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "宋孝宗",
+            "en": "Emperor Xiaozong of Song"
+          },
+          "wiki": {
+            "zh": "宋孝宗",
+            "en": "Emperor_Xiaozong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "宋恭帝",
+            "en": "Emperor Gong of Song"
+          },
+          "wiki": {
+            "zh": "宋恭帝",
+            "en": "Emperor_Gong_of_Song"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張世傑",
+            "en": "Zhang Shijie"
+          },
+          "wiki": {
+            "zh": "張世傑",
+            "en": "Zhang_Shijie"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "拜巴爾斯",
+            "en": "Baibars"
+          },
+          "wiki": {
+            "zh": "拜巴爾",
+            "en": "Baibars"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "謝道清",
+            "en": "Empress Dowager Xie"
+          },
+          "wiki": {
+            "zh": "謝道清",
+            "en": "Xie_Daoqing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙昺",
+            "en": "Emperor Bing of Song"
+          },
+          "wiki": {
+            "zh": "趙昺",
+            "en": "Zhao_Bing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陸秀夫",
+            "en": "Lu Xiufu"
+          },
+          "wiki": {
+            "zh": "陸秀夫",
+            "en": "Lu_Xiufu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伯顏",
+            "en": "Bayan of the Baarin"
+          },
+          "wiki": {
+            "zh": "伯顏_(八鄰部)",
+            "en": "Bayan_of_the_Baarin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "文天祥",
+            "en": "Wen Tianxiang"
+          },
+          "wiki": {
+            "zh": "文天祥",
+            "en": "Wen_Tianxiang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "張弘範",
+            "en": "Zhang Hongfan"
+          },
+          "wiki": {
+            "zh": "張弘範",
+            "en": "Zhang_Hongfan"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "臨安雖降，文天祥、陸秀夫、張世傑等忠臣護送益王、衛王南下閩粵繼續抗元三年。",
+        "en": "Loyalists Wen Tianxiang, Lu Xiufu, and Zhang Shijie carried two young princes south to resist for three more years."
+      },
+      "impact": {
+        "zh": "1276 年臨安開城降元保全江南百萬生靈，其本人後來出家赴薩迦寺成為藏傳佛教高僧與譯師，書寫帝王命運奇章。",
+        "en": "Surrendered Hangzhou in 1276 CE to spare the city from slaughter, later becoming a respected Tibetan Buddhist monk and translator in Sakya."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "臨安（今浙江杭州）",
+            "en": "Lin'an (modern Hangzhou, Zhejiang)"
+          },
+          "wiki": {
+            "zh": "杭州",
+            "en": "Hangzhou"
+          },
+          "lat": 30.2741,
+          "lng": 120.1551
+        },
+        {
+          "name": {
+            "zh": "大都（今北京）",
+            "en": "Dadu / Khanbaliq (modern Beijing)"
+          },
+          "wiki": {
+            "zh": "元大都",
+            "en": "Khanbaliq"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "崖門海戰",
+            "en": "Battle of Yamen"
+          },
+          "wiki": {
+            "zh": "崖门海战",
+            "en": "Battle_of_Yamen"
+          },
+          "lat": 22.27,
+          "lng": 113.08
+        },
+        {
+          "name": {
+            "zh": "安條克公國",
+            "en": "Principality of Antioch"
+          },
+          "wiki": {
+            "zh": "安條克公國",
+            "en": "Principality_of_Antioch"
+          },
+          "lat": 36.2,
+          "lng": 36.15
+        }
+      ],
+      "relatedIds": [
+        "p5-12",
+        "dd-song-18",
+        "dd-song-15"
+      ]
+    },
+    {
+      "id": "dd-song-17",
+      "sortYear": 1276,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "1276–1278 CE",
+        "en": "1276–1278 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・宋端宗 趙昰",
+        "en": "Emperor Duanzong of Song (Zhao Shi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "宋端宗",
+          "en": "Emperor Duanzong of Song"
+        },
+        "wiki": {
+          "zh": "宋端宗",
+          "en": "Emperor_Duanzong_of_Song"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "福州稱帝、流亡香港九龍宋王臺與驚悸夭折",
+          "en": "Exiled Court in Fujian & Hong Kong (Sung Wong Toi)"
+        },
+        "detail": {
+          "zh": "七歲於福州即位，在元軍追擊下乘船南逃泉州、潮州至香港九龍官富場（今宋王臺遺址）及大嶼山，因遇颱風落水驚病卒於碙洲，年僅十歲。",
+          "en": "Enthroned in Fuzhou at age seven, he fled by sea through Hong Kong (commemorated at Sung Wong Toi) before dying of illness at age ten."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "宋王臺",
+              "en": "Sung Wong Toi"
+            },
+            "wiki": {
+              "zh": "宋王臺",
+              "en": "Sung_Wong_Toi"
+            }
+          },
+          {
+            "label": {
+              "zh": "宋元戰爭",
+              "en": "Mongol conquest of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋元戰爭",
+              "en": "Mongol_conquest_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋流亡朝廷",
+              "en": "Emperor Duanzong"
+            },
+            "wiki": {
+              "zh": "宋端宗",
+              "en": "Emperor_Duanzong"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋皇室南遷嶺南影響香港新界宗族",
+              "en": "History of Hong Kong"
+            },
+            "wiki": {
+              "zh": "香港歷史",
+              "en": "History_of_Hong_Kong"
+            }
+          },
+          {
+            "label": {
+              "zh": "九龍",
+              "en": "Kowloon"
+            },
+            "wiki": {
+              "zh": "九龍",
+              "en": "Kowloon"
+            }
+          },
+          {
+            "label": {
+              "zh": "展拓香港界址專條",
+              "en": "Convention for the Extension of Hong Kong Territory"
+            },
+            "wiki": {
+              "zh": "展拓香港界址專條",
+              "en": "Convention_for_the_Extension_of_Hong_Kong_Territory"
+            }
+          },
+          {
+            "label": {
+              "zh": "新界原居民",
+              "en": "Indigenous inhabitants of the New Territories"
+            },
+            "wiki": {
+              "zh": "新界原居民",
+              "en": "Indigenous_inhabitants_of_the_New_Territories"
+            }
+          },
+          {
+            "label": {
+              "zh": "建制派",
+              "en": "pro-Beijing camp"
+            },
+            "wiki": {
+              "zh": "建制派_(香港)",
+              "en": "Pro-Beijing_camp_(Hong_Kong)"
+            }
+          },
+          {
+            "label": {
+              "zh": "九龍寨城",
+              "en": "Kowloon Walled City"
+            },
+            "wiki": {
+              "zh": "九龍寨城",
+              "en": "Kowloon_Walled_City"
+            }
+          },
+          {
+            "label": {
+              "zh": "九龍半島",
+              "en": "Kowloon Peninsula"
+            },
+            "wiki": {
+              "zh": "九龍半島",
+              "en": "Kowloon_Peninsula"
+            }
+          },
+          {
+            "label": {
+              "zh": "香港法律制度",
+              "en": "law of Hong Kong"
+            },
+            "wiki": {
+              "zh": "香港法律制度",
+              "en": "Law_of_Hong_Kong"
+            }
+          },
+          {
+            "label": {
+              "zh": "香港獨立運動",
+              "en": "Hong Kong independence"
+            },
+            "wiki": {
+              "zh": "香港獨立運動",
+              "en": "Hong_Kong_independence_movement"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "哈布斯堡魯道夫一世擊敗波希米亞確立奧地利基業（1278 CE）",
+          "en": "Battle on the Marchfeld (1278 CE) — Rise of Habsburgs"
+        },
+        "detail": {
+          "zh": "哈布斯堡家族奪得奧地利公國，開啟統治中歐六百餘年歷史。",
+          "en": "Rudolf I secured Austria at Marchfeld in 1278 CE, launching Habsburg dominance."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬爾希菲爾德戰役",
+              "en": "Battle on the Marchfeld"
+            },
+            "wiki": {
+              "zh": "杜恩克鲁特战役",
+              "en": "Battle_on_the_Marchfeld"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈布斯堡王朝",
+              "en": "House of Habsburg"
+            },
+            "wiki": {
+              "zh": "哈布斯堡王朝",
+              "en": "House_of_Habsburg"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利公國",
+              "en": "Duchy of Austria"
+            },
+            "wiki": {
+              "zh": "奧地利公國",
+              "en": "Duchy_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "魯道夫一世",
+              "en": "Rudolf I of Germany"
+            },
+            "wiki": {
+              "zh": "鲁道夫一世_(德意志国王)",
+              "en": "Rudolf_I_of_Germany"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈布斯堡君主國",
+              "en": "Habsburg monarchy"
+            },
+            "wiki": {
+              "zh": "哈布斯堡君主國",
+              "en": "Habsburg_monarchy"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利哈布斯堡王朝",
+              "en": "Habsburg"
+            },
+            "wiki": {
+              "zh": "哈布斯堡王朝",
+              "en": "Habsburg"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利大公國",
+              "en": "Archduchy of Austria"
+            },
+            "wiki": {
+              "zh": "奧地利大公國",
+              "en": "Archduchy_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴本堡王朝",
+              "en": "Babenberg"
+            },
+            "wiki": {
+              "zh": "巴本堡王朝",
+              "en": "House_of_Babenberg"
+            }
+          },
+          {
+            "label": {
+              "zh": "施蒂利亞公國",
+              "en": "Duchy of Styria"
+            },
+            "wiki": {
+              "zh": "施蒂利亞公國",
+              "en": "Duchy_of_Styria"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧地利歷史",
+              "en": "history of Austria"
+            },
+            "wiki": {
+              "zh": "奥地利历史",
+              "en": "History_of_Austria"
+            }
+          },
+          {
+            "label": {
+              "zh": "1713年國事詔書",
+              "en": "Pragmatic Sanction of 1713"
+            },
+            "wiki": {
+              "zh": "1713年国事诏书",
+              "en": "Pragmatic_Sanction_of_1713"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "張世傑",
+            "en": "Zhang Shijie"
+          },
+          "wiki": {
+            "zh": "張世傑",
+            "en": "Zhang_Shijie"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "普熱米斯爾·奧托卡二世",
+            "en": "Ottokar II of Bohemia"
+          },
+          "wiki": {
+            "zh": "普热米斯尔·奥托卡二世",
+            "en": "Ottokar_II_of_Bohemia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙昰",
+            "en": "Emperor Duanzong"
+          },
+          "wiki": {
+            "zh": "趙昰",
+            "en": "Emperor_Duanzong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陸秀夫",
+            "en": "Lu Xiufu"
+          },
+          "wiki": {
+            "zh": "陸秀夫",
+            "en": "Lu_Xiufu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "魯道夫一世",
+            "en": "Rudolf I of Germany"
+          },
+          "wiki": {
+            "zh": "鲁道夫一世_(德意志国王)",
+            "en": "Rudolf_I_of_Germany"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "香港九龍宋王臺公園巨石刻「宋王臺」三字，正是紀念端宗與衛王南渡駐蹕香港的珍貴史蹟。",
+        "en": "Hong Kong's Sung Wong Toi monument commemorates Duanzong and Zhao Bing's refuge in Kowloon."
+      },
+      "impact": {
+        "zh": "於福州即位並率殘部南遷閩粵、駐蹕香港九龍宋王臺，為嶺南與香港留下最早的帝王流亡歷史印記。",
+        "en": "Enthroned in Fuzhou and retreated along the Guangdong coast to Kowloon's Sung Wong Toi, leaving Hong Kong's famed imperial landmark."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "泉州（今福建泉州）",
+            "en": "Quanzhou (modern Quanzhou, Fujian)"
+          },
+          "wiki": {
+            "zh": "泉州市",
+            "en": "Quanzhou"
+          },
+          "lat": 24.8741,
+          "lng": 118.6757
+        },
+        {
+          "name": {
+            "zh": "廣州（今廣東廣州）",
+            "en": "Guangzhou / Canton (modern Guangdong)"
+          },
+          "wiki": {
+            "zh": "廣州市",
+            "en": "Guangzhou"
+          },
+          "lat": 23.1291,
+          "lng": 113.2644
+        },
+        {
+          "name": {
+            "zh": "九龍寨城",
+            "en": "Kowloon Walled City"
+          },
+          "wiki": {
+            "zh": "九龍寨城",
+            "en": "Kowloon_Walled_City"
+          },
+          "lat": 22.3323,
+          "lng": 114.1903
+        },
+        {
+          "name": {
+            "zh": "九龍半島",
+            "en": "Kowloon Peninsula"
+          },
+          "wiki": {
+            "zh": "九龍半島",
+            "en": "Kowloon_Peninsula"
+          },
+          "lat": 22.31,
+          "lng": 114.18
+        }
+      ],
+      "relatedIds": [
+        "p5-12",
+        "dd-song-18",
+        "dd-song-16"
+      ]
+    },
+    {
+      "id": "dd-song-18",
+      "sortYear": 1278,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "environment"
+      ],
+      "year": {
+        "zh": "1278–1279 CE",
+        "en": "1278–1279 CE"
+      },
+      "dynasty": {
+        "zh": "南宋・衛王／宋末帝 趙昺",
+        "en": "Zhao Bing (Last Emperor of Song)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "趙昺",
+          "en": "Zhao Bing"
+        },
+        "wiki": {
+          "zh": "趙昺",
+          "en": "Zhao_Bing"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "崖門海戰（1279 CE）、陸秀夫背帝投海與兩宋終結",
+          "en": "Battle of Yamen (1279 CE) & End of the Song Dynasty"
+        },
+        "detail": {
+          "zh": "七歲於崖山（今廣東江門新會）即位；1279 CE 崖門海戰宋軍水師覆沒，左丞相陸秀夫背負八歲小皇帝投海殉國，十萬軍民隨之蹈海，大宋三百一十九年覆亡。",
+          "en": "Enthroned at age seven on Mount Ya (Guangdong); after the catastrophic 1279 CE Battle of Yamen, minister Lu Xiufu carried the boy emperor into the sea, ending Song."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "崖門海戰",
+              "en": "Battle of Yamen"
+            },
+            "wiki": {
+              "zh": "崖门海战",
+              "en": "Battle_of_Yamen"
+            }
+          },
+          {
+            "label": {
+              "zh": "正氣歌",
+              "en": "Song of Righteousness"
+            },
+            "wiki": {
+              "zh": "正氣歌",
+              "en": "Wen_Tianxiang"
+            }
+          },
+          {
+            "label": {
+              "zh": "南宋滅亡",
+              "en": "Mongol conquest of the Song dynasty"
+            },
+            "wiki": {
+              "zh": "宋元戰爭",
+              "en": "Mongol_conquest_of_the_Song_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "大元統一中國全境",
+              "en": "Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "元朝",
+              "en": "Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "珠江口",
+              "en": "Pearl River Estuary"
+            },
+            "wiki": {
+              "zh": "珠江三角洲",
+              "en": "Pearl_River_Delta"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古帝國",
+              "en": "Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古帝國",
+              "en": "Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "河南江北等處行中書省",
+              "en": "Henan Jiangbei province"
+            },
+            "wiki": {
+              "zh": "河南江北等处行中书省",
+              "en": "Henan_Jiangbei_(Yuan_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古四大汗國",
+              "en": "division of the Mongol Empire"
+            },
+            "wiki": {
+              "zh": "蒙古四大汗國",
+              "en": "Division_of_the_Mongol_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "元朝行政區劃",
+              "en": "administrative territorial entity of the Yuan Empire"
+            },
+            "wiki": {
+              "zh": "元朝行政区划",
+              "en": "Administrative_divisions_of_the_Yuan_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒙古入侵高麗",
+              "en": "Mongol invasions of Korea"
+            },
+            "wiki": {
+              "zh": "蒙古入侵高丽",
+              "en": "Mongol_invasions_of_Korea"
+            }
+          },
+          {
+            "label": {
+              "zh": "北元",
+              "en": "Northern Yuan dynasty"
+            },
+            "wiki": {
+              "zh": "北元",
+              "en": "Northern_Yuan"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "東亞",
+          "en": "East Asia"
+        },
+        "title": {
+          "zh": "元朝準備第二次跨海征日（弘安之役，1281 CE）",
+          "en": "Preparations for Second Mongol Invasion of Japan"
+        },
+        "detail": {
+          "zh": "滅宋後忽必烈立即整編原南宋水師準備再次渡海攻日。",
+          "en": "With Song's fleet captured, Kublai Khan prepared a massive second armada against Japan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "弘安之役",
+              "en": "Mongol invasions of Japan"
+            },
+            "wiki": {
+              "zh": "弘安之役",
+              "en": "Mongol_invasions_of_Japan"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura period"
+            },
+            "wiki": {
+              "zh": "鎌倉時代",
+              "en": "Kamakura_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "神風",
+              "en": "Kamikaze (typhoon)"
+            },
+            "wiki": {
+              "zh": "神風",
+              "en": "Kamikaze_(typhoon)"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎌倉幕府因賞賜不足埋下倒台伏筆",
+              "en": "Kamakura shogunate"
+            },
+            "wiki": {
+              "zh": "鎌倉幕府",
+              "en": "Kamakura_shogunate"
+            }
+          },
+          {
+            "label": {
+              "zh": "清和源氏",
+              "en": "Seiwa Genji"
+            },
+            "wiki": {
+              "zh": "清和源氏",
+              "en": "Seiwa_Genji"
+            }
+          },
+          {
+            "label": {
+              "zh": "征夷大將軍",
+              "en": "shogun"
+            },
+            "wiki": {
+              "zh": "征夷大將軍",
+              "en": "Shogun"
+            }
+          },
+          {
+            "label": {
+              "zh": "建武新政",
+              "en": "Kenmu Restoration"
+            },
+            "wiki": {
+              "zh": "建武新政",
+              "en": "Kenmu_Restoration"
+            }
+          },
+          {
+            "label": {
+              "zh": "九條家",
+              "en": "Kujō family"
+            },
+            "wiki": {
+              "zh": "九条家",
+              "en": "Kujō_family"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "元成宗",
+            "en": "Temür Khan"
+          },
+          "wiki": {
+            "zh": "元成宗",
+            "en": "Temür_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "北條時宗",
+            "en": "Hōjō Tokimune"
+          },
+          "wiki": {
+            "zh": "北條時宗",
+            "en": "Hōjō_Tokimune"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張世傑",
+            "en": "Zhang Shijie"
+          },
+          "wiki": {
+            "zh": "張世傑",
+            "en": "Zhang_Shijie"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "忽必烈",
+            "en": "Kublai Khan"
+          },
+          "wiki": {
+            "zh": "忽必烈",
+            "en": "Kublai_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "窩闊台",
+            "en": "Ögedei Khan"
+          },
+          "wiki": {
+            "zh": "窩闊台",
+            "en": "Ögedei_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙哥",
+            "en": "Möngke Khan"
+          },
+          "wiki": {
+            "zh": "蒙哥",
+            "en": "Möngke_Khan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙昺",
+            "en": "Zhao Bing"
+          },
+          "wiki": {
+            "zh": "趙昺",
+            "en": "Zhao_Bing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陸秀夫",
+            "en": "Lu Xiufu"
+          },
+          "wiki": {
+            "zh": "陸秀夫",
+            "en": "Lu_Xiufu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伯顏",
+            "en": "Bayan of the Baarin"
+          },
+          "wiki": {
+            "zh": "伯顏_(八鄰部)",
+            "en": "Bayan_of_the_Baarin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "文天祥",
+            "en": "Wen Tianxiang"
+          },
+          "wiki": {
+            "zh": "文天祥",
+            "en": "Wen_Tianxiang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "張弘範",
+            "en": "Zhang Hongfan"
+          },
+          "wiki": {
+            "zh": "張弘範",
+            "en": "Zhang_Hongfan"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "文天祥被俘押至大都寫下〈正氣歌〉於 1283 CE 從容就義，崖門一役亦標誌中國首次全境由草原王朝統一。",
+        "en": "Yamen marked the first time all of China came under steppe dynastic rule; Wen Tianxiang was executed in 1283 CE."
+      },
+      "impact": {
+        "zh": "1279 年崖門海戰陸秀夫背帝投海、十萬軍民殉國，終結三百年兩宋文明，中國首次全境納入草原游牧帝國（大元）版圖。",
+        "en": "At the 1279 CE Battle of Yamen, Lu Xiufu carried the young emperor into the sea, ending the Song dynasty and completing the Mongol conquest of all China."
+      },
+      "primaryQuote": {
+        "zh": "「人生自古誰無死，留取丹心照汗青。」（文天祥抗元明志詩）",
+        "en": "\"Since antiquity, who has ever escaped death? Let my loyal heart shine forever in the annals of history.\"",
+        "source": {
+          "zh": "文天祥《過零丁洋》（1279 CE）",
+          "en": "Wen Tianxiang, Crossing the Lonely Ocean (1279 CE)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "崖山（今廣東江門新會）",
+            "en": "Yamen / Yashan (modern Xinhui, Guangdong)"
+          },
+          "wiki": {
+            "zh": "崖門戰役",
+            "en": "Battle_of_Yamen"
+          },
+          "lat": 22.2264,
+          "lng": 113.0772
+        },
+        {
+          "name": {
+            "zh": "蒙古帝國",
+            "en": "Mongol Empire"
+          },
+          "wiki": {
+            "zh": "蒙古帝國",
+            "en": "Mongol_Empire"
+          },
+          "lat": 47.1,
+          "lng": 109.1667
+        },
+        {
+          "name": {
+            "zh": "建武新政",
+            "en": "Kenmu Restoration"
+          },
+          "wiki": {
+            "zh": "建武新政",
+            "en": "Kenmu_Restoration"
+          },
+          "lat": 35.0,
+          "lng": 135.7667
+        }
+      ],
+      "relatedIds": [
+        "p5-13",
+        "dd-yuan-1",
+        "dd-song-16"
+      ]
+    }
+  ]
+}

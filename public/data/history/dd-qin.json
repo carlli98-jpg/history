@@ -1,0 +1,3633 @@
+{
+  "entries": [
+    {
+      "id": "dd-qin-1",
+      "sortYear": -221,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "law",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "221–210 BCE",
+        "en": "221–210 BCE"
+      },
+      "dynasty": {
+        "zh": "秦始皇 嬴政",
+        "en": "Qin Shi Huang (Ying Zheng)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "秦始皇",
+          "en": "Qin Shi Huang"
+        },
+        "wiki": {
+          "zh": "秦始皇",
+          "en": "Qin_Shi_Huang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "統一六國、首稱「皇帝」、書同文車同軌與築長城",
+          "en": "Unification of China, First Emperor & Standardization"
+        },
+        "detail": {
+          "zh": "橫掃六國建立中國首個大一統中央集權帝國，推行郡縣制、統一文字貨幣度量衡、修築萬里長城與兵馬俑陵墓。",
+          "en": "Unified China in 221 BCE, created the title 'Emperor,' abolished feudalism for commanderies, standardized script and weights, and built the Great Wall."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "秦朝",
+              "en": "Qin dynasty"
+            },
+            "wiki": {
+              "zh": "秦朝",
+              "en": "Qin_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "兵馬俑",
+              "en": "Terracotta Army"
+            },
+            "wiki": {
+              "zh": "秦始皇兵馬俑",
+              "en": "Terracotta_Army"
+            }
+          },
+          {
+            "label": {
+              "zh": "郡縣制",
+              "en": "Commandery-County System"
+            },
+            "wiki": {
+              "zh": "郡縣制",
+              "en": "Lymphatic_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦長城",
+              "en": "Great Wall of Qin"
+            },
+            "wiki": {
+              "zh": "長城",
+              "en": "Great_Wall_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "靈渠",
+              "en": "Lingqu Canal"
+            },
+            "wiki": {
+              "zh": "靈渠",
+              "en": "Lingqu"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦律與睡虎地秦簡",
+              "en": "Shuihudi Qin bamboo texts"
+            },
+            "wiki": {
+              "zh": "睡虎地秦簡",
+              "en": "Shuihudi_Qin_bamboo_texts"
+            }
+          },
+          {
+            "label": {
+              "zh": "焚書坑儒",
+              "en": "Burning of books and burying of scholars"
+            },
+            "wiki": {
+              "zh": "焚書坑儒",
+              "en": "Burning_of_books_and_burying_of_scholars"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦直道與馳道",
+              "en": "Qin's road system"
+            },
+            "wiki": {
+              "zh": "秦直道",
+              "en": "Qin_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "半兩錢與度量衡統一",
+              "en": "Ban Liang"
+            },
+            "wiki": {
+              "zh": "半两",
+              "en": "Ban_Liang"
+            }
+          },
+          {
+            "label": {
+              "zh": "小篆字體統一",
+              "en": "Small seal script"
+            },
+            "wiki": {
+              "zh": "小篆",
+              "en": "Small_seal_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦滅六國之戰",
+              "en": "Qin's Wars of Unification"
+            },
+            "wiki": {
+              "zh": "秦滅六國之戰",
+              "en": "Qin's_wars_of_unification"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦征百越",
+              "en": "Qin campaign against the Yue tribes"
+            },
+            "wiki": {
+              "zh": "秦征百越",
+              "en": "Qin_campaign_against_the_Baiyue"
+            }
+          },
+          {
+            "label": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle of Julu"
+            },
+            "wiki": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle_of_Julu"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "第二次布匿戰爭（漢尼拔翻越阿爾卑斯山，218 BCE）",
+          "en": "Second Punic War & Hannibal Crosses the Alps"
+        },
+        "detail": {
+          "zh": "迦太基名將漢尼拔率戰象部隊奇襲羅馬，在坎尼戰役重創羅馬軍團。",
+          "en": "Carthaginian general Hannibal crossed the Alps and crushed Roman armies at Cannae (216 BCE)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第二次布匿戰爭",
+              "en": "Second Punic War"
+            },
+            "wiki": {
+              "zh": "第二次布匿戰爭",
+              "en": "Second_Punic_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "坎尼會戰",
+              "en": "Battle of Cannae"
+            },
+            "wiki": {
+              "zh": "坎尼會戰",
+              "en": "Battle_of_Cannae"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬共和國",
+              "en": "Roman Republic"
+            },
+            "wiki": {
+              "zh": "羅馬共和國",
+              "en": "Roman_Republic"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿育王孔雀帝國餘韻",
+              "en": "Maurya Empire"
+            },
+            "wiki": {
+              "zh": "孔雀帝國",
+              "en": "Maurya_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "翻越阿爾卑斯山戰役",
+              "en": "Hannibal's crossing of the Alps"
+            },
+            "wiki": {
+              "zh": "跨越阿爾卑斯山聖伯納隘道的拿破崙",
+              "en": "Hannibal's_crossing_of_the_Alps"
+            }
+          },
+          {
+            "label": {
+              "zh": "特拉西梅諾湖戰役",
+              "en": "Battle of Lake Trasimene"
+            },
+            "wiki": {
+              "zh": "特拉西梅諾湖戰役",
+              "en": "Battle_of_Lake_Trasimene"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬道路",
+              "en": "Roman roads"
+            },
+            "wiki": {
+              "zh": "羅馬道路",
+              "en": "Roman_roads"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿庇亞大道",
+              "en": "Appian Way"
+            },
+            "wiki": {
+              "zh": "阿庇亞道",
+              "en": "Appian_Way"
+            }
+          },
+          {
+            "label": {
+              "zh": "特雷比亞河戰役",
+              "en": "Battle of the Trebia"
+            },
+            "wiki": {
+              "zh": "特雷比亞河戰役",
+              "en": "Battle_of_the_Trebia"
+            }
+          },
+          {
+            "label": {
+              "zh": "梅陶羅河戰役",
+              "en": "Battle of the Metaurus"
+            },
+            "wiki": {
+              "zh": "梅陶羅河戰役",
+              "en": "Battle_of_the_Metaurus"
+            }
+          },
+          {
+            "label": {
+              "zh": "特拉西美諾湖戰役",
+              "en": "Battle of Lake Trasimene"
+            },
+            "wiki": {
+              "zh": "特拉西美諾湖戰役",
+              "en": "Battle_of_Lake_Trasimene"
+            }
+          },
+          {
+            "label": {
+              "zh": "札馬戰役",
+              "en": "Battle of Zama"
+            },
+            "wiki": {
+              "zh": "札馬戰役",
+              "en": "Battle_of_Zama"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩揭陀",
+              "en": "Magadha"
+            },
+            "wiki": {
+              "zh": "摩揭陀",
+              "en": "Magadha"
+            }
+          },
+          {
+            "label": {
+              "zh": "前275年",
+              "en": "275 BC"
+            },
+            "wiki": {
+              "zh": "前275年",
+              "en": "275_BC"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三次布匿戰爭",
+              "en": "Third Punic War"
+            },
+            "wiki": {
+              "zh": "第三次布匿戰爭",
+              "en": "Third_Punic_War"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦莊襄王",
+            "en": "King Zhuangxiang of Qin"
+          },
+          "wiki": {
+            "zh": "秦莊襄王",
+            "en": "King_Zhuangxiang_of_Qin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "費邊·馬克西姆斯",
+            "en": "Quintus Fabius Maximus Verrucosus"
+          },
+          "wiki": {
+            "zh": "費邊·馬克西姆斯",
+            "en": "Quintus_Fabius_Maximus_Verrucosus"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "大西庇阿",
+            "en": "Scipio Africanus"
+          },
+          "wiki": {
+            "zh": "大西庇阿",
+            "en": "Scipio_Africanus"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "漢尼拔",
+            "en": "Hannibal"
+          },
+          "wiki": {
+            "zh": "漢尼拔",
+            "en": "Hannibal"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "王翦",
+            "en": "Wang Jian"
+          },
+          "wiki": {
+            "zh": "王翦",
+            "en": "Wang_Jian_(Qin)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "董翳",
+            "en": "Dong Yi"
+          },
+          "wiki": {
+            "zh": "董翳",
+            "en": "Dong_Yi_(Qin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "蒙武",
+            "en": "Meng Wu"
+          },
+          "wiki": {
+            "zh": "蒙武",
+            "en": "Meng_Wu"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "費邊·馬克西穆斯",
+            "en": "Fabius Maximus"
+          },
+          "wiki": {
+            "zh": "费边·马克西姆斯",
+            "en": "Fabius_Maximus"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "呂不韋",
+            "en": "Lü Buwei"
+          },
+          "wiki": {
+            "zh": "呂不韋",
+            "en": "Lü_Buwei"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "李斯",
+            "en": "Li Si"
+          },
+          "wiki": {
+            "zh": "李斯",
+            "en": "Li_Si"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "蒙恬",
+            "en": "Meng Tian"
+          },
+          "wiki": {
+            "zh": "蒙恬",
+            "en": "Meng_Tian"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "「皇帝」稱號結合「三皇五帝」之尊，自秦始皇沿用逾兩千年至 1912 年。",
+        "en": "Qin Shi Huang coined 'Huangdi' (Emperor), the supreme title used in China until 1912."
+      },
+      "impact": {
+        "zh": "終結五百年分裂、首創皇帝與郡縣中央集權制度，以書同文、車同軌、統一度量衡與長城工程奠定往後兩千年中華帝國的基本框架。",
+        "en": "Ended five centuries of division, invented the title of Emperor and commandery-county centralization, and standardized script, currency, and weights—forging the template of imperial China for two millennia."
+      },
+      "primaryQuote": {
+        "zh": "「朕為始皇帝，後世以計數，二世三世至于萬世，傳之無窮。」",
+        "en": "\"I am the First Emperor; subsequent generations shall be numbered Second, Third, and on to ten thousand generations, passing down without end.\"",
+        "source": {
+          "zh": "《史記・秦始皇本紀》",
+          "en": "Records of the Grand Historian (Shiji), Basic Annals of Qin Shi Huang"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "咸陽（今陝西咸陽）",
+            "en": "Xianyang (modern Xianyang, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽",
+            "en": "Xianyang"
+          },
+          "lat": 34.3296,
+          "lng": 108.709
+        },
+        {
+          "name": {
+            "zh": "鉅鹿之戰",
+            "en": "Battle of Julu"
+          },
+          "wiki": {
+            "zh": "鉅鹿之戰",
+            "en": "Battle_of_Julu"
+          },
+          "lat": 37.0667,
+          "lng": 114.4833
+        },
+        {
+          "name": {
+            "zh": "特雷比亞河戰役",
+            "en": "Battle of the Trebia"
+          },
+          "wiki": {
+            "zh": "特雷比亞河戰役",
+            "en": "Battle_of_the_Trebia"
+          },
+          "lat": 44.9875,
+          "lng": 9.5675
+        }
+      ],
+      "relatedIds": [
+        "p2-9",
+        "p2-31",
+        "p3-1"
+      ]
+    },
+    {
+      "id": "dd-qin-4",
+      "sortYear": -221,
+      "categories": [
+        "politics",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "221 BCE",
+        "en": "221 BCE"
+      },
+      "dynasty": {
+        "zh": "秦朝制度・廢封建置郡縣",
+        "en": "Qin Dynasty: Commandery-County System"
+      },
+      "china": {
+        "title": {
+          "zh": "李斯廷議勝王綰：全國置三十六郡與三公九卿中央集權",
+          "en": "Li Si's Centralization Debate: 36 Commanderies & Three Ducal Ministers"
+        },
+        "detail": {
+          "zh": "秦始皇採納丞相李斯意見，廢除西周以來的宗法分封制，將全國劃為三十六郡（後增至四十餘郡），郡守、縣令皆由皇帝直接任免。",
+          "en": "Adopting Li Si's counsel, Qin Shi Huang abolished hereditary feudalism, dividing the empire into 36 commanderies governed by centrally appointed officials."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "郡縣制",
+              "en": "Commandery-county system"
+            },
+            "wiki": {
+              "zh": "郡縣制",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "三公九卿制",
+              "en": "Three Lords and Nine Ministers"
+            },
+            "wiki": {
+              "zh": "秦朝官制",
+              "en": "Three_Lords_and_Nine_Ministers"
+            }
+          },
+          {
+            "label": {
+              "zh": "三十六郡",
+              "en": "Thirty-six commanderies"
+            },
+            "wiki": {
+              "zh": "秦朝行政區劃",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "廷議",
+              "en": "Imperial court"
+            },
+            "wiki": {
+              "zh": "朝廷",
+              "en": "Royal_court"
+            }
+          },
+          {
+            "label": {
+              "zh": "上計制度",
+              "en": "Shangji"
+            },
+            "wiki": {
+              "zh": "汉朝",
+              "en": "Han_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "刺史",
+              "en": "Inspector"
+            },
+            "wiki": {
+              "zh": "監察御史",
+              "en": "Investigating_censor"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "羅馬共和國／孔雀王朝",
+          "en": "Roman Republic / Maurya Empire"
+        },
+        "title": {
+          "zh": "羅馬行省總督制與孔雀王朝阿育王官僚分區治理",
+          "en": "Roman Provincial Governors & Ashoka's Mauryan Administration"
+        },
+        "detail": {
+          "zh": "羅馬在第一次布匿戰爭後設立西西里等海外行省，由前執政官或前大法官出任總督；印度孔雀王朝則以王室總督統轄四大行省。",
+          "en": "Rome established overseas provinces such as Sicily after the First Punic War, while the Maurya Empire administered four provinces through royal viceroys."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "羅馬行省",
+              "en": "Roman province"
+            },
+            "wiki": {
+              "zh": "罗马行省",
+              "en": "Roman_province"
+            }
+          },
+          {
+            "label": {
+              "zh": "孔雀王朝",
+              "en": "Maurya Empire"
+            },
+            "wiki": {
+              "zh": "孔雀王朝",
+              "en": "Maurya_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "政事論",
+              "en": "Arthashastra"
+            },
+            "wiki": {
+              "zh": "政事论",
+              "en": "Arthashastra"
+            }
+          },
+          {
+            "label": {
+              "zh": "行省總督",
+              "en": "Proconsul"
+            },
+            "wiki": {
+              "zh": "羅馬總督",
+              "en": "Roman_governor"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬元老院",
+              "en": "Roman Senate"
+            },
+            "wiki": {
+              "zh": "羅馬元老院",
+              "en": "Roman_Senate"
+            }
+          },
+          {
+            "label": {
+              "zh": "華氏城",
+              "en": "Pataliputra"
+            },
+            "wiki": {
+              "zh": "巴連弗邑",
+              "en": "Pataliputra"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿育王",
+            "en": "Ashoka"
+          },
+          "wiki": {
+            "zh": "阿育王",
+            "en": "Ashoka"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李斯",
+            "en": "Li Si"
+          },
+          "wiki": {
+            "zh": "李斯",
+            "en": "Li_Si"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記・秦始皇本紀》詳載公元前 221 年廷議「置郡縣」與「分封」之爭；里耶秦簡出土大量洞庭郡公文印證郡縣運作。",
+        "en": "Shiji records the 221 BCE court debate, corroborated by thousands of Liye Qin administrative bamboo slips from Dongting Commandery."
+      },
+      "impact": {
+        "zh": "郡縣制徹底終結貴族世襲割據，確立此後兩千餘年中國大一統中央官僚體制的空間治理骨幹。",
+        "en": "The commandery-county system ended hereditary aristocratic fragmentation and formed the territorial backbone of Chinese imperial governance for two millennia."
+      },
+      "primaryQuote": {
+        "zh": "天下共苦戰鬥不休，以有侯王。賴宗廟，天下初定，又復立國，是樹兵也，而求其寧息，豈不難哉！",
+        "en": "The empire suffered endless war precisely because there were feudal lords; to restore fiefs now is to plant future armies.",
+        "source": {
+          "zh": "李斯《史記・秦始皇本紀》",
+          "en": "Li Si, Shiji"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "咸陽宮遺址（今陝西咸陽）",
+            "en": "Xianyang Palace (Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽市",
+            "en": "Xianyang"
+          },
+          "lat": 34.3667,
+          "lng": 108.85
+        },
+        {
+          "name": {
+            "zh": "里耶古城遺址（今湖南龍山）",
+            "en": "Liye Ancient City (Hunan)"
+          },
+          "wiki": {
+            "zh": "里耶秦簡",
+            "en": "Liye_Qin_Slips"
+          },
+          "lat": 28.8833,
+          "lng": 109.2667
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-han-1",
+        "p3-1"
+      ]
+    },
+    {
+      "id": "dd-qin-5",
+      "sortYear": -221,
+      "categories": [
+        "economy",
+        "culture",
+        "science",
+        "law"
+      ],
+      "year": {
+        "zh": "221 BCE",
+        "en": "221 BCE"
+      },
+      "dynasty": {
+        "zh": "秦朝標準化・書同文車同軌度量衡",
+        "en": "Qin Standardization: Script, Axle, Currency & Weights"
+      },
+      "china": {
+        "title": {
+          "zh": "推行小篆與秦隸、統一半兩錢、度量衡與馳道軌距",
+          "en": "Small Seal & Clerical Script, Ban Liang Coinage & Standardized Measures"
+        },
+        "detail": {
+          "zh": "李斯編《倉頡篇》以小篆為標準字體，民間通行更簡便的秦隸；全國廢除六國異形幣，統一鑄造外圓內方「半兩」銅錢與標準商鞅量器。",
+          "en": "Li Si promulgated Small Seal script while Qin clerical script spread in daily administration; Ban Liang round-square coins and uniform measures replaced regional standards."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "書同文",
+              "en": "Unified script"
+            },
+            "wiki": {
+              "zh": "小篆",
+              "en": "Small_seal_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦隸",
+              "en": "Clerical script"
+            },
+            "wiki": {
+              "zh": "隸書",
+              "en": "Clerical_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "半兩錢",
+              "en": "Ban Liang"
+            },
+            "wiki": {
+              "zh": "半两",
+              "en": "Banliang"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦直道",
+              "en": "Qin Straight Road"
+            },
+            "wiki": {
+              "zh": "秦直道",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "馳道",
+              "en": "Qin Imperial Roads"
+            },
+            "wiki": {
+              "zh": "秦馳道",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "度量大衡",
+              "en": "Chinese units of measurement"
+            },
+            "wiki": {
+              "zh": "中國度量衡",
+              "en": "Chinese_units_of_measurement"
+            }
+          },
+          {
+            "label": {
+              "zh": "倉頡篇",
+              "en": "Cangjiepian"
+            },
+            "wiki": {
+              "zh": "苍颉篇",
+              "en": "Cangjiepian"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海／希臘化世界",
+          "en": "Mediterranean / Hellenistic World"
+        },
+        "title": {
+          "zh": "通用希臘語（柯伊內語）與阿提卡銀幣標準流通",
+          "en": "Koine Greek Lingua Franca & Attic Silver Coinage Standard"
+        },
+        "detail": {
+          "zh": "亞歷山大東征後，通用希臘語成為東地中海至中亞的行政與商貿共同語，阿提卡標準的四德拉克馬銀幣廣泛流通各希臘化王國。",
+          "en": "Following Alexander's conquests, Koine Greek served as the administrative lingua franca across the Hellenistic world alongside Attic-weight silver tetradrachms."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "通用希臘語",
+              "en": "Koine Greek"
+            },
+            "wiki": {
+              "zh": "通用希臘語",
+              "en": "Koine_Greek"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘化時代",
+              "en": "Hellenistic period"
+            },
+            "wiki": {
+              "zh": "希臘化時代",
+              "en": "Hellenistic_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅塞塔石碑",
+              "en": "Rosetta Stone"
+            },
+            "wiki": {
+              "zh": "羅塞塔石碑",
+              "en": "Rosetta_Stone"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞歷山大港圖書館",
+              "en": "Library of Alexandria"
+            },
+            "wiki": {
+              "zh": "亞歷山大圖書館",
+              "en": "Library_of_Alexandria"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "托勒密二世",
+            "en": "Ptolemy II Philadelphus"
+          },
+          "wiki": {
+            "zh": "托勒密二世",
+            "en": "Ptolemy_II_Philadelphus"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李斯",
+            "en": "Li Si"
+          },
+          "wiki": {
+            "zh": "李斯",
+            "en": "Li_Si"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "程邈",
+            "en": "Cheng Miao"
+          },
+          "wiki": {
+            "zh": "程邈",
+            "en": ""
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "出土「秦始皇二十六年銅詔版」刻有統一權量詔書，見於全國各地遺址，證實標準化政令直達基層。",
+        "en": "Bronze weights inscribed with the 26th-year imperial edict of 221 BCE have been excavated across China, proving nationwide enforcement."
+      },
+      "impact": {
+        "zh": "漢字標準化使方言紛歧的中華文化維持跨越千年的書面溝通紐帶，外圓內方銅錢則成為東亞兩千年貨幣基本形制。",
+        "en": "Script unification preserved cultural cohesion across spoken dialects, while the round-square Ban Liang coin set the template for East Asian coinage."
+      },
+      "primaryQuote": {
+        "zh": "廿六年，皇帝盡并兼天下諸侯，黔首大安，立號為皇帝，乃詔丞相狀、綰，法度量則不壹嫌疑者，皆明壹之。",
+        "en": "In the twenty-sixth year, having united all states, the Emperor ordered his chancellors to unify all inconsistent weights and measures.",
+        "source": {
+          "zh": "秦始皇二十六年銅詔版銘文",
+          "en": "221 BCE Bronze Edict Inscription"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "咸陽遺址（今陝西咸陽）",
+            "en": "Xianyang (Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽市",
+            "en": "Xianyang"
+          },
+          "lat": 34.3416,
+          "lng": 108.709
+        },
+        {
+          "name": {
+            "zh": "亞歷山大港（今埃及）",
+            "en": "Alexandria (Egypt)"
+          },
+          "wiki": {
+            "zh": "亞歷山大港",
+            "en": "Alexandria_Port"
+          },
+          "lat": 31.2001,
+          "lng": 29.9187
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-qin-4",
+        "p3-2"
+      ]
+    },
+    {
+      "id": "dd-qin-6",
+      "sortYear": -221,
+      "categories": [
+        "politics",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "約 221–217 BCE",
+        "en": "c. 221–217 BCE"
+      },
+      "dynasty": {
+        "zh": "秦律・睡虎地秦簡與法治實態",
+        "en": "Qin Law: Shuihudi Bamboo Slips & Legalist Governance"
+      },
+      "china": {
+        "title": {
+          "zh": "《田律》《置吏律》《法律答問》展現極度精細的基層法制",
+          "en": "Detailed Statutes on Agriculture, Officials & Judicial Procedure"
+        },
+        "detail": {
+          "zh": "睡虎地與里耶出土秦簡揭示秦朝行政與刑法高度精密，涵蓋農田保護、官吏考績、物價標價、文書傳遞及連坐刑罰，並非純靠任意暴政。",
+          "en": "Excavated bamboo slips from Shuihudi and Liye reveal meticulous Qin statutes governing agriculture, official audits, market pricing, postal relays, and collective liability."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "睡虎地秦簡",
+              "en": "Shuihudi Qin bamboo texts"
+            },
+            "wiki": {
+              "zh": "睡虎地秦簡",
+              "en": "Shuihudi_Qin_bamboo_texts"
+            }
+          },
+          {
+            "label": {
+              "zh": "編戶齊民",
+              "en": "Registered commoners"
+            },
+            "wiki": {
+              "zh": "編戶齊民",
+              "en": "Bianhu"
+            }
+          },
+          {
+            "label": {
+              "zh": "什伍連坐",
+              "en": "Collective responsibility"
+            },
+            "wiki": {
+              "zh": "連坐",
+              "en": "Collective_punishment"
+            }
+          },
+          {
+            "label": {
+              "zh": "法家",
+              "en": "Legalism (Chinese philosophy)"
+            },
+            "wiki": {
+              "zh": "法家",
+              "en": "Legalism_(Chinese_philosophy)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "羅馬共和國",
+          "en": "Roman Republic"
+        },
+        "title": {
+          "zh": "羅馬《十二銅表法》與裁判官告示法的演進",
+          "en": "Roman Twelve Tables & Praetorian Edicts"
+        },
+        "detail": {
+          "zh": "羅馬共和國時期，《十二銅表法》奠定公民成文法基礎，每年上任的外事裁判官發布告示，逐步形成兼顧公民與外邦人的萬民法。",
+          "en": "In Republican Rome, the Twelve Tables anchored written civil law while annual praetorian edicts developed flexible legal remedies across Italy and the Mediterranean."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "十二銅表法",
+              "en": "Twelve Tables"
+            },
+            "wiki": {
+              "zh": "十二銅表法",
+              "en": "Twelve_Tables"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬法",
+              "en": "Roman law"
+            },
+            "wiki": {
+              "zh": "羅馬法",
+              "en": "Roman_law"
+            }
+          },
+          {
+            "label": {
+              "zh": "萬民法",
+              "en": "Jus gentium"
+            },
+            "wiki": {
+              "zh": "万民法",
+              "en": "Jus_gentium"
+            }
+          },
+          {
+            "label": {
+              "zh": "裁判官",
+              "en": "Praetor"
+            },
+            "wiki": {
+              "zh": "羅馬民選官",
+              "en": "Praetor"
+            }
+          },
+          {
+            "label": {
+              "zh": "公民法",
+              "en": "Jus civile"
+            },
+            "wiki": {
+              "zh": "大陸法系",
+              "en": "Civil_law_(legal_system)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "商鞅",
+            "en": "Shang Yang"
+          },
+          "wiki": {
+            "zh": "商鞅",
+            "en": "Shang_Yang"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "李斯",
+            "en": "Li Si"
+          },
+          "wiki": {
+            "zh": "李斯",
+            "en": "Li_Si"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "韓非",
+            "en": "Han Fei"
+          },
+          "wiki": {
+            "zh": "韓非",
+            "en": "Han_Fei"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "喜（秦吏）",
+            "en": "Xi (Qin official)"
+          },
+          "wiki": {
+            "zh": "睡虎地秦簡",
+            "en": "Shuihudi_Qin_bamboo_texts"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1975 年湖北雲夢睡虎地 11 號秦墓出土 1,155 枚竹簡，完整保存秦國及秦朝《田律》《效律》《封診式》等一手司法文本。",
+        "en": "In 1975, Tomb 11 at Shuihudi in Yunmeng yielded 1,155 bamboo slips preserving firsthand Qin statutes and forensic investigation manuals."
+      },
+      "impact": {
+        "zh": "秦律奠定中華法系「成文法典＋行政細則」傳統；其嚴刑峻法雖激化民變，漢代「漢承秦制」實質繼承了多數律令架構。",
+        "en": "Qin statutes established China's codified administrative-penal tradition; though harsh penalties sparked rebellion, the Han dynasty largely retained its legal core."
+      },
+      "primaryQuote": {
+        "zh": "有事請也，必以書，毋口請，毋羈請。",
+        "en": "All official requests must be submitted in writing—never orally or through informal intermediaries.",
+        "source": {
+          "zh": "《睡虎地秦簡・內史雜》",
+          "en": "Shuihudi Qin Bamboo Slips"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "雲夢睡虎地（今湖北雲夢）",
+            "en": "Shuihudi (Yunmeng, Hubei)"
+          },
+          "wiki": {
+            "zh": "睡虎地秦簡",
+            "en": "Shuihudi_Qin_bamboo_texts"
+          },
+          "lat": 31.0211,
+          "lng": 113.7506
+        },
+        {
+          "name": {
+            "zh": "羅馬廣場（今義大利羅馬）",
+            "en": "Roman Forum (Rome, Italy)"
+          },
+          "wiki": {
+            "zh": "古羅馬廣場",
+            "en": "Roman_Forum"
+          },
+          "lat": 41.8925,
+          "lng": 12.4853
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-qin-4",
+        "dd-han-2"
+      ]
+    },
+    {
+      "id": "dd-qin-7",
+      "sortYear": -215,
+      "categories": [
+        "politics",
+        "war",
+        "environment"
+      ],
+      "year": {
+        "zh": "215–212 BCE",
+        "en": "215–212 BCE"
+      },
+      "dynasty": {
+        "zh": "秦軍北征・蒙恬卻匈奴與萬里長城",
+        "en": "Northern Campaign: Meng Tian, the Xiongnu & the Great Wall"
+      },
+      "china": {
+        "title": {
+          "zh": "蒙恬率三十萬大軍收復河南地、修築直道並連接戰國北疆長城",
+          "en": "Meng Tian Expels Xiongnu from the Ordos & Links the Northern Great Wall"
+        },
+        "detail": {
+          "zh": "公元前 215 年蒙恬領兵北擊匈奴，收復河套「河南地」設九原郡，並連接秦、趙、燕三國舊長城，西起臨洮東至遼東，配合秦直道快速運兵。",
+          "en": "In 215 BCE Meng Tian drove the Xiongnu from the Ordos loop, built the Qin Straight Road, and linked earlier northern walls from Lintao to Liaodong."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "萬里長城",
+              "en": "Great Wall of China"
+            },
+            "wiki": {
+              "zh": "長城",
+              "en": "Great_Wall_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦長城",
+              "en": "Great Wall of China"
+            },
+            "wiki": {
+              "zh": "长城",
+              "en": "Great_Wall_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "河套",
+              "en": "Ordos Loop"
+            },
+            "wiki": {
+              "zh": "河套",
+              "en": "Hetao"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦直道",
+              "en": "Qin Straight Road"
+            },
+            "wiki": {
+              "zh": "秦直道",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "匈奴",
+              "en": "Xiongnu"
+            },
+            "wiki": {
+              "zh": "匈奴",
+              "en": "Xiongnu"
+            }
+          },
+          {
+            "label": {
+              "zh": "九原郡",
+              "en": "Jiuyuan Commandery"
+            },
+            "wiki": {
+              "zh": "九原郡",
+              "en": "Ordos_Plateau"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞草原／希臘化王國",
+          "en": "Eurasian Steppe / Hellenistic Kingdoms"
+        },
+        "title": {
+          "zh": "大月氏與塞種人游牧遷徙及安息帝國興起",
+          "en": "Steppe Migrations & Rise of the Parthian Empire"
+        },
+        "detail": {
+          "zh": "中亞草原游牧族群活動加劇，阿爾沙克一世於伊朗高原建立安息帝國（帕提亞），逐步切斷塞琉古帝國通往中亞的陸上走廊。",
+          "en": "Nomadic pressure mounted across Central Asia as Arsaces I founded the Parthian Empire on the Iranian plateau, challenging Seleucid overland power."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "安息帝國",
+              "en": "Parthian Empire"
+            },
+            "wiki": {
+              "zh": "安息帝國",
+              "en": "Parthian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞琉古帝國",
+              "en": "Seleucid Empire"
+            },
+            "wiki": {
+              "zh": "塞琉古帝國",
+              "en": "Seleucid_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿爾沙克一世",
+              "en": "Arsaces I of Parthia"
+            },
+            "wiki": {
+              "zh": "阿爾沙克一世",
+              "en": "Arsaces_I_of_Parthia"
+            }
+          },
+          {
+            "label": {
+              "zh": "大夏（巴克特里亞）",
+              "en": "Greco-Bactrian Kingdom"
+            },
+            "wiki": {
+              "zh": "希臘-巴克特里亞王國",
+              "en": "Greco-Bactrian_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞人",
+              "en": "Saka"
+            },
+            "wiki": {
+              "zh": "塞迦",
+              "en": "Saka"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿爾沙克一世",
+            "en": "Arsaces I of Parthia"
+          },
+          "wiki": {
+            "zh": "阿爾沙克一世",
+            "en": "Arsaces_I_of_Parthia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "頭曼單于",
+            "en": "Touman"
+          },
+          "wiki": {
+            "zh": "头曼",
+            "en": "Touman"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蒙恬",
+            "en": "Meng Tian"
+          },
+          "wiki": {
+            "zh": "蒙恬",
+            "en": "Meng_Tian"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記・蒙恬列傳》記載「築長城，因地形，用制險塞，起臨洮，至遼東，延袤萬餘里」；甘肅寧縣至內蒙古鄂爾多斯已勘明秦直道遺蹟。",
+        "en": "Shiji records the wall's 10,000-li span from Lintao to Liaodong; archaeological surveys have mapped stretches of the Qin Straight Road across the Loess Plateau."
+      },
+      "impact": {
+        "zh": "秦長城確立農耕帝國與游牧帝國之間長達兩千年的北疆防線原型，也間接促使匈奴在冒頓單于時期完成草原政治統合。",
+        "en": "The Qin wall defined China's northern agrarian-steppe frontier for two millennia and catalyzed Xiongnu steppe unification under Modu Chanyu."
+      },
+      "primaryQuote": {
+        "zh": "蒙恬北逐戎狄，收河南，築長城，因地形，用制險塞。",
+        "en": "Meng Tian drove the northern nomads back, recovered the Ordos, and built the Great Wall following the natural terrain of strategic passes.",
+        "source": {
+          "zh": "《史記・蒙恬列傳》",
+          "en": "Shiji, Biography of Meng Tian"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鄂爾多斯河套地區（今內蒙古）",
+            "en": "Ordos Loop (Inner Mongolia)"
+          },
+          "wiki": {
+            "zh": "河套",
+            "en": "Hetao"
+          },
+          "lat": 40.2,
+          "lng": 109.0
+        },
+        {
+          "name": {
+            "zh": "臨洮（今甘肅岷縣）",
+            "en": "Lintao (Minxian, Gansu)"
+          },
+          "wiki": {
+            "zh": "岷县",
+            "en": "Min_County"
+          },
+          "lat": 34.4367,
+          "lng": 104.0378
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-han-3",
+        "p3-3"
+      ]
+    },
+    {
+      "id": "dd-qin-8",
+      "sortYear": -214,
+      "categories": [
+        "war",
+        "economy",
+        "science",
+        "environment"
+      ],
+      "year": {
+        "zh": "214 BCE",
+        "en": "214 BCE"
+      },
+      "dynasty": {
+        "zh": "秦征百越與靈渠開鑿",
+        "en": "Campaign Against Baiyue & Construction of the Lingqu Canal"
+      },
+      "china": {
+        "title": {
+          "zh": "史祿開鑿靈渠連通湘江與灕江，平定嶺南設南海、桂林、象郡",
+          "en": "Shi Lu's Lingqu Canal Links Yangtze & Pearl River Basins; Lingnan Annexed"
+        },
+        "detail": {
+          "zh": "秦軍南征嶺南百越時糧道受阻，監御史祿主持開鑿靈渠，以鏵嘴分水溝通長江與珠江兩大水系，秦遂於嶺南設南海、桂林、象三郡。",
+          "en": "When supply lines stalled during the southern campaign, engineer Shi Lu built the Lingqu Canal linking the Xiang and Li rivers, enabling Qin annexation of Lingnan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "靈渠",
+              "en": "Lingqu Canal"
+            },
+            "wiki": {
+              "zh": "靈渠",
+              "en": "Lingqu"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦征百越",
+              "en": "Qin campaign against the Yue tribes"
+            },
+            "wiki": {
+              "zh": "秦征百越",
+              "en": "Qin_campaign_against_the_Baiyue"
+            }
+          },
+          {
+            "label": {
+              "zh": "南海郡",
+              "en": "Nanhai Commandery"
+            },
+            "wiki": {
+              "zh": "南海郡_(中国)",
+              "en": "Nanhai_Commandery"
+            }
+          },
+          {
+            "label": {
+              "zh": "百越",
+              "en": "Baiyue"
+            },
+            "wiki": {
+              "zh": "百越",
+              "en": "Baiyue"
+            }
+          },
+          {
+            "label": {
+              "zh": "珠江",
+              "en": "Pearl River"
+            },
+            "wiki": {
+              "zh": "珠江",
+              "en": "Pearl_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "番禺（廣州）",
+              "en": "Guangzhou"
+            },
+            "wiki": {
+              "zh": "廣州市",
+              "en": "Guangzhou"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "托勒密埃及／地中海",
+          "en": "Ptolemaic Egypt / Mediterranean"
+        },
+        "title": {
+          "zh": "埃及重修法老運河與亞歷山大港燈塔工程",
+          "en": "Red Sea Canal Restoration & Pharos Lighthouse of Alexandria"
+        },
+        "detail": {
+          "zh": "托勒密二世重修尼羅河通往紅海的古代運河以促進印度洋香料貿易，亞歷山大港巨型燈塔亦成為地中海航運與水利工程奇觀。",
+          "en": "Ptolemy II restored the ancient Nile–Red Sea canal to boost Indian Ocean trade while the Pharos Lighthouse guided ships into Alexandria."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "亞歷山大燈塔",
+              "en": "Lighthouse of Alexandria"
+            },
+            "wiki": {
+              "zh": "亚历山大灯塔",
+              "en": "Lighthouse_of_Alexandria"
+            }
+          },
+          {
+            "label": {
+              "zh": "托勒密王朝",
+              "en": "Ptolemaic Kingdom"
+            },
+            "wiki": {
+              "zh": "托勒密王國",
+              "en": "Ptolemaic_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "紅海貿易",
+              "en": "Red Sea"
+            },
+            "wiki": {
+              "zh": "紅海",
+              "en": "Red_Sea"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙佗",
+            "en": "Zhao Tuo"
+          },
+          "wiki": {
+            "zh": "趙佗",
+            "en": "Zhao_Tuo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "任囂",
+            "en": "Ren Xiao"
+          },
+          "wiki": {
+            "zh": "任囂",
+            "en": ""
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "屠睢",
+            "en": "Tu Sui"
+          },
+          "wiki": {
+            "zh": "屠睢",
+            "en": ""
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "史祿",
+            "en": "Shi Lu"
+          },
+          "wiki": {
+            "zh": "石鲁",
+            "en": "Shi_Lu"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "廣西興安靈渠「大小天平」與鏵嘴水利工程至今仍保存完好並可通航，為世界最早的越嶺船閘式運河之一。",
+        "en": "The Lingqu Canal's V-shaped diversion weir and spillways in Xing'an, Guangxi survive intact today as one of the world's oldest contour canals."
+      },
+      "impact": {
+        "zh": "靈渠打通中原與嶺南水運大動脈，使今廣東、廣西及香港、澳門一帶正式納入中華帝國版圖與文化圈。",
+        "en": "The Lingqu Canal permanently linked central China to Lingnan, integrating Guangdong, Guangxi, and coastal southern China into the imperial sphere."
+      },
+      "primaryQuote": {
+        "zh": "乃使尉屠睢發卒五十萬為五軍，一軍塞鐔城之嶺，一軍守九疑之塞，一軍處番禺之都。",
+        "en": "He dispatched Commander Tu Sui with five hundred thousand troops in five armies to garrison the southern passes and Panyu.",
+        "source": {
+          "zh": "《淮南子・人間訓》",
+          "en": "Huainanzi"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "興安靈渠（今廣西興安）",
+            "en": "Lingqu Canal (Xing'an, Guangxi)"
+          },
+          "wiki": {
+            "zh": "靈渠",
+            "en": "Lingqu"
+          },
+          "lat": 25.5964,
+          "lng": 110.6744
+        },
+        {
+          "name": {
+            "zh": "番禺（今廣東廣州）",
+            "en": "Panyu (Guangzhou, Guangdong)"
+          },
+          "wiki": {
+            "zh": "廣州市",
+            "en": "Guangzhou"
+          },
+          "lat": 23.1291,
+          "lng": 113.2644
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-han-5",
+        "p3-4"
+      ]
+    },
+    {
+      "id": "dd-qin-9",
+      "sortYear": -213,
+      "categories": [
+        "politics",
+        "culture",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "213–212 BCE",
+        "en": "213–212 BCE"
+      },
+      "dynasty": {
+        "zh": "思想統制・焚書坑儒與博士官制",
+        "en": "Ideological Control: Burning of Books & Burying of Scholars"
+      },
+      "china": {
+        "title": {
+          "zh": "李斯奏毀民間私藏《詩》《書》百家語，並嚴懲議政方士儒生",
+          "en": "Li Si Bans Private Classics; Scholars & Alchemists Purged"
+        },
+        "detail": {
+          "zh": "公元前 213 年博士淳于越倡議恢復分封，李斯遂奏請燒毀秦紀以外列國史記及民間《詩》《書》，次年因方士盧生、侯生譏議朝政而坑殺四百六十餘人。",
+          "en": "After Erudite Chunyu Yue urged restoring feudal fiefs in 213 BCE, Li Si ordered non-Qin histories and private classics burned; in 212 BCE over 460 scholars and magicians were executed."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "焚書坑儒",
+              "en": "Burning of books and burying of scholars"
+            },
+            "wiki": {
+              "zh": "焚書坑儒",
+              "en": "Burning_of_books_and_burying_of_scholars"
+            }
+          },
+          {
+            "label": {
+              "zh": "方士",
+              "en": "Fangshi"
+            },
+            "wiki": {
+              "zh": "方士",
+              "en": "Fangshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "儒家",
+              "en": "Confucianism"
+            },
+            "wiki": {
+              "zh": "儒家",
+              "en": "Confucianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "法家",
+              "en": "Legalism (Chinese philosophy)"
+            },
+            "wiki": {
+              "zh": "法家",
+              "en": "Legalism_(Chinese_philosophy)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "羅馬／希臘化世界",
+          "en": "Rome / Hellenistic World"
+        },
+        "title": {
+          "zh": "亞歷山大港圖書館廣聚典籍與雅典哲學學園共存",
+          "en": "Great Library of Alexandria & Athenian Philosophical Schools"
+        },
+        "detail": {
+          "zh": "當秦朝收繳民間典籍集中於博士官府之際，托勒密埃及正於亞歷山大港大規模抄寫收集地中海各語種文獻，編纂《別錄》書目。",
+          "en": "While Qin centralized texts in imperial archives and suppressed private debate, Ptolemaic Alexandria systematically collected and cataloged Mediterranean manuscripts."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "亞歷山大圖書館",
+              "en": "Library of Alexandria"
+            },
+            "wiki": {
+              "zh": "亞歷山大圖書館",
+              "en": "Library_of_Alexandria"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡利馬科斯",
+              "en": "Callimachus"
+            },
+            "wiki": {
+              "zh": "卡利马科斯",
+              "en": "Callimachus"
+            }
+          },
+          {
+            "label": {
+              "zh": "七十士譯本",
+              "en": "Septuagint"
+            },
+            "wiki": {
+              "zh": "七十士譯本",
+              "en": "Septuagint"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯多葛學派",
+              "en": "Stoicism"
+            },
+            "wiki": {
+              "zh": "斯多葛主義",
+              "en": "Stoicism"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊壁鳩魯學派",
+              "en": "Epicureanism"
+            },
+            "wiki": {
+              "zh": "伊比鳩魯學派",
+              "en": "Epicureanism"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "扶蘇",
+            "en": "Fusu"
+          },
+          "wiki": {
+            "zh": "扶苏",
+            "en": "Fusu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李斯",
+            "en": "Li Si"
+          },
+          "wiki": {
+            "zh": "李斯",
+            "en": "Li_Si"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "淳于越",
+            "en": "Chunyu Yue"
+          },
+          "wiki": {
+            "zh": "淳于越",
+            "en": ""
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "卡利馬科斯",
+            "en": "Callimachus"
+          },
+          "wiki": {
+            "zh": "卡利马科斯",
+            "en": "Callimachus"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記》詳載焚書詔書明定「醫藥卜筮種樹之書」與博士官所藏不焚，反映其本質為消滅私學與政治異議的官學壟斷。",
+        "en": "Shiji notes that manuals of medicine, divination, and agriculture as well as state-held copies were spared, showing a targeted monopoly over political discourse."
+      },
+      "impact": {
+        "zh": "焚書造成先秦諸子與列國史乘大量亡佚，促使漢代出現「今文經學」與「古文經學」之爭，並成為後世帝王思想統制的反面教材。",
+        "en": "The purge destroyed numerous pre-Qin texts, sparking the Han Old-Text vs. New-Text Confucian controversies and becoming a cautionary archetype of censorship."
+      },
+      "primaryQuote": {
+        "zh": "臣請史官非秦記皆燒之。非博士官所職，天下敢有藏《詩》、《書》、百家語者，悉詣守、尉雜燒之。",
+        "en": "Let all histories except Qin's own be burned; anyone other than imperial Erudites keeping the Odes, Documents, or Hundred Schools must surrender them to be burned.",
+        "source": {
+          "zh": "李斯《史記・秦始皇本紀》",
+          "en": "Li Si, Shiji"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "咸陽遺址（今陝西咸陽）",
+            "en": "Xianyang (Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽市",
+            "en": "Xianyang"
+          },
+          "lat": 34.3416,
+          "lng": 108.709
+        },
+        {
+          "name": {
+            "zh": "臨潼（坑儒傳說地，今陝西西安）",
+            "en": "Lintong (Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "臨潼區",
+            "en": "Lintong,_Xi'an"
+          },
+          "lat": 34.3667,
+          "lng": 109.2139
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-qin-2",
+        "dd-han-4"
+      ]
+    },
+    {
+      "id": "dd-qin-10",
+      "sortYear": -210,
+      "categories": [
+        "science",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 246–210 BCE",
+        "en": "c. 246–210 BCE"
+      },
+      "dynasty": {
+        "zh": "秦始皇陵與兵馬俑・地下帝國工藝",
+        "en": "Mausoleum of Qin Shi Huang & the Terracotta Army"
+      },
+      "china": {
+        "title": {
+          "zh": "驪山陵園水銀江河、八千陶俑青銅戰車與精密軍陣工藝",
+          "en": "Mercury Rivers, 8,000 Life-Sized Terracotta Warriors & Bronze Chariots"
+        },
+        "detail": {
+          "zh": "秦始皇自即位起徵發七十萬刑徒營建驪山陵，地宮以水銀模擬百川江河，陪葬坑出土八千餘件千人千面的彩繪兵馬俑與青銅戰車。",
+          "en": "Built from 246 BCE by 700,000 conscripts, Qin Shi Huang's mausoleum featured mercury-filled rivers and pits housing over 8,000 individualized terracotta soldiers and bronze chariots."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "兵馬俑",
+              "en": "Terracotta Army"
+            },
+            "wiki": {
+              "zh": "秦始皇兵馬俑",
+              "en": "Terracotta_Army"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦始皇陵",
+              "en": "Mausoleum of the First Qin Emperor"
+            },
+            "wiki": {
+              "zh": "秦始皇陵",
+              "en": "Mausoleum_of_Qin_Shi_Huang"
+            }
+          },
+          {
+            "label": {
+              "zh": "驪山",
+              "en": "Mount Li"
+            },
+            "wiki": {
+              "zh": "驪山",
+              "en": "Mount_Li"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "希臘化世界／地中海",
+          "en": "Hellenistic World / Mediterranean"
+        },
+        "title": {
+          "zh": "羅得島太陽神巨像與七大奇蹟大型紀念雕塑",
+          "en": "Colossus of Rhodes & Monumental Hellenistic Sculpture"
+        },
+        "detail": {
+          "zh": "地中海世界於此時完成羅得島太陽神青銅巨像與薩莫色雷斯勝利女神等巨型雕塑，展現希臘化青銅鑄造與大理石雕刻高峰。",
+          "en": "In the Mediterranean, monumental bronze casting and marble sculpture peaked with the Colossus of Rhodes and Hellenistic temple complexes."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "羅得島太陽神銅像",
+              "en": "Colossus of Rhodes"
+            },
+            "wiki": {
+              "zh": "罗得岛太阳神巨像",
+              "en": "Colossus_of_Rhodes"
+            }
+          },
+          {
+            "label": {
+              "zh": "世界七大奇蹟",
+              "en": "Seven Wonders of the Ancient World"
+            },
+            "wiki": {
+              "zh": "古代世界七大奇迹",
+              "en": "Seven_Wonders_of_the_Ancient_World"
+            }
+          },
+          {
+            "label": {
+              "zh": "米洛的維納斯",
+              "en": "Venus de Milo"
+            },
+            "wiki": {
+              "zh": "米洛的维纳斯",
+              "en": "Venus_de_Milo"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩莫色雷斯勝利女神",
+              "en": "Winged Victory of Samothrace"
+            },
+            "wiki": {
+              "zh": "薩莫色雷斯的勝利女神",
+              "en": "Winged_Victory_of_Samothrace"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "秦二世",
+            "en": "Qin Er Shi"
+          },
+          "wiki": {
+            "zh": "秦二世",
+            "en": "Qin_Er_Shi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "李斯",
+            "en": "Li Si"
+          },
+          "wiki": {
+            "zh": "李斯",
+            "en": "Li_Si"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "林西波斯",
+            "en": "Lysippos"
+          },
+          "wiki": {
+            "zh": "留西波斯",
+            "en": "Lysippos"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "1974 年陝西臨潼農民打井發現兵馬俑坑，兵器表面檢測出鉻鹽氧化防鏽層與「寺工」「相邦呂不韋」等「物勒工名」銘文。",
+        "en": "Discovered in 1974, the pits yielded standardized bronze weapons and craftsman-stamped inscriptions ('wu le gong ming') enabling strict quality accountability."
+      },
+      "impact": {
+        "zh": "兵馬俑展現秦代「標準化零件＋個別手工塑形」的流水線工業管理，堪稱世界古代雕塑藝術與軍事考古奇觀。",
+        "en": "The Terracotta Army reveals an extraordinary industrial assembly line pairing modular molding with individualized finishing, redefining ancient military archaeology."
+      },
+      "primaryQuote": {
+        "zh": "穿三泉，下銅而致槨，宮觀百官奇器珍怪徙臧滿之。以水銀為百川江河大海，機相灌輸。",
+        "en": "They dug through three springs, poured bronze for the outer coffin, and filled the tomb with palaces, treasures, and mechanically circulating rivers of mercury.",
+        "source": {
+          "zh": "《史記・秦始皇本紀》",
+          "en": "Shiji, Annals of Qin Shi Huang"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "秦始皇陵兵馬俑坑（今陝西西安臨潼）",
+            "en": "Terracotta Army (Lintong, Xi'an)"
+          },
+          "wiki": {
+            "zh": "秦始皇兵馬俑",
+            "en": "Terracotta_Army"
+          },
+          "lat": 34.3841,
+          "lng": 109.2785
+        },
+        {
+          "name": {
+            "zh": "羅得島（今希臘）",
+            "en": "Rhodes (Greece)"
+          },
+          "wiki": {
+            "zh": "羅得島",
+            "en": "Rhodes"
+          },
+          "lat": 36.4341,
+          "lng": 28.2176
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-1",
+        "dd-qin-5",
+        "p3-5"
+      ]
+    },
+    {
+      "id": "dd-qin-2",
+      "sortYear": -210,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "210–207 BCE",
+        "en": "210–207 BCE"
+      },
+      "dynasty": {
+        "zh": "秦二世 胡亥",
+        "en": "Qin Er Shi (Hu Hai)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "秦二世",
+          "en": "Qin Er Shi"
+        },
+        "wiki": {
+          "zh": "秦二世",
+          "en": "Qin_Er_Shi"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "沙丘之變篡位、陳勝吳廣起義與指鹿為馬",
+          "en": "Shaqiu Coup, Dazexiang Uprising & Zhao Gao's Usurpation"
+        },
+        "detail": {
+          "zh": "與趙高、李斯合謀矯詔賜死扶蘇，苛政暴斂引發大澤鄉起義與鉅鹿之戰，終在望夷宮被趙高逼殺。",
+          "en": "Seized the throne via forged edict with Zhao Gao; harsh rule sparked nationwide rebellions before Zhao Gao forced his suicide."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "大澤鄉起義",
+              "en": "Dazexiang uprising"
+            },
+            "wiki": {
+              "zh": "大澤鄉起義",
+              "en": "Dazexiang_uprising"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙丘之變",
+              "en": "Shaqiu Coup"
+            },
+            "wiki": {
+              "zh": "秦二世",
+              "en": "Qin_Er_Shi"
+            }
+          },
+          {
+            "label": {
+              "zh": "指鹿為馬",
+              "en": "Calling a Deer a Horse"
+            },
+            "wiki": {
+              "zh": "赵高",
+              "en": "Zhao_Gao"
+            }
+          },
+          {
+            "label": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle of Julu"
+            },
+            "wiki": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle_of_Julu"
+            }
+          },
+          {
+            "label": {
+              "zh": "王侯將相寧有種乎",
+              "en": "Chen Sheng and Wu Guang uprising"
+            },
+            "wiki": {
+              "zh": "王侯將相寧有種乎",
+              "en": "Chen_Sheng_and_Wu_Guang_uprising"
+            }
+          },
+          {
+            "label": {
+              "zh": "嚴刑峻法與阿房宮徭役",
+              "en": "Epang Palace"
+            },
+            "wiki": {
+              "zh": "阿房宮",
+              "en": "Epang_Palace"
+            }
+          },
+          {
+            "label": {
+              "zh": "焚書坑儒",
+              "en": "Burning of books and burying of scholars"
+            },
+            "wiki": {
+              "zh": "焚書坑儒",
+              "en": "Burning_of_books_and_burying_of_scholars"
+            }
+          },
+          {
+            "label": {
+              "zh": "前208年",
+              "en": "208 BC"
+            },
+            "wiki": {
+              "zh": "前208年",
+              "en": "208_BC"
+            }
+          },
+          {
+            "label": {
+              "zh": "楚漢戰爭",
+              "en": "Chu–Han Contention"
+            },
+            "wiki": {
+              "zh": "楚漢戰爭",
+              "en": "Chu–Han_Contention"
+            }
+          },
+          {
+            "label": {
+              "zh": "前207年",
+              "en": "207 BC"
+            },
+            "wiki": {
+              "zh": "前207年",
+              "en": "207_BC"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "阿基米德死於敘拉古圍城（212 BCE）",
+          "en": "Roman Siege of Syracuse & Death of Archimedes"
+        },
+        "detail": {
+          "zh": "羅馬攻陷西西里敘拉古，古希臘數學與工程大師阿基米德遇害。",
+          "en": "Rome captured Syracuse in Sicily, where the great mathematician Archimedes was killed."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "阿基米德",
+              "en": "Archimedes"
+            },
+            "wiki": {
+              "zh": "阿基米德",
+              "en": "Archimedes"
+            }
+          },
+          {
+            "label": {
+              "zh": "敘拉古圍城戰",
+              "en": "Siege of Syracuse (213–212 BC)"
+            },
+            "wiki": {
+              "zh": "叙拉古之围_(前213年—前212年)",
+              "en": "Siege_of_Syracuse_(213–212_BC)"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿基米德原理",
+              "en": "Archimedes' Principle"
+            },
+            "wiki": {
+              "zh": "阿基米德浮體原理",
+              "en": "Archimedes'_principle"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘化科學",
+              "en": "Hellenistic Science"
+            },
+            "wiki": {
+              "zh": "希臘化時代",
+              "en": "Hellenistic_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿基米德螺旋泵與槓桿原理",
+              "en": "Archimedes' screw"
+            },
+            "wiki": {
+              "zh": "阿基米德式螺旋抽水機",
+              "en": "Archimedes'_screw"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬塞盧斯攻克敘拉古",
+              "en": "Marcus Claudius Marcellus"
+            },
+            "wiki": {
+              "zh": "馬爾庫斯·克勞狄烏斯·馬塞盧斯_(前222年執政官)",
+              "en": "Marcus_Claudius_Marcellus"
+            }
+          },
+          {
+            "label": {
+              "zh": "敘拉古",
+              "en": "Syracuse, Sicily"
+            },
+            "wiki": {
+              "zh": "錫拉庫薩",
+              "en": "Syracuse,_Sicily"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘化時代的希臘",
+              "en": "Hellenistic Greece"
+            },
+            "wiki": {
+              "zh": "希臘化時代的希臘",
+              "en": "Hellenistic_Greece"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬-塞琉古戰爭",
+              "en": "Roman–Seleucid War"
+            },
+            "wiki": {
+              "zh": "羅馬-塞琉古戰爭",
+              "en": "Roman–Seleucid_war"
+            }
+          },
+          {
+            "label": {
+              "zh": "繼業者",
+              "en": "Diadochi"
+            },
+            "wiki": {
+              "zh": "繼業者",
+              "en": "Diadochi"
+            }
+          },
+          {
+            "label": {
+              "zh": "溫泉關戰役",
+              "en": "Battle of Thermopylae"
+            },
+            "wiki": {
+              "zh": "溫泉關戰役_(前191年)",
+              "en": "Battle_of_Thermopylae_(191_BC)"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次馬其頓戰爭",
+              "en": "Second Macedonian War"
+            },
+            "wiki": {
+              "zh": "第二次馬其頓戰爭",
+              "en": "Second_Macedonian_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞琉古帝國",
+              "en": "Seleucid Empire"
+            },
+            "wiki": {
+              "zh": "塞琉古帝國",
+              "en": "Seleucid_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘-巴克特里亞王國",
+              "en": "Greco-Bactrian Kingdom"
+            },
+            "wiki": {
+              "zh": "希臘-巴克特里亞王國",
+              "en": "Greco-Bactrian_Kingdom"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "安德里斯庫斯",
+            "en": "Andriscus"
+          },
+          "wiki": {
+            "zh": "安德里斯库斯",
+            "en": "Andriscus"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楚義帝",
+            "en": "Emperor Yi of Chu"
+          },
+          "wiki": {
+            "zh": "楚義帝",
+            "en": "Emperor_Yi_of_Chu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦二世",
+            "en": "Qin Er Shi"
+          },
+          "wiki": {
+            "zh": "秦二世",
+            "en": "Qin_Er_Shi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙高",
+            "en": "Zhao Gao"
+          },
+          "wiki": {
+            "zh": "趙高",
+            "en": "Zhao_Gao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "章邯",
+            "en": "Zhang Han"
+          },
+          "wiki": {
+            "zh": "章邯",
+            "en": "Zhang_Han_(Qin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "董翳",
+            "en": "Dong Yi"
+          },
+          "wiki": {
+            "zh": "董翳",
+            "en": "Dong_Yi_(Qin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "陳勝",
+            "en": "Chen Sheng"
+          },
+          "wiki": {
+            "zh": "陈胜",
+            "en": "Chen_Sheng"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馬庫斯·克勞狄烏斯·馬塞盧斯",
+            "en": "Marcus Claudius Marcellus"
+          },
+          "wiki": {
+            "zh": "馬爾庫斯·克勞狄烏斯·馬塞盧斯_(前222年執政官)",
+            "en": "Marcus_Claudius_Marcellus"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "阿基米德",
+            "en": "Archimedes"
+          },
+          "wiki": {
+            "zh": "阿基米德",
+            "en": "Archimedes"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "吳廣",
+            "en": "Wu Guang"
+          },
+          "wiki": {
+            "zh": "吳廣",
+            "en": "Wu_Guang"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "扶蘇",
+            "en": "Fusu"
+          },
+          "wiki": {
+            "zh": "扶苏",
+            "en": "Fusu"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "項梁",
+            "en": "Xiang Liang"
+          },
+          "wiki": {
+            "zh": "項梁",
+            "en": "Xiang_Liang"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "趙高「指鹿為馬」測試群臣忠誠，成為權臣專政的千古典故。",
+        "en": "Zhao Gao's 'calling a deer a horse' became a timeless parable of authoritarian sycophancy."
+      },
+      "impact": {
+        "zh": "苛政徭役與趙高專權引爆陳勝吳廣大澤鄉起義，成為中國歷史上首場大規模平民起義推翻強大帝國的轉折點。",
+        "en": "Crushing corvée labor and Zhao Gao's tyranny ignited the Chen Sheng–Wu Guang uprising—China's first mass peasant rebellion to topple a unified empire."
+      },
+      "primaryQuote": {
+        "zh": "「王侯將相寧有種乎！」",
+        "en": "\"Are kings, nobles, generals, and ministers born of a special seed?!\"",
+        "source": {
+          "zh": "《史記・陳涉世家》",
+          "en": "Records of the Grand Historian (Shiji), Hereditary House of Chen She"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "咸陽（今陝西咸陽）",
+            "en": "Xianyang (modern Xianyang, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽",
+            "en": "Xianyang"
+          },
+          "lat": 34.3296,
+          "lng": 108.709
+        },
+        {
+          "name": {
+            "zh": "希臘化時代的希臘",
+            "en": "Hellenistic Greece"
+          },
+          "wiki": {
+            "zh": "希臘化時代的希臘",
+            "en": "Hellenistic_Greece"
+          },
+          "lat": 38.5,
+          "lng": 23.0
+        },
+        {
+          "name": {
+            "zh": "溫泉關戰役",
+            "en": "Battle of Thermopylae"
+          },
+          "wiki": {
+            "zh": "溫泉關戰役_(前191年)",
+            "en": "Battle_of_Thermopylae_(191_BC)"
+          },
+          "lat": 38.8,
+          "lng": 22.5333
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-3",
+        "p3-10",
+        "p2-31"
+      ]
+    },
+    {
+      "id": "dd-qin-11",
+      "sortYear": -209,
+      "categories": [
+        "politics",
+        "war",
+        "society"
+      ],
+      "year": {
+        "zh": "209 BCE",
+        "en": "209 BCE"
+      },
+      "dynasty": {
+        "zh": "大澤鄉起義・中國首次大規模農民抗暴",
+        "en": "Dazexiang Uprising: China's First Mass Peasant Rebellion"
+      },
+      "china": {
+        "title": {
+          "zh": "陳勝、吳廣於蘄縣大澤鄉揭竿而起，喊出「王侯將相寧有種乎」",
+          "en": "Chen Sheng & Wu Guang Revolt at Dazexiang; 'Are Kings Born of Noble Seed?'"
+        },
+        "detail": {
+          "zh": "公元前 209 年七月，九百名戍卒赴漁陽途中遇大雨失期，依秦律當斬，陳勝、吳廣遂殺將尉起義，建立張楚政權，六國舊貴族紛起響應。",
+          "en": "Delayed by torrential rain in 209 BCE—a capital offense under Qin law—900 conscripts led by Chen Sheng and Wu Guang revolted at Dazexiang, proclaiming the Zhangchu regime."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "大澤鄉起義",
+              "en": "Dazexiang uprising"
+            },
+            "wiki": {
+              "zh": "大澤鄉起義",
+              "en": "Chen_Sheng_and_Wu_Guang_uprising"
+            }
+          },
+          {
+            "label": {
+              "zh": "張楚",
+              "en": "Zhangchu"
+            },
+            "wiki": {
+              "zh": "陳勝",
+              "en": "Chen_Sheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "漁陽",
+              "en": "Yuyang"
+            },
+            "wiki": {
+              "zh": "渔阳郡",
+              "en": "Yuyang_Commandery"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦末民變",
+              "en": "Fall of the Qin dynasty"
+            },
+            "wiki": {
+              "zh": "秦末民變",
+              "en": ""
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海／北非",
+          "en": "Mediterranean / North Africa"
+        },
+        "title": {
+          "zh": "第二次布匿戰爭白熱化：羅馬坎尼慘敗後動員奴隸與平民參戰",
+          "en": "Second Punic War: Rome Mobilizes Citizens & Slaves After Cannae"
+        },
+        "detail": {
+          "zh": "漢尼拔於坎尼會戰（216 BCE）殲滅羅馬主力後，羅馬元老院破例徵召奴隸入伍組成軍團，以全民動員撐過義大利本土危機。",
+          "en": "After Hannibal's crushing victory at Cannae, the Roman Senate took the unprecedented step of enlisting slaves and lowering property thresholds to sustain the war."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "坎尼會戰",
+              "en": "Battle of Cannae"
+            },
+            "wiki": {
+              "zh": "坎尼會戰",
+              "en": "Battle_of_Cannae"
+            }
+          },
+          {
+            "label": {
+              "zh": "漢尼拔",
+              "en": "Hannibal"
+            },
+            "wiki": {
+              "zh": "漢尼拔",
+              "en": "Hannibal"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次布匿戰爭",
+              "en": "Second Punic War"
+            },
+            "wiki": {
+              "zh": "第二次布匿戰爭",
+              "en": "Second_Punic_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "費邊戰術",
+              "en": "Fabian strategy"
+            },
+            "wiki": {
+              "zh": "費邊戰術",
+              "en": "Fabian_strategy"
+            }
+          },
+          {
+            "label": {
+              "zh": "大西庇阿",
+              "en": "Scipio Africanus"
+            },
+            "wiki": {
+              "zh": "大西庇阿",
+              "en": "Scipio_Africanus"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "陳勝",
+            "en": "Chen Sheng"
+          },
+          "wiki": {
+            "zh": "陳勝",
+            "en": "Chen_Sheng"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "吳廣",
+            "en": "Wu Guang"
+          },
+          "wiki": {
+            "zh": "吳廣",
+            "en": "Wu_Guang"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "漢尼拔",
+            "en": "Hannibal"
+          },
+          "wiki": {
+            "zh": "漢尼拔",
+            "en": "Hannibal"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "章邯",
+            "en": "Zhang Han"
+          },
+          "wiki": {
+            "zh": "章邯",
+            "en": "Zhang_Han_(Qin_dynasty)"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記・陳涉世家》完整保存起義經過；即使秦將章邯以驪山刑徒軍擊敗周文，各地反秦浪潮已不可逆轉。",
+        "en": "Shiji devotes a hereditary house biography to Chen Sheng; even after Qin general Zhang Han crushed his main army, anti-Qin uprisings engulfed the empire."
+      },
+      "impact": {
+        "zh": "大澤鄉起義打破「貴族血統壟斷政權」的千年觀念，開啟中國歷史上平民起兵推翻暴政並創立布衣王朝的先聲。",
+        "en": "The Dazexiang Uprising shattered aristocratic birthright over kingship, inaugurating China's tradition of commoner-led dynastic transitions."
+      },
+      "primaryQuote": {
+        "zh": "且壯士不死即已，死即舉大名耳，王侯將相寧有種乎！",
+        "en": "If brave men must die, let us die for a great name—are kings, nobles, generals, and ministers born of a special breed?",
+        "source": {
+          "zh": "《史記・陳涉世家》",
+          "en": "Shiji, Hereditary House of Chen She"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "大澤鄉（今安徽宿州東南）",
+            "en": "Dazexiang (Suzhou, Anhui)"
+          },
+          "wiki": {
+            "zh": "大澤鄉起義",
+            "en": "Chen_Sheng_and_Wu_Guang_uprising"
+          },
+          "lat": 33.4833,
+          "lng": 117.1667
+        },
+        {
+          "name": {
+            "zh": "坎尼（今義大利普利亞）",
+            "en": "Cannae (Apulia, Italy)"
+          },
+          "wiki": {
+            "zh": "坎内德拉巴塔利亚",
+            "en": "Cannae"
+          },
+          "lat": 41.2964,
+          "lng": 16.1519
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-2",
+        "dd-qin-12",
+        "dd-han-1"
+      ]
+    },
+    {
+      "id": "dd-qin-12",
+      "sortYear": -207,
+      "categories": [
+        "politics",
+        "war"
+      ],
+      "year": {
+        "zh": "207–206 BCE",
+        "en": "207–206 BCE"
+      },
+      "dynasty": {
+        "zh": "鉅鹿之戰與楚漢相爭序幕",
+        "en": "Battle of Julu & Collapse of Qin Military Power"
+      },
+      "china": {
+        "title": {
+          "zh": "項羽「破釜沉舟」殲滅秦軍主力章邯、王離，劉邦西入關中受降",
+          "en": "Xiang Yu Smashes Main Qin Army at Julu While Liu Bang Enters Guanzhong"
+        },
+        "detail": {
+          "zh": "公元前 207 年項羽率楚軍渡漳水「破釜沉舟」，九戰九捷擊潰王離、逼降章邯二十萬秦軍；同時劉邦乘虛經武關攻入關中，秦王子嬰出降。",
+          "en": "In 207 BCE Xiang Yu burned his boats and shattered Qin's main field armies at Julu, while Liu Bang bypassed Qin defenses through Wuguan Pass to accept Ziying's surrender."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle of Julu"
+            },
+            "wiki": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle_of_Julu"
+            }
+          },
+          {
+            "label": {
+              "zh": "楚漢相爭",
+              "en": "Chu–Han Contention"
+            },
+            "wiki": {
+              "zh": "楚漢戰爭",
+              "en": "Chu–Han_Contention"
+            }
+          },
+          {
+            "label": {
+              "zh": "約法三章",
+              "en": "Three-Point Law"
+            },
+            "wiki": {
+              "zh": "刘邦",
+              "en": "Emperor_Gaozu_of_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "鴻門宴",
+              "en": "Feast at Swan Goose Gate"
+            },
+            "wiki": {
+              "zh": "鴻門宴",
+              "en": "Feast_at_Swan_Goose_Gate"
+            }
+          },
+          {
+            "label": {
+              "zh": "咸陽",
+              "en": "Xianyang"
+            },
+            "wiki": {
+              "zh": "咸陽市",
+              "en": "Xianyang"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "西地中海",
+          "en": "Western Mediterranean"
+        },
+        "title": {
+          "zh": "梅陶魯斯河戰役與扎馬戰役前夜：羅馬逆轉布匿戰局",
+          "en": "Battle of the Metaurus & Eve of Zama: Rome Turns the Tide"
+        },
+        "detail": {
+          "zh": "公元前 207 年羅馬軍於梅陶魯斯河殲滅漢尼拔之弟哈斯德魯巴援軍，徹底扭轉第二次布匿戰爭戰局，並由大西庇阿進軍西班牙與北非。",
+          "en": "In 207 BCE Rome annihilated Hasdrubal's relief army at the Metaurus, seizing strategic initiative in the Second Punic War ahead of Scipio's African invasion."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "梅陶魯斯河戰役",
+              "en": "Battle of the Metaurus"
+            },
+            "wiki": {
+              "zh": "梅陶羅河戰役",
+              "en": "Battle_of_the_Metaurus"
+            }
+          },
+          {
+            "label": {
+              "zh": "扎馬戰役",
+              "en": "Battle of Zama"
+            },
+            "wiki": {
+              "zh": "札馬戰役",
+              "en": "Battle_of_Zama"
+            }
+          },
+          {
+            "label": {
+              "zh": "大西庇阿",
+              "en": "Scipio Africanus"
+            },
+            "wiki": {
+              "zh": "大西庇阿",
+              "en": "Scipio_Africanus"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈斯德魯巴·巴卡",
+              "en": "Hasdrubal Barca"
+            },
+            "wiki": {
+              "zh": "哈斯德魯巴·巴卡",
+              "en": "Hasdrubal_Barca"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉邦",
+            "en": "Emperor Gaozu of Han"
+          },
+          "wiki": {
+            "zh": "劉邦",
+            "en": "Emperor_Gaozu_of_Han"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "子嬰",
+            "en": "Ziying"
+          },
+          "wiki": {
+            "zh": "子嬰",
+            "en": "Ziying_of_Qin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "大西庇阿",
+            "en": "Scipio Africanus"
+          },
+          "wiki": {
+            "zh": "大西庇阿",
+            "en": "Scipio_Africanus"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "章邯",
+            "en": "Zhang Han"
+          },
+          "wiki": {
+            "zh": "章邯",
+            "en": "Zhang_Han_(Qin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "項羽",
+            "en": "Xiang Yu"
+          },
+          "wiki": {
+            "zh": "項羽",
+            "en": "Xiang_Yu"
+          },
+          "role": "military"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記・項羽本紀》記鉅鹿戰場諸侯軍「莫敢仰視」；《高祖本紀》記劉邦入咸陽「約法三章」，與秦苛法形成鮮明對比。",
+        "en": "Shiji contrasts Xiang Yu's overwhelming victory at Julu with Liu Bang's shrewd restraint in Xianyang, where he abolished harsh Qin laws in favor of three simple rules."
+      },
+      "impact": {
+        "zh": "秦主力覆滅後項羽分封十八諸侯，隨即引發四年楚漢戰爭，最終由劉邦建立綿延四百年的大漢帝國。",
+        "en": "Qin's collapse led to Xiang Yu's fragile eighteen-kingdom settlement and the four-year Chu–Han Contention, culminating in Liu Bang's Han dynasty."
+      },
+      "primaryQuote": {
+        "zh": "與父老約，法三章耳：殺人者死，傷人及盜抵罪。餘悉除去秦法。",
+        "en": "I promise you three laws only: execution for murder, and proportionate punishment for injury and theft. All other Qin laws are abolished.",
+        "source": {
+          "zh": "劉邦《史記・高祖本紀》",
+          "en": "Liu Bang, Shiji"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "鉅鹿故城（今河北平鄉）",
+            "en": "Julu (Pingxiang, Hebei)"
+          },
+          "wiki": {
+            "zh": "鉅鹿之戰",
+            "en": "Battle_of_Julu"
+          },
+          "lat": 37.05,
+          "lng": 115.0333
+        },
+        {
+          "name": {
+            "zh": "軹道亭（今陝西西安東北）",
+            "en": "Zhidao (Xi'an, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽市",
+            "en": "Xianyang"
+          },
+          "lat": 34.3333,
+          "lng": 109.05
+        }
+      ],
+      "relatedIds": [
+        "dd-qin-2",
+        "dd-qin-3",
+        "dd-han-1"
+      ]
+    },
+    {
+      "id": "dd-qin-3",
+      "sortYear": -207,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "207 BCE",
+        "en": "207 BCE"
+      },
+      "dynasty": {
+        "zh": "秦三世 子嬰（秦王子嬰）",
+        "en": "Ziying (King of Qin)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "子嬰",
+          "en": "Ziying"
+        },
+        "wiki": {
+          "zh": "子嬰",
+          "en": "Ziying"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "誅殺趙高、在位 46 日降劉邦與秦朝滅亡",
+          "en": "Execution of Zhao Gao, Surrender to Liu Bang & Fall of Qin"
+        },
+        "detail": {
+          "zh": "去帝號稱秦王，設計誅殺權宦趙高；劉邦兵臨霸上後素車白馬奉璽投降，後為項羽所殺，秦亡。",
+          "en": "Abandoned the imperial title to style himself King of Qin, executed Zhao Gao, surrendered to Liu Bang after 46 days, and was later killed by Xiang Yu."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "子嬰",
+              "en": "Surrender of Ziying at Zhidao"
+            },
+            "wiki": {
+              "zh": "子嬰",
+              "en": "Ziying"
+            }
+          },
+          {
+            "label": {
+              "zh": "約法三章",
+              "en": "Three-Point Law of Liu Bang"
+            },
+            "wiki": {
+              "zh": "刘邦",
+              "en": "Emperor_Gaozu_of_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦朝",
+              "en": "Fall of the Qin Dynasty"
+            },
+            "wiki": {
+              "zh": "秦朝",
+              "en": "Qin_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "咸陽宮焚毀",
+              "en": "Xianyang"
+            },
+            "wiki": {
+              "zh": "咸陽市",
+              "en": "Xianyang"
+            }
+          },
+          {
+            "label": {
+              "zh": "鴻門宴前夜",
+              "en": "Feast at Hong Gate"
+            },
+            "wiki": {
+              "zh": "鴻門宴",
+              "en": "Feast_at_Hong_Gate"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉邦",
+              "en": "Emperor Gaozu of Han"
+            },
+            "wiki": {
+              "zh": "劉邦",
+              "en": "Emperor_Gaozu_of_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "十八路諸侯分封",
+              "en": "Eighteen Kingdoms"
+            },
+            "wiki": {
+              "zh": "项羽十八诸侯列表",
+              "en": "Eighteen_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "前207年",
+              "en": "207 BC"
+            },
+            "wiki": {
+              "zh": "前207年",
+              "en": "207_BC"
+            }
+          },
+          {
+            "label": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle of Julu"
+            },
+            "wiki": {
+              "zh": "鉅鹿之戰",
+              "en": "Battle_of_Julu"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦咸陽城遺址",
+              "en": "Xianyang"
+            },
+            "wiki": {
+              "zh": "秦咸阳城遗址",
+              "en": "Xianyang_(Qin)"
+            }
+          },
+          {
+            "label": {
+              "zh": "前209年",
+              "en": "209 BC"
+            },
+            "wiki": {
+              "zh": "前209年",
+              "en": "209_BC"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "中亞／地中海",
+          "en": "Central Asia / Mediterranean"
+        },
+        "title": {
+          "zh": "塞琉古安條克三世東征與羅馬進軍西班牙",
+          "en": "Antiochus III's Eastern Campaign"
+        },
+        "detail": {
+          "zh": "希臘化塞琉古帝國東征巴克特里亞與印度邊境；羅馬在伊比利亞擊潰迦太基勢力。",
+          "en": "Seleucid king Antiochus III campaigned to Bactria while Scipio expelled Carthage from Iberia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "塞琉古帝國",
+              "en": "Seleucid Empire"
+            },
+            "wiki": {
+              "zh": "塞琉古帝國",
+              "en": "Seleucid_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊利帕戰役",
+              "en": "Battle of Ilipa (206 BC)"
+            },
+            "wiki": {
+              "zh": "伊利帕战役",
+              "en": "Battle_of_Ilipa"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘-巴克特里亞王國",
+              "en": "Greco-Bactrian Kingdom"
+            },
+            "wiki": {
+              "zh": "希臘-巴克特里亞王國",
+              "en": "Greco-Bactrian_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞琉古帝國東征巴克特里亞",
+              "en": "Antiochus III the Great"
+            },
+            "wiki": {
+              "zh": "安條克三世",
+              "en": "Antiochus_III_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬征服伊比利亞迦太基領地",
+              "en": "Battle of Ilipa"
+            },
+            "wiki": {
+              "zh": "伊利帕战役",
+              "en": "Battle_of_Ilipa"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬成為西地中海霸主",
+              "en": "Scipio Africanus"
+            },
+            "wiki": {
+              "zh": "大西庇阿",
+              "en": "Scipio_Africanus"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬法",
+              "en": "Roman law"
+            },
+            "wiki": {
+              "zh": "羅馬法",
+              "en": "Roman_law"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘化時代",
+              "en": "Hellenistic period"
+            },
+            "wiki": {
+              "zh": "希臘化時代",
+              "en": "Hellenistic_period"
+            }
+          },
+          {
+            "label": {
+              "zh": "繼業者",
+              "en": "Diadochi"
+            },
+            "wiki": {
+              "zh": "繼業者",
+              "en": "Diadochi"
+            }
+          },
+          {
+            "label": {
+              "zh": "敘利亞戰爭",
+              "en": "Syrian Wars"
+            },
+            "wiki": {
+              "zh": "敘利亞戰爭",
+              "en": "Syrian_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬-塞琉古戰爭",
+              "en": "Roman–Seleucid War"
+            },
+            "wiki": {
+              "zh": "羅馬-塞琉古戰爭",
+              "en": "Roman–Seleucid_war"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘化時代的希臘",
+              "en": "Hellenistic Greece"
+            },
+            "wiki": {
+              "zh": "希臘化時代的希臘",
+              "en": "Hellenistic_Greece"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "安條克三世",
+            "en": "Antiochus III the Great"
+          },
+          "wiki": {
+            "zh": "安條克三世",
+            "en": "Antiochus_III_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楚義帝",
+            "en": "Emperor Yi of Chu"
+          },
+          "wiki": {
+            "zh": "楚義帝",
+            "en": "Emperor_Yi_of_Chu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "漢高祖",
+            "en": "Emperor Gaozu of Han"
+          },
+          "wiki": {
+            "zh": "漢高祖",
+            "en": "Emperor_Gaozu_of_Han"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "秦始皇",
+            "en": "Qin Shi Huang"
+          },
+          "wiki": {
+            "zh": "秦始皇",
+            "en": "Qin_Shi_Huang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蕭何",
+            "en": "Xiao He"
+          },
+          "wiki": {
+            "zh": "蕭何",
+            "en": "Xiao_He"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "趙高",
+            "en": "Zhao Gao"
+          },
+          "wiki": {
+            "zh": "趙高",
+            "en": "Zhao_Gao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "項羽",
+            "en": "Xiang Yu"
+          },
+          "wiki": {
+            "zh": "項羽",
+            "en": "Xiang_Yu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬欣",
+            "en": "Sima Xin"
+          },
+          "wiki": {
+            "zh": "司馬欣",
+            "en": "Sima_Xin"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "大西庇阿",
+            "en": "Scipio Africanus"
+          },
+          "wiki": {
+            "zh": "大西庇阿",
+            "en": "Scipio_Africanus"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "董翳",
+            "en": "Dong Yi"
+          },
+          "wiki": {
+            "zh": "董翳",
+            "en": "Dong_Yi_(Qin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "子嬰",
+            "en": "Ziying"
+          },
+          "wiki": {
+            "zh": "子嬰",
+            "en": "Ziying"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "張良",
+            "en": "Zhang Liang (Western Han)"
+          },
+          "wiki": {
+            "zh": "張良",
+            "en": "Zhang_Liang_(Western_Han)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記》對子嬰身分載有始皇弟、兄子或扶蘇子等不同說法，其降漢標誌大秦帝國僅十五年而終。",
+        "en": "Historical sources debate Ziying's exact kinship to Qin Shi Huang; his surrender ended Qin after just 15 years."
+      },
+      "impact": {
+        "zh": "誅殺趙高後僅在位四十六日即降於劉邦，秦朝速亡成為後世「仁義不施而攻守之勢異也」的千古治國警訓。",
+        "en": "Executed Zhao Gao before surrendering to Liu Bang after 46 days; Qin's rapid collapse became the classic cautionary lesson on ruling without benevolence."
+      },
+      "primaryQuote": {
+        "zh": "「仁義不施而攻守之勢異也。」",
+        "en": "\"Because benevolence and righteousness were not practiced, the dynamics of conquering and holding an empire differed.\"",
+        "source": {
+          "zh": "賈誼《過秦論》",
+          "en": "Jia Yi, The Faults of Qin (Guo Qin Lun)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "咸陽（今陝西咸陽）",
+            "en": "Xianyang (modern Xianyang, Shaanxi)"
+          },
+          "wiki": {
+            "zh": "咸陽",
+            "en": "Xianyang"
+          },
+          "lat": 34.3296,
+          "lng": 108.709
+        },
+        {
+          "name": {
+            "zh": "鉅鹿之戰",
+            "en": "Battle of Julu"
+          },
+          "wiki": {
+            "zh": "鉅鹿之戰",
+            "en": "Battle_of_Julu"
+          },
+          "lat": 37.0667,
+          "lng": 114.4833
+        },
+        {
+          "name": {
+            "zh": "秦咸陽城遺址",
+            "en": "Xianyang"
+          },
+          "wiki": {
+            "zh": "秦咸阳城遗址",
+            "en": "Xianyang_(Qin)"
+          },
+          "lat": 34.4139,
+          "lng": 108.8578
+        }
+      ],
+      "relatedIds": [
+        "p3-10",
+        "p2-31",
+        "dd-han-1"
+      ]
+    }
+  ]
+}

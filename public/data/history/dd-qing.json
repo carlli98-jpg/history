@@ -1,0 +1,7072 @@
+{
+  "entries": [
+    {
+      "id": "dd-qing-1",
+      "sortYear": 1616,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1616–1626 年",
+        "en": "1616–1626 CE"
+      },
+      "dynasty": {
+        "zh": "清太祖 努爾哈赤（後金汗）",
+        "en": "Nurhaci (Emperor Taizu of Qing)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "努爾哈赤",
+          "en": "Nurhaci"
+        },
+        "wiki": {
+          "zh": "努爾哈赤",
+          "en": "Nurhaci"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "統一女真、創八旗制度與滿文、建後金與薩爾滸大捷（1619）",
+          "en": "Unites Jurchens, Creates Eight Banners & Wins Battle of Sarhu (1619)"
+        },
+        "detail": {
+          "zh": "以十三副遺甲起兵統一女真各部，創立兵民合一「八旗制度」與老滿文，1616 年稱汗建後金，1619 年薩爾滸大破明軍並遷都瀋陽（盛京）。",
+          "en": "United the Jurchen tribes, forged the Eight Banners military system and Manchu script, founded Later Jin (1616), and routed Ming armies at Sarhu (1619)."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "八旗制度",
+              "en": "Eight Banners"
+            },
+            "wiki": {
+              "zh": "八旗制度",
+              "en": "Eight_Banners"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩爾滸之戰",
+              "en": "Battle of Sarhū"
+            },
+            "wiki": {
+              "zh": "薩爾滸之戰",
+              "en": "Battle_of_Sarhū"
+            }
+          },
+          {
+            "label": {
+              "zh": "後金",
+              "en": "Later Jin (1616–1636)"
+            },
+            "wiki": {
+              "zh": "後金",
+              "en": "Later_Jin_(1616–1636)"
+            }
+          },
+          {
+            "label": {
+              "zh": "滿文",
+              "en": "Manchu alphabet"
+            },
+            "wiki": {
+              "zh": "满文",
+              "en": "Manchu_alphabet"
+            }
+          },
+          {
+            "label": {
+              "zh": "七大恨誓師反明",
+              "en": "Seven Grievances"
+            },
+            "wiki": {
+              "zh": "七大恨",
+              "en": "Seven_Grievances"
+            }
+          },
+          {
+            "label": {
+              "zh": "一片石之戰",
+              "en": "Battle of Shanhai Pass"
+            },
+            "wiki": {
+              "zh": "一片石之戰",
+              "en": "Battle_of_Shanhai_Pass"
+            }
+          },
+          {
+            "label": {
+              "zh": "後金征服察哈爾",
+              "en": "Chahar-Jurchen War"
+            },
+            "wiki": {
+              "zh": "后金征服察哈尔",
+              "en": "Chahar-Jurchen_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "明清戰爭",
+              "en": "transition from Ming to Qing"
+            },
+            "wiki": {
+              "zh": "明清戰爭",
+              "en": "Transition_from_Ming_to_Qing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "歐洲三十年戰爭爆發（1618）",
+          "en": "Outbreak of the Thirty Years' War (1618)"
+        },
+        "detail": {
+          "zh": "德意志爆發毀滅性宗教與地緣政治大戰。",
+          "en": "The devastating Thirty Years' War erupted across Central Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "三十年戰爭",
+              "en": "Thirty Years' War"
+            },
+            "wiki": {
+              "zh": "三十年戰爭",
+              "en": "Thirty_Years'_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉格擲窗事件",
+              "en": "Defenestrations of Prague"
+            },
+            "wiki": {
+              "zh": "布拉格擲窗事件",
+              "en": "Defenestrations_of_Prague"
+            }
+          },
+          {
+            "label": {
+              "zh": "白山戰役",
+              "en": "Battle of White Mountain"
+            },
+            "wiki": {
+              "zh": "白山之戰",
+              "en": "Battle_of_White_Mountain"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐洲宗教戰爭",
+              "en": "European Wars of Religion"
+            },
+            "wiki": {
+              "zh": "歐洲宗教戰爭",
+              "en": "European_wars_of_religion"
+            }
+          },
+          {
+            "label": {
+              "zh": "楚斯馬斯豪森之戰",
+              "en": "Battle of Zusmarshausen"
+            },
+            "wiki": {
+              "zh": "楚斯馬斯豪森之戰",
+              "en": "Battle_of_Zusmarshausen"
+            }
+          },
+          {
+            "label": {
+              "zh": "普奧戰爭",
+              "en": "Austro-Prussian War"
+            },
+            "wiki": {
+              "zh": "普奧戰爭",
+              "en": "Austro-Prussian_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩克森選侯國",
+              "en": "Electorate of Saxony"
+            },
+            "wiki": {
+              "zh": "薩克森選侯國",
+              "en": "Electorate_of_Saxony"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑞典帝國",
+              "en": "Swedish Empire"
+            },
+            "wiki": {
+              "zh": "瑞典帝國",
+              "en": "Swedish_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "永久議會",
+              "en": "Perpetual Diet of Regensburg"
+            },
+            "wiki": {
+              "zh": "永久議會",
+              "en": "Perpetual_Diet_of_Regensburg"
+            }
+          },
+          {
+            "label": {
+              "zh": "以戰養戰",
+              "en": "Bellum se ipsum alet"
+            },
+            "wiki": {
+              "zh": "以戰養戰",
+              "en": "Bellum_se_ipsum_alet"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "代善",
+            "en": "Daišan"
+          },
+          "wiki": {
+            "zh": "代善",
+            "en": "Daišan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "努爾哈赤",
+            "en": "Nurhaci"
+          },
+          "wiki": {
+            "zh": "努爾哈赤",
+            "en": "Nurhaci"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "圖魯什",
+            "en": "Turusi"
+          },
+          "wiki": {
+            "zh": "图鲁什",
+            "en": "Turusi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "斐迪南二世",
+            "en": "Ferdinand II, Holy Roman Emperor"
+          },
+          "wiki": {
+            "zh": "斐迪南二世_(神圣罗马帝国)",
+            "en": "Ferdinand_II,_Holy_Roman_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊鎬",
+            "en": "Yang Hao (Ming dynasty)"
+          },
+          "wiki": {
+            "zh": "楊鎬",
+            "en": "Yang_Hao_(Ming_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "熊廷弼",
+            "en": "Xiong Tingbi"
+          },
+          "wiki": {
+            "zh": "熊廷弼",
+            "en": ""
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "皇太極",
+            "en": "Hong Taiji"
+          },
+          "wiki": {
+            "zh": "皇太極",
+            "en": "Hong_Taiji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿山",
+            "en": "Asan"
+          },
+          "wiki": {
+            "zh": "阿山_(伊尔根觉罗氏)",
+            "en": "Asan_(Irgen_Gioro)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馬蒂亞斯·加拉斯",
+            "en": "Matthias Gallas"
+          },
+          "wiki": {
+            "zh": "馬蒂亞斯·加拉斯",
+            "en": "Matthias_Gallas"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "揚古利",
+            "en": "Yangguri"
+          },
+          "wiki": {
+            "zh": "扬古利",
+            "en": "Yangguri"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1626 年寧遠之戰遭袁崇煥紅夷大砲擊退，同年病逝，清入關後追尊為清太祖。",
+        "en": "Repelled by Ming cannons at Ningyuan in 1626, he died later that year and was posthumously honored as Qing's founder."
+      },
+      "impact": {
+        "zh": "以十三副遺甲起兵統一女真各部、創立八旗軍政體制與滿文，1619 年薩爾滸大捷以少勝多大破明軍，奠定滿洲入主中原的軍事基業。",
+        "en": "Unified the Jurchens, created the Eight Banners and Manchu script, and crushed Ming forces at Sarhū (1619), laying the military foundation of the Qing empire."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "盛京／瀋陽（今遼寧瀋陽）",
+            "en": "Shengjing / Mukden (modern Shenyang, Liaoning)"
+          },
+          "wiki": {
+            "zh": "瀋陽市",
+            "en": "Shenyang"
+          },
+          "lat": 41.8057,
+          "lng": 123.4315
+        },
+        {
+          "name": {
+            "zh": "一片石之戰",
+            "en": "Battle of Shanhai Pass"
+          },
+          "wiki": {
+            "zh": "一片石之戰",
+            "en": "Battle_of_Shanhai_Pass"
+          },
+          "lat": 39.9789,
+          "lng": 119.7756
+        },
+        {
+          "name": {
+            "zh": "楚斯馬斯豪森之戰",
+            "en": "Battle of Zusmarshausen"
+          },
+          "wiki": {
+            "zh": "楚斯馬斯豪森之戰",
+            "en": "Battle_of_Zusmarshausen"
+          },
+          "lat": 48.4002,
+          "lng": 10.5967
+        }
+      ],
+      "relatedIds": [
+        "p6-30",
+        "p6-7",
+        "dd-ming-15"
+      ]
+    },
+    {
+      "id": "dd-qing-2",
+      "sortYear": 1626,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1626–1643 年",
+        "en": "1626–1643 CE"
+      },
+      "dynasty": {
+        "zh": "清太宗 皇太極（崇德）",
+        "en": "Hong Taiji (Emperor Taizong of Qing)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "皇太極",
+          "en": "Hong Taiji"
+        },
+        "wiki": {
+          "zh": "皇太极",
+          "en": "Hong_Taiji"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "改族名「滿洲」、定國號「大清」（1636）與松錦大戰",
+          "en": "Renames People 'Manchu', Proclaims Great Qing (1636) & Songjin Victory"
+        },
+        "detail": {
+          "zh": "吸納蒙古八旗與漢軍八旗、仿明設六部；1635 年改女真為「滿洲」，1636 年在盛京稱帝改國號「大清」，降服朝鮮並於松錦大戰殲滅明軍主力。",
+          "en": "Integrated Mongol and Han Banners, renamed his people Manchu (1635), proclaimed the Great Qing dynasty (1636), and crushed Ming's field armies at Songjin."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "清朝建立",
+              "en": "Qing dynasty"
+            },
+            "wiki": {
+              "zh": "清朝",
+              "en": "Qing_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "松錦之戰",
+              "en": "Battle of Songjin"
+            },
+            "wiki": {
+              "zh": "松錦之戰",
+              "en": "Battle_of_Songjin"
+            }
+          },
+          {
+            "label": {
+              "zh": "丙子胡亂",
+              "en": "Qing invasion of Joseon"
+            },
+            "wiki": {
+              "zh": "丙子胡亂",
+              "en": "Qing_invasion_of_Joseon"
+            }
+          },
+          {
+            "label": {
+              "zh": "盛京瀋陽故宮營建",
+              "en": "Mukden Palace"
+            },
+            "wiki": {
+              "zh": "瀋陽故宮",
+              "en": "Mukden_Palace"
+            }
+          },
+          {
+            "label": {
+              "zh": "皇太極",
+              "en": "Hong Taiji"
+            },
+            "wiki": {
+              "zh": "皇太極",
+              "en": "Hong_Taiji"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩滿教",
+              "en": "Manchu shamanism"
+            },
+            "wiki": {
+              "zh": "薩滿教",
+              "en": "Shamanism"
+            }
+          },
+          {
+            "label": {
+              "zh": "明清戰爭",
+              "en": "transition from Ming to Qing"
+            },
+            "wiki": {
+              "zh": "明清戰爭",
+              "en": "Transition_from_Ming_to_Qing"
+            }
+          },
+          {
+            "label": {
+              "zh": "清朝歷史",
+              "en": "history of the Qing dynasty"
+            },
+            "wiki": {
+              "zh": "清朝历史",
+              "en": "History_of_the_Qing_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "準噶爾之役",
+              "en": "Dzungar–Qing Wars"
+            },
+            "wiki": {
+              "zh": "準噶爾之役",
+              "en": "Dzungar–Qing_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "準噶爾部",
+              "en": "Dzungar people"
+            },
+            "wiki": {
+              "zh": "準噶爾部",
+              "en": "Dzungar_people"
+            }
+          },
+          {
+            "label": {
+              "zh": "雅克薩戰役",
+              "en": "Siege of Albazin"
+            },
+            "wiki": {
+              "zh": "雅克薩戰役",
+              "en": "Siege_of_Albazin"
+            }
+          },
+          {
+            "label": {
+              "zh": "一片石之戰",
+              "en": "Battle of Shanhai Pass"
+            },
+            "wiki": {
+              "zh": "一片石之戰",
+              "en": "Battle_of_Shanhai_Pass"
+            }
+          },
+          {
+            "label": {
+              "zh": "準噶爾汗國",
+              "en": "Dzungar Khanate"
+            },
+            "wiki": {
+              "zh": "准噶尔汗国",
+              "en": "Dzungar_Khanate"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "印度／歐洲",
+          "en": "India / Europe"
+        },
+        "title": {
+          "zh": "印度泰姬陵動工（1632）、日本德川鎖國令（1639）",
+          "en": "Taj Mahal Construction (1632) & Japan's Sakoku Policy (1639)"
+        },
+        "detail": {
+          "zh": "莫臥兒沙賈汗建泰姬陵；日本江戶幕府實施鎖國僅留長崎出島通商。",
+          "en": "Shah Jahan began building the Taj Mahal while Tokugawa Japan closed its borders."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "泰姬陵",
+              "en": "Taj Mahal"
+            },
+            "wiki": {
+              "zh": "泰姬陵",
+              "en": "Taj_Mahal"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎖國令",
+              "en": "Sakoku"
+            },
+            "wiki": {
+              "zh": "锁国_(日本)",
+              "en": "Sakoku"
+            }
+          },
+          {
+            "label": {
+              "zh": "莫臥兒帝國",
+              "en": "Mughal Empire"
+            },
+            "wiki": {
+              "zh": "莫臥兒帝國",
+              "en": "Mughal_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本長崎出島唯一對荷蘭通商窗口",
+              "en": "Dejima"
+            },
+            "wiki": {
+              "zh": "出島",
+              "en": "Dejima"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈佛大學創立 (1636)",
+              "en": "Harvard University"
+            },
+            "wiki": {
+              "zh": "哈佛大學",
+              "en": "Harvard_University"
+            }
+          },
+          {
+            "label": {
+              "zh": "莫臥兒建築",
+              "en": "Mughal architecture"
+            },
+            "wiki": {
+              "zh": "莫卧儿建筑",
+              "en": "Mughal_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿格拉",
+              "en": "Agra"
+            },
+            "wiki": {
+              "zh": "阿格拉",
+              "en": "Agra"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿格拉堡",
+              "en": "Agra Fort"
+            },
+            "wiki": {
+              "zh": "阿格拉堡",
+              "en": "Agra_Fort"
+            }
+          },
+          {
+            "label": {
+              "zh": "法泰普里清真寺",
+              "en": "Fatehpuri Masjid"
+            },
+            "wiki": {
+              "zh": "法泰普里清真寺",
+              "en": "Fatehpuri_Mosque"
+            }
+          },
+          {
+            "label": {
+              "zh": "賈瑪清真寺",
+              "en": "Jama Masjid, Delhi"
+            },
+            "wiki": {
+              "zh": "贾玛清真寺_(德里)",
+              "en": "Jama_Masjid,_Delhi"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰姬瑪哈酒店",
+              "en": "Taj Mahal Palace Hotel"
+            },
+            "wiki": {
+              "zh": "泰姬瑪哈酒店",
+              "en": "Taj_Mahal_Palace_Hotel"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯蘭建築",
+              "en": "Islamic architecture"
+            },
+            "wiki": {
+              "zh": "伊斯蘭建築",
+              "en": "Islamic_architecture"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "多爾袞",
+            "en": "Dorgon"
+          },
+          "wiki": {
+            "zh": "多爾袞",
+            "en": "Dorgon"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧朗則布",
+            "en": "Aurangzeb"
+          },
+          "wiki": {
+            "zh": "奥朗则布",
+            "en": "Aurangzeb"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "尚可喜",
+            "en": "Shang Kexi"
+          },
+          "wiki": {
+            "zh": "尚可喜",
+            "en": "Shang_Kexi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "德川家光",
+            "en": "Tokugawa Iemitsu"
+          },
+          "wiki": {
+            "zh": "德川家光",
+            "en": "Tokugawa_Iemitsu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "慕塔芝·瑪哈",
+            "en": "Mumtaz Mahal"
+          },
+          "wiki": {
+            "zh": "慕塔芝·瑪哈",
+            "en": "Mumtaz_Mahal"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙賈汗",
+            "en": "Shah Jahan"
+          },
+          "wiki": {
+            "zh": "沙贾汉",
+            "en": "Shah_Jahan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙賈漢",
+            "en": "Shah Jahan"
+          },
+          "wiki": {
+            "zh": "沙贾汉",
+            "en": "Shah_Jahan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "洪承疇",
+            "en": "Hong Chengchou"
+          },
+          "wiki": {
+            "zh": "洪承疇",
+            "en": "Hong_Chengchou"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "皇太極",
+            "en": "Hong Taiji"
+          },
+          "wiki": {
+            "zh": "皇太極",
+            "en": "Hong_Taiji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "范文程",
+            "en": "Fan Wencheng"
+          },
+          "wiki": {
+            "zh": "范文程",
+            "en": "Fan_Wencheng"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "皇太極完成滿蒙漢政治聯盟設計，1643 年猝逝後由弟多爾袞輔佐幼子入關。",
+        "en": "Hong Taiji built the multi-ethnic Manchu-Mongol-Han state that conquered China a year after his death."
+      },
+      "impact": {
+        "zh": "改族名「滿洲」、1636 年改國號「大清」並收服漠南蒙古、松錦大戰徹底殲滅明軍精銳，完成清朝由關外部落向多民族大帝國的制度蛻變。",
+        "en": "Adopted the name 'Manchu,' proclaimed the Great Qing in 1636, won Mongol allegiance, and annihilated Ming's frontier army at Song-Jin."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "盛京／瀋陽（今遼寧瀋陽）",
+            "en": "Shengjing / Mukden (modern Shenyang, Liaoning)"
+          },
+          "wiki": {
+            "zh": "瀋陽市",
+            "en": "Shenyang"
+          },
+          "lat": 41.8057,
+          "lng": 123.4315
+        },
+        {
+          "name": {
+            "zh": "一片石之戰",
+            "en": "Battle of Shanhai Pass"
+          },
+          "wiki": {
+            "zh": "一片石之戰",
+            "en": "Battle_of_Shanhai_Pass"
+          },
+          "lat": 39.9789,
+          "lng": 119.7756
+        },
+        {
+          "name": {
+            "zh": "準噶爾汗國",
+            "en": "Dzungar Khanate"
+          },
+          "wiki": {
+            "zh": "准噶尔汗国",
+            "en": "Dzungar_Khanate"
+          },
+          "lat": 43.9,
+          "lng": 81.3
+        }
+      ],
+      "relatedIds": [
+        "p6-21",
+        "p6-39",
+        "p7-2"
+      ]
+    },
+    {
+      "id": "dd-qing-3",
+      "sortYear": 1643,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1643–1661 年",
+        "en": "1643–1661 CE"
+      },
+      "dynasty": {
+        "zh": "清世祖 順治帝 福臨",
+        "en": "Shunzhi Emperor (Fulin)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "順治帝",
+          "en": "Shunzhi Emperor"
+        },
+        "wiki": {
+          "zh": "順治帝",
+          "en": "Shunzhi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "清軍入關定都北京（1644）、多爾袞攝政與統一中原",
+          "en": "Manchu Entry into Beijing (1644), Dorgon's Regency & Unification"
+        },
+        "detail": {
+          "zh": "六歲即位，1644 年攝政王多爾袞聯吳三桂入山海關擊敗李自成，定都北京成為首位入主中原的清帝；親政後推崇漢學與湯若望曆法，惜二十三歲染天花早逝。",
+          "en": "Enthroned at six; regent Dorgon entered Beijing in 1644 after Li Zicheng's fall. Later favored Chinese scholarship and Jesuit astronomer Adam Schall before dying of smallpox at 23."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "清軍入關",
+              "en": "Transition from Ming to Qing"
+            },
+            "wiki": {
+              "zh": "清軍入關",
+              "en": "Battle_of_Shanhai_Pass"
+            }
+          },
+          {
+            "label": {
+              "zh": "清朝",
+              "en": "Qing dynasty"
+            },
+            "wiki": {
+              "zh": "清朝",
+              "en": "Qing_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "南明",
+              "en": "Southern Ming"
+            },
+            "wiki": {
+              "zh": "南明",
+              "en": "Southern_Ming"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄭成功抗清復台前奏",
+              "en": "Koxinga"
+            },
+            "wiki": {
+              "zh": "鄭成功",
+              "en": "Koxinga"
+            }
+          },
+          {
+            "label": {
+              "zh": "湯若望修訂時憲曆任欽天監",
+              "en": "Johann Adam Schall von Bell"
+            },
+            "wiki": {
+              "zh": "湯若望",
+              "en": "Johann_Adam_Schall_von_Bell"
+            }
+          },
+          {
+            "label": {
+              "zh": "順治帝",
+              "en": "Shunzhi Emperor"
+            },
+            "wiki": {
+              "zh": "順治帝",
+              "en": "Shunzhi_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "大清律例",
+              "en": "Great Qing Legal Code"
+            },
+            "wiki": {
+              "zh": "大清律例",
+              "en": "Great_Qing_Legal_Code"
+            }
+          },
+          {
+            "label": {
+              "zh": "剃髮易服",
+              "en": "Queue Order"
+            },
+            "wiki": {
+              "zh": "剃髮易服",
+              "en": "Tifayifu"
+            }
+          },
+          {
+            "label": {
+              "zh": "明清戰爭",
+              "en": "transition from Ming to Qing"
+            },
+            "wiki": {
+              "zh": "明清戰爭",
+              "en": "Transition_from_Ming_to_Qing"
+            }
+          },
+          {
+            "label": {
+              "zh": "反清復明",
+              "en": "Ming revivalism"
+            },
+            "wiki": {
+              "zh": "反清復明",
+              "en": "Anti-Qing_sentiment"
+            }
+          },
+          {
+            "label": {
+              "zh": "澎湖海戰",
+              "en": "Battle of Penghu"
+            },
+            "wiki": {
+              "zh": "澎湖海战",
+              "en": "Battle_of_Penghu"
+            }
+          },
+          {
+            "label": {
+              "zh": "明鄭",
+              "en": "Ming Zheng"
+            },
+            "wiki": {
+              "zh": "明鄭",
+              "en": "Ming_Zheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "三藩之亂",
+              "en": "Revolt of the Three Feudatories"
+            },
+            "wiki": {
+              "zh": "三藩之亂",
+              "en": "Revolt_of_the_Three_Feudatories"
+            }
+          },
+          {
+            "label": {
+              "zh": "遷界令",
+              "en": "Great Clearance"
+            },
+            "wiki": {
+              "zh": "遷界令",
+              "en": "Great_Clearance"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "《威斯特伐利亞和約》（1648）、英王查理一世被處決（1649）",
+          "en": "Peace of Westphalia (1648) & Execution of Charles I (1649)"
+        },
+        "detail": {
+          "zh": "歐洲確立現代主權國家體系；克倫威爾短暫建立英格蘭共和國。",
+          "en": "The Peace of Westphalia forged Europe's sovereign-state system while England briefly became a republic."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "威斯特伐利亞和約",
+              "en": "Peace of Westphalia"
+            },
+            "wiki": {
+              "zh": "威斯特伐利亞和約",
+              "en": "Peace_of_Westphalia"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭內戰",
+              "en": "English Civil War"
+            },
+            "wiki": {
+              "zh": "英格蘭內戰",
+              "en": "English_Civil_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭聯邦",
+              "en": "Commonwealth of England"
+            },
+            "wiki": {
+              "zh": "英格蘭聯邦",
+              "en": "Commonwealth_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍布斯利維坦社會契約論 (1651)",
+              "en": "Leviathan (Hobbes book)"
+            },
+            "wiki": {
+              "zh": "利维坦_(霍布斯)",
+              "en": "Leviathan_(Hobbes_book)"
+            }
+          },
+          {
+            "label": {
+              "zh": "主權國家",
+              "en": "Sovereign state"
+            },
+            "wiki": {
+              "zh": "主權國家",
+              "en": "Sovereign_state"
+            }
+          },
+          {
+            "label": {
+              "zh": "斯圖亞特王朝",
+              "en": "House of Stuart"
+            },
+            "wiki": {
+              "zh": "斯圖亞特王朝",
+              "en": "House_of_Stuart"
+            }
+          },
+          {
+            "label": {
+              "zh": "長期議會",
+              "en": "Long Parliament"
+            },
+            "wiki": {
+              "zh": "長期議會",
+              "en": "Long_Parliament"
+            }
+          },
+          {
+            "label": {
+              "zh": "1707年聯合法令",
+              "en": "Acts of Union 1707"
+            },
+            "wiki": {
+              "zh": "1707年聯合法令",
+              "en": "Acts_of_Union_1707"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國君主",
+              "en": "monarchy of the United Kingdom"
+            },
+            "wiki": {
+              "zh": "英國君主",
+              "en": "Monarchy_of_the_United_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom of England"
+            },
+            "wiki": {
+              "zh": "英格蘭王國",
+              "en": "Kingdom_of_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國之戰",
+              "en": "Wars of the Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "三國之戰",
+              "en": "Wars_of_the_Three_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國歷史",
+              "en": "history of the United Kingdom"
+            },
+            "wiki": {
+              "zh": "英國歷史",
+              "en": "History_of_the_United_Kingdom"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "多爾袞",
+            "en": "Dorgon"
+          },
+          "wiki": {
+            "zh": "多爾袞",
+            "en": "Dorgon"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孝莊文皇后",
+            "en": "Empress Dowager Xiaozhuang"
+          },
+          "wiki": {
+            "zh": "孝莊文皇后",
+            "en": "Empress_Dowager_Xiaozhuang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "查理一世",
+            "en": "Charles I of England"
+          },
+          "wiki": {
+            "zh": "查理一世_(英格蘭)",
+            "en": "Charles_I_of_England"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "福臨",
+            "en": "Shunzhi Emperor"
+          },
+          "wiki": {
+            "zh": "福臨",
+            "en": "Shunzhi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "詹姆士六世及一世",
+            "en": "James VI and I"
+          },
+          "wiki": {
+            "zh": "詹姆士六世及一世",
+            "en": "James_VI_and_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鄭經",
+            "en": "Zheng Jing"
+          },
+          "wiki": {
+            "zh": "鄭經",
+            "en": "Zheng_Jing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧利弗·克倫威爾",
+            "en": "Oliver Cromwell"
+          },
+          "wiki": {
+            "zh": "奧利弗·克倫威爾",
+            "en": "Oliver_Cromwell"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "托馬斯·霍布斯",
+            "en": "Thomas Hobbes"
+          },
+          "wiki": {
+            "zh": "托馬斯·霍布斯",
+            "en": "Thomas_Hobbes"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "湯若望",
+            "en": "Johann Adam Schall von Bell"
+          },
+          "wiki": {
+            "zh": "湯若望",
+            "en": "Johann_Adam_Schall_von_Bell"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "李定國",
+            "en": "Li Dingguo"
+          },
+          "wiki": {
+            "zh": "李定國",
+            "en": "Li_Dingguo"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "入關初期推行剃髮令與圈地引發江南劇烈反抗（揚州十日、嘉定三屠）。",
+        "en": "Early Manchu queue mandates sparked fierce resistance across southern China."
+      },
+      "impact": {
+        "zh": "1644 年由多爾袞輔政率軍入關定都北京、沿用明代官制與科舉吸納漢人士大夫，成功將清朝穩固為全國性統治王朝。",
+        "en": "Entered Beijing in 1644 under Dorgon's regency, retaining Ming ministries and civil exams to win scholar-gentry cooperation across China."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "山海關（今河北秦皇島）",
+            "en": "Shanhai Pass (modern Qinhuangdao, Hebei)"
+          },
+          "wiki": {
+            "zh": "山海關",
+            "en": "Shanhai_Pass"
+          },
+          "lat": 40.0094,
+          "lng": 119.7544
+        },
+        {
+          "name": {
+            "zh": "澎湖海戰",
+            "en": "Battle of Penghu"
+          },
+          "wiki": {
+            "zh": "澎湖海战",
+            "en": "Battle_of_Penghu"
+          },
+          "lat": 23.39,
+          "lng": 119.53
+        },
+        {
+          "name": {
+            "zh": "斯圖亞特王朝",
+            "en": "House of Stuart"
+          },
+          "wiki": {
+            "zh": "斯圖亞特王朝",
+            "en": "House_of_Stuart"
+          },
+          "lat": 56.0664,
+          "lng": -4.7697
+        }
+      ],
+      "relatedIds": [
+        "p6-13",
+        "p6-9",
+        "p6-7"
+      ]
+    },
+    {
+      "id": "dd-qing-4",
+      "sortYear": 1661,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "science",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1661–1722 年",
+        "en": "1661–1722 CE"
+      },
+      "dynasty": {
+        "zh": "清聖祖 康熙帝 玄燁",
+        "en": "Kangxi Emperor (Xuanye)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "康熙帝",
+          "en": "Kangxi Emperor"
+        },
+        "wiki": {
+          "zh": "康熙帝",
+          "en": "Kangxi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "智擒鰲拜、平三藩收台灣、《尼布楚條約》與《康熙字典》",
+          "en": "Three Feudatories, Taiwan, Treaty of Nerchinsk & Kangxi Dictionary"
+        },
+        "detail": {
+          "zh": "八歲登基在位 61 年為中國史上最久；智擒鰲拜、平定三藩之亂、派施琅收復台灣（1683）、三征噶爾丹並與沙俄簽《尼布楚條約》（1689），修《康熙字典》開創康乾盛世。",
+          "en": "Reigned 61 years—longest in Chinese history; crushed the Three Feudatories, incorporated Taiwan (1683), signed the 1689 Treaty of Nerchinsk with Russia, and compiled the Kangxi Dictionary."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "尼布楚條約",
+              "en": "Treaty of Nerchinsk"
+            },
+            "wiki": {
+              "zh": "尼布楚條約",
+              "en": "Treaty_of_Nerchinsk"
+            }
+          },
+          {
+            "label": {
+              "zh": "康熙字典",
+              "en": "Kangxi Dictionary"
+            },
+            "wiki": {
+              "zh": "康熙字典",
+              "en": "Kangxi_Dictionary"
+            }
+          },
+          {
+            "label": {
+              "zh": "三藩之亂",
+              "en": "Revolt of the Three Feudatories"
+            },
+            "wiki": {
+              "zh": "三藩之亂",
+              "en": "Revolt_of_the_Three_Feudatories"
+            }
+          },
+          {
+            "label": {
+              "zh": "澎湖海戰",
+              "en": "Battle of Penghu"
+            },
+            "wiki": {
+              "zh": "澎湖海战",
+              "en": "Battle_of_Penghu"
+            }
+          },
+          {
+            "label": {
+              "zh": "康熙帝",
+              "en": "Kangxi Emperor"
+            },
+            "wiki": {
+              "zh": "康熙帝",
+              "en": "Kangxi_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國禮儀之爭與禁教開端",
+              "en": "Chinese Rites controversy"
+            },
+            "wiki": {
+              "zh": "中國禮儀之爭",
+              "en": "Chinese_Rites_controversy"
+            }
+          },
+          {
+            "label": {
+              "zh": "滋生人丁永不加賦",
+              "en": "Qing dynasty"
+            },
+            "wiki": {
+              "zh": "清朝",
+              "en": "Qing_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "八大山人",
+              "en": "Bada Shanren"
+            },
+            "wiki": {
+              "zh": "八大山人",
+              "en": "Bada_Shanren"
+            }
+          },
+          {
+            "label": {
+              "zh": "石濤",
+              "en": "Shitao"
+            },
+            "wiki": {
+              "zh": "石濤",
+              "en": "Shitao"
+            }
+          },
+          {
+            "label": {
+              "zh": "明清戰爭",
+              "en": "transition from Ming to Qing"
+            },
+            "wiki": {
+              "zh": "明清戰爭",
+              "en": "Transition_from_Ming_to_Qing"
+            }
+          },
+          {
+            "label": {
+              "zh": "反清復明",
+              "en": "Ming revivalism"
+            },
+            "wiki": {
+              "zh": "反清復明",
+              "en": "Anti-Qing_sentiment"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "路易十四凡爾賽宮、英國光榮革命（1688）、牛頓《原理》（1687）與彼得大帝",
+          "en": "Louis XIV, Glorious Revolution (1688), Newton's Principia & Peter the Great"
+        },
+        "detail": {
+          "zh": "英國確立君主立憲；牛頓發表萬有引力定律；沙俄彼得大帝推行西化改革。",
+          "en": "England established constitutional monarchy, Newton published Principia, and Peter the Great modernized Russia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "光榮革命",
+              "en": "Glorious Revolution"
+            },
+            "wiki": {
+              "zh": "光榮革命",
+              "en": "Glorious_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "自然哲學的數學原理",
+              "en": "Philosophiæ Naturalis Principia Mathematica"
+            },
+            "wiki": {
+              "zh": "自然哲學的數學原理",
+              "en": "Philosophiæ_Naturalis_Principia_Mathematica"
+            }
+          },
+          {
+            "label": {
+              "zh": "凡爾賽宮",
+              "en": "Palace of Versailles"
+            },
+            "wiki": {
+              "zh": "凡爾賽宮",
+              "en": "Palace_of_Versailles"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國權利法案確立君主立憲 (1689)",
+              "en": "Bill of Rights 1689"
+            },
+            "wiki": {
+              "zh": "1689年權利法案",
+              "en": "Bill_of_Rights_1689"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖彼得堡建城與俄國西化改革",
+              "en": "Peter the Great"
+            },
+            "wiki": {
+              "zh": "彼得大帝",
+              "en": "Peter_the_Great"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次聖奧爾本斯戰役",
+              "en": "First Battle of St Albans"
+            },
+            "wiki": {
+              "zh": "第一次聖奧爾本斯戰役",
+              "en": "First_Battle_of_St_Albans"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙王位繼承戰爭",
+              "en": "War of the Spanish Succession"
+            },
+            "wiki": {
+              "zh": "西班牙王位繼承戰爭",
+              "en": "War_of_the_Spanish_Succession"
+            }
+          },
+          {
+            "label": {
+              "zh": "路易十四風格",
+              "en": "Louis XIV style"
+            },
+            "wiki": {
+              "zh": "路易十四風格",
+              "en": "Louis_XIV_style"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "吳三桂",
+            "en": "Wu Sangui"
+          },
+          "wiki": {
+            "zh": "吳三桂",
+            "en": "Wu_Sangui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "彼得大帝",
+            "en": "Peter the Great"
+          },
+          "wiki": {
+            "zh": "彼得大帝",
+            "en": "Peter_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "愛星阿",
+            "en": "Aixinga"
+          },
+          "wiki": {
+            "zh": "愛星阿",
+            "en": "Aisingga"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "施琅",
+            "en": "Shi Lang"
+          },
+          "wiki": {
+            "zh": "施琅",
+            "en": "Shi_Lang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "玄燁",
+            "en": "Kangxi Emperor"
+          },
+          "wiki": {
+            "zh": "玄燁",
+            "en": "Kangxi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "路易十四",
+            "en": "Louis XIV"
+          },
+          "wiki": {
+            "zh": "路易十四",
+            "en": "Louis_XIV"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫延齡",
+            "en": "Sun Yanling"
+          },
+          "wiki": {
+            "zh": "孙延龄",
+            "en": "Sun_Yanling"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "南懷仁",
+            "en": "Ferdinand Verbiest"
+          },
+          "wiki": {
+            "zh": "南懷仁",
+            "en": "Ferdinand_Verbiest"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "約翰·洛克",
+            "en": "John Locke"
+          },
+          "wiki": {
+            "zh": "約翰·洛克",
+            "en": "John_Locke"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "艾薩克·牛頓",
+            "en": "Isaac Newton"
+          },
+          "wiki": {
+            "zh": "艾薩克·牛頓",
+            "en": "Isaac_Newton"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "尚之信",
+            "en": "Shang Zhixin"
+          },
+          "wiki": {
+            "zh": "尚之信",
+            "en": "Shang_Zhixin"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "康熙熱愛西方數學天文卻因「禮儀之爭」於晚年頒布禁教令，錯失持續科學交流契機。",
+        "en": "Though keen on Jesuit astronomy and math, the Rites Controversy led him to restrict European missionaries late in life."
+      },
+      "impact": {
+        "zh": "在位 61 年平定三藩、收復臺灣、親征葛爾丹並與俄國簽訂《尼布楚條約》（1689）劃定東北邊界，開創「康乾盛世」並確立清朝多民族大一統版圖。",
+        "en": "Reigned 61 years—crushing the Three Feudatories, incorporating Taiwan, signing the 1689 Treaty of Nerchinsk with Russia, and launching the High Qing era."
+      },
+      "primaryQuote": {
+        "zh": "「滋生人丁，永不加賦。」",
+        "en": "\"For all newly born adult males hereafter, head taxes shall never again be increased.\"",
+        "source": {
+          "zh": "《清聖祖實錄》（康熙五十一年諭旨，1712 CE）",
+          "en": "Veritable Records of Kangxi (1712 CE Tax Freeze Edict)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "臺灣府（今臺南一帶）",
+            "en": "Taiwan Prefecture (modern Tainan)"
+          },
+          "wiki": {
+            "zh": "臺灣清治時期",
+            "en": "Taiwan_under_Qing_rule"
+          },
+          "lat": 22.9997,
+          "lng": 120.227
+        },
+        {
+          "name": {
+            "zh": "尼布楚（今俄羅斯涅爾琴斯克）",
+            "en": "Nerchinsk (modern Zabaykalsky Krai, Russia)"
+          },
+          "wiki": {
+            "zh": "尼布楚條約",
+            "en": "Treaty_of_Nerchinsk"
+          },
+          "lat": 51.9769,
+          "lng": 116.5831
+        },
+        {
+          "name": {
+            "zh": "第一次聖奧爾本斯戰役",
+            "en": "First Battle of St Albans"
+          },
+          "wiki": {
+            "zh": "第一次聖奧爾本斯戰役",
+            "en": "First_Battle_of_St_Albans"
+          },
+          "lat": 51.7487,
+          "lng": 0.339
+        }
+      ],
+      "relatedIds": [
+        "p7-12",
+        "p7-18",
+        "dd-ming-16"
+      ]
+    },
+    {
+      "id": "dd-qing-13",
+      "sortYear": 1685,
+      "categories": [
+        "economy",
+        "society",
+        "environment"
+      ],
+      "year": {
+        "zh": "1685–1757 年",
+        "en": "1685–1757 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（人口爆發與廣州十三行）",
+        "en": "Qing Dynasty (Demographic Boom & Canton System)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "康熙帝",
+          "en": "Kangxi Emperor"
+        },
+        "wiki": {
+          "zh": "康熙帝",
+          "en": "Kangxi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "人口破四億、美洲作物推廣與廣州十三行白銀貿易",
+          "en": "400-Million Population, New World Crops & Canton Thirteen Factories"
+        },
+        "detail": {
+          "zh": "康熙「滋生人丁，永不加賦」與雍正「攤丁入畝」解放人口增長，番薯、玉米、馬鈴薯推廣至山地丘陵，使清朝人口於乾隆末至道光間突破四億；對外貿易則於 1757 年收歸廣州一口通商，由十三行壟斷茶葉、絲綢換取美洲與日本白銀。",
+          "en": "Fiscal reforms ('never raise the head tax' and 'merging poll tax into land tax') paired with sweet potatoes, maize, and potatoes propelled Qing population past 400 million. Foreign trade was centralized at Canton's Thirteen Factories in 1757, exchanging tea and silk for vast inflows of global silver."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "廣州十三行",
+              "en": "Thirteen Factories"
+            },
+            "wiki": {
+              "zh": "廣州十三行",
+              "en": "Thirteen_Factories"
+            }
+          },
+          {
+            "label": {
+              "zh": "一口通商",
+              "en": "Canton System"
+            },
+            "wiki": {
+              "zh": "一口通商",
+              "en": "Canton_System"
+            }
+          },
+          {
+            "label": {
+              "zh": "攤丁入畝",
+              "en": "Yongzheng Emperor"
+            },
+            "wiki": {
+              "zh": "攤丁入地",
+              "en": "Yongzheng_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "康乾盛世",
+              "en": "High Qing era"
+            },
+            "wiki": {
+              "zh": "康乾盛世",
+              "en": "High_Qing_era"
+            }
+          },
+          {
+            "label": {
+              "zh": "番薯",
+              "en": "Sweet potato"
+            },
+            "wiki": {
+              "zh": "番薯",
+              "en": "Sweet_potato"
+            }
+          },
+          {
+            "label": {
+              "zh": "白銀",
+              "en": "Silver"
+            },
+            "wiki": {
+              "zh": "銀",
+              "en": "Silver"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／美洲／印度洋",
+          "en": "Europe / Americas / Indian Ocean"
+        },
+        "title": {
+          "zh": "英國東印度公司崛起與「白銀帝國」三角貿易",
+          "en": "British East India Company & Global Silver Triangle"
+        },
+        "detail": {
+          "zh": "1685 年後英國東印度公司積極進入廣州購茶，歐洲飲茶風氣興起；西班牙波托西銀礦與墨西哥銀元源源不斷流入東南亞與廣州，形成橫跨太平洋與印度洋的早期全球化貿易鏈。",
+          "en": "After 1685, the British East India Company scaled up tea purchases at Canton to meet booming European demand, channeling Spanish American silver pesos from Potosí and Mexico across the Pacific and Indian Oceans into Qing China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "不列顛東印度公司",
+              "en": "East India Company"
+            },
+            "wiki": {
+              "zh": "英國東印度公司",
+              "en": "East_India_Company"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班牙銀元",
+              "en": "Spanish dollar"
+            },
+            "wiki": {
+              "zh": "西班牙銀圓",
+              "en": "Spanish_dollar"
+            }
+          },
+          {
+            "label": {
+              "zh": "茶葉貿易",
+              "en": "Tea"
+            },
+            "wiki": {
+              "zh": "茶",
+              "en": "Tea"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "康熙帝",
+            "en": "Kangxi Emperor"
+          },
+          "wiki": {
+            "zh": "康熙帝",
+            "en": "Kangxi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "雍正帝",
+            "en": "Yongzheng Emperor"
+          },
+          "wiki": {
+            "zh": "雍正帝",
+            "en": "Yongzheng_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伍秉鑑",
+            "en": "Howqua (Wu Bingjian)"
+          },
+          "wiki": {
+            "zh": "伍秉鑑",
+            "en": "Howqua"
+          },
+          "role": "economy"
+        }
+      ],
+      "evidence": {
+        "zh": "《清實錄》戶口統計顯示乾隆六年（1741）約 1.43 億，至道光十四年（1834）突破 4 億；英國東印度公司廣州商館檔案詳錄歷年茶葉與白銀交易帳目。",
+        "en": "Qing Veritable Records census figures document population rising from 143 million (1741) past 400 million (1834), while British East India Company Canton Factory ledgers record tea-for-silver volumes."
+      },
+      "impact": {
+        "zh": "人口劇增帶來「大分流」前夕的龐大內需，但也造成人均耕地萎縮與流民問題，同時白銀外流成為鴉片戰爭前的財政危機。",
+        "en": "Demographic expansion fueled domestic markets prior to the Great Divergence, yet shrank per-capita arable land and left Qing finances vulnerable once opium reversed the silver flow."
+      },
+      "primaryQuote": {
+        "zh": "「海關開禁，番舶雲集粵東，歲入白銀以千萬計。」——清代粵海關志文獻摘要",
+        "en": "\"Once maritime bans lifted, foreign merchantmen converged on Guangdong, bringing silver inflows counted in the tens of millions.\" — Guangdong Maritime Customs records"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "廣州十三行（今廣東廣州）",
+            "en": "Thirteen Factories, Canton (Guangzhou)"
+          },
+          "lat": 23.1118,
+          "lng": 113.2494,
+          "wiki": {
+            "zh": "廣州十三行",
+            "en": "Thirteen_Factories"
+          }
+        },
+        {
+          "name": {
+            "zh": "倫敦（今英國）",
+            "en": "London (modern UK)"
+          },
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "wiki": {
+            "zh": "倫敦",
+            "en": "London"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-4",
+        "dd-qing-16",
+        "p7-3"
+      ]
+    },
+    {
+      "id": "dd-qing-5",
+      "sortYear": 1722,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1722–1735 年",
+        "en": "1722–1735 CE"
+      },
+      "dynasty": {
+        "zh": "清世宗 雍正帝 胤禛",
+        "en": "Yongzheng Emperor (Yinzhen)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "雍正帝",
+          "en": "Yongzheng Emperor"
+        },
+        "wiki": {
+          "zh": "雍正帝",
+          "en": "Yongzheng_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "設軍機處、攤丁入畝、火耗歸公與改土歸流",
+          "en": "Grand Council, Tax Reforms & Fiscal Overhaul"
+        },
+        "detail": {
+          "zh": "九子奪嫡勝出，在位十三年日理萬機（批閱硃批奏摺逾四萬件）；推行攤丁入畝、火耗歸公、養廉銀與西南改土歸流，設軍機處與秘密立儲制，充盈國庫承先啟後。",
+          "en": "Workaholic reformer who created the Grand Council, merged head taxes into land taxes, curbed corruption with honesty allowances, and filled the treasury for Qianlong."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "攤丁入畝",
+              "en": "Tanding Rumu"
+            },
+            "wiki": {
+              "zh": "攤丁入畝",
+              "en": "Yongzheng_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "軍機處",
+              "en": "Grand Council"
+            },
+            "wiki": {
+              "zh": "軍機處",
+              "en": "Grand_Council_(Qing_dynasty)"
+            }
+          },
+          {
+            "label": {
+              "zh": "改土歸流",
+              "en": "Gaitu Guiliu"
+            },
+            "wiki": {
+              "zh": "改土歸流",
+              "en": "Tusi"
+            }
+          },
+          {
+            "label": {
+              "zh": "火耗歸公",
+              "en": "Meltage fee reform"
+            },
+            "wiki": {
+              "zh": "火耗歸公",
+              "en": "Yongzheng_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "雍正帝",
+              "en": "Yongzheng Emperor"
+            },
+            "wiki": {
+              "zh": "雍正帝",
+              "en": "Yongzheng_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "奏疏",
+              "en": "Palace memorial"
+            },
+            "wiki": {
+              "zh": "奏疏",
+              "en": "Palace_memorial"
+            }
+          },
+          {
+            "label": {
+              "zh": "雍正粉彩琺瑯彩瓷工藝巔峰",
+              "en": "Famille rose"
+            },
+            "wiki": {
+              "zh": "釉上彩",
+              "en": "Overglaze_decoration"
+            }
+          },
+          {
+            "label": {
+              "zh": "圓明園",
+              "en": "Old Summer Palace"
+            },
+            "wiki": {
+              "zh": "圓明園",
+              "en": "Old_Summer_Palace"
+            }
+          },
+          {
+            "label": {
+              "zh": "議政王大臣會議",
+              "en": "Deliberative Council of Princes and Ministers"
+            },
+            "wiki": {
+              "zh": "議政王大臣會議",
+              "en": "Deliberative_Council_of_Princes_and_Ministers"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "歐洲啟蒙運動興起、伏爾泰與孟德斯鳩、巴赫《布蘭登堡協奏曲》",
+          "en": "European Enlightenment Dawn & J.S. Bach"
+        },
+        "detail": {
+          "zh": "啟蒙思想家開始猛烈批判歐洲君主專制與教會特權。",
+          "en": "Enlightenment thinkers began challenging European absolutism while Bach composed Baroque masterpieces."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "啟蒙運動",
+              "en": "Age of Enlightenment"
+            },
+            "wiki": {
+              "zh": "啟蒙運動",
+              "en": "Age_of_Enlightenment"
+            }
+          },
+          {
+            "label": {
+              "zh": "布蘭登堡協奏曲",
+              "en": "Brandenburg Concertos"
+            },
+            "wiki": {
+              "zh": "布蘭登堡協奏曲",
+              "en": "Brandenburg_Concertos"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴洛克音樂",
+              "en": "Baroque music"
+            },
+            "wiki": {
+              "zh": "巴洛克音樂",
+              "en": "Baroque_music"
+            }
+          },
+          {
+            "label": {
+              "zh": "孟德斯鳩論法的精神三權分立前奏",
+              "en": "Montesquieu"
+            },
+            "wiki": {
+              "zh": "孟德斯鳩",
+              "en": "Montesquieu"
+            }
+          },
+          {
+            "label": {
+              "zh": "論法的精神",
+              "en": "The Spirit of Law"
+            },
+            "wiki": {
+              "zh": "論法的精神",
+              "en": "The_Spirit_of_Law"
+            }
+          },
+          {
+            "label": {
+              "zh": "約翰·塞巴斯蒂安·巴赫",
+              "en": "Johann Sebastian Bach"
+            },
+            "wiki": {
+              "zh": "約翰·塞巴斯蒂安·巴赫",
+              "en": "Johann_Sebastian_Bach"
+            }
+          },
+          {
+            "label": {
+              "zh": "百科全書，或科學、藝術和工藝詳解詞典",
+              "en": "Encyclopédie"
+            },
+            "wiki": {
+              "zh": "百科全书，或科学、艺术和工艺详解词典",
+              "en": "Encyclopédie"
+            }
+          },
+          {
+            "label": {
+              "zh": "百科全書派",
+              "en": "encyclopédistes"
+            },
+            "wiki": {
+              "zh": "百科全书派",
+              "en": "Encyclopédistes"
+            }
+          },
+          {
+            "label": {
+              "zh": "小提琴協奏曲",
+              "en": "Violin Concerto in E minor"
+            },
+            "wiki": {
+              "zh": "小提琴协奏曲_(门德尔松)",
+              "en": "Violin_Concerto_(Mendelssohn)"
+            }
+          },
+          {
+            "label": {
+              "zh": "反啟蒙",
+              "en": "Counter-Enlightenment"
+            },
+            "wiki": {
+              "zh": "反启蒙",
+              "en": "Counter-Enlightenment"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇格蘭啟蒙運動",
+              "en": "Scottish Enlightenment"
+            },
+            "wiki": {
+              "zh": "蘇格蘭啟蒙運動",
+              "en": "Scottish_Enlightenment"
+            }
+          },
+          {
+            "label": {
+              "zh": "單簧管協奏曲",
+              "en": "Clarinet Concerto in A major, K. 622"
+            },
+            "wiki": {
+              "zh": "单簧管协奏曲_(莫扎特)",
+              "en": "Clarinet_Concerto_(Mozart)"
+            }
+          },
+          {
+            "label": {
+              "zh": "啟蒙文學",
+              "en": "Renaissance literature"
+            },
+            "wiki": {
+              "zh": "启蒙文学",
+              "en": "Renaissance_literature"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "允禩",
+            "en": "Yunsi"
+          },
+          "wiki": {
+            "zh": "允禩",
+            "en": "Yunsi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "年羹堯",
+            "en": "Nian Gengyao"
+          },
+          "wiki": {
+            "zh": "年羹堯",
+            "en": "Nian_Gengyao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "田文鏡",
+            "en": "Tian Wenjing"
+          },
+          "wiki": {
+            "zh": "田文鏡",
+            "en": "Tian_Wenjing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "胤祥",
+            "en": "Yinxiang"
+          },
+          "wiki": {
+            "zh": "胤祥",
+            "en": "Yinxiang,_Prince_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "胤禛",
+            "en": "Yongzheng Emperor"
+          },
+          "wiki": {
+            "zh": "胤禛",
+            "en": "Yongzheng_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伏爾泰",
+            "en": "Voltaire"
+          },
+          "wiki": {
+            "zh": "伏爾泰",
+            "en": "Voltaire"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "孟德斯鳩",
+            "en": "Montesquieu"
+          },
+          "wiki": {
+            "zh": "孟德斯鳩",
+            "en": "Montesquieu"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "張廷玉",
+            "en": "Zhang Tingyu"
+          },
+          "wiki": {
+            "zh": "張廷玉",
+            "en": "Zhang_Tingyu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "約翰·塞巴斯蒂安·巴赫",
+            "en": "Johann Sebastian Bach"
+          },
+          "wiki": {
+            "zh": "約翰·塞巴斯蒂安·巴赫",
+            "en": "Johann_Sebastian_Bach"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "允䄉",
+            "en": "Yun’e"
+          },
+          "wiki": {
+            "zh": "允䄉",
+            "en": "Yun'e"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "弘時",
+            "en": "Hongshi"
+          },
+          "wiki": {
+            "zh": "弘時",
+            "en": "Hongshi"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "「攤丁入畝」徹底廢除延續兩千年的人頭稅，直接推動清代人口突破三億大關。",
+        "en": "Abolishing the centuries-old poll tax sparked a historic demographic boom across Qing China."
+      },
+      "impact": {
+        "zh": "設立軍機處將皇權集中推至極致，同時推行「攤丁入畝」、火耗歸公、養廉銀與西南改土歸流，以高壓整頓為乾隆盛世奠定雄厚財政基礎。",
+        "en": "Created the Grand Council and enacted landmark fiscal reforms—merging head taxes into land tax and institutionalizing anti-corruption stipends—filling the treasury for Qianlong."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        }
+      ],
+      "relatedIds": [
+        "p7-26",
+        "p7-10",
+        "p7-30"
+      ]
+    },
+    {
+      "id": "dd-qing-6",
+      "sortYear": 1735,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1735–1796 年",
+        "en": "1735–1796 CE"
+      },
+      "dynasty": {
+        "zh": "清高宗 乾隆帝 弘曆",
+        "en": "Qianlong Emperor (Hongli)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "乾隆帝",
+          "en": "Qianlong Emperor"
+        },
+        "wiki": {
+          "zh": "乾隆帝",
+          "en": "Qianlong_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "十全武功定新疆版圖、《四庫全書》、文字獄與馬戛爾尼使團（1793）",
+          "en": "Xinjiang Conquest, Siku Quanshu, Literary Inquisition & Macartney Mission (1793)"
+        },
+        "detail": {
+          "zh": "實掌大權逾六十三年，平定準噶爾與大小和卓確立近代中國最大版圖，編纂《四庫全書》；惟大興文字獄、縱容和珅貪腐，1793 年拒絕英國馬戛爾尼通商請求，帝國由極盛轉衰。",
+          "en": "Expanded Qing to its greatest territorial extent including Xinjiang and compiled the Siku Quanshu, yet censorship, Heshen's corruption, and rejecting Britain's 1793 Macartney embassy foreshadowed decline."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "四庫全書",
+              "en": "Siku Quanshu"
+            },
+            "wiki": {
+              "zh": "四庫全書",
+              "en": "Siku_Quanshu"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬戛爾尼使團",
+              "en": "Macartney Embassy"
+            },
+            "wiki": {
+              "zh": "馬戛爾尼使團",
+              "en": "Macartney_Embassy"
+            }
+          },
+          {
+            "label": {
+              "zh": "十全武功",
+              "en": "Ten Great Campaigns"
+            },
+            "wiki": {
+              "zh": "十全武功",
+              "en": "Ten_Great_Campaigns"
+            }
+          },
+          {
+            "label": {
+              "zh": "紅樓夢",
+              "en": "Dream of the Red Chamber"
+            },
+            "wiki": {
+              "zh": "紅樓夢",
+              "en": "Dream_of_the_Red_Chamber"
+            }
+          },
+          {
+            "label": {
+              "zh": "廣州一口通商十三行制度",
+              "en": "Canton System"
+            },
+            "wiki": {
+              "zh": "一口通商",
+              "en": "Canton_System"
+            }
+          },
+          {
+            "label": {
+              "zh": "土爾扈特部萬里東歸 (1771)",
+              "en": "Torghut"
+            },
+            "wiki": {
+              "zh": "土爾扈特",
+              "en": "Torghut"
+            }
+          },
+          {
+            "label": {
+              "zh": "儒林外史",
+              "en": "The Scholars (novel)"
+            },
+            "wiki": {
+              "zh": "儒林外史",
+              "en": "The_Scholars_(novel)"
+            }
+          },
+          {
+            "label": {
+              "zh": "京劇",
+              "en": "Peking opera"
+            },
+            "wiki": {
+              "zh": "京劇",
+              "en": "Peking_opera"
+            }
+          },
+          {
+            "label": {
+              "zh": "避暑山莊",
+              "en": "Chengde Mountain Resort"
+            },
+            "wiki": {
+              "zh": "承德避暑山庄及其周围寺庙",
+              "en": "Chengde_Mountain_Resort"
+            }
+          },
+          {
+            "label": {
+              "zh": "史湘雲",
+              "en": "Shi Xiangyun"
+            },
+            "wiki": {
+              "zh": "史湘雲",
+              "en": "Shi_Xiangyun"
+            }
+          },
+          {
+            "label": {
+              "zh": "林黛玉",
+              "en": "Lin Daiyu"
+            },
+            "wiki": {
+              "zh": "林黛玉",
+              "en": "Lin_Daiyu"
+            }
+          },
+          {
+            "label": {
+              "zh": "賈寶玉",
+              "en": "Jia Baoyu"
+            },
+            "wiki": {
+              "zh": "賈寶玉",
+              "en": "Jia_Baoyu"
+            }
+          },
+          {
+            "label": {
+              "zh": "薛寶釵",
+              "en": "Xue Baochai"
+            },
+            "wiki": {
+              "zh": "薛寶釵",
+              "en": "Xue_Baochai"
+            }
+          },
+          {
+            "label": {
+              "zh": "大觀園",
+              "en": "Daguan Yuan"
+            },
+            "wiki": {
+              "zh": "大观园",
+              "en": "Daguanyuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "秦可卿",
+              "en": "Qin Keqing"
+            },
+            "wiki": {
+              "zh": "秦可卿",
+              "en": "Qin_Keqing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐美",
+          "en": "Europe & Americas"
+        },
+        "title": {
+          "zh": "英國工業革命（瓦特蒸汽機）、美國獨立（1776）與法國大革命（1789）",
+          "en": "Industrial Revolution, US Independence (1776) & French Revolution (1789)"
+        },
+        "detail": {
+          "zh": "瓦特改良蒸汽機推動英國工業起飛，美法大革命徹底重塑西方現代政治。",
+          "en": "Watt's steam engine launched industrialization while the American and French Revolutions remade the West."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "工業革命",
+              "en": "Industrial Revolution"
+            },
+            "wiki": {
+              "zh": "工業革命",
+              "en": "Industrial_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "美國獨立宣言",
+              "en": "United States Declaration of Independence"
+            },
+            "wiki": {
+              "zh": "美國獨立宣言",
+              "en": "United_States_Declaration_of_Independence"
+            }
+          },
+          {
+            "label": {
+              "zh": "法國大革命",
+              "en": "French Revolution"
+            },
+            "wiki": {
+              "zh": "法國大革命",
+              "en": "French_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞當·斯密國富論 (1776)",
+              "en": "The Wealth of Nations"
+            },
+            "wiki": {
+              "zh": "國富論",
+              "en": "The_Wealth_of_Nations"
+            }
+          },
+          {
+            "label": {
+              "zh": "人權和公民權宣言",
+              "en": "Declaration of the Rights of Man and of the Citizen"
+            },
+            "wiki": {
+              "zh": "人权和公民权宣言",
+              "en": "Declaration_of_the_Rights_of_Man_and_of_the_Citizen"
+            }
+          },
+          {
+            "label": {
+              "zh": "沃夫岡·阿瑪迪斯·莫札特",
+              "en": "Wolfgang Amadeus Mozart"
+            },
+            "wiki": {
+              "zh": "沃爾夫岡·阿瑪多伊斯·莫扎特",
+              "en": "Wolfgang_Amadeus_Mozart"
+            }
+          },
+          {
+            "label": {
+              "zh": "美國獨立戰爭",
+              "en": "American Revolutionary War"
+            },
+            "wiki": {
+              "zh": "美國獨立戰爭",
+              "en": "American_Revolutionary_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "五人小組",
+              "en": "Committee of Five"
+            },
+            "wiki": {
+              "zh": "五人小组",
+              "en": "Committee_of_Five"
+            }
+          },
+          {
+            "label": {
+              "zh": "美國革命",
+              "en": "American Revolution"
+            },
+            "wiki": {
+              "zh": "美國革命",
+              "en": "American_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "1689年權利法案",
+              "en": "Bill of Rights 1689"
+            },
+            "wiki": {
+              "zh": "1689年權利法案",
+              "en": "Bill_of_Rights_1689"
+            }
+          },
+          {
+            "label": {
+              "zh": "大陸會議",
+              "en": "Continental Congress"
+            },
+            "wiki": {
+              "zh": "大陸會議",
+              "en": "Continental_Congress"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛國者",
+              "en": "Patriot"
+            },
+            "wiki": {
+              "zh": "愛國者_(美國革命)",
+              "en": "Patriot_(American_Revolution)"
+            }
+          },
+          {
+            "label": {
+              "zh": "共和元年憲法",
+              "en": "French Constitution of 1793"
+            },
+            "wiki": {
+              "zh": "共和元年宪法",
+              "en": "French_Constitution_of_1793"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "喬治·華盛頓",
+            "en": "George Washington"
+          },
+          "wiki": {
+            "zh": "喬治·華盛頓",
+            "en": "George_Washington"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "喬治·馬戛爾尼",
+            "en": "George Macartney, 1st Earl Macartney"
+          },
+          "wiki": {
+            "zh": "喬治·馬戛爾尼",
+            "en": "George_Macartney,_1st_Earl_Macartney"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "弘曆",
+            "en": "Qianlong Emperor"
+          },
+          "wiki": {
+            "zh": "弘曆",
+            "en": "Qianlong_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "亞當·斯密",
+            "en": "Adam Smith"
+          },
+          "wiki": {
+            "zh": "亞當·斯密",
+            "en": "Adam_Smith"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "曹雪芹",
+            "en": "Cao Xueqin"
+          },
+          "wiki": {
+            "zh": "曹雪芹",
+            "en": "Cao_Xueqin"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "紀昀",
+            "en": "Ji Yun"
+          },
+          "wiki": {
+            "zh": "紀昀",
+            "en": "Ji_Yun"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "詹姆斯·瓦特",
+            "en": "James Watt"
+          },
+          "wiki": {
+            "zh": "詹姆斯·瓦特",
+            "en": "James_Watt"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "和珅",
+            "en": "Heshen"
+          },
+          "wiki": {
+            "zh": "和珅",
+            "en": "Heshen"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "為不逾祖父康熙在位年數，於 1796 年內禪嘉慶卻仍任太上皇訓政三年；《紅樓夢》亦成書於此時。",
+        "en": "Abdicated in 1796 out of filial respect for Kangxi while ruling behind the scenes until 1799; Dream of the Red Chamber emerged in his era."
+      },
+      "impact": {
+        "zh": "「十全武功」平定準噶爾與回部徹底奠定現代中國新疆西藏版圖、編纂《四庫全書》，但晚年文字獄、和珅貪腐與 1793 年拒絕馬戛爾尼通商使團，使中國錯失工業革命前夜的轉型窗口。",
+        "en": "Secured Xinjiang and Tibet and compiled the Siku Quanshu, yet literary inquisitions, corruption, and rebuffing the 1793 Macartney Embassy left Qing unprepared for industrial modernity."
+      },
+      "primaryQuote": {
+        "zh": "「天朝物產豐盈，無所不有，原不藉外夷貨物以通有無。」",
+        "en": "\"Our Celestial Empire possesses all things in prolific abundance and lacks no product within its borders; there is therefore no need to import the manufactures of outside barbarians.\"",
+        "source": {
+          "zh": "乾隆帝致英王喬治三世敕諭（1793 CE）",
+          "en": "Emperor Qianlong's Edict to King George III (1793 CE)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "熱河承德（今河北承德）",
+            "en": "Rehe / Chengde (modern Chengde, Hebei)"
+          },
+          "wiki": {
+            "zh": "承德避暑山莊",
+            "en": "Chengde_Mountain_Resort"
+          },
+          "lat": 40.9906,
+          "lng": 117.9392
+        },
+        {
+          "name": {
+            "zh": "廣州（今廣東廣州）",
+            "en": "Guangzhou / Canton (modern Guangdong)"
+          },
+          "wiki": {
+            "zh": "廣州市",
+            "en": "Guangzhou"
+          },
+          "lat": 23.1291,
+          "lng": 113.2644
+        },
+        {
+          "name": {
+            "zh": "火藥危機",
+            "en": "Powder Alarm"
+          },
+          "wiki": {
+            "zh": "火藥危機",
+            "en": "Powder_Alarm"
+          },
+          "lat": 42.4001,
+          "lng": -71.1162
+        }
+      ],
+      "relatedIds": [
+        "p7-4",
+        "p7-38",
+        "p7-20"
+      ]
+    },
+    {
+      "id": "dd-qing-14",
+      "sortYear": 1740,
+      "categories": [
+        "culture",
+        "arts",
+        "society"
+      ],
+      "year": {
+        "zh": "約 1740–1792 年",
+        "en": "c. 1740–1792 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（乾嘉學派與《紅樓夢》）",
+        "en": "Qing Dynasty (Evidential Scholarship & Dream of the Red Chamber)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "曹雪芹",
+          "en": "Cao Xueqin"
+        },
+        "wiki": {
+          "zh": "曹雪芹",
+          "en": "Cao_Xueqin"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "乾嘉考據學派、《四庫全書》與曹雪芹《紅樓夢》",
+          "en": "Qian-Jia Evidential Scholarship, Siku Quanshu & Dream of the Red Chamber"
+        },
+        "detail": {
+          "zh": "在文字獄高壓下，戴震、段玉裁、紀昀等學者轉向音韻、訓詁與校勘實證（乾嘉學派），朝廷更編纂龐大叢書《四庫全書》；與此同時，曹雪芹以《石頭記》（《紅樓夢》）細膩刻畫貴族衰落與人性悲劇，成為中國白話長篇小說巔峰。",
+          "en": "Amid literary inquisitions, scholars like Dai Zhen, Duan Yucai, and Ji Yun pioneered rigorous philology and textual criticism (Qian-Jia school), alongside the imperial Siku Quanshu compilation. Simultaneously, Cao Xueqin's Dream of the Red Chamber elevated Chinese vernacular fiction to psychological mastery."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "乾嘉學派",
+              "en": "Kaozheng"
+            },
+            "wiki": {
+              "zh": "乾嘉學派",
+              "en": "Kaozheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "四庫全書",
+              "en": "Siku Quanshu"
+            },
+            "wiki": {
+              "zh": "四庫全書",
+              "en": "Siku_Quanshu"
+            }
+          },
+          {
+            "label": {
+              "zh": "紅樓夢",
+              "en": "Dream of the Red Chamber"
+            },
+            "wiki": {
+              "zh": "紅樓夢",
+              "en": "Dream_of_the_Red_Chamber"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹雪芹",
+              "en": "Cao Xueqin"
+            },
+            "wiki": {
+              "zh": "曹雪芹",
+              "en": "Cao_Xueqin"
+            }
+          },
+          {
+            "label": {
+              "zh": "戴震",
+              "en": "Dai Zhen"
+            },
+            "wiki": {
+              "zh": "戴震",
+              "en": "Dai_Zhen"
+            }
+          },
+          {
+            "label": {
+              "zh": "紀昀",
+              "en": "Ji Yun"
+            },
+            "wiki": {
+              "zh": "紀昀",
+              "en": "Ji_Yun"
+            }
+          },
+          {
+            "label": {
+              "zh": "段玉裁",
+              "en": "Duan Yucai"
+            },
+            "wiki": {
+              "zh": "段玉裁",
+              "en": "Duan_Yucai"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "法國／西歐",
+          "en": "France / Western Europe"
+        },
+        "title": {
+          "zh": "狄德羅《百科全書》與啟蒙運動知識整理",
+          "en": "Diderot's Encyclopédie & Enlightenment Knowledge"
+        },
+        "detail": {
+          "zh": "就在乾隆編纂《四庫全書》（1773–1782）前後，法國啟蒙思想家狄德羅與達朗貝爾於 1751–1772 年出版《百科全書》，以理性與科學分類重塑歐洲知識體系。",
+          "en": "Around the same decades as the Siku Quanshu project, Denis Diderot and Jean le Rond d'Alembert published the Encyclopédie (1751–1772) in France, systematizing Enlightenment science, crafts, and philosophy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "百科全書 (狄德羅)",
+              "en": "Encyclopédie"
+            },
+            "wiki": {
+              "zh": "百科全书，或科学、艺术和工艺详解词典",
+              "en": "Encyclopédie"
+            }
+          },
+          {
+            "label": {
+              "zh": "德尼·狄德羅",
+              "en": "Denis Diderot"
+            },
+            "wiki": {
+              "zh": "德尼·狄德罗",
+              "en": "Denis_Diderot"
+            }
+          },
+          {
+            "label": {
+              "zh": "啟蒙時代",
+              "en": "Age of Enlightenment"
+            },
+            "wiki": {
+              "zh": "啟蒙時代",
+              "en": "Age_of_Enlightenment"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "曹雪芹",
+            "en": "Cao Xueqin"
+          },
+          "wiki": {
+            "zh": "曹雪芹",
+            "en": "Cao_Xueqin"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "戴震",
+            "en": "Dai Zhen"
+          },
+          "wiki": {
+            "zh": "戴震",
+            "en": "Dai_Zhen"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "紀昀",
+            "en": "Ji Yun"
+          },
+          "wiki": {
+            "zh": "紀昀",
+            "en": "Ji_Yun"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "德尼·狄德羅",
+            "en": "Denis Diderot"
+          },
+          "wiki": {
+            "zh": "德尼·狄德罗",
+            "en": "Denis_Diderot"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "甲戌本、庚辰本等脂硯齋評點本《石頭記》手抄本，以及現藏台北與北京的四庫全書文淵閣、文津閣抄本。",
+        "en": "Early Zhiyanzhai-annotated manuscripts of Dream of the Red Chamber (Jiaxu and Gengchen editions) alongside intact imperial sets of the Siku Quanshu in Taipei and Beijing."
+      },
+      "impact": {
+        "zh": "乾嘉考據學為近代國學與「紅學」奠定實證方法論，《紅樓夢》則深刻影響了二十世紀中國現代白話文學。",
+        "en": "Qian-Jia philological rigor laid the methodological groundwork for modern Chinese historical scholarship, while Dream of the Red Chamber reshaped modern Chinese vernacular literature."
+      },
+      "primaryQuote": {
+        "zh": "「滿紙荒唐言，一把辛酸淚。都云作者痴，誰解其中味？」——曹雪芹《紅樓夢》第一回",
+        "en": "\"Pages full of idle words, penned with hot and bitter tears: all men call the author mad, none his secret message hears.\" — Cao Xueqin, Dream of the Red Chamber"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "北京香山（曹雪芹著書處）",
+            "en": "Fragrant Hills, Beijing"
+          },
+          "lat": 39.9936,
+          "lng": 116.1883,
+          "wiki": {
+            "zh": "香山公園",
+            "en": "Fragrant_Hills"
+          }
+        },
+        {
+          "name": {
+            "zh": "巴黎（今法國）",
+            "en": "Paris (modern France)"
+          },
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "wiki": {
+            "zh": "巴黎",
+            "en": "Paris"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-6",
+        "dd-qing-15",
+        "p7-4"
+      ]
+    },
+    {
+      "id": "dd-qing-15",
+      "sortYear": 1750,
+      "categories": [
+        "arts",
+        "culture"
+      ],
+      "year": {
+        "zh": "1750–1790 年",
+        "en": "1750–1790 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（京劇形成、揚州八怪與粉彩）",
+        "en": "Qing Dynasty (Peking Opera, Yangzhou Eccentrics & Famille Rose)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "鄭燮",
+          "en": "Zheng Xie"
+        },
+        "wiki": {
+          "zh": "鄭板橋",
+          "en": "Zheng_Xie"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "徽班進京催生京劇、揚州八怪與景德鎮粉彩",
+          "en": "Hui Troupes Enter Beijing (Peking Opera), Yangzhou Eccentrics & Famille Rose"
+        },
+        "detail": {
+          "zh": "1790 年乾隆八旬萬壽，四大徽班進京祝壽並融合漢調、崑曲與秦腔，孕育出國劇「京劇」；同時鹽商雲集的揚州湧現鄭板橋（鄭燮）、金農等「揚州八怪」革新花鳥寫意畫，景德鎮御窯則將粉彩（洋彩）推向工藝極致。",
+          "en": "In 1790, Four Great Anhui Troupes performed in Beijing for Qianlong's 80th birthday, blending regional melodies into Peking Opera. In prosperous Yangzhou, the Eight Eccentrics (including Zheng Xie and Jin Nong) broke academic painting conventions, while Jingdezhen perfected enamel-rich famille rose porcelain."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "徽班進京",
+              "en": "Four Great Anhui Troupes"
+            },
+            "wiki": {
+              "zh": "徽班"
+            }
+          },
+          {
+            "label": {
+              "zh": "京劇",
+              "en": "Peking opera"
+            },
+            "wiki": {
+              "zh": "京劇",
+              "en": "Peking_opera"
+            }
+          },
+          {
+            "label": {
+              "zh": "揚州八怪",
+              "en": "Eight Eccentrics of Yangzhou"
+            },
+            "wiki": {
+              "zh": "扬州八怪",
+              "en": "Eight_Eccentrics_of_Yangzhou"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄭板橋",
+              "en": "Zheng Xie"
+            },
+            "wiki": {
+              "zh": "鄭板橋",
+              "en": "Zheng_Xie"
+            }
+          },
+          {
+            "label": {
+              "zh": "粉彩",
+              "en": "Famille rose"
+            },
+            "wiki": {
+              "zh": "釉上彩",
+              "en": "Overglaze_decoration"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "奧地利／歐洲",
+          "en": "Austria / Europe"
+        },
+        "title": {
+          "zh": "莫札特古典樂派與歐洲洛可可「中國風」",
+          "en": "Mozart's Classical Era & European Chinoiserie"
+        },
+        "detail": {
+          "zh": "十八世紀下半葉，維也納古典樂派海頓與莫札特將歌劇與交響曲推向高峰；同期的歐洲宮廷與凡爾賽貴族則掀起洛可可「中國風」（Chinoiserie）熱潮，競相收藏廣彩、粉彩瓷與中式園林。",
+          "en": "While Vienna's Haydn and Mozart brought Classical opera and symphony to maturity, European courts embraced Rococo Chinoiserie—collecting Qing famille rose porcelain, lacquerware, and Chinese-inspired pavilions."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "莫札特",
+              "en": "Wolfgang Amadeus Mozart"
+            },
+            "wiki": {
+              "zh": "沃爾夫岡·阿瑪多伊斯·莫扎特",
+              "en": "Wolfgang_Amadeus_Mozart"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國風",
+              "en": "Chinoiserie"
+            },
+            "wiki": {
+              "zh": "中国风",
+              "en": "Chinoiserie"
+            }
+          },
+          {
+            "label": {
+              "zh": "洛可可",
+              "en": "Rococo"
+            },
+            "wiki": {
+              "zh": "洛可可",
+              "en": "Rococo"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "鄭燮",
+            "en": "Zheng Xie"
+          },
+          "wiki": {
+            "zh": "鄭板橋",
+            "en": "Zheng_Xie"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "金農",
+            "en": "Jin Nong"
+          },
+          "wiki": {
+            "zh": "金農",
+            "en": "Jin_Nong"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "莫札特",
+            "en": "Wolfgang Amadeus Mozart"
+          },
+          "wiki": {
+            "zh": "沃爾夫岡·阿瑪多伊斯·莫扎特",
+            "en": "Wolfgang_Amadeus_Mozart"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "清宮內務府造辦處檔案記載郎世寧與唐英督陶粉彩規格；《揚州畫舫錄》詳實記錄了徽班進京前夕揚州戲曲與園林的盛況。",
+        "en": "Imperial Household Department workshop archives record Giuseppe Castiglione and Tang Ying's porcelain innovations, while Li Dou's Chronicle of the Painted Boats of Yangzhou documents theater troupes prior to 1790."
+      },
+      "impact": {
+        "zh": "京劇成為近代最具代表性的中華表演藝術，揚州八怪「真性情」畫風則直接啟發了吳昌碩、齊白石等近現代大師。",
+        "en": "Peking Opera became China's quintessential national theater, while the Yangzhou Eccentrics' expressive brushwork directly inspired modern masters such as Wu Changshuo and Qi Baishi."
+      },
+      "primaryQuote": {
+        "zh": "「咬定青山不放鬆，立根原在破岩中。」——鄭燮《竹石》",
+        "en": "\"Clinging fast to the green mountain, its roots anchored deep in shattered rock.\" — Zheng Xie, Bamboo and Rock"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "揚州（今江蘇揚州）",
+            "en": "Yangzhou (Jiangsu)"
+          },
+          "lat": 32.3942,
+          "lng": 119.4129,
+          "wiki": {
+            "zh": "揚州市",
+            "en": "Yangzhou"
+          }
+        },
+        {
+          "name": {
+            "zh": "維也納（今奧地利）",
+            "en": "Vienna (modern Austria)"
+          },
+          "lat": 48.2082,
+          "lng": 16.3738,
+          "wiki": {
+            "zh": "維也納",
+            "en": "Vienna"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-6",
+        "dd-qing-14",
+        "p7-5"
+      ]
+    },
+    {
+      "id": "dd-qing-7",
+      "sortYear": 1796,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1796–1820 年",
+        "en": "1796–1820 CE"
+      },
+      "dynasty": {
+        "zh": "清仁宗 嘉慶帝 顒琰",
+        "en": "Jiaqing Emperor (Yongyan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "嘉慶帝",
+          "en": "Jiaqing Emperor"
+        },
+        "wiki": {
+          "zh": "嘉慶帝",
+          "en": "Jiaqing_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "抄殺和珅、白蓮教起義、天理教攻紫禁城與鴉片走私抬頭",
+          "en": "Execution of Heshen, White Lotus Rebellion & Rising Opium Trade"
+        },
+        "detail": {
+          "zh": "1799 年乾隆駕崩即抄斬巨貪和珅（「和珅跌倒，嘉慶吃飽」），耗時九年鎮壓川楚白蓮教起義卻耗空國庫；1813 年天理教一度攻入紫禁城，英國鴉片走私日熾。",
+          "en": "Executed corrupt favorite Heshen in 1799 and suppressed the costly White Lotus Rebellion, but faced fiscal exhaustion, a palace raid (1813), and surging British opium smuggling."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "白蓮教起義",
+              "en": "White Lotus Rebellion"
+            },
+            "wiki": {
+              "zh": "川楚教乱",
+              "en": "White_Lotus_Rebellion"
+            }
+          },
+          {
+            "label": {
+              "zh": "癸酉之變",
+              "en": "Eight Trigrams uprising of 1813"
+            },
+            "wiki": {
+              "zh": "癸酉之變",
+              "en": "Eight_Trigrams_uprising_of_1813"
+            }
+          },
+          {
+            "label": {
+              "zh": "嘉道中衰",
+              "en": "Jiaqing Emperor"
+            },
+            "wiki": {
+              "zh": "嘉道中衰",
+              "en": "Jiaqing_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "和珅跌倒嘉慶吃飽",
+              "en": "Heshen"
+            },
+            "wiki": {
+              "zh": "和珅",
+              "en": "Heshen"
+            }
+          },
+          {
+            "label": {
+              "zh": "浮生六記",
+              "en": "Six Records of a Floating Life"
+            },
+            "wiki": {
+              "zh": "浮生六記",
+              "en": "Six_Records_of_a_Floating_Life"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "拿破崙戰爭、滑鐵盧戰役（1815）與維也納會議",
+          "en": "Napoleonic Wars, Waterloo (1815) & Congress of Vienna"
+        },
+        "detail": {
+          "zh": "拿破崙橫掃歐陸並頒布《拿破崙法典》，1815 年滑鐵盧戰敗後英國確立百年海上霸權。",
+          "en": "Napoleon reshaped Europe before Waterloo (1815) cemented Britain's global maritime supremacy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "拿破崙戰爭",
+              "en": "Napoleonic Wars"
+            },
+            "wiki": {
+              "zh": "拿破崙戰爭",
+              "en": "Napoleonic_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "滑鐵盧戰役",
+              "en": "Battle of Waterloo"
+            },
+            "wiki": {
+              "zh": "滑鐵盧戰役",
+              "en": "Battle_of_Waterloo"
+            }
+          },
+          {
+            "label": {
+              "zh": "維也納會議",
+              "en": "Congress of Vienna"
+            },
+            "wiki": {
+              "zh": "維也納會議",
+              "en": "Congress_of_Vienna"
+            }
+          },
+          {
+            "label": {
+              "zh": "拿破崙法典傳播現代民法原則",
+              "en": "Napoleonic Code"
+            },
+            "wiki": {
+              "zh": "法国民法典",
+              "en": "Napoleonic_Code"
+            }
+          },
+          {
+            "label": {
+              "zh": "拉丁美洲獨立運動玻利瓦爾崛起",
+              "en": "Spanish American wars of independence"
+            },
+            "wiki": {
+              "zh": "西班牙美洲獨立戰爭",
+              "en": "Spanish_American_wars_of_independence"
+            }
+          },
+          {
+            "label": {
+              "zh": "路德維希·范·貝多芬",
+              "en": "Ludwig van Beethoven"
+            },
+            "wiki": {
+              "zh": "路德維希·范·貝多芬",
+              "en": "Ludwig_van_Beethoven"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三次反法同盟",
+              "en": "War of the Third Coalition"
+            },
+            "wiki": {
+              "zh": "第三次反法同盟",
+              "en": "War_of_the_Third_Coalition"
+            }
+          },
+          {
+            "label": {
+              "zh": "貝納文特之戰",
+              "en": "Battle of Benavente"
+            },
+            "wiki": {
+              "zh": "贝纳文特之战",
+              "en": "Battle_of_Benavente"
+            }
+          },
+          {
+            "label": {
+              "zh": "半島戰爭",
+              "en": "Peninsular War"
+            },
+            "wiki": {
+              "zh": "半岛战争",
+              "en": "Peninsular_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "沃尚之戰",
+              "en": "Battle of Vauchamps"
+            },
+            "wiki": {
+              "zh": "沃尚之戰",
+              "en": "Battle_of_Vauchamps"
+            }
+          },
+          {
+            "label": {
+              "zh": "萊比錫之戰",
+              "en": "Battle of Leipzig"
+            },
+            "wiki": {
+              "zh": "萊比錫之戰",
+              "en": "Battle_of_Leipzig"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉墉",
+            "en": "Liu Yong"
+          },
+          "wiki": {
+            "zh": "劉墉_(清朝)",
+            "en": "Liu_Yong_(Qing_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "嘉慶帝",
+            "en": "Jiaqing Emperor"
+          },
+          "wiki": {
+            "zh": "嘉慶帝",
+            "en": "Jiaqing_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "拿破崙·波拿巴",
+            "en": "Napoleon"
+          },
+          "wiki": {
+            "zh": "拿破崙·波拿巴",
+            "en": "Napoleon"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王傑",
+            "en": "Wang Jie"
+          },
+          "wiki": {
+            "zh": "王杰_(清朝)",
+            "en": "Wang_Jie_(Qing_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "顒琰",
+            "en": "Jiaqing Emperor"
+          },
+          "wiki": {
+            "zh": "顒琰",
+            "en": "Jiaqing_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "馬國器",
+            "en": "Yonabaru Ryōku"
+          },
+          "wiki": {
+            "zh": "馬國器",
+            "en": "Yonabaru_Ryōku"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "威靈頓公爵",
+            "en": "Arthur Wellesley, 1st Duke of Wellington"
+          },
+          "wiki": {
+            "zh": "威靈頓公爵",
+            "en": "Duke_of_Wellington_(title)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "洪亮吉",
+            "en": "Hong Liangji"
+          },
+          "wiki": {
+            "zh": "洪亮吉",
+            "en": "Hong_Liangji"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "克萊門斯·馮·梅特涅",
+            "en": "Klemens von Metternich"
+          },
+          "wiki": {
+            "zh": "克萊門斯·馮·梅特涅",
+            "en": "Klemens_von_Metternich"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "和珅",
+            "en": "Heshen"
+          },
+          "wiki": {
+            "zh": "和珅",
+            "en": "Heshen"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "嘉慶朝標誌清帝國正式步入「嘉道中衰」，八旗與綠營戰力全面退化。",
+        "en": "Jiaqing's reign marked the irreversible fiscal and military decline of the Qing state."
+      },
+      "impact": {
+        "zh": "雖迅速抄殺巨貪和珅卻無力扭轉白蓮教起義與人口膨脹引發的結構性危機，天理教突襲紫禁城更標誌清朝由盛轉衰的「嘉道中衰」。",
+        "en": "Executed corrupt favorite Heshen yet could not halt White Lotus rebellions, fiscal decay, and rising opium smuggling—marking the onset of Qing decline."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "貝納文特之戰",
+            "en": "Battle of Benavente"
+          },
+          "wiki": {
+            "zh": "贝纳文特之战",
+            "en": "Battle_of_Benavente"
+          },
+          "lat": 42.0031,
+          "lng": -5.6742
+        },
+        {
+          "name": {
+            "zh": "沃尚之戰",
+            "en": "Battle of Vauchamps"
+          },
+          "wiki": {
+            "zh": "沃尚之戰",
+            "en": "Battle_of_Vauchamps"
+          },
+          "lat": 48.8811,
+          "lng": 3.6164
+        }
+      ],
+      "relatedIds": [
+        "p7-20",
+        "p7-26",
+        "dd-qing-6"
+      ]
+    },
+    {
+      "id": "dd-qing-8",
+      "sortYear": 1820,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1820–1850 年",
+        "en": "1820–1850 CE"
+      },
+      "dynasty": {
+        "zh": "清宣宗 道光帝 旻寧",
+        "en": "Daoguang Emperor (Minning)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "道光帝",
+          "en": "Daoguang Emperor"
+        },
+        "wiki": {
+          "zh": "道光帝",
+          "en": "Daoguang_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "林則徐虎門銷煙（1839）、第一次鴉片戰爭與《南京條約》割讓香港島（1842）",
+          "en": "Opium Suppression, First Opium War & Treaty of Nanjing (1842)"
+        },
+        "detail": {
+          "zh": "極為節儉卻囿於舊制；派林則徐廣州禁煙引發 1840 年第一次鴉片戰爭，敗於英國堅船利砲被迫簽訂中國首個不平等條約《南京條約》（1842），割讓香港島並開放五口通商。",
+          "en": "Frugal yet conservative ruler; Commissioner Lin Zexu's opium crackdown sparked the First Opium War (1839–1842), ending in the Treaty of Nanjing that ceded Hong Kong Island to Britain."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第一次鴉片戰爭",
+              "en": "First Opium War"
+            },
+            "wiki": {
+              "zh": "第一次鴉片戰爭",
+              "en": "First_Opium_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "南京條約",
+              "en": "Treaty of Nanjing"
+            },
+            "wiki": {
+              "zh": "南京條約",
+              "en": "Treaty_of_Nanjing"
+            }
+          },
+          {
+            "label": {
+              "zh": "虎門銷煙",
+              "en": "Destruction of opium at Humen"
+            },
+            "wiki": {
+              "zh": "虎門銷煙",
+              "en": "Destruction_of_opium_at_Humen"
+            }
+          },
+          {
+            "label": {
+              "zh": "海國圖志",
+              "en": "Illustrated Treatise on the Maritime Kingdoms"
+            },
+            "wiki": {
+              "zh": "海國圖志",
+              "en": "Illustrated_Treatise_on_the_Maritime_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "領事裁判權與協定關稅不平等開端",
+              "en": "Unequal treaties"
+            },
+            "wiki": {
+              "zh": "不平等條約",
+              "en": "Unequal_treaties"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏源",
+              "en": "Wei Yuan"
+            },
+            "wiki": {
+              "zh": "魏源",
+              "en": "Wei_Yuan"
+            }
+          },
+          {
+            "label": {
+              "zh": "穿鼻草約",
+              "en": "Convention of Chuenpee"
+            },
+            "wiki": {
+              "zh": "穿鼻草約",
+              "en": "Convention_of_Chuenpi"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次定海之戰",
+              "en": "Capture of Chusan"
+            },
+            "wiki": {
+              "zh": "第一次定海之战",
+              "en": "Capture_of_Chusan"
+            }
+          },
+          {
+            "label": {
+              "zh": "廣州城戰役",
+              "en": "Battle of Canton"
+            },
+            "wiki": {
+              "zh": "廣州城戰役",
+              "en": "Battle_of_Canton_(1857)"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次廣州之戰",
+              "en": "Battle of Canton"
+            },
+            "wiki": {
+              "zh": "第一次广州之战",
+              "en": "Battle_of_Canton_(March_1841)"
+            }
+          },
+          {
+            "label": {
+              "zh": "廣州和約",
+              "en": "Convention of Canton"
+            },
+            "wiki": {
+              "zh": "广州和约",
+              "en": "Convention_of_Canton"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲／美洲",
+          "en": "Europe / Americas"
+        },
+        "title": {
+          "zh": "鐵路電報普及、歐洲 1848 年革命與《共產黨宣言》發表",
+          "en": "Railways, Telegraph & European Revolutions of 1848"
+        },
+        "detail": {
+          "zh": "蒸汽火車、鐵甲艦與電報拉開工業列強與傳統農耕帝國的巨大代差。",
+          "en": "Railways, steamships, and telegraphs widened the technological chasm between industrial Europe and Qing China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "1848年革命",
+              "en": "Revolutions of 1848"
+            },
+            "wiki": {
+              "zh": "1848年革命",
+              "en": "Revolutions_of_1848"
+            }
+          },
+          {
+            "label": {
+              "zh": "共產黨宣言",
+              "en": "The Communist Manifesto"
+            },
+            "wiki": {
+              "zh": "共產黨宣言",
+              "en": "The_Communist_Manifesto"
+            }
+          },
+          {
+            "label": {
+              "zh": "電報與鐵路革命",
+              "en": "Industrial Revolution"
+            },
+            "wiki": {
+              "zh": "第一次工業革命",
+              "en": "Industrial_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國蒸汽火車與莫爾斯電報革命",
+              "en": "Samuel Morse"
+            },
+            "wiki": {
+              "zh": "塞缪尔·摩尔斯",
+              "en": "Samuel_Morse"
+            }
+          },
+          {
+            "label": {
+              "zh": "大英帝國維多利亞全盛時代",
+              "en": "Victorian era"
+            },
+            "wiki": {
+              "zh": "維多利亞時代",
+              "en": "Victorian_era"
+            }
+          },
+          {
+            "label": {
+              "zh": "共產主義者同盟",
+              "en": "Communist League"
+            },
+            "wiki": {
+              "zh": "共產主義者同盟",
+              "en": "Communist_League"
+            }
+          },
+          {
+            "label": {
+              "zh": "全世界無產者，聯合起來！",
+              "en": "Workers of the world, unite!"
+            },
+            "wiki": {
+              "zh": "全世界無產者，聯合起來！",
+              "en": "Workers_of_the_world,_unite!"
+            }
+          },
+          {
+            "label": {
+              "zh": "共產主義原理",
+              "en": "Principles of Communism"
+            },
+            "wiki": {
+              "zh": "共产主义原理",
+              "en": "The_Principles_of_Communism"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬克思主義",
+              "en": "Marxism"
+            },
+            "wiki": {
+              "zh": "馬克思主義",
+              "en": "Marxism"
+            }
+          },
+          {
+            "label": {
+              "zh": "英國工人階級狀況",
+              "en": "The Condition of the Working Class in England in 1844"
+            },
+            "wiki": {
+              "zh": "英国工人阶级状况",
+              "en": "The_Condition_of_the_Working_Class_in_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "社會主義歷史",
+              "en": "history of socialism"
+            },
+            "wiki": {
+              "zh": "社会主义历史",
+              "en": "History_of_socialism"
+            }
+          },
+          {
+            "label": {
+              "zh": "歷史唯物主義",
+              "en": "historical materialism"
+            },
+            "wiki": {
+              "zh": "歷史唯物主義",
+              "en": "Historical_materialism"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "旻寧",
+            "en": "Daoguang Emperor"
+          },
+          "wiki": {
+            "zh": "旻寧",
+            "en": "Daoguang_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "查理·義律",
+            "en": "Charles Elliot"
+          },
+          "wiki": {
+            "zh": "查理·義律",
+            "en": "Charles_Elliot"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "琦善",
+            "en": "Qishan"
+          },
+          "wiki": {
+            "zh": "琦善",
+            "en": "Qishan_(official)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "維多利亞女王",
+            "en": "Queen Victoria"
+          },
+          "wiki": {
+            "zh": "維多利亞女王",
+            "en": "Queen_Victoria"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "關天培",
+            "en": "Guan Tianpei"
+          },
+          "wiki": {
+            "zh": "關天培",
+            "en": "Guan_Tianpei"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "卡爾·馬克思",
+            "en": "Karl Marx"
+          },
+          "wiki": {
+            "zh": "卡爾·馬克思",
+            "en": "Karl_Marx"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "弗里德里希·恩格斯",
+            "en": "Friedrich Engels"
+          },
+          "wiki": {
+            "zh": "弗里德里希·恩格斯",
+            "en": "Friedrich_Engels"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "魏源",
+            "en": "Wei Yuan"
+          },
+          "wiki": {
+            "zh": "魏源",
+            "en": "Wei_Yuan"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "林則徐",
+            "en": "Lin Zexu"
+          },
+          "wiki": {
+            "zh": "林則徐",
+            "en": "Lin_Zexu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "伍秉鑑",
+            "en": "Howqua"
+          },
+          "wiki": {
+            "zh": "伍秉鑑",
+            "en": "Howqua"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "魏源於 1842 年編成《海國圖志》提出「師夷長技以制夷」，卻未獲道光朝堂重視。",
+        "en": "Wei Yuan's 1842 call to learn Western technology went largely unheeded at court."
+      },
+      "impact": {
+        "zh": "林則徐虎門銷煙引發 1840 年第一次鴉片戰爭，戰敗簽訂《南京條約》割讓香港島並開五口通商，徹底打破朝貢體系、開啟中國近代史與百年屈辱。",
+        "en": "Lin Zexu's opium destruction sparked the First Opium War (1840–1842); the Treaty of Nanjing ceded Hong Kong Island and opened treaty ports, shattering the tribute order."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "廣州（今廣東廣州）",
+            "en": "Guangzhou / Canton (modern Guangdong)"
+          },
+          "wiki": {
+            "zh": "廣州市",
+            "en": "Guangzhou"
+          },
+          "lat": 23.1291,
+          "lng": 113.2644
+        },
+        {
+          "name": {
+            "zh": "應天府／南京（今江蘇南京）",
+            "en": "Yingtian / Nanjing (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "第一次定海之戰",
+            "en": "Capture of Chusan"
+          },
+          "wiki": {
+            "zh": "第一次定海之战",
+            "en": "Capture_of_Chusan"
+          },
+          "lat": 30.0067,
+          "lng": 122.1067
+        }
+      ],
+      "relatedIds": [
+        "p7-1",
+        "p7-32",
+        "p7-25"
+      ]
+    },
+    {
+      "id": "dd-qing-16",
+      "sortYear": 1842,
+      "categories": [
+        "politics",
+        "economy",
+        "law"
+      ],
+      "year": {
+        "zh": "1842–1860 年",
+        "en": "1842–1860 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（五口通商與香港開埠）",
+        "en": "Qing Dynasty (Treaty Ports & Opening of Hong Kong)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "林則徐",
+          "en": "Lin Zexu"
+        },
+        "wiki": {
+          "zh": "林則徐",
+          "en": "Lin_Zexu"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "《南京條約》五口通商、香港開埠與海關總稅務司",
+          "en": "Treaty of Nanking, Opening of Hong Kong & Imperial Maritime Customs"
+        },
+        "detail": {
+          "zh": "第一次鴉片戰爭後，《南京條約》（1842）開放廣州、廈門、福州、寧波、上海五口通商並割讓香港島，協定關稅與領事裁判權打破清代「朝貢—十三行」體制；1854 年後上海設立外籍主導的海關總稅務司，香港則迅速轉型為自由貿易轉口港。",
+          "en": "Following the First Opium War, the 1842 Treaty of Nanking opened five treaty ports (including Shanghai), ceded Hong Kong Island, and introduced fixed tariffs and extraterritoriality. The foreign-staffed Imperial Maritime Customs emerged in 1854, while Hong Kong grew into a major free-port entrepôt."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "南京條約",
+              "en": "Treaty of Nanking"
+            },
+            "wiki": {
+              "zh": "南京條約",
+              "en": "Treaty_of_Nanking"
+            }
+          },
+          {
+            "label": {
+              "zh": "五口通商",
+              "en": "Treaty ports"
+            },
+            "wiki": {
+              "zh": "五口通商",
+              "en": "Treaty_ports"
+            }
+          },
+          {
+            "label": {
+              "zh": "香港開埠",
+              "en": "British Hong Kong"
+            },
+            "wiki": {
+              "zh": "英屬香港",
+              "en": "British_Hong_Kong"
+            }
+          },
+          {
+            "label": {
+              "zh": "海關總稅務司",
+              "en": "Chinese Maritime Customs Service"
+            },
+            "wiki": {
+              "zh": "財政部關務署",
+              "en": "Customs_Administration,_Ministry_of_Finance"
+            }
+          },
+          {
+            "label": {
+              "zh": "赫德",
+              "en": "Sir Robert Hart"
+            },
+            "wiki": {
+              "zh": "赫德",
+              "en": "Sir_Robert_Hart,_1st_Baronet"
+            }
+          },
+          {
+            "label": {
+              "zh": "租界",
+              "en": "Concessions in China"
+            },
+            "wiki": {
+              "zh": "租界",
+              "en": "Concessions_and_leases_in_international_relations"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "英國／全球貿易",
+          "en": "United Kingdom / Global Trade"
+        },
+        "title": {
+          "zh": "英國廢除《穀物法》與維多利亞自由貿易霸權",
+          "en": "Repeal of Britain's Corn Laws & Victorian Free-Trade Hegemony"
+        },
+        "detail": {
+          "zh": "1846 年英國廢除《穀物法》，標誌工業資本戰勝農業保護主義，確立維多利亞帝國的全球自由貿易與砲艦外交架構，將東亞口岸直接納入世界市場。",
+          "en": "Britain's 1846 repeal of the Corn Laws signaled industrial free-trade supremacy, pairing global tariff liberalization with gunboat diplomacy to integrate East Asian ports into world commerce."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "穀物法",
+              "en": "Corn Laws"
+            },
+            "wiki": {
+              "zh": "穀物法",
+              "en": "Corn_Laws"
+            }
+          },
+          {
+            "label": {
+              "zh": "自由貿易",
+              "en": "Free trade"
+            },
+            "wiki": {
+              "zh": "自由貿易",
+              "en": "Free_trade"
+            }
+          },
+          {
+            "label": {
+              "zh": "大英帝國",
+              "en": "British Empire"
+            },
+            "wiki": {
+              "zh": "大英帝國",
+              "en": "British_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "林則徐",
+            "en": "Lin Zexu"
+          },
+          "wiki": {
+            "zh": "林則徐",
+            "en": "Lin_Zexu"
+          },
+          "role": "politics"
+        },
+        {
+          "label": {
+            "zh": "羅伯特·赫德",
+            "en": "Sir Robert Hart"
+          },
+          "wiki": {
+            "zh": "赫德",
+            "en": "Sir_Robert_Hart,_1st_Baronet"
+          },
+          "role": "economy"
+        },
+        {
+          "label": {
+            "zh": "砵甸乍",
+            "en": "Henry Pottinger"
+          },
+          "wiki": {
+            "zh": "砵甸乍",
+            "en": "Henry_Pottinger"
+          },
+          "role": "politics"
+        }
+      ],
+      "evidence": {
+        "zh": "台北故宮與英國國家檔案館藏《江寧條約》（《南京條約》）中英文原約、赫德海關進出口貿易統計年報，以及早期《香港政府憲報》。",
+        "en": "Original bilingual copies of the Treaty of Nanking, Robert Hart's Imperial Maritime Customs trade statistics, and early Hong Kong Government Gazettes."
+      },
+      "impact": {
+        "zh": "上海取代廣州成為中國近代工商業與金融中心，香港開啟百餘年東西方轉口與法治樞紐地位，海關稅收更成為晚清償付外債與自強軍費的核心財源。",
+        "en": "Shanghai eclipsed Canton as China's commercial and financial hub, Hong Kong embarked on its trajectory as an East-West entrepôt, and Maritime Customs revenues became late Qing's most reliable fiscal pillar."
+      },
+      "primaryQuote": {
+        "zh": "「開眼看世界第一人。」——後世對林則徐主持編譯《四洲志》之評價",
+        "en": "\"The first Chinese official to open his eyes to the wider world.\" — Historical appraisal of Lin Zexu's translation projects"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "香港維多利亞城（今香港中西區）",
+            "en": "Victoria City, Hong Kong"
+          },
+          "lat": 22.2819,
+          "lng": 114.1586,
+          "wiki": {
+            "zh": "維多利亞城",
+            "en": "Victoria,_Hong_Kong"
+          }
+        },
+        {
+          "name": {
+            "zh": "上海外灘（今上海黃浦）",
+            "en": "The Bund, Shanghai"
+          },
+          "lat": 31.2397,
+          "lng": 121.4903,
+          "wiki": {
+            "zh": "外灘",
+            "en": "The_Bund"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-8",
+        "dd-qing-13",
+        "p8-2"
+      ]
+    },
+    {
+      "id": "dd-qing-9",
+      "sortYear": 1850,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "1850–1861 年",
+        "en": "1850–1861 CE"
+      },
+      "dynasty": {
+        "zh": "清文宗 咸豐帝 奕詝",
+        "en": "Xianfeng Emperor (Yizhu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "咸豐帝",
+          "en": "Xianfeng Emperor"
+        },
+        "wiki": {
+          "zh": "咸丰帝",
+          "en": "Xianfeng_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "太平天國起義、第二次鴉片戰爭、火燒圓明園與割九龍半島",
+          "en": "Taiping Rebellion, Second Opium War, Burning of Old Summer Palace & Kowloon Ceded"
+        },
+        "detail": {
+          "zh": "內遭洪秀全太平天國席捲半壁江山，外遇英法聯軍攻入北京火燒圓明園（1860），逃奔熱河病逝；任內被迫簽訂《天津條約》《北京條約》（割讓九龍半島界限街以南）及對俄《璦琿條約》喪失東北逾百萬平方公里領土。",
+          "en": "Faced the catastrophic Taiping Rebellion and the Second Opium War; fled Beijing as Anglo-French forces burned the Old Summer Palace (1860) and treaties ceded Kowloon and vast Manchurian lands to Russia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "太平天國",
+              "en": "Taiping Rebellion"
+            },
+            "wiki": {
+              "zh": "太平天國",
+              "en": "Taiping_Heavenly_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次鴉片戰爭",
+              "en": "Second Opium War"
+            },
+            "wiki": {
+              "zh": "第二次鴉片戰爭",
+              "en": "Second_Opium_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "火燒圓明園",
+              "en": "Old Summer Palace"
+            },
+            "wiki": {
+              "zh": "圆明园",
+              "en": "Old_Summer_Palace"
+            }
+          },
+          {
+            "label": {
+              "zh": "北京條約",
+              "en": "Convention of Peking"
+            },
+            "wiki": {
+              "zh": "北京條約",
+              "en": "Convention_of_Peking"
+            }
+          },
+          {
+            "label": {
+              "zh": "天朝田畝制度與資政新篇",
+              "en": "Taiping Heavenly Kingdom"
+            },
+            "wiki": {
+              "zh": "太平天國",
+              "en": "Taiping_Heavenly_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "湘軍淮軍地方團練崛起改變晚清軍制",
+              "en": "Xiang Army"
+            },
+            "wiki": {
+              "zh": "湘軍",
+              "en": "Xiang_Army"
+            }
+          },
+          {
+            "label": {
+              "zh": "天津條約北京條約與中俄璦琿條約",
+              "en": "Treaty of Aigun"
+            },
+            "wiki": {
+              "zh": "璦琿條約",
+              "en": "Treaty_of_Aigun"
+            }
+          },
+          {
+            "label": {
+              "zh": "拜上帝會",
+              "en": "God Worshipping Society"
+            },
+            "wiki": {
+              "zh": "拜上帝會",
+              "en": "God_Worshipping_Society"
+            }
+          },
+          {
+            "label": {
+              "zh": "天京之役",
+              "en": "Third Battle of Nanking"
+            },
+            "wiki": {
+              "zh": "天京之役",
+              "en": "Third_Battle_of_Nanjing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "全球",
+          "en": "Global"
+        },
+        "title": {
+          "zh": "日本黑船來航（1853）、達爾文《物種起源》（1859）與美國南北戰爭爆發（1861）",
+          "en": "Perry's Black Ships (1853), Darwin's Origin of Species (1859) & US Civil War (1861)"
+        },
+        "detail": {
+          "zh": "西方列強同時叩關中日兩國，日本隨後走向明治維新，美國爆發南北戰爭。",
+          "en": "Commodore Perry opened Japan, Darwin published Origin of Species, and the American Civil War began."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "黑船來航",
+              "en": "Perry Expedition"
+            },
+            "wiki": {
+              "zh": "黑船來航",
+              "en": "Perry_Expedition"
+            }
+          },
+          {
+            "label": {
+              "zh": "物種起源",
+              "en": "On the Origin of Species"
+            },
+            "wiki": {
+              "zh": "物种起源",
+              "en": "On_the_Origin_of_Species"
+            }
+          },
+          {
+            "label": {
+              "zh": "美國南北戰爭",
+              "en": "American Civil War"
+            },
+            "wiki": {
+              "zh": "南北战争",
+              "en": "American_Civil_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "查爾斯·達爾文",
+              "en": "Charles Darwin"
+            },
+            "wiki": {
+              "zh": "查尔斯·达尔文",
+              "en": "Charles_Darwin"
+            }
+          },
+          {
+            "label": {
+              "zh": "黑船",
+              "en": "Black Ships"
+            },
+            "wiki": {
+              "zh": "黑船",
+              "en": "Black_Ships"
+            }
+          },
+          {
+            "label": {
+              "zh": "神奈川條約",
+              "en": "Convention of Kanagawa"
+            },
+            "wiki": {
+              "zh": "神奈川條約",
+              "en": "Convention_of_Kanagawa"
+            }
+          },
+          {
+            "label": {
+              "zh": "鎖國",
+              "en": "sakoku"
+            },
+            "wiki": {
+              "zh": "锁国_(日本)",
+              "en": "Sakoku"
+            }
+          },
+          {
+            "label": {
+              "zh": "嘉永",
+              "en": "Kaei"
+            },
+            "wiki": {
+              "zh": "嘉永",
+              "en": "Kaei"
+            }
+          },
+          {
+            "label": {
+              "zh": "安政",
+              "en": "Ansei"
+            },
+            "wiki": {
+              "zh": "安政",
+              "en": "Ansei"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本海軍歷史",
+              "en": "naval history of Japan"
+            },
+            "wiki": {
+              "zh": "日本海军历史",
+              "en": "Naval_history_of_Japan"
+            }
+          },
+          {
+            "label": {
+              "zh": "幕末",
+              "en": "Bakumatsu"
+            },
+            "wiki": {
+              "zh": "幕末",
+              "en": "Bakumatsu"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亞伯拉罕·林肯",
+            "en": "Abraham Lincoln"
+          },
+          "wiki": {
+            "zh": "亞伯拉罕·林肯",
+            "en": "Abraham_Lincoln"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "咸豐帝",
+            "en": "Xianfeng Emperor"
+          },
+          "wiki": {
+            "zh": "咸豐帝",
+            "en": "Xianfeng_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奕詝",
+            "en": "Xianfeng Emperor"
+          },
+          "wiki": {
+            "zh": "奕詝",
+            "en": "Xianfeng_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "楊秀清",
+            "en": "Yang Xiuqing"
+          },
+          "wiki": {
+            "zh": "楊秀清",
+            "en": "Yang_Xiuqing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "洪秀全",
+            "en": "Hong Xiuquan"
+          },
+          "wiki": {
+            "zh": "洪秀全",
+            "en": "Hong_Xiuquan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張樂行",
+            "en": "Zhang Lexing"
+          },
+          "wiki": {
+            "zh": "张乐行",
+            "en": "Zhang_Lexing"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "馬修·佩里",
+            "en": "Matthew C. Perry"
+          },
+          "wiki": {
+            "zh": "馬修·佩里",
+            "en": "Matthew_C._Perry"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "查爾斯·達爾文",
+            "en": "Charles Darwin"
+          },
+          "wiki": {
+            "zh": "查尔斯·达尔文",
+            "en": "Charles_Darwin"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "曾國藩",
+            "en": "Zeng Guofan"
+          },
+          "wiki": {
+            "zh": "曾國藩",
+            "en": "Zeng_Guofan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "洪仁玕",
+            "en": "Hong Rengan"
+          },
+          "wiki": {
+            "zh": "洪仁玕",
+            "en": "Hong_Rengan"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "石達開",
+            "en": "Shi Dakai"
+          },
+          "wiki": {
+            "zh": "石達開",
+            "en": "Shi_Dakai"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "李秀成",
+            "en": "Li Xiucheng"
+          },
+          "wiki": {
+            "zh": "李秀成",
+            "en": "Li_Xiucheng"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "為鎮壓太平天國而被迫倚重曾國藩湘軍與李鴻章淮軍，清廷權力從此向漢族督撫下移。",
+        "en": "Relying on Zeng Guofan's Xiang Army permanently shifted military power toward provincial Han leaders."
+      },
+      "impact": {
+        "zh": "內遇太平天國起義席捲半壁江山、外遭英法聯軍火燒圓明園並簽《北京條約》割九龍與失東北百萬平方公里，迫使清廷倚重曾國藩湘軍並喪失滿洲八旗主導力。",
+        "en": "Confronted the Taiping Rebellion and the Second Opium War's burning of the Old Summer Palace, forcing the throne to rely on regional Han armies like Zeng Guofan's."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "熱河承德（今河北承德）",
+            "en": "Rehe / Chengde (modern Chengde, Hebei)"
+          },
+          "wiki": {
+            "zh": "承德避暑山莊",
+            "en": "Chengde_Mountain_Resort"
+          },
+          "lat": 40.9906,
+          "lng": 117.9392
+        },
+        {
+          "name": {
+            "zh": "應天府／南京（今江蘇南京）",
+            "en": "Yingtian / Nanjing (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "天京之役",
+            "en": "Third Battle of Nanking"
+          },
+          "wiki": {
+            "zh": "天京之役",
+            "en": "Third_Battle_of_Nanjing"
+          },
+          "lat": 32.05,
+          "lng": 118.7667
+        }
+      ],
+      "relatedIds": [
+        "p7-5",
+        "p7-22",
+        "p7-33"
+      ]
+    },
+    {
+      "id": "dd-qing-10",
+      "sortYear": 1861,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "science",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1861–1875 年",
+        "en": "1861–1875 CE"
+      },
+      "dynasty": {
+        "zh": "清穆宗 同治帝 載淳",
+        "en": "Tongzhi Emperor (Zaichun)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "同治帝",
+          "en": "Tongzhi Emperor"
+        },
+        "wiki": {
+          "zh": "同治帝",
+          "en": "Tongzhi_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "辛酉政變慈禧垂簾、「同治中興」、平定太平天國與洋務運動",
+          "en": "Cixi's Regency, Tongzhi Restoration & Self-Strengthening Movement"
+        },
+        "detail": {
+          "zh": "五歲登基，母后慈禧聯手恭親王奕訢發動辛酉政變開啟垂簾聽政四十七年；曾國藩、左宗棠、李鴻章平定太平天國並啟動「洋務運動」興辦現代軍工、輪船招商局與幼童留美，十九歲早逝。",
+          "en": "Enthroned at five under Empress Dowager Cixi and Prince Gong; oversaw the defeat of the Taipings and the Self-Strengthening Movement before dying at age 19."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "洋務運動",
+              "en": "Self-Strengthening Movement"
+            },
+            "wiki": {
+              "zh": "洋務運動",
+              "en": "Self-Strengthening_Movement"
+            }
+          },
+          {
+            "label": {
+              "zh": "辛酉政變",
+              "en": "Xinyou Coup"
+            },
+            "wiki": {
+              "zh": "辛酉政變",
+              "en": "Xinyou_Coup"
+            }
+          },
+          {
+            "label": {
+              "zh": "同治中興",
+              "en": "Tongzhi Restoration"
+            },
+            "wiki": {
+              "zh": "同治中興",
+              "en": "Tongzhi_Restoration"
+            }
+          },
+          {
+            "label": {
+              "zh": "留美幼童容閎與京師同文館",
+              "en": "Chinese Educational Mission"
+            },
+            "wiki": {
+              "zh": "中国留美幼童",
+              "en": "Chinese_Educational_Mission"
+            }
+          },
+          {
+            "label": {
+              "zh": "左宗棠抬棺西征收復新疆 (1878)",
+              "en": "Zuo Zongtang"
+            },
+            "wiki": {
+              "zh": "左宗棠",
+              "en": "Zuo_Zongtang"
+            }
+          },
+          {
+            "label": {
+              "zh": "總理各國事務衙門現代外交起步",
+              "en": "Zongli Yamen"
+            },
+            "wiki": {
+              "zh": "總理各國事務衙門",
+              "en": "Zongli_Yamen"
+            }
+          },
+          {
+            "label": {
+              "zh": "京師同文館",
+              "en": "Tongwen Guan"
+            },
+            "wiki": {
+              "zh": "京師同文館",
+              "en": "Tongwen_Guan"
+            }
+          },
+          {
+            "label": {
+              "zh": "申報",
+              "en": "Shen Bao"
+            },
+            "wiki": {
+              "zh": "申報",
+              "en": "Shen_Bao"
+            }
+          },
+          {
+            "label": {
+              "zh": "福州船政局",
+              "en": "Foochow Arsenal"
+            },
+            "wiki": {
+              "zh": "福州船政局",
+              "en": "Foochow_Arsenal"
+            }
+          },
+          {
+            "label": {
+              "zh": "湘軍",
+              "en": "Xiang Army"
+            },
+            "wiki": {
+              "zh": "湘軍",
+              "en": "Xiang_Army"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "日本／歐洲",
+          "en": "Japan / Europe"
+        },
+        "title": {
+          "zh": "日本明治維新（1868）、蘇伊士運河通航（1869）與德意志帝國統一（1871）",
+          "en": "Meiji Restoration (1868), Suez Canal (1869) & German Unification (1871)"
+        },
+        "detail": {
+          "zh": "日本啟動全面現代化維新；蘇伊士運河大幅縮短歐亞航程；德國統一稱雄歐陸。",
+          "en": "Japan launched the Meiji Restoration, the Suez Canal opened, and Bismarck unified Germany."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "明治維新",
+              "en": "Meiji Restoration"
+            },
+            "wiki": {
+              "zh": "明治維新",
+              "en": "Meiji_Restoration"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇伊士運河",
+              "en": "Suez Canal"
+            },
+            "wiki": {
+              "zh": "蘇伊士運河",
+              "en": "Suez_Canal"
+            }
+          },
+          {
+            "label": {
+              "zh": "德意志統一",
+              "en": "Unification of Germany"
+            },
+            "wiki": {
+              "zh": "德意志統一",
+              "en": "Unification_of_Germany"
+            }
+          },
+          {
+            "label": {
+              "zh": "解放奴隸宣言",
+              "en": "Emancipation Proclamation"
+            },
+            "wiki": {
+              "zh": "解放奴隸宣言",
+              "en": "Emancipation_Proclamation"
+            }
+          },
+          {
+            "label": {
+              "zh": "明治憲法",
+              "en": "Meiji Constitution"
+            },
+            "wiki": {
+              "zh": "大日本帝國憲法",
+              "en": "Meiji_Constitution"
+            }
+          },
+          {
+            "label": {
+              "zh": "2021年蘇伊士運河阻塞事件",
+              "en": "2021 Suez Canal obstruction"
+            },
+            "wiki": {
+              "zh": "2021年蘇伊士運河阻塞事件",
+              "en": "2021_Suez_Canal_obstruction"
+            }
+          },
+          {
+            "label": {
+              "zh": "長賜輪",
+              "en": "Ever Given"
+            },
+            "wiki": {
+              "zh": "長賜輪",
+              "en": "Ever_Given"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二次中東戰爭",
+              "en": "Suez Crisis"
+            },
+            "wiki": {
+              "zh": "第二次中東戰爭",
+              "en": "Suez_Crisis"
+            }
+          },
+          {
+            "label": {
+              "zh": "新蘇伊士運河",
+              "en": "New Suez Canal"
+            },
+            "wiki": {
+              "zh": "新蘇伊士運河",
+              "en": "New_Suez_Canal"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊斯梅利亞運河",
+              "en": "Ismailia Canal"
+            },
+            "wiki": {
+              "zh": "伊斯梅利亚运河",
+              "en": "Ismaïlia_Canal"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇伊士運河公司",
+              "en": "Suez Company"
+            },
+            "wiki": {
+              "zh": "苏伊士运河公司",
+              "en": "Suez_Company_(1858–1997)"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇伊士運河大橋",
+              "en": "Suez Canal Bridge"
+            },
+            "wiki": {
+              "zh": "蘇伊士運河大橋",
+              "en": "Suez_Canal_Bridge"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伊藤博文",
+            "en": "Itō Hirobumi"
+          },
+          "wiki": {
+            "zh": "伊藤博文",
+            "en": "Itō_Hirobumi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奕訢",
+            "en": "Prince Gong"
+          },
+          "wiki": {
+            "zh": "奕訢",
+            "en": "Prince_Gong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "慈安太后",
+            "en": "Empress Dowager Ci'an"
+          },
+          "wiki": {
+            "zh": "慈安太后",
+            "en": "Empress_Dowager_Ci'an"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "慈禧太后",
+            "en": "Empress Dowager Cixi"
+          },
+          "wiki": {
+            "zh": "慈禧太后",
+            "en": "Empress_Dowager_Cixi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "明治天皇",
+            "en": "Emperor Meiji"
+          },
+          "wiki": {
+            "zh": "明治天皇",
+            "en": "Emperor_Meiji"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "翁同龢",
+            "en": "Weng Tung-ho"
+          },
+          "wiki": {
+            "zh": "翁同龢",
+            "en": "Weng_Tonghe"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "載淳",
+            "en": "Tongzhi Emperor"
+          },
+          "wiki": {
+            "zh": "載淳",
+            "en": "Tongzhi_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧托·馮·俾斯麥",
+            "en": "Otto von Bismarck"
+          },
+          "wiki": {
+            "zh": "奧托·馮·俾斯麥",
+            "en": "Otto_von_Bismarck"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "左宗棠",
+            "en": "Zuo Zongtang"
+          },
+          "wiki": {
+            "zh": "左宗棠",
+            "en": "Zuo_Zongtang"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "李鴻章",
+            "en": "Li Hongzhang"
+          },
+          "wiki": {
+            "zh": "李鴻章",
+            "en": "Li_Hongzhang"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "同治年間「自強」「求富」洋務運動奠定了中國現代工業、電訊與新式教育初步基礎。",
+        "en": "Self-Strengthening enterprises laid the early foundations of China's modern industry and education."
+      },
+      "impact": {
+        "zh": "慈禧垂簾下平定太平天國並啟動「洋務運動」（師夷長技以自強），開辦江南製造局、北洋水師與留美幼童，開啟中國近代化首次大規模嘗試。",
+        "en": "Under Empress Dowager Cixi's regency, suppressed the Taiping and launched the Self-Strengthening Movement—building modern arsenals, shipyards, and overseas student programs."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "應天府／南京（今江蘇南京）",
+            "en": "Yingtian / Nanjing (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "南京市",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "福州船政局",
+            "en": "Foochow Arsenal"
+          },
+          "wiki": {
+            "zh": "福州船政局",
+            "en": "Foochow_Arsenal"
+          },
+          "lat": 25.993,
+          "lng": 119.46
+        },
+        {
+          "name": {
+            "zh": "2021年蘇伊士運河阻塞事件",
+            "en": "2021 Suez Canal obstruction"
+          },
+          "wiki": {
+            "zh": "2021年蘇伊士運河阻塞事件",
+            "en": "2021_Suez_Canal_obstruction"
+          },
+          "lat": 30.0175,
+          "lng": 32.58
+        }
+      ],
+      "relatedIds": [
+        "p7-31",
+        "p7-6",
+        "p7-11"
+      ]
+    },
+    {
+      "id": "dd-qing-17",
+      "sortYear": 1862,
+      "categories": [
+        "science",
+        "culture",
+        "economy"
+      ],
+      "year": {
+        "zh": "1862–1875 年",
+        "en": "1862–1875 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（洋務新學與近代報業）",
+        "en": "Qing Dynasty (Self-Strengthening & Modern Press)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "李鴻章",
+          "en": "Li Hongzhang"
+        },
+        "wiki": {
+          "zh": "李鴻章",
+          "en": "Li_Hongzhang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "京師同文館、江南製造總局與《申報》創刊",
+          "en": "Tongwen Guan, Jiangnan Arsenal & Founding of Shen Bao"
+        },
+        "detail": {
+          "zh": "面對內憂外患，清廷於 1862 年設京師同文館培養外交與格致翻譯人才，李鴻章與曾國藩創辦江南製造總局並設翻譯館（徐壽、傅蘭雅譯介西方化學與工程），1872 年《申報》在上海創刊，開啟中國近代新聞報業與公共輿論空間。",
+          "en": "In 1862 the Qing opened Tongwen Guan to train translators and scientists; Zeng Guofan and Li Hongzhang founded the Jiangnan Arsenal (1865) whose translation bureau (Xu Shou, John Fryer) introduced modern chemistry and engineering. In 1872, Shen Bao launched in Shanghai, pioneering modern Chinese journalism."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "京師同文館",
+              "en": "Tongwen Guan"
+            },
+            "wiki": {
+              "zh": "京師同文館",
+              "en": "Tongwen_Guan"
+            }
+          },
+          {
+            "label": {
+              "zh": "江南機器製造總局",
+              "en": "Jiangnan Arsenal"
+            },
+            "wiki": {
+              "zh": "江南機器製造總局",
+              "en": "Jiangnan_Shipyard"
+            }
+          },
+          {
+            "label": {
+              "zh": "申報",
+              "en": "Shen Bao"
+            },
+            "wiki": {
+              "zh": "申報",
+              "en": "Shen_Bao"
+            }
+          },
+          {
+            "label": {
+              "zh": "洋務運動",
+              "en": "Self-Strengthening Movement"
+            },
+            "wiki": {
+              "zh": "洋務運動",
+              "en": "Self-Strengthening_Movement"
+            }
+          },
+          {
+            "label": {
+              "zh": "徐壽",
+              "en": "Xu Shou"
+            },
+            "wiki": {
+              "zh": "徐壽"
+            }
+          },
+          {
+            "label": {
+              "zh": "容閎",
+              "en": "Yung Wing"
+            },
+            "wiki": {
+              "zh": "容閎",
+              "en": "Yung_Wing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "大西洋／歐美",
+          "en": "Atlantic / Europe & North America"
+        },
+        "title": {
+          "zh": "跨大西洋電纜貫通與《Nature》創刊",
+          "en": "Transatlantic Telegraph Cable & Founding of Nature"
+        },
+        "detail": {
+          "zh": "就在清朝推動同文館翻譯與留美幼童計畫同時，歐美於 1866 年成功鋪設永久跨大西洋海底電報電纜，1869 年英國《Nature》雜誌創刊，電報與專業期刊大幅加速全球科技知識傳播。",
+          "en": "As Qing scholars translated Western engineering manuals, the permanent Transatlantic Telegraph Cable connected Europe and North America in 1866 and the journal Nature launched in 1869, accelerating global scientific communication."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "跨大西洋電報電纜",
+              "en": "Transatlantic telegraph cable"
+            },
+            "wiki": {
+              "zh": "跨大西洋电报电缆",
+              "en": "Transatlantic_telegraph_cable"
+            }
+          },
+          {
+            "label": {
+              "zh": "自然 (期刊)",
+              "en": "Nature (journal)"
+            },
+            "wiki": {
+              "zh": "自然_(期刊)",
+              "en": "Nature_(journal)"
+            }
+          },
+          {
+            "label": {
+              "zh": "明治維新",
+              "en": "Meiji Restoration"
+            },
+            "wiki": {
+              "zh": "明治維新",
+              "en": "Meiji_Restoration"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "李鴻章",
+            "en": "Li Hongzhang"
+          },
+          "wiki": {
+            "zh": "李鴻章",
+            "en": "Li_Hongzhang"
+          },
+          "role": "politics"
+        },
+        {
+          "label": {
+            "zh": "曾國藩",
+            "en": "Zeng Guofan"
+          },
+          "wiki": {
+            "zh": "曾國藩",
+            "en": "Zeng_Guofan"
+          },
+          "role": "politics"
+        },
+        {
+          "label": {
+            "zh": "徐壽",
+            "en": "Xu Shou"
+          },
+          "wiki": {
+            "zh": "徐壽"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "容閎",
+            "en": "Yung Wing"
+          },
+          "wiki": {
+            "zh": "容閎",
+            "en": "Yung_Wing"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "上海圖書館與各大館藏保存完整的 1872–1949 年《申報》縮微膠卷與影印本，以及江南製造總局翻譯館出版的《化學鑑原》等近代科學譯著。",
+        "en": "Complete archives of Shen Bao (1872–1949) and Jiangnan Arsenal translations such as Xu Shou and John Fryer's Principles of Chemistry (Huaxue Jianyuan) document China's first modern scientific vocabulary."
+      },
+      "impact": {
+        "zh": "《化學鑑原》首創大量中文化學元素譯名並沿用至今（如鈉、鉀、鈣、鋅）；《申報》與商務印書館等機構則形塑了近代中國都市讀書人階層。",
+        "en": "Xu Shou's chemical nomenclature (characters for sodium, potassium, calcium, zinc) remains standard Chinese today, while Shen Bao created a nationwide modern reading public."
+      },
+      "primaryQuote": {
+        "zh": "「中學為體，西學為用。」——晚清洋務派核心理念（張之洞《勸學篇》總結）",
+        "en": "\"Chinese learning for fundamental principles, Western learning for practical application.\" — Late Qing Self-Strengthening maxim"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "上海江南製造總局舊址",
+            "en": "Jiangnan Arsenal (Shanghai)"
+          },
+          "lat": 31.1965,
+          "lng": 121.4842,
+          "wiki": {
+            "zh": "江南造船",
+            "en": "Jiangnan_Shipyard"
+          }
+        },
+        {
+          "name": {
+            "zh": "倫敦（《Nature》創刊地）",
+            "en": "London (founding of Nature)"
+          },
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "wiki": {
+            "zh": "倫敦",
+            "en": "London"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-10",
+        "dd-qing-18",
+        "p9-1"
+      ]
+    },
+    {
+      "id": "dd-qing-11",
+      "sortYear": 1875,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "1875–1908 年",
+        "en": "1875–1908 CE"
+      },
+      "dynasty": {
+        "zh": "清德宗 光緒帝 載湉",
+        "en": "Guangxu Emperor (Zaitian)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "光緒帝",
+          "en": "Guangxu Emperor"
+        },
+        "wiki": {
+          "zh": "光緒帝",
+          "en": "Guangxu_Emperor"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "甲午戰爭（1894–1895）、戊戌變法（1898）、展拓香港界址、庚子拳亂與清末新政",
+          "en": "First Sino-Japanese War, Hundred Days' Reform (1898), New Territories Lease & Boxer Crisis"
+        },
+        "detail": {
+          "zh": "四歲入繼大統，終身受制於慈禧；1894 年甲午敗於日本簽《馬關條約》割台灣、1898 年英國租借香港新界 99 年；同年光緒支持康有為梁啟超發動「百日維新」遭慈禧軟禁瀛台十年，1908 年在慈禧死前一日遭砒霜毒殺。",
+          "en": "Controlled by Cixi; endured defeat in the 1894–1895 Sino-Japanese War (ceding Taiwan), the 1898 New Territories lease, and the Boxer crisis. Backed the 1898 Hundred Days' Reform before house arrest and arsenic poisoning in 1908."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "甲午戰爭",
+              "en": "First Sino-Japanese War"
+            },
+            "wiki": {
+              "zh": "甲午戰爭",
+              "en": "First_Sino-Japanese_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "戊戌變法",
+              "en": "Hundred Days' Reform"
+            },
+            "wiki": {
+              "zh": "戊戌變法",
+              "en": "Hundred_Days'_Reform"
+            }
+          },
+          {
+            "label": {
+              "zh": "展拓香港界址專條",
+              "en": "Convention for the Extension of Hong Kong Territory"
+            },
+            "wiki": {
+              "zh": "展拓香港界址專條",
+              "en": "Convention_for_the_Extension_of_Hong_Kong_Territory"
+            }
+          },
+          {
+            "label": {
+              "zh": "義和團運動",
+              "en": "Boxer Rebellion"
+            },
+            "wiki": {
+              "zh": "義和團運動",
+              "en": "Boxer_Rebellion"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬關條約割台賠款震撼朝野",
+              "en": "Treaty of Shimonoseki"
+            },
+            "wiki": {
+              "zh": "馬關條約",
+              "en": "Treaty_of_Shimonoseki"
+            }
+          },
+          {
+            "label": {
+              "zh": "京師大學堂 (北京大學前身) 創辦",
+              "en": "Peking University"
+            },
+            "wiki": {
+              "zh": "北京大學",
+              "en": "Peking_University"
+            }
+          },
+          {
+            "label": {
+              "zh": "廢除一千三百年科舉制度 (1905)",
+              "en": "Imperial examination"
+            },
+            "wiki": {
+              "zh": "科舉",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "辛丑條約與預備立憲",
+              "en": "Boxer Protocol"
+            },
+            "wiki": {
+              "zh": "辛丑條約",
+              "en": "Boxer_Protocol"
+            }
+          },
+          {
+            "label": {
+              "zh": "清末新政",
+              "en": "Late Qing reforms"
+            },
+            "wiki": {
+              "zh": "清末新政",
+              "en": "New_Policies"
+            }
+          },
+          {
+            "label": {
+              "zh": "天演論",
+              "en": "Yan Fu"
+            },
+            "wiki": {
+              "zh": "天演論",
+              "en": "Yan_Fu"
+            }
+          },
+          {
+            "label": {
+              "zh": "八國聯軍之役",
+              "en": "Siege of the International Legations"
+            },
+            "wiki": {
+              "zh": "八國聯軍之役",
+              "en": "Siege_of_the_International_Legations"
+            }
+          },
+          {
+            "label": {
+              "zh": "八國聯軍",
+              "en": "Eight-Nation Alliance"
+            },
+            "wiki": {
+              "zh": "八國聯軍",
+              "en": "Eight-Nation_Alliance"
+            }
+          },
+          {
+            "label": {
+              "zh": "東南互保",
+              "en": "Mutual Protection of Southeast China"
+            },
+            "wiki": {
+              "zh": "東南互保",
+              "en": "Mutual_Defense_Pact_of_the_Southeastern_Provinces"
+            }
+          },
+          {
+            "label": {
+              "zh": "光緒二十六年十二月二十六日諭",
+              "en": "Imperial Decree on events leading to the signing of Boxer Protocol"
+            },
+            "wiki": {
+              "zh": "光绪二十六年十二月二十六日谕",
+              "en": "Imperial_decree_on_events_leading_to_the_signing_of_Boxer_Protocol"
+            }
+          },
+          {
+            "label": {
+              "zh": "義和團",
+              "en": "Yìhéquán"
+            },
+            "wiki": {
+              "zh": "義和團",
+              "en": "Boxer_movement"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "全球",
+          "en": "Global"
+        },
+        "title": {
+          "zh": "第二次工業革命（電力、汽車、萊特兄弟首飛 1903）、日俄戰爭（1904–1905）",
+          "en": "Second Industrial Revolution, Wright Brothers (1903) & Russo-Japanese War"
+        },
+        "detail": {
+          "zh": "電氣與內燃機改變世界，日本於日俄戰爭擊敗沙俄震動全球，愛因斯坦發表狹義相對論（1905）。",
+          "en": "Electricity, aviation, Einstein's relativity, and Japan's victory over Russia reshaped the modern world."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第二次工業革命",
+              "en": "Second Industrial Revolution"
+            },
+            "wiki": {
+              "zh": "第二次工业革命",
+              "en": "Second_Industrial_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "日俄戰爭",
+              "en": "Russo-Japanese War"
+            },
+            "wiki": {
+              "zh": "日俄戰爭",
+              "en": "Russo-Japanese_War"
+            }
+          },
+          {
+            "label": {
+              "zh": "萊特兄弟首飛",
+              "en": "Wright brothers"
+            },
+            "wiki": {
+              "zh": "萊特兄弟",
+              "en": "Wright_brothers"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛因斯坦1905奇蹟年狹義相對論",
+              "en": "Annus Mirabilis papers"
+            },
+            "wiki": {
+              "zh": "奇蹟年論文",
+              "en": "Annus_Mirabilis_papers"
+            }
+          },
+          {
+            "label": {
+              "zh": "海牙公約",
+              "en": "Hague Conventions of 1899 and 1907"
+            },
+            "wiki": {
+              "zh": "海牙公约",
+              "en": "Hague_Conventions_of_1899_and_1907"
+            }
+          },
+          {
+            "label": {
+              "zh": "印象派",
+              "en": "Impressionism"
+            },
+            "wiki": {
+              "zh": "印象派",
+              "en": "Impressionism"
+            }
+          },
+          {
+            "label": {
+              "zh": "萊特飛行器",
+              "en": "Flyer I"
+            },
+            "wiki": {
+              "zh": "萊特飛行器",
+              "en": "Wright_Flyer"
+            }
+          },
+          {
+            "label": {
+              "zh": "滑翔機",
+              "en": "sailplane"
+            },
+            "wiki": {
+              "zh": "滑翔機",
+              "en": "Glider_(sailplane)"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃海海戰",
+              "en": "Battle of the Yellow Sea"
+            },
+            "wiki": {
+              "zh": "黃海海戰_(1904年)",
+              "en": "Battle_of_the_Yellow_Sea"
+            }
+          },
+          {
+            "label": {
+              "zh": "旅順口海戰",
+              "en": "Battle of Port Arthur"
+            },
+            "wiki": {
+              "zh": "旅顺口海战",
+              "en": "Battle_of_Port_Arthur"
+            }
+          },
+          {
+            "label": {
+              "zh": "存在艦隊",
+              "en": "fleet in being"
+            },
+            "wiki": {
+              "zh": "存在舰队",
+              "en": "Fleet_in_being"
+            }
+          },
+          {
+            "label": {
+              "zh": "波爾塔瓦號戰列艦",
+              "en": "Poltava"
+            },
+            "wiki": {
+              "zh": "波尔塔瓦号战列舰_(1894年)",
+              "en": "Russian_battleship_Poltava_(1894)"
+            }
+          },
+          {
+            "label": {
+              "zh": "航空史",
+              "en": "history of aviation"
+            },
+            "wiki": {
+              "zh": "航空史",
+              "en": "History_of_aviation"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "剛毅",
+            "en": "Gangyi"
+          },
+          "wiki": {
+            "zh": "剛毅",
+            "en": "Gangyi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫中山",
+            "en": "Sun Yat-sen"
+          },
+          "wiki": {
+            "zh": "孫中山",
+            "en": "Sun_Yat-sen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "徐桐",
+            "en": "Xu Tong"
+          },
+          "wiki": {
+            "zh": "徐桐",
+            "en": "Xu_Tong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "慈禧太后",
+            "en": "Empress Dowager Cixi"
+          },
+          "wiki": {
+            "zh": "慈禧太后",
+            "en": "Empress_Dowager_Cixi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "載湉",
+            "en": "Guangxu Emperor"
+          },
+          "wiki": {
+            "zh": "載湉",
+            "en": "Guangxu_Emperor"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "載漪",
+            "en": "Zaiyi"
+          },
+          "wiki": {
+            "zh": "載漪",
+            "en": "Zaiyi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "康有為",
+            "en": "Kang Youwei"
+          },
+          "wiki": {
+            "zh": "康有為",
+            "en": "Kang_Youwei"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "梁啟超",
+            "en": "Liang Qichao"
+          },
+          "wiki": {
+            "zh": "梁啟超",
+            "en": "Liang_Qichao"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "譚嗣同",
+            "en": "Tan Sitong"
+          },
+          "wiki": {
+            "zh": "譚嗣同",
+            "en": "Tan_Sitong"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "湯瑪斯·愛迪生",
+            "en": "Thomas Edison"
+          },
+          "wiki": {
+            "zh": "湯瑪斯·愛迪生",
+            "en": "Thomas_Edison"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "阿爾伯特·愛因斯坦",
+            "en": "Albert Einstein"
+          },
+          "wiki": {
+            "zh": "阿爾伯特·愛因斯坦",
+            "en": "Albert_Einstein"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "嚴復",
+            "en": "Yan Fu"
+          },
+          "wiki": {
+            "zh": "嚴復",
+            "en": "Yan_Fu"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "2008 年清西陵法醫化驗確認光緒帝遺骸砒霜含量超標兩千倍，正式解開百年暴崩懸案。",
+        "en": "2008 forensic testing of Guangxu's remains confirmed lethal arsenic poisoning, solving a century-old mystery."
+      },
+      "impact": {
+        "zh": "甲午戰敗割讓臺灣宣告洋務運動破產，1898 年銳意推行戊戌變法僅百日遭慈禧政變囚禁，隨後庚子拳亂與《辛丑條約》使清廷徹底喪失改革信譽。",
+        "en": "Defeat by Japan in 1895 spurred his 1898 Hundred Days' Reform; crushed by Cixi's coup and followed by the Boxer Protocol, it shattered hopes for constitutional monarchy."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "臺灣府（今臺南一帶）",
+            "en": "Taiwan Prefecture (modern Tainan)"
+          },
+          "wiki": {
+            "zh": "臺灣清治時期",
+            "en": "Taiwan_under_Qing_rule"
+          },
+          "lat": 22.9997,
+          "lng": 120.227
+        },
+        {
+          "name": {
+            "zh": "八國聯軍之役",
+            "en": "Siege of the International Legations"
+          },
+          "wiki": {
+            "zh": "八國聯軍之役",
+            "en": "Siege_of_the_International_Legations"
+          },
+          "lat": 39.9031,
+          "lng": 116.4017
+        },
+        {
+          "name": {
+            "zh": "八國聯軍",
+            "en": "Eight-Nation Alliance"
+          },
+          "wiki": {
+            "zh": "八國聯軍",
+            "en": "Eight-Nation_Alliance"
+          },
+          "lat": 38.51,
+          "lng": 115.55
+        }
+      ],
+      "relatedIds": [
+        "p7-8",
+        "p7-11",
+        "p7-25"
+      ]
+    },
+    {
+      "id": "dd-qing-18",
+      "sortYear": 1895,
+      "categories": [
+        "culture",
+        "science",
+        "society"
+      ],
+      "year": {
+        "zh": "1895–1905 年",
+        "en": "1895–1905 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（廢科舉與新思潮啟蒙）",
+        "en": "Qing Dynasty (Abolition of Imperial Exams & New Thought)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "嚴復",
+          "en": "Yan Fu"
+        },
+        "wiki": {
+          "zh": "嚴復",
+          "en": "Yan_Fu"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "《天演論》震撼學界、京師大學堂創辦與 1905 年廢科舉",
+          "en": "Yan Fu's Evolution and Ethics, Peking University & Abolition of Civil Exams (1905)"
+        },
+        "detail": {
+          "zh": "甲午戰敗後，嚴復譯介赫胥黎《天演論》，「物競天擇，適者生存」震動中國思想界；1898 年戊戌維新創辦京師大學堂（今北京大學）；1905 年清廷正式詔廢延續一千三百年的科舉制度，掀起動輒數萬人的留日、留歐學潮。",
+          "en": "After the 1895 defeat by Japan, Yan Fu's translation of T. H. Huxley's Evolution and Ethics introduced Social Darwinism to China. The 1898 Hundred Days' Reform founded the Imperial University of Peking, and in 1905 the court abolished the 1,300-year-old imperial examination system, sparking massive student waves to Japan and Europe."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "天演論",
+              "en": "Yan Fu"
+            },
+            "wiki": {
+              "zh": "天演論",
+              "en": "Yan_Fu"
+            }
+          },
+          {
+            "label": {
+              "zh": "嚴復",
+              "en": "Yan Fu"
+            },
+            "wiki": {
+              "zh": "嚴復",
+              "en": "Yan_Fu"
+            }
+          },
+          {
+            "label": {
+              "zh": "京師大學堂",
+              "en": "Peking University"
+            },
+            "wiki": {
+              "zh": "北京大學",
+              "en": "Peking_University"
+            }
+          },
+          {
+            "label": {
+              "zh": "廢除科舉",
+              "en": "Imperial examination"
+            },
+            "wiki": {
+              "zh": "科舉",
+              "en": "Imperial_examination"
+            }
+          },
+          {
+            "label": {
+              "zh": "梁啟超",
+              "en": "Liang Qichao"
+            },
+            "wiki": {
+              "zh": "梁启超",
+              "en": "Liang_Qichao"
+            }
+          },
+          {
+            "label": {
+              "zh": "商務印書館",
+              "en": "Commercial Press"
+            },
+            "wiki": {
+              "zh": "商務印書館",
+              "en": "Commercial_Press"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "日本／歐洲",
+          "en": "Japan / Europe"
+        },
+        "title": {
+          "zh": "東京留學潮與和製漢語現代詞彙回流",
+          "en": "Chinese Students in Tokyo & Influx of Modern Sino-Japanese Terms"
+        },
+        "detail": {
+          "zh": "十九世紀末二十世紀初，東京成為中國改革派與革命派共同的思想搖籃（梁啟超、魯迅、陳獨秀、秋瑾皆留日），大量「和製漢語」（如自由、民主、經濟、科學、哲學、革命）經翻譯回流中文。",
+          "en": "Around 1900, Tokyo became the intellectual crucible for both Chinese reformers and revolutionaries—including Liang Qichao, Lu Xun, and Qiu Jin—channeling modern terms like science, economy, democracy, and revolution back into Chinese."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "和製漢語",
+              "en": "Wasei-kango"
+            },
+            "wiki": {
+              "zh": "和製漢語",
+              "en": "Wasei-kango"
+            }
+          },
+          {
+            "label": {
+              "zh": "湯瑪斯·亨利·赫胥黎",
+              "en": "Thomas Henry Huxley"
+            },
+            "wiki": {
+              "zh": "托马斯·亨利·赫胥黎",
+              "en": "Thomas_Henry_Huxley"
+            }
+          },
+          {
+            "label": {
+              "zh": "東京大學",
+              "en": "University of Tokyo"
+            },
+            "wiki": {
+              "zh": "東京大學",
+              "en": "University_of_Tokyo"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "嚴復",
+            "en": "Yan Fu"
+          },
+          "wiki": {
+            "zh": "嚴復",
+            "en": "Yan_Fu"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "梁啟超",
+            "en": "Liang Qichao"
+          },
+          "wiki": {
+            "zh": "梁启超",
+            "en": "Liang_Qichao"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "康有為",
+            "en": "Kang Youwei"
+          },
+          "wiki": {
+            "zh": "康有為",
+            "en": "Kang_Youwei"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "湯瑪斯·亨利·赫胥黎",
+            "en": "Thomas Henry Huxley"
+          },
+          "wiki": {
+            "zh": "托马斯·亨利·赫胥黎",
+            "en": "Thomas_Henry_Huxley"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "光緒三十一年八月（1905 年 9 月）袁世凱、張之洞等聯名〈立停科舉以廣學校摺〉與清廷上諭原件，以及 1898 年湖北沔陽盧氏木刻初版《天演論》。",
+        "en": "The September 1905 memorial by Yuan Shikai and Zhang Zhidong requesting immediate abolition of the civil service exams alongside the imperial decree, and the 1898 first woodblock edition of Yan Fu's Tianyanlun."
+      },
+      "impact": {
+        "zh": "廢除科舉徹底斷裂了傳統士大夫「學而優則仕」的社會上升通道，新式學堂與留學生迅速取代舊士紳成為二十世紀中國政治與文化主導力量。",
+        "en": "Ending the imperial examinations severed the traditional gentry's bureaucratic ladder, replacing classical literati with modern school graduates and overseas-educated intellectuals."
+      },
+      "primaryQuote": {
+        "zh": "「物競者，物爭自存也；天擇者，存其宜種也。」——嚴復《天演論》導言",
+        "en": "\"Struggle for existence means competing to preserve oneself; natural selection means preserving the species best fitted to its environment.\" — Yan Fu, Tianyanlun"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "北京大學紅樓／沙灘舊址",
+            "en": "Peking University (historic site)"
+          },
+          "lat": 39.9234,
+          "lng": 116.4042,
+          "wiki": {
+            "zh": "北京大學",
+            "en": "Peking_University"
+          }
+        },
+        {
+          "name": {
+            "zh": "東京（今日本）",
+            "en": "Tokyo (modern Japan)"
+          },
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "wiki": {
+            "zh": "東京",
+            "en": "Tokyo_Proper"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-11",
+        "dd-qing-17",
+        "p9-5"
+      ]
+    },
+    {
+      "id": "dd-qing-19",
+      "sortYear": 1906,
+      "categories": [
+        "law",
+        "politics"
+      ],
+      "year": {
+        "zh": "1906–1911 年",
+        "en": "1906–1911 CE"
+      },
+      "dynasty": {
+        "zh": "清朝（預備立憲與清末修律）",
+        "en": "Qing Dynasty (Constitutional Prep & Late Qing Legal Reform)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "沈家本",
+          "en": "Shen Jiaben"
+        },
+        "wiki": {
+          "zh": "沈家本",
+          "en": "Shen_Jiaben"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "預備立憲、資政院設立與沈家本《大清新刑律》",
+          "en": "Constitutional Preparation, Consultative Assembly & Shen Jiaben's New Criminal Code"
+        },
+        "detail": {
+          "zh": "五大臣出洋考察憲政後，清廷於 1906 年宣布「預備仿行憲政」，頒布《欽定憲法大綱》並設立各省諮議局與中央資政院；同時修律大臣沈家本與伍廷芳主持法制現代化，廢除凌遲、梟首與連坐等酷刑，於 1911 年頒布引入罪刑法定與歐陸法體系的《大清新刑律》。",
+          "en": "Following an overseas constitutional mission, the Qing declared 'Constitutional Preparation' in 1906, issuing the Imperial Constitutional Outline (1908) and convening provincial assemblies and the national Zizhengyuan. Legal reformers Shen Jiaben and Wu Tingfang abolished cruel punishments (lingchi, collective guilt) and promulgated the continental-style 1911 New Criminal Code."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "預備立憲",
+              "en": "Late Qing reforms"
+            },
+            "wiki": {
+              "zh": "清末新政",
+              "en": "New_Policies"
+            }
+          },
+          {
+            "label": {
+              "zh": "欽定憲法大綱",
+              "en": "Principles of the Constitution"
+            },
+            "wiki": {
+              "zh": "欽定憲法大綱",
+              "en": "Principles_of_the_Constitution"
+            }
+          },
+          {
+            "label": {
+              "zh": "沈家本",
+              "en": "Shen Jiaben"
+            },
+            "wiki": {
+              "zh": "沈家本",
+              "en": "Shen_Jiaben"
+            }
+          },
+          {
+            "label": {
+              "zh": "大清新刑律",
+              "en": "New Criminal Code of Great Qing"
+            },
+            "wiki": {
+              "zh": "大清新刑律",
+              "en": "Shen_Jiaben"
+            }
+          },
+          {
+            "label": {
+              "zh": "諮議局",
+              "en": "Advisory Council (Qing dynasty)"
+            },
+            "wiki": {
+              "zh": "諮議局",
+              "en": "Provincial_assemblies_(Qing_dynasty)"
+            }
+          },
+          {
+            "label": {
+              "zh": "伍廷芳",
+              "en": "Wu Tingfang"
+            },
+            "wiki": {
+              "zh": "伍廷芳",
+              "en": "Wu_Ting-fang"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐亞多國（德國／俄國／波斯／奧斯曼）",
+          "en": "Eurasia (Germany / Russia / Persia / Ottomans)"
+        },
+        "title": {
+          "zh": "二十世紀初全球立憲潮與歐陸民刑法典移植",
+          "en": "Early 20th-Century Eurasian Constitutional Wave & Civil Law Reception"
+        },
+        "detail": {
+          "zh": "1905–1908 年間，俄國（1905 革命與杜馬）、伊朗立憲革命（1906）與奧斯曼青年土耳其黨革命（1908）相繼爆發；清末法典編纂則經由日本中介，大量吸收 1900 年生效的《德國民法典》與大陸法系架構。",
+          "en": "Between 1905 and 1908, constitutional upheavals swept Russia (Duma), Persia (1906), and the Ottoman Empire (1908); simultaneously, late Qing jurists adopted continental civil-law concepts modeled on Germany's 1900 BGB via Japanese jurisprudence."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "德國民法典",
+              "en": "Bürgerliches Gesetzbuch"
+            },
+            "wiki": {
+              "zh": "德国民法典",
+              "en": "Bürgerliches_Gesetzbuch"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯立憲革命",
+              "en": "Persian Constitutional Revolution"
+            },
+            "wiki": {
+              "zh": "波斯立宪革命",
+              "en": "Persian_Constitutional_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "青年土耳其黨革命",
+              "en": "Young Turk Revolution"
+            },
+            "wiki": {
+              "zh": "青年土耳其党人革命",
+              "en": "Young_Turk_Revolution"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "沈家本",
+            "en": "Shen Jiaben"
+          },
+          "wiki": {
+            "zh": "沈家本",
+            "en": "Shen_Jiaben"
+          },
+          "role": "law"
+        },
+        {
+          "label": {
+            "zh": "伍廷芳",
+            "en": "Wu Tingfang"
+          },
+          "wiki": {
+            "zh": "伍廷芳",
+            "en": "Wu_Ting-fang"
+          },
+          "role": "law"
+        },
+        {
+          "label": {
+            "zh": "載澤",
+            "en": "Zaize"
+          },
+          "wiki": {
+            "zh": "載澤",
+            "en": "Zaize"
+          },
+          "role": "politics"
+        },
+        {
+          "label": {
+            "zh": "端方",
+            "en": "Duanfang"
+          },
+          "wiki": {
+            "zh": "端方",
+            "en": "Duanfang"
+          },
+          "role": "politics"
+        }
+      ],
+      "evidence": {
+        "zh": "宣統二年十二月（1911 年 1 月）頒布之《大清新刑律》總則與分則官刻本、各省諮議局議員名錄與議事錄，以及 1908 年《欽定憲法大綱》奏摺。",
+        "en": "The January 1911 imperial edition of the New Criminal Code of the Great Qing, provincial assembly minutes, and the 1908 Imperial Constitutional Outline memorial."
+      },
+      "impact": {
+        "zh": "雖然「皇族內閣」加速了辛亥革命爆發，但清末修律確立的大陸法系、檢察審判分立與現代刑法原則被中華民國乃至當代中國法制直接繼受。",
+        "en": "Though the 1911 'Royal Cabinet' alienated constitutionalists and hastened the Xinhai Revolution, Shen Jiaben's continental legal framework and modern criminal code were directly inherited by Republican China."
+      },
+      "primaryQuote": {
+        "zh": "「法律不以人存，而以法存；罪刑法定，不為法外之誅。」——沈家本修律奏議精神摘要",
+        "en": "\"Law endures by statute rather than personal whim; no crime or punishment exists outside written code.\" — Core principle of Shen Jiaben's legal memorials"
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "北京修訂法律館舊址",
+            "en": "Law Codification Bureau (Beijing)"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          }
+        },
+        {
+          "name": {
+            "zh": "柏林（德國民法典誕生地）",
+            "en": "Berlin (modern Germany)"
+          },
+          "lat": 52.52,
+          "lng": 13.405,
+          "wiki": {
+            "zh": "柏林",
+            "en": "Berlin"
+          }
+        }
+      ],
+      "relatedIds": [
+        "dd-qing-12",
+        "dd-qing-18",
+        "p9-6"
+      ]
+    },
+    {
+      "id": "dd-qing-12",
+      "sortYear": 1908,
+      "categories": [
+        "politics",
+        "science",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "1908–1912 年",
+        "en": "1908–1912 CE"
+      },
+      "dynasty": {
+        "zh": "宣統帝 溥儀",
+        "en": "Xuantong Emperor (Puyi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "溥儀",
+          "en": "Puyi"
+        },
+        "wiki": {
+          "zh": "溥儀",
+          "en": "Puyi"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "辛亥革命（1911）、1912 年頒布《退位詔書》與兩千年帝制終結",
+          "en": "1911 Xinhai Revolution & Abdication Ending 2,000 Years of Imperial Rule"
+        },
+        "detail": {
+          "zh": "三歲即位由生父載灃攝政；1911 年武昌起義引爆辛亥革命，1912 年 2 月 12 日隆裕太后代頒《清帝退位詔書》，中國結束自秦始皇以來逾兩千年帝制（後曾歷張勳復辟與偽滿洲國，晚年成為中華人民共和國普通公民）。",
+          "en": "Enthroned at age two; following the 1911 Xinhai Revolution, his formal abdication on February 12, 1912 ended over 2,000 years of Chinese imperial rule."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "辛亥革命",
+              "en": "1911 Revolution"
+            },
+            "wiki": {
+              "zh": "辛亥革命",
+              "en": "1911_Revolution"
+            }
+          },
+          {
+            "label": {
+              "zh": "清帝退位詔書",
+              "en": "Imperial Edict of the Abdication of the Qing Emperor"
+            },
+            "wiki": {
+              "zh": "清帝退位詔書",
+              "en": "Imperial_Edict_of_the_Abdication_of_the_Qing_Emperor"
+            }
+          },
+          {
+            "label": {
+              "zh": "武昌起義",
+              "en": "Wuchang Uprising"
+            },
+            "wiki": {
+              "zh": "武昌起義",
+              "en": "Wuchang_Uprising"
+            }
+          },
+          {
+            "label": {
+              "zh": "中華民國建立",
+              "en": "Republic of China (1912–1949)"
+            },
+            "wiki": {
+              "zh": "中華民國大陸時期",
+              "en": "Republic_of_China_(1912–1949)"
+            }
+          },
+          {
+            "label": {
+              "zh": "四川保路運動引爆武昌首義",
+              "en": "Railway Protection Movement"
+            },
+            "wiki": {
+              "zh": "保路運動",
+              "en": "Railway_Protection_Movement"
+            }
+          },
+          {
+            "label": {
+              "zh": "伍連德撲滅東北大鼠疫 (1910–1911)",
+              "en": "Wu Lien-teh"
+            },
+            "wiki": {
+              "zh": "伍連德",
+              "en": "Wu_Lien-teh"
+            }
+          },
+          {
+            "label": {
+              "zh": "中華民國",
+              "en": "Republic of China"
+            },
+            "wiki": {
+              "zh": "中華民國",
+              "en": "Taiwan"
+            }
+          },
+          {
+            "label": {
+              "zh": "辛亥天津起義",
+              "en": "Xinhai Tianjin Uprising"
+            },
+            "wiki": {
+              "zh": "辛亥天津起义",
+              "en": "Xinhai_Tianjin_Uprising"
+            }
+          },
+          {
+            "label": {
+              "zh": "中華革命黨",
+              "en": "Chinese Revolutionary Party"
+            },
+            "wiki": {
+              "zh": "中華革命黨",
+              "en": "Chinese_Revolutionary_Party"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國同盟會",
+              "en": "Tongmenghui"
+            },
+            "wiki": {
+              "zh": "中國同盟會",
+              "en": "Tongmenghui"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "全球",
+          "en": "Global"
+        },
+        "title": {
+          "zh": "鐵達尼號沉沒（1912）、第一次世界大戰前夜",
+          "en": "Sinking of Titanic (1912) & Eve of World War I"
+        },
+        "detail": {
+          "zh": "巴爾幹火藥桶點燃在即，歐洲帝國秩序亦將於數年內在大戰中相繼瓦解。",
+          "en": "European imperial empires stood two years from World War I's catastrophic collapse."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "鐵達尼號沉沒事故",
+              "en": "Sinking of the Titanic"
+            },
+            "wiki": {
+              "zh": "鐵達尼號沉沒事故",
+              "en": "Sinking_of_the_Titanic"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴爾幹戰爭",
+              "en": "Balkan Wars"
+            },
+            "wiki": {
+              "zh": "巴尔干战争",
+              "en": "Balkan_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "第一次世界大戰前夕",
+              "en": "Causes of World War I"
+            },
+            "wiki": {
+              "zh": "第一次世界大战爆发原因",
+              "en": "Causes_of_World_War_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "鐵達尼號",
+              "en": "Titanic"
+            },
+            "wiki": {
+              "zh": "鐵達尼號",
+              "en": "Titanic"
+            }
+          },
+          {
+            "label": {
+              "zh": "國際海上人命安全公約",
+              "en": "SOLAS Convention"
+            },
+            "wiki": {
+              "zh": "海上人命安全公约",
+              "en": "SOLAS_Convention"
+            }
+          },
+          {
+            "label": {
+              "zh": "鐵達尼號救生艇",
+              "en": "lifeboats of the RMS Titanic"
+            },
+            "wiki": {
+              "zh": "鐵達尼號救生艇",
+              "en": "Lifeboats_of_the_Titanic"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧林匹克級遠洋班輪",
+              "en": "Olympic-class ocean liner"
+            },
+            "wiki": {
+              "zh": "奥林匹克级远洋班轮",
+              "en": "Olympic-class_ocean_liner"
+            }
+          },
+          {
+            "label": {
+              "zh": "不列顛號",
+              "en": "HMHS Britannic"
+            },
+            "wiki": {
+              "zh": "不列颠号",
+              "en": "HMHS_Britannic"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧林匹克號",
+              "en": "RMS Olympic"
+            },
+            "wiki": {
+              "zh": "奥林匹克号",
+              "en": "RMS_Olympic"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰坦殘骸",
+              "en": "The Wreck of the Titan: Or, Futility"
+            },
+            "wiki": {
+              "zh": "泰坦殘骸",
+              "en": "The_Wreck_of_the_Titan:_Or,_Futility"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "威廉二世",
+            "en": "Wilhelm II"
+          },
+          "wiki": {
+            "zh": "威廉二世_(德国)",
+            "en": "Wilhelm_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫中山",
+            "en": "Sun Yat-sen"
+          },
+          "wiki": {
+            "zh": "孫中山",
+            "en": "Sun_Yat-sen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "溥儀",
+            "en": "Puyi"
+          },
+          "wiki": {
+            "zh": "溥儀",
+            "en": "Puyi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "袁世凱",
+            "en": "Yuan Shikai"
+          },
+          "wiki": {
+            "zh": "袁世凱",
+            "en": "Yuan_Shikai"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "載灃",
+            "en": "Zaifeng, Prince Chun"
+          },
+          "wiki": {
+            "zh": "載灃",
+            "en": "Zaifeng,_Prince_Chun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "黃興",
+            "en": "Huang Xing"
+          },
+          "wiki": {
+            "zh": "黃興",
+            "en": "Huang_Xing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "黎元洪",
+            "en": "Li Yuanhong"
+          },
+          "wiki": {
+            "zh": "黎元洪",
+            "en": "Li_Yuanhong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿奇博爾德·格雷西四世",
+            "en": "Archibald Gracie IV"
+          },
+          "wiki": {
+            "zh": "阿奇博爾德·格雷西四世",
+            "en": "Archibald_Gracie_IV"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "伍連德",
+            "en": "Wu Lien-teh"
+          },
+          "wiki": {
+            "zh": "伍連德",
+            "en": "Wu_Lien-teh"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "傑克·賽耶",
+            "en": "Jack Thayer"
+          },
+          "wiki": {
+            "zh": "傑克·賽耶",
+            "en": "Jack_Thayer"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "亨利·懷爾德",
+            "en": "Henry Tingle Wilde"
+          },
+          "wiki": {
+            "zh": "亨利·怀尔德",
+            "en": "Henry_Tingle_Wilde"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "威廉·默多克",
+            "en": "William McMaster Murdoch"
+          },
+          "wiki": {
+            "zh": "威廉·默多克",
+            "en": "William_McMaster_Murdoch"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "1912 年《退位詔書》和平移交主權予中華民國，保留多民族疆域法理延續性，正式開啟中國共和時代。",
+        "en": "The 1912 Abdication Edict peacefully transferred sovereignty to the Republic of China, closing China's imperial era."
+      },
+      "impact": {
+        "zh": "1911 年武昌起義引爆辛亥革命，1912 年 2 月 12 日頒布《清帝退位詔書》和平移交主權予中華民國，正式終結中國自秦始皇以來逾兩千年的君主專制帝制。",
+        "en": "Following the 1911 Wuchang Uprising, the February 12, 1912 Imperial Abdication Edict transferred sovereignty to the Republic of China, ending over 2,100 years of imperial rule."
+      },
+      "primaryQuote": {
+        "zh": "「今全國人民心理，多傾向共和……特率皇帝將統治權公諸全國，定為共和立憲國體。」",
+        "en": "\"Now the hearts of the people nationwide incline toward a republic... We hereby vest the sovereign power in the entire nation and establish a constitutional republic.\"",
+        "source": {
+          "zh": "《清帝退位詔書》（1912 年 2 月 12 日）",
+          "en": "Imperial Edict of the Abdication of the Qing Emperor (February 12, 1912)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "京師／北京（今北京）",
+            "en": "Beijing (Imperial Capital)"
+          },
+          "wiki": {
+            "zh": "北京市",
+            "en": "Beijing"
+          },
+          "lat": 39.9042,
+          "lng": 116.4074
+        },
+        {
+          "name": {
+            "zh": "武昌（今湖北武漢）",
+            "en": "Wuchang (modern Wuhan, Hubei)"
+          },
+          "wiki": {
+            "zh": "武昌起義",
+            "en": "Wuchang_Uprising"
+          },
+          "lat": 30.5465,
+          "lng": 114.3162
+        },
+        {
+          "name": {
+            "zh": "不列顛號",
+            "en": "HMHS Britannic"
+          },
+          "wiki": {
+            "zh": "不列颠号",
+            "en": "HMHS_Britannic"
+          },
+          "lat": 37.7014,
+          "lng": 24.2839
+        }
+      ],
+      "relatedIds": [
+        "dd-republican-era-1",
+        "dd-republican-era-2",
+        "p8-1"
+      ]
+    }
+  ]
+}

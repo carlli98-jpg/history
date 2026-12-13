@@ -1,0 +1,550 @@
+{
+  "defaultEra": "p1",
+  "eras": [
+    {
+      "id": "p1",
+      "num": "01",
+      "zh": "史前與夏商周",
+      "en": "Prehistory & Three Dynasties",
+      "spanZh": "20,000–771 BCE",
+      "spanEn": "20,000 – 771 BCE",
+      "file": "/data/history/p1.json",
+      "defaultDeepDive": "xia",
+      "entryCount": 49,
+      "figureCount": 165,
+      "count": 49
+    },
+    {
+      "id": "p2",
+      "num": "02",
+      "zh": "春秋戰國",
+      "en": "Spring & Autumn / Warring States",
+      "spanZh": "770–221 BCE",
+      "spanEn": "770 – 221 BCE",
+      "file": "/data/history/p2.json",
+      "defaultDeepDive": "eastern-zhou",
+      "entryCount": 49,
+      "figureCount": 224,
+      "count": 49
+    },
+    {
+      "id": "p3",
+      "num": "03",
+      "zh": "秦漢帝國",
+      "en": "Qin & Han Empires",
+      "spanZh": "221 BCE–220 CE",
+      "spanEn": "221 BCE – 220 CE",
+      "file": "/data/history/p3.json",
+      "defaultDeepDive": "han",
+      "entryCount": 49,
+      "figureCount": 244,
+      "count": 49
+    },
+    {
+      "id": "p4",
+      "num": "04",
+      "zh": "魏晉南北朝與隋唐",
+      "en": "Division, Sui & Tang",
+      "spanZh": "220–907 CE",
+      "spanEn": "220 – 907 CE",
+      "file": "/data/history/p4.json",
+      "defaultDeepDive": "tang",
+      "entryCount": 49,
+      "figureCount": 275,
+      "count": 49
+    },
+    {
+      "id": "p5",
+      "num": "05",
+      "zh": "宋遼夏金元",
+      "en": "Song, Liao, Jin & Yuan",
+      "spanZh": "907–1368 CE",
+      "spanEn": "907 – 1368 CE",
+      "file": "/data/history/p5.json",
+      "defaultDeepDive": "song",
+      "entryCount": 49,
+      "figureCount": 246,
+      "count": 49
+    },
+    {
+      "id": "p6",
+      "num": "06",
+      "zh": "明朝與大航海",
+      "en": "Ming Dynasty & Age of Sail",
+      "spanZh": "1368–1644 CE",
+      "spanEn": "1368 – 1644 CE",
+      "file": "/data/history/p6.json",
+      "defaultDeepDive": "ming",
+      "entryCount": 49,
+      "figureCount": 282,
+      "count": 49
+    },
+    {
+      "id": "p7",
+      "num": "07",
+      "zh": "清朝盛世與危機",
+      "en": "High Qing & 19th-Century Crisis",
+      "spanZh": "1644–1912 CE",
+      "spanEn": "1644 – 1912 CE",
+      "file": "/data/history/p7.json",
+      "defaultDeepDive": "qing",
+      "entryCount": 49,
+      "figureCount": 330,
+      "count": 49
+    },
+    {
+      "id": "p8",
+      "num": "08",
+      "zh": "辛亥革命與民國",
+      "en": "1911 Revolution & Republican Era",
+      "spanZh": "1911–1949 CE",
+      "spanEn": "1911 – 1949 CE",
+      "file": "/data/history/p8.json",
+      "defaultDeepDive": "republican-era",
+      "entryCount": 49,
+      "figureCount": 424,
+      "count": 49
+    },
+    {
+      "id": "p9",
+      "num": "09",
+      "zh": "抗戰與冷戰初期",
+      "en": "WWII & Early Cold War",
+      "spanZh": "1937–1976 CE",
+      "spanEn": "1937 – 1976 CE",
+      "file": "/data/history/p9.json",
+      "defaultDeepDive": "wwii-coldwar",
+      "entryCount": 49,
+      "figureCount": 402,
+      "count": 49
+    },
+    {
+      "id": "p10",
+      "num": "10",
+      "zh": "改革開放與全球化",
+      "en": "Reform, Opening & Globalization",
+      "spanZh": "1978–2008 CE",
+      "spanEn": "1978 – 2008 CE",
+      "file": "/data/history/p10.json",
+      "defaultDeepDive": "reform-globalization",
+      "entryCount": 49,
+      "figureCount": 384,
+      "count": 49
+    },
+    {
+      "id": "p11",
+      "num": "11",
+      "zh": "數碼與人工智能時代",
+      "en": "Digital & AI Era",
+      "spanZh": "2008–2026 CE",
+      "spanEn": "2008 – 2026 CE",
+      "file": "/data/history/p11.json",
+      "defaultDeepDive": "ai-tech-frontier",
+      "entryCount": 49,
+      "figureCount": 322,
+      "count": 49
+    }
+  ],
+  "deepDives": [
+    {
+      "id": "xia",
+      "eraId": "p1",
+      "title": {
+        "zh": "夏朝・傳世十七王年表",
+        "en": "Xia Dynasty — 17 Traditional Kings"
+      },
+      "span": {
+        "zh": "約公元前 2070 – 約公元前 1600 年",
+        "en": "c. 2070 – c. 1600 BCE"
+      },
+      "tabBg": "bg-[#B45309]",
+      "tabBorder": "border-[#78350F]",
+      "file": "/data/history/dd-xia.json",
+      "entryCount": 17,
+      "figureCount": 69,
+      "count": 17
+    },
+    {
+      "id": "shang",
+      "eraId": "p1",
+      "title": {
+        "zh": "商朝・傳世三十王年表",
+        "en": "Shang Dynasty — 30 Traditional Kings"
+      },
+      "span": {
+        "zh": "約公元前 1600 – 公元前 1046 年",
+        "en": "c. 1600 – 1046 BCE"
+      },
+      "tabBg": "bg-[#9A3412]",
+      "tabBorder": "border-[#7C2D12]",
+      "file": "/data/history/dd-shang.json",
+      "entryCount": 30,
+      "figureCount": 120,
+      "count": 30
+    },
+    {
+      "id": "western-zhou",
+      "eraId": "p1",
+      "title": {
+        "zh": "西周・十二王年表",
+        "en": "Western Zhou — 12 Kings"
+      },
+      "span": {
+        "zh": "公元前 1046 – 公元前 771 年",
+        "en": "1046 – 771 BCE"
+      },
+      "tabBg": "bg-[#0F766E]",
+      "tabBorder": "border-[#115E59]",
+      "file": "/data/history/dd-western-zhou.json",
+      "entryCount": 12,
+      "figureCount": 55,
+      "count": 12
+    },
+    {
+      "id": "eastern-zhou",
+      "eraId": "p2",
+      "title": {
+        "zh": "東周・春秋戰國二十五王年表",
+        "en": "Eastern Zhou — 25 Kings"
+      },
+      "span": {
+        "zh": "公元前 770 – 公元前 256 年",
+        "en": "770 – 256 BCE"
+      },
+      "tabBg": "bg-[#7C3AED]",
+      "tabBorder": "border-[#5B21B6]",
+      "file": "/data/history/dd-eastern-zhou.json",
+      "entryCount": 25,
+      "figureCount": 173,
+      "count": 25
+    },
+    {
+      "id": "qin",
+      "eraId": "p3",
+      "title": {
+        "zh": "秦朝・三帝與制度文明全錄",
+        "en": "Qin Dynasty — Emperors & Thematic Milestones"
+      },
+      "span": {
+        "zh": "公元前 221 – 公元前 207 年",
+        "en": "221 – 207 BCE"
+      },
+      "tabBg": "bg-[#334155]",
+      "tabBorder": "border-[#0F172A]",
+      "file": "/data/history/dd-qin.json",
+      "entryCount": 12,
+      "figureCount": 46,
+      "count": 12
+    },
+    {
+      "id": "han",
+      "eraId": "p3",
+      "title": {
+        "zh": "漢朝・歷代皇帝年表（含新朝、玄漢）",
+        "en": "Han Dynasty — Full Emperors (incl. Xin & Xuanhan)"
+      },
+      "span": {
+        "zh": "公元前 202 – 公元 220 年",
+        "en": "202 BCE – 220 CE"
+      },
+      "tabBg": "bg-[#E21B3C]",
+      "tabBorder": "border-[#9E1028]",
+      "file": "/data/history/dd-han.json",
+      "entryCount": 30,
+      "figureCount": 216,
+      "count": 30
+    },
+    {
+      "id": "three-kingdoms",
+      "eraId": "p4",
+      "title": {
+        "zh": "三國・魏蜀吳十一帝年表",
+        "en": "Three Kingdoms — 11 Emperors (Wei, Shu, Wu)"
+      },
+      "span": {
+        "zh": "公元 220 – 280 年",
+        "en": "220 – 280 CE"
+      },
+      "tabBg": "bg-[#DC2626]",
+      "tabBorder": "border-[#991B1B]",
+      "file": "/data/history/dd-three-kingdoms.json",
+      "entryCount": 11,
+      "figureCount": 91,
+      "count": 11
+    },
+    {
+      "id": "jin",
+      "eraId": "p4",
+      "title": {
+        "zh": "晉朝・西晉東晉十五帝年表",
+        "en": "Jin Dynasty — 15 Emperors (Western & Eastern)"
+      },
+      "span": {
+        "zh": "公元 265 – 420 年",
+        "en": "265 – 420 CE"
+      },
+      "tabBg": "bg-[#0284C7]",
+      "tabBorder": "border-[#0369A1]",
+      "file": "/data/history/dd-jin.json",
+      "entryCount": 15,
+      "figureCount": 102,
+      "count": 15
+    },
+    {
+      "id": "sixteen-kingdoms",
+      "eraId": "p4",
+      "title": {
+        "zh": "十六國・代表政權與君主年表",
+        "en": "Sixteen Kingdoms — Key Rulers"
+      },
+      "span": {
+        "zh": "公元 304 – 439 年",
+        "en": "304 – 439 CE"
+      },
+      "tabBg": "bg-[#9333EA]",
+      "tabBorder": "border-[#6B21A8]",
+      "file": "/data/history/dd-sixteen-kingdoms.json",
+      "entryCount": 29,
+      "figureCount": 139,
+      "count": 29
+    },
+    {
+      "id": "northern-southern",
+      "eraId": "p4",
+      "title": {
+        "zh": "南北朝・宋齊梁陳與北朝四十九帝年表",
+        "en": "Northern & Southern Dynasties — 49 Emperors"
+      },
+      "span": {
+        "zh": "公元 420 – 589 年",
+        "en": "420 – 589 CE"
+      },
+      "tabBg": "bg-[#0D9488]",
+      "tabBorder": "border-[#115E59]",
+      "file": "/data/history/dd-northern-southern.json",
+      "entryCount": 49,
+      "figureCount": 235,
+      "count": 49
+    },
+    {
+      "id": "sui",
+      "eraId": "p4",
+      "title": {
+        "zh": "隋朝・三帝與制度工程全錄",
+        "en": "Sui Dynasty — Emperors & Thematic Milestones"
+      },
+      "span": {
+        "zh": "公元 581 – 619 年",
+        "en": "581 – 619 CE"
+      },
+      "tabBg": "bg-[#EA580C]",
+      "tabBorder": "border-[#9A3412]",
+      "file": "/data/history/dd-sui.json",
+      "entryCount": 12,
+      "figureCount": 44,
+      "count": 12
+    },
+    {
+      "id": "tang",
+      "eraId": "p4",
+      "title": {
+        "zh": "唐朝・歷代皇帝年表（含武周）",
+        "en": "Tang Dynasty — Full Emperors (incl. Wu Zhou)"
+      },
+      "span": {
+        "zh": "公元 618 – 907 年",
+        "en": "618 – 907 CE"
+      },
+      "tabBg": "bg-[#26890C]",
+      "tabBorder": "border-[#185C06]",
+      "file": "/data/history/dd-tang.json",
+      "entryCount": 24,
+      "figureCount": 184,
+      "count": 24
+    },
+    {
+      "id": "five-dynasties",
+      "eraId": "p5",
+      "title": {
+        "zh": "五代十國・主要君主年表",
+        "en": "Five Dynasties & Ten Kingdoms — Key Rulers"
+      },
+      "span": {
+        "zh": "公元 907 – 979 年",
+        "en": "907 – 979 CE"
+      },
+      "tabBg": "bg-[#7C2D12]",
+      "tabBorder": "border-[#431407]",
+      "file": "/data/history/dd-five-dynasties.json",
+      "entryCount": 20,
+      "figureCount": 122,
+      "count": 20
+    },
+    {
+      "id": "song",
+      "eraId": "p5",
+      "title": {
+        "zh": "宋朝・北宋南宋十八帝年表",
+        "en": "Song Dynasty — 18 Emperors (Northern & Southern)"
+      },
+      "span": {
+        "zh": "公元 960 – 1279 年",
+        "en": "960 – 1279 CE"
+      },
+      "tabBg": "bg-[#2563EB]",
+      "tabBorder": "border-[#1D4ED8]",
+      "file": "/data/history/dd-song.json",
+      "entryCount": 18,
+      "figureCount": 131,
+      "count": 18
+    },
+    {
+      "id": "liao-xia-jin",
+      "eraId": "p5",
+      "title": {
+        "zh": "遼・西夏・金二十九帝年表",
+        "en": "Liao, Western Xia & Jin — 29 Emperors"
+      },
+      "span": {
+        "zh": "公元 916 – 1234 年",
+        "en": "916 – 1234 CE"
+      },
+      "tabBg": "bg-[#059669]",
+      "tabBorder": "border-[#047857]",
+      "file": "/data/history/dd-liao-xia-jin.json",
+      "entryCount": 29,
+      "figureCount": 163,
+      "count": 29
+    },
+    {
+      "id": "yuan",
+      "eraId": "p5",
+      "title": {
+        "zh": "元朝・十一帝與制度文明全錄",
+        "en": "Yuan Dynasty — Emperors & Thematic Milestones"
+      },
+      "span": {
+        "zh": "公元 1271 – 1368 年",
+        "en": "1271 – 1368 CE"
+      },
+      "tabBg": "bg-[#0891B2]",
+      "tabBorder": "border-[#155E75]",
+      "file": "/data/history/dd-yuan.json",
+      "entryCount": 18,
+      "figureCount": 69,
+      "count": 18
+    },
+    {
+      "id": "ming",
+      "eraId": "p6",
+      "title": {
+        "zh": "明朝・歷代十六帝年表（洪武至崇禎）",
+        "en": "Ming Dynasty — All 16 Emperors (Hongwu to Chongzhen)"
+      },
+      "span": {
+        "zh": "公元 1368 – 1644 年",
+        "en": "1368 – 1644 CE"
+      },
+      "tabBg": "bg-[#D89E00]",
+      "tabBorder": "border-[#946B00]",
+      "file": "/data/history/dd-ming.json",
+      "entryCount": 16,
+      "figureCount": 140,
+      "count": 16
+    },
+    {
+      "id": "qing",
+      "eraId": "p7",
+      "title": {
+        "zh": "清朝・十二帝與近代轉型全錄",
+        "en": "Qing Dynasty — Emperors & Thematic Milestones"
+      },
+      "span": {
+        "zh": "公元 1616 – 1912 年",
+        "en": "1616 – 1912 CE"
+      },
+      "tabBg": "bg-[#1368CE]",
+      "tabBorder": "border-[#0B4285]",
+      "file": "/data/history/dd-qing.json",
+      "entryCount": 19,
+      "figureCount": 132,
+      "count": 19
+    },
+    {
+      "id": "republican-era",
+      "eraId": "p8",
+      "title": {
+        "zh": "民國・關鍵政局與轉折年表（辛亥至兩岸分治）",
+        "en": "Republican Era — 18 Key Turning Points (1911–1949)"
+      },
+      "span": {
+        "zh": "公元 1911 – 1949 年",
+        "en": "1911 – 1949 CE"
+      },
+      "tabBg": "bg-[#B91C1C]",
+      "tabBorder": "border-[#7F1D1D]",
+      "file": "/data/history/dd-republican-era.json",
+      "entryCount": 18,
+      "figureCount": 149,
+      "count": 18
+    },
+    {
+      "id": "wwii-coldwar",
+      "eraId": "p9",
+      "title": {
+        "zh": "抗戰與冷戰・關鍵戰役與外交轉折年表",
+        "en": "WWII & Early Cold War — 18 Defining Milestones (1937–1976)"
+      },
+      "span": {
+        "zh": "公元 1937 – 1976 年",
+        "en": "1937 – 1976 CE"
+      },
+      "tabBg": "bg-[#334155]",
+      "tabBorder": "border-[#0F172A]",
+      "file": "/data/history/dd-wwii-coldwar.json",
+      "entryCount": 18,
+      "figureCount": 133,
+      "count": 18
+    },
+    {
+      "id": "reform-globalization",
+      "eraId": "p10",
+      "title": {
+        "zh": "改革開放與全球化・經濟金融與回歸里程碑",
+        "en": "Reform & Globalization — 18 Economic & Historic Milestones (1978–2008)"
+      },
+      "span": {
+        "zh": "公元 1978 – 2008 年",
+        "en": "1978 – 2008 CE"
+      },
+      "tabBg": "bg-[#047857]",
+      "tabBorder": "border-[#064E3B]",
+      "file": "/data/history/dd-reform-globalization.json",
+      "entryCount": 18,
+      "figureCount": 124,
+      "count": 18
+    },
+    {
+      "id": "ai-tech-frontier",
+      "eraId": "p11",
+      "title": {
+        "zh": "數碼與AI時代・科技突破、深空與大灣區年表",
+        "en": "Digital & AI Frontier — 18 Tech & Global Milestones (2008–2026)"
+      },
+      "span": {
+        "zh": "公元 2008 – 2026 年",
+        "en": "2008 – 2026 CE"
+      },
+      "tabBg": "bg-[#6D28D9]",
+      "tabBorder": "border-[#4C1D95]",
+      "file": "/data/history/dd-ai-tech-frontier.json",
+      "entryCount": 18,
+      "figureCount": 116,
+      "count": 18
+    }
+  ],
+  "indexes": {
+    "search": "/data/history/search-index.json",
+    "figures": "/data/history/figures-index.json"
+  }
+}

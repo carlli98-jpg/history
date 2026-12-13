@@ -1,0 +1,7452 @@
+{
+  "entries": [
+    {
+      "id": "dd-xia-1",
+      "sortYear": -2070,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "law",
+        "religion",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "約 2070–1982 BCE",
+        "en": "c. 2070–1982 BCE"
+      },
+      "dynasty": {
+        "zh": "大禹 姒文命",
+        "en": "Yu the Great (Si Wenming)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "禹",
+          "en": "Yu the Great"
+        },
+        "wiki": {
+          "zh": "禹",
+          "en": "Yu_the_Great"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "大禹治水、劃分九州與夏部落共主",
+          "en": "Great Flood Control, Nine Provinces & Founding of Xia"
+        },
+        "detail": {
+          "zh": "改父鯀「堵」法為「疏導」治水十三年，獲舜禪讓為部落共主，會盟塗山並鑄九鼎象徵天下共權。",
+          "en": "Controlled the Yellow River floods through dredging canals, received leadership from Shun, and cast the Nine Tripod Cauldrons as symbols of authority."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "大禹治水",
+              "en": "Great Flood (China)"
+            },
+            "wiki": {
+              "zh": "大禹治水",
+              "en": "Great_Flood_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "九州",
+              "en": "Nine Provinces"
+            },
+            "wiki": {
+              "zh": "九州_(中國)",
+              "en": "Nine_Provinces"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia Dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "九鼎",
+              "en": "Nine Tripod Cauldrons"
+            },
+            "wiki": {
+              "zh": "九鼎",
+              "en": "Nine_Tripod_Cauldrons"
+            }
+          },
+          {
+            "label": {
+              "zh": "禹貢",
+              "en": "Yu Gong"
+            },
+            "wiki": {
+              "zh": "禹貢",
+              "en": "Yu_Gong"
+            }
+          },
+          {
+            "label": {
+              "zh": "塗山會盟",
+              "en": "Tushan"
+            },
+            "wiki": {
+              "zh": "塗山會盟",
+              "en": "Tushan"
+            }
+          },
+          {
+            "label": {
+              "zh": "陽城遺址",
+              "en": "Wangchenggang"
+            },
+            "wiki": {
+              "zh": "栎阳城遗址",
+              "en": "Yueyang_(Qin)"
+            }
+          },
+          {
+            "label": {
+              "zh": "遜位",
+              "en": "Abdication"
+            },
+            "wiki": {
+              "zh": "遜位",
+              "en": "Abdication"
+            }
+          },
+          {
+            "label": {
+              "zh": "玉琮",
+              "en": "Cong (vessel)"
+            },
+            "wiki": {
+              "zh": "琮",
+              "en": "Cong_(vessel)"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃河",
+              "en": "Yellow River"
+            },
+            "wiki": {
+              "zh": "黃河",
+              "en": "Yellow_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "青州",
+              "en": "Qingzhou"
+            },
+            "wiki": {
+              "zh": "青州_(九州)",
+              "en": "Qingzhou_(ancient_China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "有虞氏",
+              "en": "Youyu-shi"
+            },
+            "wiki": {
+              "zh": "有虞氏",
+              "en": "Youyu_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國神話",
+              "en": "Chinese mythology"
+            },
+            "wiki": {
+              "zh": "中國神話",
+              "en": "Chinese_mythology"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "羽山",
+              "en": "Feather Mountain"
+            },
+            "wiki": {
+              "zh": "羽山",
+              "en": "Feather_Mountain"
+            }
+          },
+          {
+            "label": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "華夏",
+              "en": "Huaxia"
+            },
+            "wiki": {
+              "zh": "華夏",
+              "en": "Huaxia"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "烏爾第三王朝與《烏爾納姆法典》",
+          "en": "Third Dynasty of Ur & Code of Ur-Nammu"
+        },
+        "detail": {
+          "zh": "蘇美文明迎來最後復興，國王烏爾納姆興建烏爾大塔廟，並頒布現存已知最古老的成文法典。",
+          "en": "The Neo-Sumerian Empire thrived under Ur-Nammu, who built the Great Ziggurat of Ur and issued the oldest surviving law code."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "烏爾第三王朝",
+              "en": "Third Dynasty of Ur"
+            },
+            "wiki": {
+              "zh": "乌尔第三王朝",
+              "en": "Third_Dynasty_of_Ur"
+            }
+          },
+          {
+            "label": {
+              "zh": "烏爾納姆法典",
+              "en": "Code of Ur-Nammu"
+            },
+            "wiki": {
+              "zh": "烏爾納姆法典",
+              "en": "Code_of_Ur-Nammu"
+            }
+          },
+          {
+            "label": {
+              "zh": "烏爾大塔廟",
+              "en": "Ziggurat of Ur"
+            },
+            "wiki": {
+              "zh": "烏爾大塔廟",
+              "en": "Ziggurat_of_Ur"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾文明",
+              "en": "Sumer"
+            },
+            "wiki": {
+              "zh": "蘇美爾",
+              "en": "Sumer"
+            }
+          },
+          {
+            "label": {
+              "zh": "舒爾吉改革",
+              "en": "Shulgi"
+            },
+            "wiki": {
+              "zh": "舒尔吉",
+              "en": "Shulgi"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞灌溉網",
+              "en": "Mesopotamia"
+            },
+            "wiki": {
+              "zh": "美索不達米亞",
+              "en": "Mesopotamia"
+            }
+          },
+          {
+            "label": {
+              "zh": "楔形文字法律",
+              "en": "Cuneiform law"
+            },
+            "wiki": {
+              "zh": "楔形文字",
+              "en": "Cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾宗教",
+              "en": "Sumerian religion"
+            },
+            "wiki": {
+              "zh": "苏美尔宗教",
+              "en": "Sumerian_religion"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾語",
+              "en": "Sumerian"
+            },
+            "wiki": {
+              "zh": "蘇美爾語",
+              "en": "Sumerian_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿努納奇",
+              "en": "Anunnaki"
+            },
+            "wiki": {
+              "zh": "阿努納奇",
+              "en": "Anunnaki"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾王表",
+              "en": "Sumerian King List"
+            },
+            "wiki": {
+              "zh": "蘇美爾王表",
+              "en": "Sumerian_King_List"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃里都",
+              "en": "Eridu"
+            },
+            "wiki": {
+              "zh": "埃里都",
+              "en": "Eridu"
+            }
+          },
+          {
+            "label": {
+              "zh": "吉爾伽美什史詩",
+              "en": "Epic of Gilgamesh"
+            },
+            "wiki": {
+              "zh": "吉爾伽美什史詩",
+              "en": "Epic_of_Gilgamesh"
+            }
+          },
+          {
+            "label": {
+              "zh": "古代美索不達米亞宗教",
+              "en": "Ancient Mesopotamian religion"
+            },
+            "wiki": {
+              "zh": "古代美索不達米亞宗教",
+              "en": "Ancient_Mesopotamian_religion"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伯益",
+            "en": "Boyi"
+          },
+          "wiki": {
+            "zh": "伯益",
+            "en": "Bo_Yi_(legendary_leader)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "大禹",
+            "en": "Yu the Great"
+          },
+          "wiki": {
+            "zh": "禹",
+            "en": "Yu_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "烏爾納姆",
+            "en": "Ur-Nammu"
+          },
+          "wiki": {
+            "zh": "乌尔那木",
+            "en": "Ur-Nammu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "皋陶",
+            "en": "Gao Yao"
+          },
+          "wiki": {
+            "zh": "皋陶",
+            "en": "Gao_Yao_(minister)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "舒爾吉",
+            "en": "Shulgi"
+          },
+          "wiki": {
+            "zh": "舒尔吉",
+            "en": "Shulgi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "舜",
+            "en": "Emperor Shun"
+          },
+          "wiki": {
+            "zh": "舜",
+            "en": "Emperor_Shun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鯀",
+            "en": "Gun (Chinese mythology)"
+          },
+          "wiki": {
+            "zh": "鯀",
+            "en": "Gun_(Chinese_mythology)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "西周中期青銅器〈遂公盨〉銘文「天命禹敷土，隨山濬川」，是目前所見最早關於大禹治水的實物文獻。",
+        "en": "The mid-Western Zhou bronze Bin Gong Xu bears the earliest known physical inscription recounting Yu's flood control."
+      },
+      "impact": {
+        "zh": "以疏導代堵截平息黃河水患，奠定中原農耕共同體與九州地理格局，成為華夏早期王權合法性的起點。",
+        "en": "Replaced dikes with drainage channels to tame Yellow River floods, uniting Yellow River farming communities and establishing the Nine Provinces geographic ideal."
+      },
+      "primaryQuote": {
+        "zh": "「禹傷先人父鯀功之不成受誅，乃勞身焦思，居外十三年，過家門不敢入。」",
+        "en": "\"Grieved that his father Gun had failed and been executed, Yu toiled tirelessly for thirteen years outside, passing his own gate without daring to enter.\"",
+        "source": {
+          "zh": "《史記・夏本紀》",
+          "en": "Records of the Grand Historian (Shiji), Basic Annals of Xia"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "陽城（今河南登封）",
+            "en": "Yangcheng (modern Dengfeng, Henan)"
+          },
+          "wiki": {
+            "zh": "陽城_(夏朝)",
+            "en": "Wangchenggang"
+          },
+          "lat": 34.4536,
+          "lng": 113.0503
+        },
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里頭文化",
+            "en": "Erlitou culture"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7018,
+          "lng": 112.6971
+        },
+        {
+          "name": {
+            "zh": "埃里都",
+            "en": "Eridu"
+          },
+          "wiki": {
+            "zh": "埃里都",
+            "en": "Eridu"
+          },
+          "lat": 30.826,
+          "lng": 45.9946
+        }
+      ],
+      "relatedIds": [
+        "p1-30",
+        "p1-15",
+        "p1-20"
+      ]
+    },
+    {
+      "id": "dd-xia-2",
+      "sortYear": -1978,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1978–1963 BCE",
+        "en": "c. 1978–1963 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 啟",
+        "en": "King Qi of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "啟",
+          "en": "Qi of Xia"
+        },
+        "wiki": {
+          "zh": "啟",
+          "en": "Qi_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "開創「家天下」世襲制與甘之戰",
+          "en": "Hereditary Succession & Battle of Gan"
+        },
+        "detail": {
+          "zh": "禹死後由子啟繼位，結束禪讓制、開啟世襲王朝；於甘之戰擊敗反對世襲的有扈氏，奠定夏王權。",
+          "en": "Succeeded his father Yu to replace abdication with hereditary monarchy, then defeated the rebellious Youhu clan at the Battle of Gan."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "甘之戰",
+              "en": "Battle of Gan"
+            },
+            "wiki": {
+              "zh": "甘宁",
+              "en": "Gan_Ning"
+            }
+          },
+          {
+            "label": {
+              "zh": "世襲制",
+              "en": "Hereditary Monarchy"
+            },
+            "wiki": {
+              "zh": "世襲制",
+              "en": "Line_of_hereditary_succession"
+            }
+          },
+          {
+            "label": {
+              "zh": "啟",
+              "en": "Banquet at Juntai"
+            },
+            "wiki": {
+              "zh": "啟",
+              "en": "Qi_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏啟",
+              "en": "Qi of Xia"
+            },
+            "wiki": {
+              "zh": "啟",
+              "en": "Qi_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "禹刑",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "禹刑",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "九歌九辯",
+              "en": "Jiuge"
+            },
+            "wiki": {
+              "zh": "九歌",
+              "en": "Jiuge"
+            }
+          },
+          {
+            "label": {
+              "zh": "有扈氏",
+              "en": "Youhu"
+            },
+            "wiki": {
+              "zh": "有扈氏",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "甘誓",
+              "en": "Book of Documents"
+            },
+            "wiki": {
+              "zh": "甘誓",
+              "en": "Book_of_Documents"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "封建制度",
+              "en": "Fengjian"
+            },
+            "wiki": {
+              "zh": "封建制度_(中國)",
+              "en": "Fengjian"
+            }
+          },
+          {
+            "label": {
+              "zh": "杞國",
+              "en": "Qi"
+            },
+            "wiki": {
+              "zh": "杞國",
+              "en": "Qi_(Henan)"
+            }
+          },
+          {
+            "label": {
+              "zh": "貴族",
+              "en": "nobility"
+            },
+            "wiki": {
+              "zh": "貴族",
+              "en": "Nobility"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古埃及",
+          "en": "Ancient Egypt"
+        },
+        "title": {
+          "zh": "埃及中王國時期與第十二王朝建立",
+          "en": "Middle Kingdom of Egypt & Twelfth Dynasty"
+        },
+        "detail": {
+          "zh": "阿蒙涅姆赫特一世建立第十二王朝，重整官僚體制並開墾法尤姆綠洲，開創埃及古典文學盛世。",
+          "en": "Amenemhat I founded Egypt's Twelfth Dynasty, centralizing administration, reclaiming the Faiyum oasis, and ushering in a literary golden age."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "埃及中王國時期",
+              "en": "Middle Kingdom of Egypt"
+            },
+            "wiki": {
+              "zh": "中王國時期",
+              "en": "Middle_Kingdom_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十二王朝",
+              "en": "Twelfth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十二王朝",
+              "en": "Twelfth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿蒙涅姆赫特一世",
+              "en": "Amenemhat I"
+            },
+            "wiki": {
+              "zh": "阿蒙涅姆赫特一世",
+              "en": "Amenemhat_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "西努赫的故事",
+              "en": "Story of Sinuhe"
+            },
+            "wiki": {
+              "zh": "西努赫的故事",
+              "en": "Story_of_Sinuhe"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊提塔威都城",
+              "en": "Itjtawy"
+            },
+            "wiki": {
+              "zh": "伊特塔威",
+              "en": "Itjtawy"
+            }
+          },
+          {
+            "label": {
+              "zh": "辛努塞爾特一世",
+              "en": "Senusret I"
+            },
+            "wiki": {
+              "zh": "辛努塞爾特一世",
+              "en": "Senusret_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿蒙神",
+              "en": "Amun"
+            },
+            "wiki": {
+              "zh": "阿蒙",
+              "en": "Amun"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十三王朝",
+              "en": "Thirteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十三王朝",
+              "en": "Thirteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十一王朝",
+              "en": "Eleventh Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十一王朝",
+              "en": "Eleventh_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "貝尼哈桑",
+              "en": "Beni Hasan"
+            },
+            "wiki": {
+              "zh": "贝尼哈桑",
+              "en": "Beni_Hasan"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及",
+              "en": "Ancient Egypt"
+            },
+            "wiki": {
+              "zh": "古埃及",
+              "en": "Ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "卜塔大祭司",
+              "en": "High Priest of Ptah"
+            },
+            "wiki": {
+              "zh": "卜塔大祭司",
+              "en": "High_Priest_of_Ptah"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及文學",
+              "en": "ancient Egyptian literature"
+            },
+            "wiki": {
+              "zh": "古埃及文學",
+              "en": "Ancient_Egyptian_literature"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伯益",
+            "en": "Boyi"
+          },
+          "wiki": {
+            "zh": "伯益",
+            "en": "Bo_Yi_(legendary_leader)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏啟",
+            "en": "Qi of Xia"
+          },
+          "wiki": {
+            "zh": "啟",
+            "en": "Qi_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "大禹",
+            "en": "Yu the Great"
+          },
+          "wiki": {
+            "zh": "禹",
+            "en": "Yu_the_Great"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "武觀",
+            "en": "Wu Guan"
+          },
+          "wiki": {
+            "zh": "启",
+            "en": "Qi_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "辛努塞爾特一世",
+            "en": "Senusret I"
+          },
+          "wiki": {
+            "zh": "辛努塞爾特一世",
+            "en": "Senusret_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿蒙涅姆赫特一世",
+            "en": "Amenemhat I"
+          },
+          "wiki": {
+            "zh": "阿蒙涅姆赫特一世",
+            "en": "Amenemhat_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿蒙涅姆赫特二世",
+            "en": "Amenemhat II"
+          },
+          "wiki": {
+            "zh": "阿蒙涅姆赫特二世",
+            "en": "Amenemhat_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿蒙涅姆赫特四世",
+            "en": "Amenemhat IV"
+          },
+          "wiki": {
+            "zh": "阿蒙涅姆赫特四世",
+            "en": "Amenemhat_IV"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "《尚書・甘誓》保留啟討伐有扈氏前的戰前誓師辭，反映早期王權以「天命」與軍法約束諸侯。",
+        "en": "The 'Speech at Gan' in the Book of Documents preserves Qi's battle oath, illustrating early royal claims to heavenly mandate and military discipline."
+      },
+      "impact": {
+        "zh": "打破禪讓傳統、確立父死子繼的「家天下」世襲王權，標誌中國從部落聯盟邁入早期世襲國家。",
+        "en": "Ended legendary abdication succession in favor of hereditary father-to-son monarchy, marking China's transition from tribal confederacy to early dynastic state."
+      },
+      "primaryQuote": {
+        "zh": "「有扈氏威侮五行，怠棄三正，天用勦絕其命。」",
+        "en": "\"The Youhu clan despises the Five Elements and neglects the three calendars; therefore Heaven is cutting off their mandate.\"",
+        "source": {
+          "zh": "《尚書・甘誓》",
+          "en": "Book of Documents (Shangshu), Speech at Gan"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "陽城（今河南登封）",
+            "en": "Yangcheng (modern Dengfeng, Henan)"
+          },
+          "wiki": {
+            "zh": "陽城_(夏朝)",
+            "en": "Wangchenggang"
+          },
+          "lat": 34.4536,
+          "lng": 113.0503
+        },
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "杞國",
+            "en": "Qi"
+          },
+          "wiki": {
+            "zh": "杞國",
+            "en": "Qi_(Henan)"
+          },
+          "lat": 34.549,
+          "lng": 114.783
+        },
+        {
+          "name": {
+            "zh": "貝尼哈桑",
+            "en": "Beni Hasan"
+          },
+          "wiki": {
+            "zh": "贝尼哈桑",
+            "en": "Beni_Hasan"
+          },
+          "lat": 27.9314,
+          "lng": 30.8753
+        }
+      ],
+      "relatedIds": [
+        "p1-3",
+        "p1-30",
+        "p1-15"
+      ]
+    },
+    {
+      "id": "dd-xia-3",
+      "sortYear": -1958,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1958–1955 BCE",
+        "en": "c. 1958–1955 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 太康",
+        "en": "King Tai Kang"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "太康",
+          "en": "Tai Kang"
+        },
+        "wiki": {
+          "zh": "太康_(夏朝)",
+          "en": "Tai_Kang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "太康失國與有窮氏后羿奪權",
+          "en": "Loss of the Kingdom & Usurpation by Hou Yi"
+        },
+        "detail": {
+          "zh": "沉迷洛水遊獵不理政事，東夷有窮氏首領后羿趁機佔領都城斟鄩，太康流亡客死陽夏。",
+          "en": "Neglected state affairs for hunting south of the Luo River; Hou Yi of the Youqiong clan seized the capital Zhenxun, forcing Tai Kang into exile."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "太康失國",
+              "en": "Tai Kang"
+            },
+            "wiki": {
+              "zh": "太康失國",
+              "en": "Tai_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "后羿",
+              "en": "Hou Yi"
+            },
+            "wiki": {
+              "zh": "后羿_(夏朝)",
+              "en": "Hou_Yi"
+            }
+          },
+          {
+            "label": {
+              "zh": "五子之歌",
+              "en": "Songs of the Five Sons"
+            },
+            "wiki": {
+              "zh": "五子之歌",
+              "en": "Tai_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏代樂舞",
+              "en": "Music of China"
+            },
+            "wiki": {
+              "zh": "中國音樂",
+              "en": "Music_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國史前文化",
+              "en": "prehistory in China"
+            },
+            "wiki": {
+              "zh": "中國史前文化",
+              "en": "Prehistory_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭遺址",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里崗文化",
+              "en": "Erligang culture"
+            },
+            "wiki": {
+              "zh": "二里岗文化",
+              "en": "Erligang_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "下七垣文化",
+              "en": "Xiaqiyuan culture"
+            },
+            "wiki": {
+              "zh": "下七垣文化",
+              "en": "Xiaqiyuan_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳石文化",
+              "en": "Yueshi culture"
+            },
+            "wiki": {
+              "zh": "岳石文化",
+              "en": "Yueshi_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國青銅器",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "愛琴海",
+          "en": "Aegean"
+        },
+        "title": {
+          "zh": "克里特島米諾斯古王宮時代展開",
+          "en": "Minoan Protopalatial Period in Crete"
+        },
+        "detail": {
+          "zh": "克諾索斯與費斯托斯等大型宮殿落成，愛琴海出現成熟的海上貿易網絡與象形文字系統。",
+          "en": "Monumental palaces at Knossos and Phaistos were built on Crete, anchoring maritime trade networks and early Cretan scripts."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "米諾斯文明",
+              "en": "Minoan civilization"
+            },
+            "wiki": {
+              "zh": "米諾斯文明",
+              "en": "Minoan_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "克諾索斯宮",
+              "en": "Knossos"
+            },
+            "wiki": {
+              "zh": "克諾索斯",
+              "en": "Knossos"
+            }
+          },
+          {
+            "label": {
+              "zh": "克里特島",
+              "en": "Crete"
+            },
+            "wiki": {
+              "zh": "克里特島",
+              "en": "Crete"
+            }
+          },
+          {
+            "label": {
+              "zh": "線形文字A",
+              "en": "Linear A"
+            },
+            "wiki": {
+              "zh": "線形文字A",
+              "en": "Linear_A"
+            }
+          },
+          {
+            "label": {
+              "zh": "費斯托斯宮",
+              "en": "Phaistos"
+            },
+            "wiki": {
+              "zh": "斐斯托斯",
+              "en": "Phaistos"
+            }
+          },
+          {
+            "label": {
+              "zh": "米諾斯壁畫",
+              "en": "Minoan art"
+            },
+            "wiki": {
+              "zh": "米諾斯藝術",
+              "en": "Minoan_art"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛琴海青銅時代",
+              "en": "Aegean civilization"
+            },
+            "wiki": {
+              "zh": "愛琴文明",
+              "en": "Aegean_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "克諾索斯御座廳",
+              "en": "Throne Room, Knossos"
+            },
+            "wiki": {
+              "zh": "克诺索斯御座厅",
+              "en": "Throne_Room,_Knossos"
+            }
+          },
+          {
+            "label": {
+              "zh": "線形文字B",
+              "en": "Linear B"
+            },
+            "wiki": {
+              "zh": "线形文字B",
+              "en": "Linear_B"
+            }
+          },
+          {
+            "label": {
+              "zh": "邁錫尼文明",
+              "en": "Mycenaean Greece"
+            },
+            "wiki": {
+              "zh": "邁錫尼文明",
+              "en": "Mycenaean_Greece"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬利亞",
+              "en": "Malia"
+            },
+            "wiki": {
+              "zh": "馬利亞_(考古遺址)",
+              "en": "Malia_(archaeological_site)"
+            }
+          },
+          {
+            "label": {
+              "zh": "米諾斯王宮中心",
+              "en": "Minoan palaces"
+            },
+            "wiki": {
+              "zh": "米诺斯王宫中心",
+              "en": "Minoan_palaces"
+            }
+          },
+          {
+            "label": {
+              "zh": "佩特拉斯",
+              "en": "Petras"
+            },
+            "wiki": {
+              "zh": "佩特拉斯",
+              "en": "Petras"
+            }
+          },
+          {
+            "label": {
+              "zh": "米諾斯語言",
+              "en": "Minoan"
+            },
+            "wiki": {
+              "zh": "米諾斯語言",
+              "en": "Minoan_language"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "仲康",
+            "en": "Zhong Kang"
+          },
+          "wiki": {
+            "zh": "仲康",
+            "en": "Zhong_Kang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "后羿",
+            "en": "Hou Yi"
+          },
+          "wiki": {
+            "zh": "后羿_(夏朝)",
+            "en": "Hou_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "太康",
+            "en": "Tai Kang"
+          },
+          "wiki": {
+            "zh": "太康_(夏朝)",
+            "en": "Tai_Kang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "寒浞",
+            "en": "Han Zhuo"
+          },
+          "wiki": {
+            "zh": "寒浞",
+            "en": "Han_Zhuo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "米諾斯",
+            "en": "Minos"
+          },
+          "wiki": {
+            "zh": "米諾斯",
+            "en": "Minos"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《左傳・襄公四年》與《史記・夏本紀》均記「太康失國」，展現夏初王室與東夷方國之間的激烈權力博弈。",
+        "en": "Both the Zuo Zhuan and Shiji record Tai Kang's loss of power, reflecting intense struggles between the Xia royal house and eastern tribes."
+      },
+      "impact": {
+        "zh": "首次暴露世襲王權缺乏制約的危機，促使後世史家以「太康失國」作為耽於逸樂亡國的經典警誡。",
+        "en": "Exposed the fragility of unchecked hereditary rule, turning 'Taikang losing the state' into a lasting classical warning against royal negligence."
+      },
+      "primaryQuote": {
+        "zh": "「皇祖有訓，民可近，不可下；民惟邦本，本固邦寧。」",
+        "en": "\"Our august ancestor taught: the people should be cherished, never downtrodden; the people are the root of the state, and when the root is firm, the state is at peace.\"",
+        "source": {
+          "zh": "《尚書・五子之歌》",
+          "en": "Book of Documents (Shangshu), Songs of the Five Sons"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里崗文化",
+            "en": "Erligang culture"
+          },
+          "wiki": {
+            "zh": "二里岗文化",
+            "en": "Erligang_culture"
+          },
+          "lat": 34.754,
+          "lng": 113.676
+        },
+        {
+          "name": {
+            "zh": "下七垣文化",
+            "en": "Xiaqiyuan culture"
+          },
+          "wiki": {
+            "zh": "下七垣文化",
+            "en": "Xiaqiyuan_culture"
+          },
+          "lat": 36.263,
+          "lng": 114.2703
+        }
+      ],
+      "relatedIds": [
+        "p1-23",
+        "dd-xia-12",
+        "p1-37"
+      ]
+    },
+    {
+      "id": "dd-xia-4",
+      "sortYear": -1952,
+      "categories": [
+        "politics",
+        "economy",
+        "science",
+        "religion",
+        "environment"
+      ],
+      "year": {
+        "zh": "約 1952–1946 BCE",
+        "en": "c. 1952–1946 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 仲康",
+        "en": "King Zhong Kang"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "仲康",
+          "en": "Zhong Kang"
+        },
+        "wiki": {
+          "zh": "中康",
+          "en": "Zhong_Kang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "傀儡王位與「仲康日食」天文記載",
+          "en": "Puppet Reign & the Zhong Kang Solar Eclipse"
+        },
+        "detail": {
+          "zh": "太康之弟，由后羿擁立為傀儡夏王；史載其在位期間發生日食，因天文官羲和失職而命胤侯征伐。",
+          "en": "Installed as a puppet king by Hou Yi; his reign is famous in classical texts for a solar eclipse and the punishment of negligent royal astronomers Xi and He."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "仲康日食",
+              "en": "Zhong Kang"
+            },
+            "wiki": {
+              "zh": "仲康日食",
+              "en": "Solar_eclipse_of_October_22,_2137_BC"
+            }
+          },
+          {
+            "label": {
+              "zh": "尚書·胤征",
+              "en": "Book of Documents (Yin Zheng)"
+            },
+            "wiki": {
+              "zh": "尚書_(書)",
+              "en": "Book_of_Documents"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國古代天文學",
+              "en": "Chinese Astronomy"
+            },
+            "wiki": {
+              "zh": "中國天文學史",
+              "en": "Chinese_astronomy"
+            }
+          },
+          {
+            "label": {
+              "zh": "羲和",
+              "en": "Xihe (Astronomers)"
+            },
+            "wiki": {
+              "zh": "羲和",
+              "en": "Xihe_(deity)"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏小正",
+              "en": "Xia Xiaozheng"
+            },
+            "wiki": {
+              "zh": "夏小正",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "古代日食紀錄",
+              "en": "Solar eclipse"
+            },
+            "wiki": {
+              "zh": "日食",
+              "en": "Solar_eclipse"
+            }
+          },
+          {
+            "label": {
+              "zh": "曆法觀象授時",
+              "en": "Chinese calendar"
+            },
+            "wiki": {
+              "zh": "農曆",
+              "en": "Chinese_calendar"
+            }
+          },
+          {
+            "label": {
+              "zh": "羲和官制",
+              "en": "Xihe (deity)"
+            },
+            "wiki": {
+              "zh": "羲和",
+              "en": "Xihe_(deity)"
+            }
+          },
+          {
+            "label": {
+              "zh": "四書五經",
+              "en": "Four Books and Five Classics"
+            },
+            "wiki": {
+              "zh": "四書五經",
+              "en": "Four_Books_and_Five_Classics"
+            }
+          },
+          {
+            "label": {
+              "zh": "十三經",
+              "en": "Thirteen Classics"
+            },
+            "wiki": {
+              "zh": "十三經",
+              "en": "Thirteen_Classics"
+            }
+          },
+          {
+            "label": {
+              "zh": "今文經學",
+              "en": "New Text Confucianism"
+            },
+            "wiki": {
+              "zh": "今文经学",
+              "en": "New_Text_School"
+            }
+          },
+          {
+            "label": {
+              "zh": "儀禮",
+              "en": "Etiquette and Ceremonial"
+            },
+            "wiki": {
+              "zh": "儀禮",
+              "en": "Etiquette_and_Ceremonial"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "近東",
+          "en": "Near East"
+        },
+        "title": {
+          "zh": "亞述商隊在安納托利亞建立卡魯姆商站",
+          "en": "Old Assyrian Trade Colonies in Anatolia"
+        },
+        "detail": {
+          "zh": "古亞述商人遠赴小亞細亞卡尼什設立貿易殖民地，以錫與紡織品換取白銀，留下數萬件楔形文字商業泥板。",
+          "en": "Old Assyrian merchants established trading colonies such as Kanesh in Anatolia, leaving tens of thousands of cuneiform commercial tablets."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "亞述",
+              "en": "Assyria"
+            },
+            "wiki": {
+              "zh": "亚述",
+              "en": "Assyria"
+            }
+          },
+          {
+            "label": {
+              "zh": "古亞述時期",
+              "en": "Old Assyrian Period"
+            },
+            "wiki": {
+              "zh": "亚述",
+              "en": "Assyria"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡內什商站",
+              "en": "Kanesh (Kültepe)"
+            },
+            "wiki": {
+              "zh": "佳內什卡河",
+              "en": "Dyanyshka"
+            }
+          },
+          {
+            "label": {
+              "zh": "楔形文字泥板",
+              "en": "Cuneiform Tablets"
+            },
+            "wiki": {
+              "zh": "楔形文字",
+              "en": "Cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "安納托利亞商路",
+              "en": "Anatolia"
+            },
+            "wiki": {
+              "zh": "安納托利亞",
+              "en": "Anatolia"
+            }
+          },
+          {
+            "label": {
+              "zh": "楔形文字",
+              "en": "Cuneiform"
+            },
+            "wiki": {
+              "zh": "楔形文字",
+              "en": "Cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "古代天文學",
+              "en": "History of astronomy"
+            },
+            "wiki": {
+              "zh": "天文學史",
+              "en": "History_of_astronomy"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃蘭",
+              "en": "Elam"
+            },
+            "wiki": {
+              "zh": "埃蘭",
+              "en": "Elam"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述學",
+              "en": "Assyriology"
+            },
+            "wiki": {
+              "zh": "亞述學",
+              "en": "Assyriology"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿卡德語",
+              "en": "Akkadian"
+            },
+            "wiki": {
+              "zh": "阿卡德語",
+              "en": "Akkadian_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "古波斯楔形文字",
+              "en": "Old Persian cuneiform"
+            },
+            "wiki": {
+              "zh": "古波斯楔形文字",
+              "en": "Old_Persian_cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "貝希斯敦銘文",
+              "en": "Behistun inscription"
+            },
+            "wiki": {
+              "zh": "貝希斯敦銘文",
+              "en": "Behistun_inscription"
+            }
+          },
+          {
+            "label": {
+              "zh": "NIN",
+              "en": "NIN"
+            },
+            "wiki": {
+              "zh": "NIN",
+              "en": "NIN_(cuneiform)"
+            }
+          },
+          {
+            "label": {
+              "zh": "丁吉爾",
+              "en": "𒀭"
+            },
+            "wiki": {
+              "zh": "丁吉爾",
+              "en": "Dingir"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "亞述",
+            "en": "Erishum I"
+          },
+          "wiki": {
+            "zh": "伊里舒姆一世",
+            "en": "Erishum_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "仲康",
+            "en": "Zhong Kang"
+          },
+          "wiki": {
+            "zh": "仲康",
+            "en": "Zhong_Kang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "后羿",
+            "en": "Hou Yi"
+          },
+          "wiki": {
+            "zh": "后羿_(神话人物)",
+            "en": "Hou_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "普祖爾-阿淑爾一世",
+            "en": "Puzur-Ashur I"
+          },
+          "wiki": {
+            "zh": "普祖尔亚述一世",
+            "en": "Puzur-Ashur_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "羲和",
+            "en": "Xihe (deity)"
+          },
+          "wiki": {
+            "zh": "羲和",
+            "en": "Xihe_(deity)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "「仲康日食」常被視為中國文獻最早的日食紀錄，現代天文史學界多推算對應公元前 20 世紀至前 19 世紀間的日食。",
+        "en": "The Zhong Kang eclipse is often cited as China's earliest recorded solar eclipse, analyzed by archaeoastronomers to help anchor early Xia chronology."
+      },
+      "impact": {
+        "zh": "留下中國文獻最早可考的日食記錄之一（「仲康日食」），成為現代夏商周斷代工程校準早期曆法的重要線索。",
+        "en": "Preserved one of China's earliest textual solar eclipse records, providing modern archaeoastronomers a key benchmark for calibrating early chronology."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "埃蘭",
+            "en": "Elam"
+          },
+          "wiki": {
+            "zh": "埃蘭",
+            "en": "Elam"
+          },
+          "lat": 29.9,
+          "lng": 52.4
+        },
+        {
+          "name": {
+            "zh": "貝希斯敦銘文",
+            "en": "Behistun inscription"
+          },
+          "wiki": {
+            "zh": "貝希斯敦銘文",
+            "en": "Behistun_inscription"
+          },
+          "lat": 34.3904,
+          "lng": 47.4359
+        }
+      ],
+      "relatedIds": [
+        "p1-42",
+        "p1-19",
+        "dd-shang-25"
+      ]
+    },
+    {
+      "id": "dd-xia-5",
+      "sortYear": -1943,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "environment"
+      ],
+      "year": {
+        "zh": "約 1943–1916 BCE",
+        "en": "c. 1943–1916 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 相",
+        "en": "King Xiang of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "相",
+          "en": "Xiang of Xia"
+        },
+        "wiki": {
+          "zh": "相_(夏朝)",
+          "en": "Xiang_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "遷居帝丘、寒浞弒羿與夏室中絕",
+          "en": "Flight to Diqiu, Han Zhuo's Coup & Interregnum"
+        },
+        "detail": {
+          "zh": "仲康之子，避居帝丘依附斟灌、斟鄩二氏；寒浞殺后羿奪權後發兵攻滅相，夏朝進入約四十年「無王」時期。",
+          "en": "Fled to Diqiu under loyalist clans; after Han Zhuo assassinated Hou Yi and seized power, Han's forces killed Xiang, triggering a ~40-year Xia interregnum."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "寒浞",
+              "en": "Han Zhuo"
+            },
+            "wiki": {
+              "zh": "寒浞",
+              "en": "Han_Zhuo"
+            }
+          },
+          {
+            "label": {
+              "zh": "帝丘",
+              "en": "Diqiu (Puyang)"
+            },
+            "wiki": {
+              "zh": "帝丘",
+              "en": "Xiang_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "少康",
+              "en": "Youreng Clan"
+            },
+            "wiki": {
+              "zh": "少康",
+              "en": "Shao_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "斟鄩",
+              "en": "Zhenxun"
+            },
+            "wiki": {
+              "zh": "斟鄩",
+              "en": "Zhenxun"
+            }
+          },
+          {
+            "label": {
+              "zh": "濮陽帝丘",
+              "en": "Puyang"
+            },
+            "wiki": {
+              "zh": "濮陽市",
+              "en": "Puyang"
+            }
+          },
+          {
+            "label": {
+              "zh": "有鬲氏",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "有鬲氏",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "相",
+              "en": "Xiang of Xia"
+            },
+            "wiki": {
+              "zh": "相_(夏朝)",
+              "en": "Xiang_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "洛陽盆地",
+              "en": "Luoyang"
+            },
+            "wiki": {
+              "zh": "洛陽市",
+              "en": "Luoyang"
+            }
+          },
+          {
+            "label": {
+              "zh": "陶寺遺址",
+              "en": "Taosi"
+            },
+            "wiki": {
+              "zh": "陶寺遺址",
+              "en": "Taosi"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "南亞",
+          "en": "South Asia"
+        },
+        "title": {
+          "zh": "印度河流域文明進入晚期哈拉帕轉型",
+          "en": "Transition to the Late Harappan Phase"
+        },
+        "detail": {
+          "zh": "摩亨佐-達羅與哈拉帕等大城因季風轉弱與河道變遷逐漸衰微，人口向恆河流域與古吉拉特遷徙。",
+          "en": "Major Indus Valley cities like Mohenjo-daro and Harappa began declining amid shifting monsoons and river systems, dispersing settlements eastward."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "印度河流域文明",
+              "en": "Indus Valley Civilisation"
+            },
+            "wiki": {
+              "zh": "印度河流域文明",
+              "en": "Indus_Valley_Civilisation"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈拉帕",
+              "en": "Harappa"
+            },
+            "wiki": {
+              "zh": "哈拉帕_(巴基斯坦)",
+              "en": "Harappa"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩亨佐-達羅",
+              "en": "Mohenjo-daro"
+            },
+            "wiki": {
+              "zh": "摩亨佐-达罗",
+              "en": "Mohenjo-daro"
+            }
+          },
+          {
+            "label": {
+              "zh": "印度河文字",
+              "en": "Indus Script"
+            },
+            "wiki": {
+              "zh": "印度河文字",
+              "en": "Indus_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "印度河城市規劃",
+              "en": "Sanitation of the Indus Valley Civilisation"
+            },
+            "wiki": {
+              "zh": "城市規劃",
+              "en": "Urban_planning"
+            }
+          },
+          {
+            "label": {
+              "zh": "4.2千年事件",
+              "en": "4.2-kiloyear event"
+            },
+            "wiki": {
+              "zh": "4.2千年事件",
+              "en": "4.2-kiloyear_event"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈拉帕語",
+              "en": "Harappan"
+            },
+            "wiki": {
+              "zh": "哈拉帕语",
+              "en": "Harappan_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃蘭-達羅毗荼語系",
+              "en": "Elamo-Dravidian"
+            },
+            "wiki": {
+              "zh": "埃兰-达罗毗荼语系",
+              "en": "Elamo-Dravidian_languages"
+            }
+          },
+          {
+            "label": {
+              "zh": "信德省",
+              "en": "Sindh"
+            },
+            "wiki": {
+              "zh": "信德省",
+              "en": "Sindh"
+            }
+          },
+          {
+            "label": {
+              "zh": "印度河",
+              "en": "Indus River"
+            },
+            "wiki": {
+              "zh": "印度河",
+              "en": "Indus_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "可薩人",
+              "en": "Khazars"
+            },
+            "wiki": {
+              "zh": "可萨人",
+              "en": "Khazars"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴基斯坦建築",
+              "en": "Pakistani architecture"
+            },
+            "wiki": {
+              "zh": "巴基斯坦建築",
+              "en": "Pakistani_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴哈伊信仰",
+              "en": "Baháʼí Faith"
+            },
+            "wiki": {
+              "zh": "巴哈伊信仰",
+              "en": "Baháʼí_Faith"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "后緡",
+            "en": "Queen Min"
+          },
+          "wiki": {
+            "zh": "相_(夏朝)",
+            "en": "Xiang_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏相",
+            "en": "Xiang of Xia"
+          },
+          "wiki": {
+            "zh": "相_(夏朝)",
+            "en": "Xiang_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "寒浞",
+            "en": "Han Zhuo"
+          },
+          "wiki": {
+            "zh": "寒浞",
+            "en": "Han_Zhuo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "少康",
+            "en": "Shao Kang"
+          },
+          "wiki": {
+            "zh": "少康",
+            "en": "Shao_Kang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "靡",
+            "en": "Mi (Xia dynasty)"
+          },
+          "wiki": {
+            "zh": "靡",
+            "en": ""
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "相遇害時，懷孕的妻子后緡逃回娘家有仍氏生下少康，成為日後復國的關鍵血脈。",
+        "en": "When Xiang was slain, his pregnant consort Queen Min escaped to her natal Youreng clan and gave birth to Shao Kang."
+      },
+      "impact": {
+        "zh": "夏王室一度中斷數十年，反映早期中原王權與東夷有窮氏、伯明氏之間的劇烈權力拉鋸。",
+        "en": "Marked a multi-decade interruption of Xia rule, illustrating intense power struggles between the Central Plains royal house and eastern clans."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "信德省",
+            "en": "Sindh"
+          },
+          "wiki": {
+            "zh": "信德省",
+            "en": "Sindh"
+          },
+          "lat": 24.87,
+          "lng": 67.05
+        },
+        {
+          "name": {
+            "zh": "印度河",
+            "en": "Indus River"
+          },
+          "wiki": {
+            "zh": "印度河",
+            "en": "Indus_River"
+          },
+          "lat": 23.9944,
+          "lng": 67.4308
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-6",
+        "dd-xia-7",
+        "p1-3"
+      ]
+    },
+    {
+      "id": "dd-xia-6",
+      "sortYear": -1875,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1875–1855 BCE",
+        "en": "c. 1875–1855 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 少康",
+        "en": "King Shao Kang"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "少康",
+          "en": "Shao Kang"
+        },
+        "wiki": {
+          "zh": "少康",
+          "en": "Shao_Kang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「少康中興」：滅寒浞復國",
+          "en": "Shao Kang Restoration: Defeat of Han Zhuo"
+        },
+        "detail": {
+          "zh": "自幼流亡有仍氏與有虞氏，在綸邑積聚「有田一成、有眾一旅」，聯手舊臣靡誅殺寒浞父子，重建夏室。",
+          "en": "Raised in exile, Shao Kang built a base at Lun, allied with loyalist minister Mi to defeat Han Zhuo and his sons, and restored the Xia dynasty."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "少康中興",
+              "en": "Shao Kang"
+            },
+            "wiki": {
+              "zh": "少康中興",
+              "en": "Shao_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "少康",
+              "en": "Lun (Shao Kang's Base)"
+            },
+            "wiki": {
+              "zh": "少康",
+              "en": "Shao_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭遺址",
+              "en": "Erlitou Site"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭宮殿基址",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏代青銅爵",
+              "en": "Jue (vessel)"
+            },
+            "wiki": {
+              "zh": "爵",
+              "en": "Jue_(vessel)"
+            }
+          },
+          {
+            "label": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "鳴條之戰",
+              "en": "Battle of Mingtiao"
+            },
+            "wiki": {
+              "zh": "鳴條之戰",
+              "en": "Battle_of_Mingtiao"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "有虞氏",
+              "en": "Youyu-shi"
+            },
+            "wiki": {
+              "zh": "有虞氏",
+              "en": "Youyu_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "斟鄩",
+              "en": "Zhenxun"
+            },
+            "wiki": {
+              "zh": "斟鄩",
+              "en": "Zhenxun"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "古巴比倫第一王朝建立（約 1894 BCE）",
+          "en": "Founding of the First Babylonian Dynasty"
+        },
+        "detail": {
+          "zh": "阿摩利人首領蘇穆阿布姆在巴比倫建立獨立王國，為後來漢摩拉比統一兩河流域奠基。",
+          "en": "Amorite ruler Sumu-abum established an independent kingdom at Babylon, laying the foundation for Hammurabi's later empire."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "古巴比倫",
+              "en": "First Babylonian dynasty"
+            },
+            "wiki": {
+              "zh": "舊巴比倫帝國",
+              "en": "First_Babylonian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿摩利人",
+              "en": "Amorites"
+            },
+            "wiki": {
+              "zh": "阿摩利人",
+              "en": "Amorites"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴比倫城",
+              "en": "Babylon"
+            },
+            "wiki": {
+              "zh": "巴比倫",
+              "en": "Babylon"
+            }
+          },
+          {
+            "label": {
+              "zh": "幼發拉底河水利",
+              "en": "Euphrates"
+            },
+            "wiki": {
+              "zh": "幼發拉底河",
+              "en": "Euphrates"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾—阿卡德雙語文化",
+              "en": "Akkadian language"
+            },
+            "wiki": {
+              "zh": "阿卡德語",
+              "en": "Akkadian_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "楔形文字",
+              "en": "cuneiform"
+            },
+            "wiki": {
+              "zh": "楔形文字",
+              "en": "Cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾語",
+              "en": "Sumerian"
+            },
+            "wiki": {
+              "zh": "蘇美爾語",
+              "en": "Sumerian_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "原始閃語",
+              "en": "Proto-Semitic"
+            },
+            "wiki": {
+              "zh": "原始閃語",
+              "en": "Proto-Semitic_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "寧利勒",
+              "en": "Ninlil"
+            },
+            "wiki": {
+              "zh": "宁利勒",
+              "en": "Ninlil"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述學",
+              "en": "Assyriology"
+            },
+            "wiki": {
+              "zh": "亞述學",
+              "en": "Assyriology"
+            }
+          },
+          {
+            "label": {
+              "zh": "古體拉丁語",
+              "en": "Old Latin"
+            },
+            "wiki": {
+              "zh": "古體拉丁語",
+              "en": "Old_Latin"
+            }
+          },
+          {
+            "label": {
+              "zh": "安努",
+              "en": "Anu"
+            },
+            "wiki": {
+              "zh": "安努",
+              "en": "Anu"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "夏杼",
+            "en": "Zhu of Xia"
+          },
+          "wiki": {
+            "zh": "杼",
+            "en": "Zhu_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "寒浞",
+            "en": "Han Zhuo"
+          },
+          "wiki": {
+            "zh": "寒浞",
+            "en": "Han_Zhuo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "少康",
+            "en": "Shao Kang"
+          },
+          "wiki": {
+            "zh": "少康",
+            "en": "Shao_Kang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蘇姆阿布姆",
+            "en": "Sumu-abum"
+          },
+          "wiki": {
+            "zh": "苏姆阿布姆",
+            "en": "Sumu-abum"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "女艾",
+            "en": "Nü Ai"
+          },
+          "wiki": {
+            "zh": "女艾",
+            "en": ".ai"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "「少康中興」成為中國史上首個亡國復辟的典範，其「一成一旅」典故常為後世復國與創業所引用。",
+        "en": "The 'Shao Kang Restoration' became the archetype of dynastic revival in Chinese historiography."
+      },
+      "impact": {
+        "zh": "以「一成一旅」的殘餘力量復國，樹立中國歷史上「中興」敘事的原型，使夏王朝延續數百年。",
+        "en": "Restored the dynasty from a tiny territorial base, establishing the archetype of dynastic 'restoration' (zhongxing) in Chinese political history."
+      },
+      "primaryQuote": {
+        "zh": "「有田一成，有眾一旅，能布其德，而兆其謀，以收夏眾，撫其官職。」",
+        "en": "\"With a single square of land and a single brigade of five hundred men, he spread his virtue, laid his plans, gathered the Xia people, and restored its offices.\"",
+        "source": {
+          "zh": "《左傳・哀公元年》",
+          "en": "Commentary of Zuo (Zuo Zhuan), 1st Year of Duke Ai"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里頭文化",
+            "en": "Erlitou culture"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7018,
+          "lng": 112.6971
+        },
+        {
+          "name": {
+            "zh": "貝希斯敦銘文",
+            "en": "Behistun inscription"
+          },
+          "wiki": {
+            "zh": "貝希斯敦銘文",
+            "en": "Behistun_inscription"
+          },
+          "lat": 34.3904,
+          "lng": 47.4359
+        }
+      ],
+      "relatedIds": [
+        "p1-3",
+        "dd-xia-7",
+        "dd-xia-8"
+      ]
+    },
+    {
+      "id": "dd-xia-7",
+      "sortYear": -1852,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1852–1836 BCE",
+        "en": "c. 1852–1836 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 杼",
+        "en": "King Zhu of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "杼",
+          "en": "Zhu of Xia"
+        },
+        "wiki": {
+          "zh": "杼",
+          "en": "Zhu_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「杼作甲矛」、東征東夷與夏朝鼎盛",
+          "en": "Invention of Armor & Peak Xia Expansion Eastward"
+        },
+        "detail": {
+          "zh": "少康之子，遷都老丘以經略東方，史稱「杼作甲」「杼作矛」革新軍備，征討東夷直抵東海之濱。",
+          "en": "Moved the capital east to Laoqiu, credited with inventing leather armor and spears, and expanded Xia influence over the Dongyi to the East China Sea."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "杼作甲矛",
+              "en": "Zhu Invents Armor and Spear"
+            },
+            "wiki": {
+              "zh": "杼",
+              "en": "Zhu_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "杼",
+              "en": "Yuan (Xia Capital)"
+            },
+            "wiki": {
+              "zh": "杼",
+              "en": "Zhu_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "老丘",
+              "en": "Laoqiu"
+            },
+            "wiki": {
+              "zh": "老丘",
+              "en": "Zhu_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭青銅鑄造坊",
+              "en": "Bronze Age China"
+            },
+            "wiki": {
+              "zh": "青銅時代",
+              "en": "Bronze_Age_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "少昊",
+              "en": "Shaohao"
+            },
+            "wiki": {
+              "zh": "少昊",
+              "en": "Shaohao"
+            }
+          },
+          {
+            "label": {
+              "zh": "蚩尤",
+              "en": "Chiyou"
+            },
+            "wiki": {
+              "zh": "蚩尤",
+              "en": "Chiyou"
+            }
+          },
+          {
+            "label": {
+              "zh": "華夏",
+              "en": "Huaxia"
+            },
+            "wiki": {
+              "zh": "華夏",
+              "en": "Huaxia"
+            }
+          },
+          {
+            "label": {
+              "zh": "三皇五帝",
+              "en": "Three Sovereigns and Five Emperors"
+            },
+            "wiki": {
+              "zh": "三皇五帝",
+              "en": "Three_Sovereigns_and_Five_Emperors"
+            }
+          },
+          {
+            "label": {
+              "zh": "涿鹿之戰",
+              "en": "Battle of Zhuolu"
+            },
+            "wiki": {
+              "zh": "涿鹿之戰",
+              "en": "Battle_of_Zhuolu"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "九黎",
+              "en": "Jiuli"
+            },
+            "wiki": {
+              "zh": "九黎",
+              "en": "Jiuli_tribe"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古埃及",
+          "en": "Ancient Egypt"
+        },
+        "title": {
+          "zh": "辛努塞爾特三世征服努比亞與加強中央集權",
+          "en": "Senusret III's Nubian Campaigns & Centralization"
+        },
+        "detail": {
+          "zh": "埃及中王國國力達致頂峰，法老辛努塞爾特三世削弱地方州長勢力，並在努比亞邊境築起連串要塞。",
+          "en": "Middle Kingdom Egypt reached its zenith under Senusret III, who curtailed provincial nomarchs and fortified Egypt's southern Nubian frontier."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "辛努塞爾特三世",
+              "en": "Senusret III"
+            },
+            "wiki": {
+              "zh": "辛努塞爾特三世",
+              "en": "Senusret_III"
+            }
+          },
+          {
+            "label": {
+              "zh": "努比亞",
+              "en": "Nubia"
+            },
+            "wiki": {
+              "zh": "努比亚",
+              "en": "Nubia"
+            }
+          },
+          {
+            "label": {
+              "zh": "布亨要塞",
+              "en": "Buhen Fortress"
+            },
+            "wiki": {
+              "zh": "布亨",
+              "en": "Buchen"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及中王國時期",
+              "en": "Middle Kingdom of Egypt"
+            },
+            "wiki": {
+              "zh": "中王國時期",
+              "en": "Middle_Kingdom_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "法尤姆綠洲開發",
+              "en": "Faiyum"
+            },
+            "wiki": {
+              "zh": "法尤姆",
+              "en": "Faiyum"
+            }
+          },
+          {
+            "label": {
+              "zh": "中王國邊境要塞網",
+              "en": "Buhen"
+            },
+            "wiki": {
+              "zh": "中緬邊境作戰",
+              "en": "1960–1961_campaign_at_the_China–Burma_border"
+            }
+          },
+          {
+            "label": {
+              "zh": "加龍湖",
+              "en": "Lake Moeris"
+            },
+            "wiki": {
+              "zh": "加龍湖",
+              "en": "Lake_Moeris"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及歷史",
+              "en": "history of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及歷史",
+              "en": "History_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及",
+              "en": "Ancient Egypt"
+            },
+            "wiki": {
+              "zh": "古埃及",
+              "en": "Ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "前王朝時期",
+              "en": "Predynastic Period of Egypt"
+            },
+            "wiki": {
+              "zh": "史前埃及",
+              "en": "Predynastic_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "庫施王國",
+              "en": "Kingdom of Kush"
+            },
+            "wiki": {
+              "zh": "庫施王國",
+              "en": "Kingdom_of_Kush"
+            }
+          },
+          {
+            "label": {
+              "zh": "撒哈拉沙漠",
+              "en": "Sahara"
+            },
+            "wiki": {
+              "zh": "撒哈拉沙漠",
+              "en": "Sahara"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "夏杼",
+            "en": "Zhu of Xia"
+          },
+          "wiki": {
+            "zh": "杼",
+            "en": "Zhu_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏槐",
+            "en": "Huai of Xia"
+          },
+          "wiki": {
+            "zh": "槐_(夏朝)",
+            "en": "Huai_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "少康",
+            "en": "Shao Kang"
+          },
+          "wiki": {
+            "zh": "少康",
+            "en": "Shao_Kang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "辛努塞爾特一世",
+            "en": "Senusret I"
+          },
+          "wiki": {
+            "zh": "辛努塞爾特一世",
+            "en": "Senusret_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "辛努塞爾特三世",
+            "en": "Senusret III"
+          },
+          "wiki": {
+            "zh": "辛努塞爾特三世",
+            "en": "Senusret_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿蒙涅姆赫特三世",
+            "en": "Amenemhat III"
+          },
+          "wiki": {
+            "zh": "阿蒙涅姆赫特三世",
+            "en": "Amenemhat_III"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "靡",
+            "en": "Mi (Xia dynasty)"
+          },
+          "wiki": {
+            "zh": "靡",
+            "en": ""
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《國語・魯語》讚譽「杼能帥禹者也，夏后氏報焉」，說明夏人將杼視作僅次於大禹的功勳君主。",
+        "en": "The Discourses of the States notes that the Xia honored Zhu with special thanksgiving sacrifices as a worthy successor to Yu."
+      },
+      "impact": {
+        "zh": "改進甲冑與矛兵器並東征東海，將夏朝勢力推向山東與淮河流域，迎來夏代國力與青銅禮器文化的鼎盛期。",
+        "en": "Introduced improved armor and spears while campaigning eastward, extending Xia influence toward Shandong and the Huai valley at the dynasty's height."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "秦國",
+            "en": "Qin"
+          },
+          "wiki": {
+            "zh": "秦國",
+            "en": "Qin_(state)"
+          },
+          "lat": 33.0491,
+          "lng": 106.9936
+        },
+        {
+          "name": {
+            "zh": "加龍湖",
+            "en": "Lake Moeris"
+          },
+          "wiki": {
+            "zh": "加龍湖",
+            "en": "Lake_Moeris"
+          },
+          "lat": 29.4722,
+          "lng": 30.6142
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-6",
+        "p1-3",
+        "dd-xia-5"
+      ]
+    },
+    {
+      "id": "dd-xia-8",
+      "sortYear": -1833,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1833–1790 BCE",
+        "en": "c. 1833–1790 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 芬（槐）",
+        "en": "King Huai (Fen) of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "槐（芬）",
+          "en": "Huai of Xia"
+        },
+        "wiki": {
+          "zh": "槐_(夏朝)",
+          "en": "Huai_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "九夷來朝與中原和平共處",
+          "en": "Tribute from the Nine Yi & Peaceful Consolidation"
+        },
+        "detail": {
+          "zh": "杼之子，文獻又作「槐」。在位期間延續父業，淮泗流域的九夷部落前來朝貢，華夏與東夷關係趨於穩定。",
+          "en": "Son of Zhu (recorded as both Fen and Huai); maintained Xia prosperity as the Nine Yi tribes of the Huai–Si basin came to pay tribute."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "九夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "九夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏槐",
+              "en": "Huai of Xia"
+            },
+            "wiki": {
+              "zh": "槐_(夏朝)",
+              "en": "Huai_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou Culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏代玉禮器",
+              "en": "Chinese jade"
+            },
+            "wiki": {
+              "zh": "古玉",
+              "en": "Chinese_jade"
+            }
+          },
+          {
+            "label": {
+              "zh": "早期陶禮器",
+              "en": "Pottery"
+            },
+            "wiki": {
+              "zh": "製陶",
+              "en": "Pottery"
+            }
+          },
+          {
+            "label": {
+              "zh": "龍山文化",
+              "en": "Longshan culture"
+            },
+            "wiki": {
+              "zh": "龍山文化",
+              "en": "Longshan_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭遺址",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳石文化",
+              "en": "Yueshi culture"
+            },
+            "wiki": {
+              "zh": "岳石文化",
+              "en": "Yueshi_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國史前文化",
+              "en": "prehistory in China"
+            },
+            "wiki": {
+              "zh": "中國史前文化",
+              "en": "Prehistory_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國青銅器",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          },
+          {
+            "label": {
+              "zh": "大汶口文化",
+              "en": "Dawenkou culture"
+            },
+            "wiki": {
+              "zh": "大汶口文化",
+              "en": "Dawenkou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "夷夏東西說",
+              "en": "East Yi West Xia"
+            },
+            "wiki": {
+              "zh": "夷夏東西說",
+              "en": "East_Yi_West_Xia"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "沙姆希阿達德一世建立上美索不達米亞王國",
+          "en": "Shamshi-Adad I's Kingdom of Upper Mesopotamia"
+        },
+        "detail": {
+          "zh": "阿摩利軍事強人沙姆希阿達德一世統一亞述與馬里，稱霸兩河流域北部。",
+          "en": "Amorite conqueror Shamshi-Adad I united Assyria and Mari into a powerful northern Mesopotamian kingdom."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "馬里王國",
+              "en": "Mari, Syria"
+            },
+            "wiki": {
+              "zh": "马里_(叙利亚)",
+              "en": "Mari,_Syria"
+            }
+          },
+          {
+            "label": {
+              "zh": "上美索不達米亞王國",
+              "en": "Kingdom of Upper Mesopotamia"
+            },
+            "wiki": {
+              "zh": "沙姆希阿达德一世",
+              "en": "Shamshi-Adad_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿卡德語",
+              "en": "Akkadian Language"
+            },
+            "wiki": {
+              "zh": "阿卡德語",
+              "en": "Akkadian_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述爾",
+              "en": "Assur"
+            },
+            "wiki": {
+              "zh": "亚述古城",
+              "en": "Assur"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙姆希阿達德一世",
+              "en": "Shamshi-Adad I"
+            },
+            "wiki": {
+              "zh": "沙姆希阿达德一世",
+              "en": "Shamshi-Adad_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述王表",
+              "en": "Assyrian King List"
+            },
+            "wiki": {
+              "zh": "亞述王表",
+              "en": "Assyrian_King_List"
+            }
+          },
+          {
+            "label": {
+              "zh": "古近東外交書信",
+              "en": "Ancient Near East"
+            },
+            "wiki": {
+              "zh": "古代近東",
+              "en": "Ancient_Near_East"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞神話",
+              "en": "Mesopotamian mythology"
+            },
+            "wiki": {
+              "zh": "美索不達米亞神話",
+              "en": "Mesopotamian_mythology"
+            }
+          },
+          {
+            "label": {
+              "zh": "蘇美爾語",
+              "en": "Sumerian"
+            },
+            "wiki": {
+              "zh": "蘇美爾語",
+              "en": "Sumerian_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "原始閃語",
+              "en": "Proto-Semitic"
+            },
+            "wiki": {
+              "zh": "原始閃語",
+              "en": "Proto-Semitic_language"
+            }
+          },
+          {
+            "label": {
+              "zh": "古體拉丁語",
+              "en": "Old Latin"
+            },
+            "wiki": {
+              "zh": "古體拉丁語",
+              "en": "Old_Latin"
+            }
+          },
+          {
+            "label": {
+              "zh": "楔形文字",
+              "en": "cuneiform"
+            },
+            "wiki": {
+              "zh": "楔形文字",
+              "en": "Cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "喉音理論",
+              "en": "laryngeal theory"
+            },
+            "wiki": {
+              "zh": "喉音理論",
+              "en": "Laryngeal_theory"
+            }
+          },
+          {
+            "label": {
+              "zh": "赫梯楔形文字",
+              "en": "Hittite cuneiform"
+            },
+            "wiki": {
+              "zh": "赫梯楔形文字",
+              "en": "Hittite_cuneiform"
+            }
+          },
+          {
+            "label": {
+              "zh": "梵語",
+              "en": "Sanskrit"
+            },
+            "wiki": {
+              "zh": "梵語",
+              "en": "Sanskrit"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "夏槐",
+            "en": "Huai of Xia"
+          },
+          "wiki": {
+            "zh": "槐_(夏朝)",
+            "en": "Huai_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏芒",
+            "en": "Mang of Xia"
+          },
+          "wiki": {
+            "zh": "芒_(夏朝)",
+            "en": "Mang_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙姆希阿達德一世",
+            "en": "Shamshi-Adad I"
+          },
+          "wiki": {
+            "zh": "沙姆希阿达德一世",
+            "en": "Shamshi-Adad_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "齊姆里-利姆",
+            "en": "Zimri-Lim"
+          },
+          "wiki": {
+            "zh": "兹姆里·利姆",
+            "en": "Zimri-Lim"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "伊什梅-達干一世",
+            "en": "Ishme-Dagan I"
+          },
+          "wiki": {
+            "zh": "伊什麦达干",
+            "en": "Ishme-Dagan_I"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "雅赫敦-利姆",
+            "en": "Yahdun-Lim"
+          },
+          "wiki": {
+            "zh": "亚赫顿·林",
+            "en": "Yahdun-Lim"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記・夏本紀》稱其名「槐」，《竹書紀年》則作「芬」；同期考古年代大致對應二里頭文化早期發展。",
+        "en": "Called Huai in the Shiji and Fen in the Bamboo Annals; his era broadly aligns with the formative phase of the Erlitou culture."
+      },
+      "impact": {
+        "zh": "九夷遣使來朝，象徵夏朝以禮樂與朝貢網絡穩定中原與東夷的和平互動。",
+        "en": "Received tribute missions from the Nine Yi tribes, stabilizing peaceful diplomatic and ceremonial ties between the Central Plains and eastern peoples."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "梵語",
+            "en": "Sanskrit"
+          },
+          "wiki": {
+            "zh": "梵語",
+            "en": "Sanskrit"
+          },
+          "lat": 26.5,
+          "lng": 71.5
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-9",
+        "dd-xia-6",
+        "p1-3"
+      ]
+    },
+    {
+      "id": "dd-xia-9",
+      "sortYear": -1789,
+      "categories": [
+        "politics",
+        "culture",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1789–1732 BCE",
+        "en": "c. 1789–1732 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 芒",
+        "en": "King Mang of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "芒",
+          "en": "Mang of Xia"
+        },
+        "wiki": {
+          "zh": "芒_(夏朝)",
+          "en": "Mang_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "沉珪祭河、東狩東海與禮制延續",
+          "en": "Jade Sacrifices to the Yellow River & Eastern Hunt"
+        },
+        "detail": {
+          "zh": "芬（槐）之子，《竹書紀年》記載其以玄圭沉於黃河祭祀河神，並巡狩東海獲大魚，展現夏王室對東方海疆的控制力。",
+          "en": "Son of Huai; the Bamboo Annals records his ceremonial jade offerings to the Yellow River and an expedition to the East Sea."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "芒_",
+              "en": "Jade Rituals of Xia"
+            },
+            "wiki": {
+              "zh": "芒_(夏朝)",
+              "en": "Mang_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "玉圭",
+              "en": "Jade Gui Tablet"
+            },
+            "wiki": {
+              "zh": "玉圭",
+              "en": "Cong_(jade)"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭遺址",
+              "en": "Early Bronze Age Rituals"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "芒",
+              "en": "Mang of Xia"
+            },
+            "wiki": {
+              "zh": "芒_(夏朝)",
+              "en": "Mang_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "玉璋與玉牙璋",
+              "en": "Yazhang"
+            },
+            "wiki": {
+              "zh": "三星堆出土玉邊璋",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "青銅禮器萌芽",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          },
+          {
+            "label": {
+              "zh": "祭祀",
+              "en": "Sacrifice"
+            },
+            "wiki": {
+              "zh": "祭祀",
+              "en": "Jisi"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里崗文化",
+              "en": "Erligang culture"
+            },
+            "wiki": {
+              "zh": "二里岗文化",
+              "en": "Erligang_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國史前文化",
+              "en": "prehistory in China"
+            },
+            "wiki": {
+              "zh": "中國史前文化",
+              "en": "Prehistory_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳石文化",
+              "en": "Yueshi culture"
+            },
+            "wiki": {
+              "zh": "岳石文化",
+              "en": "Yueshi_culture"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "巴比倫漢摩拉比即位與《漢摩拉比法典》",
+          "en": "Reign of Hammurabi & Code of Hammurabi"
+        },
+        "detail": {
+          "zh": "漢摩拉比（約 1792–1750 BCE）統一兩河流域，頒布刻於玄武岩碑上的《漢摩拉比法典》，確立早期法治傳統。",
+          "en": "Hammurabi (r. c. 1792–1750 BCE) unified Mesopotamia and inscribed his famous stele of laws governing commerce, family, and justice."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "漢摩拉比法典",
+              "en": "Code of Hammurabi"
+            },
+            "wiki": {
+              "zh": "汉谟拉比法典",
+              "en": "Code_of_Hammurabi"
+            }
+          },
+          {
+            "label": {
+              "zh": "古巴比倫",
+              "en": "Old Babylonian Empire"
+            },
+            "wiki": {
+              "zh": "巴比倫尼亞",
+              "en": "Babylonia"
+            }
+          },
+          {
+            "label": {
+              "zh": "以眼還眼",
+              "en": "Eye for an Eye"
+            },
+            "wiki": {
+              "zh": "以眼还眼",
+              "en": "Eye_for_an_eye"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑪爾杜克",
+              "en": "Marduk"
+            },
+            "wiki": {
+              "zh": "馬爾杜克",
+              "en": "Marduk"
+            }
+          },
+          {
+            "label": {
+              "zh": "古巴比倫天文數學",
+              "en": "Babylonian mathematics"
+            },
+            "wiki": {
+              "zh": "巴比伦数学",
+              "en": "Babylonian_mathematics"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙瑪什",
+              "en": "Shamash"
+            },
+            "wiki": {
+              "zh": "沙瑪什",
+              "en": "Shamash"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃努瑪·埃利什",
+              "en": "Enûma Eliš"
+            },
+            "wiki": {
+              "zh": "埃努瑪·埃利什",
+              "en": "Enūma_Eliš"
+            }
+          },
+          {
+            "label": {
+              "zh": "恩利爾",
+              "en": "Enlil"
+            },
+            "wiki": {
+              "zh": "恩利爾",
+              "en": "Enlil"
+            }
+          },
+          {
+            "label": {
+              "zh": "恩基",
+              "en": "Enki"
+            },
+            "wiki": {
+              "zh": "恩基",
+              "en": "Enki"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴比倫宗教",
+              "en": "Babylonian religion"
+            },
+            "wiki": {
+              "zh": "巴比倫宗教",
+              "en": "Babylonian_religion"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿勃祖",
+              "en": "Abzu"
+            },
+            "wiki": {
+              "zh": "阿勃祖",
+              "en": "Abzu"
+            }
+          },
+          {
+            "label": {
+              "zh": "古代美索不達米亞宗教",
+              "en": "Ancient Mesopotamian religion"
+            },
+            "wiki": {
+              "zh": "古代美索不達米亞宗教",
+              "en": "Ancient_Mesopotamian_religion"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞神話",
+              "en": "Mesopotamian mythology"
+            },
+            "wiki": {
+              "zh": "美索不達米亞神話",
+              "en": "Mesopotamian_mythology"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "夏槐",
+            "en": "Huai of Xia"
+          },
+          "wiki": {
+            "zh": "槐_(夏朝)",
+            "en": "Huai_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏泄",
+            "en": "Xie of Xia"
+          },
+          "wiki": {
+            "zh": "泄",
+            "en": "Xie_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏芒",
+            "en": "Mang of Xia"
+          },
+          "wiki": {
+            "zh": "芒_(夏朝)",
+            "en": "Mang_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "漢摩拉比",
+            "en": "Hammurabi"
+          },
+          "wiki": {
+            "zh": "漢謨拉比",
+            "en": "Hammurabi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "薩姆蘇-伊路納",
+            "en": "Samsu-iluna"
+          },
+          "wiki": {
+            "zh": "萨姆苏·伊路那",
+            "en": "Samsu-iluna"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "辛-穆巴利特",
+            "en": "Sin-Muballit"
+          },
+          "wiki": {
+            "zh": "辛-穆巴利特",
+            "en": "Sin-Muballit"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "約公元前 1750 年前後，河南偃師二里頭遺址已出現大型宮殿基址與青銅爵、綠松石龍形器等高級禮器。",
+        "en": "Around 1750 BCE, the Erlitou site in Henan featured palatial foundations, bronze jue vessels, and turquoise dragon artifacts."
+      },
+      "impact": {
+        "zh": "透過沉珪祭河等國家祭典強化王權與自然秩序的象徵連結，鞏固夏室宗教禮儀權威。",
+        "en": "Reinforced royal religious authority through state river sacrifices and ritual jade offerings, linking kingship to cosmic order."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里崗文化",
+            "en": "Erligang culture"
+          },
+          "wiki": {
+            "zh": "二里岗文化",
+            "en": "Erligang_culture"
+          },
+          "lat": 34.754,
+          "lng": 113.676
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-8",
+        "p1-3",
+        "dd-xia-11"
+      ]
+    },
+    {
+      "id": "dd-xia-10",
+      "sortYear": -1730,
+      "categories": [
+        "economy",
+        "culture",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "約 1730–1706 BCE",
+        "en": "c. 1730–1706 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 泄",
+        "en": "King Xie of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "泄",
+          "en": "Xie of Xia"
+        },
+        "wiki": {
+          "zh": "泄",
+          "en": "Xie_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "冊封東夷方國與王亥客死有易",
+          "en": "Enfeoffing Eastern Tribes & Rise of Early Shang"
+        },
+        "detail": {
+          "zh": "芒之子，對歸附的六夷部落加封爵命，開啟早期諸侯分封雛形；同期商族先祖王亥在有易被殺，商部族開始崛起。",
+          "en": "Granted titles to six eastern tribes in an early form of vassalage; meanwhile, the proto-Shang leader Wang Hai was killed in Youyi."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "王亥",
+              "en": "Wang Hai"
+            },
+            "wiki": {
+              "zh": "王亥",
+              "en": "Wang_Hai_of_Shang"
+            }
+          },
+          {
+            "label": {
+              "zh": "商族先公",
+              "en": "Predynastic Shang"
+            },
+            "wiki": {
+              "zh": "先商",
+              "en": "Predynastic_Shang"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏泄",
+              "en": "Xie of Xia"
+            },
+            "wiki": {
+              "zh": "泄",
+              "en": "Xie_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "商人貿易起源",
+              "en": "Shang dynasty"
+            },
+            "wiki": {
+              "zh": "商朝",
+              "en": "Shang_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "上甲微復仇滅有易",
+              "en": "Shang Jia Wei"
+            },
+            "wiki": {
+              "zh": "上甲微",
+              "en": "Shang_Jia_Wei"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏商方國體系",
+              "en": "Fangguo"
+            },
+            "wiki": {
+              "zh": "方国",
+              "en": "Fangguo"
+            }
+          },
+          {
+            "label": {
+              "zh": "甲骨文",
+              "en": "oracle bone script"
+            },
+            "wiki": {
+              "zh": "甲骨文",
+              "en": "Oracle_bone_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "殷墟",
+              "en": "Yinxu"
+            },
+            "wiki": {
+              "zh": "殷墟",
+              "en": "Yinxu"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "不列顛／西歐",
+          "en": "Britain / Western Europe"
+        },
+        "title": {
+          "zh": "巨石陣青銅時代威塞克斯文化鼎盛",
+          "en": "Wessex Culture & Stonehenge Final Phase"
+        },
+        "detail": {
+          "zh": "英格蘭南部巨石陣周邊興起富裕的威塞克斯青銅文化，隨葬品見黃金飾物與來自波羅的海的琥珀。",
+          "en": "The Bronze Age Wessex culture flourished around Stonehenge, marked by rich burial mounds with goldwork and Baltic amber."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "巨石陣",
+              "en": "Stonehenge"
+            },
+            "wiki": {
+              "zh": "巨石陣",
+              "en": "Stonehenge"
+            }
+          },
+          {
+            "label": {
+              "zh": "威塞克斯文化",
+              "en": "Wessex Culture"
+            },
+            "wiki": {
+              "zh": "威塞克斯王國",
+              "en": "Wessex"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐洲青銅時代",
+              "en": "Bronze Age Europe"
+            },
+            "wiki": {
+              "zh": "青銅時代",
+              "en": "Bronze_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "北歐琥珀貿易網",
+              "en": "Amber Road"
+            },
+            "wiki": {
+              "zh": "琥珀之路",
+              "en": "Amber_Road"
+            }
+          },
+          {
+            "label": {
+              "zh": "史前天文祭祀遺址",
+              "en": "Archaeoastronomy"
+            },
+            "wiki": {
+              "zh": "考古天文學",
+              "en": "Archaeoastronomy"
+            }
+          },
+          {
+            "label": {
+              "zh": "七國時代",
+              "en": "Heptarchy"
+            },
+            "wiki": {
+              "zh": "七國時代",
+              "en": "Heptarchy"
+            }
+          },
+          {
+            "label": {
+              "zh": "麥西亞王國",
+              "en": "Kingdom of Mercia"
+            },
+            "wiki": {
+              "zh": "麥西亞王國",
+              "en": "Mercia"
+            }
+          },
+          {
+            "label": {
+              "zh": "盎格魯-撒克遜英格蘭",
+              "en": "Anglo-Saxon England"
+            },
+            "wiki": {
+              "zh": "盎格鲁-撒克逊英格兰",
+              "en": "History_of_Anglo-Saxon_England"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃塞克斯王國",
+              "en": "Kingdom of Essex"
+            },
+            "wiki": {
+              "zh": "埃塞克斯王國",
+              "en": "Kingdom_of_Essex"
+            }
+          },
+          {
+            "label": {
+              "zh": "肯特王國",
+              "en": "Kingdom of Kent"
+            },
+            "wiki": {
+              "zh": "肯特王國",
+              "en": "Kingdom_of_Kent"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩塞克斯王國",
+              "en": "Kingdom of Sussex"
+            },
+            "wiki": {
+              "zh": "薩塞克斯王國",
+              "en": "Kingdom_of_Sussex"
+            }
+          },
+          {
+            "label": {
+              "zh": "史前不列顛",
+              "en": "prehistoric Britain"
+            },
+            "wiki": {
+              "zh": "史前不列顛",
+              "en": "Prehistoric_Britain"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伊尹",
+            "en": "Yi Yin"
+          },
+          "wiki": {
+            "zh": "伊尹",
+            "en": "Yi_Yin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "商湯",
+            "en": "Tang"
+          },
+          "wiki": {
+            "zh": "商湯",
+            "en": "Tang_of_Shang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏泄",
+            "en": "Xie of Xia"
+          },
+          "wiki": {
+            "zh": "泄",
+            "en": "Xie_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "太丁",
+            "en": "Da Ding of Shang"
+          },
+          "wiki": {
+            "zh": "太丁",
+            "en": "Da_Ding"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "河伯",
+            "en": "Hebo"
+          },
+          "wiki": {
+            "zh": "河伯",
+            "en": "Hebo"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王亥",
+            "en": "Wang Hai"
+          },
+          "wiki": {
+            "zh": "王亥",
+            "en": "Wang_Hai_of_Shang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王恆",
+            "en": "Wang Heng"
+          },
+          "wiki": {
+            "zh": "王恆_(商朝)",
+            "en": ""
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "上甲微",
+            "en": "Shang Jia Wei"
+          },
+          "wiki": {
+            "zh": "上甲微",
+            "en": "Shang_Jia"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "殷墟甲骨文中頻繁出現祭祀先公「王亥」的卜辭，間接印證夏代中後期商族已在黃河下游活躍。",
+        "en": "Yinxu oracle bones frequently record sacrifices to ancestor Wang Hai, corroborating proto-Shang activity during the mid-to-late Xia era."
+      },
+      "impact": {
+        "zh": "正式冊封東夷方國並見證商族先公王亥興起，折射出中原以外方國商業與畜牧力量的崛起。",
+        "en": "Invested eastern polities with royal titles while witnessing the rise of early Shang pastoral-trading clans on the northern frontier."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "殷墟",
+            "en": "Yinxu"
+          },
+          "wiki": {
+            "zh": "殷墟",
+            "en": "Yinxu"
+          },
+          "lat": 36.1225,
+          "lng": 114.3186
+        },
+        {
+          "name": {
+            "zh": "麥西亞王國",
+            "en": "Kingdom of Mercia"
+          },
+          "wiki": {
+            "zh": "麥西亞王國",
+            "en": "Mercia"
+          },
+          "lat": 52.6,
+          "lng": -1.6
+        }
+      ],
+      "relatedIds": [
+        "dd-shang-1",
+        "p1-2",
+        "dd-shang-3"
+      ]
+    },
+    {
+      "id": "dd-xia-11",
+      "sortYear": -1702,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "law"
+      ],
+      "year": {
+        "zh": "約 1702–1644 BCE",
+        "en": "c. 1702–1644 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 不降",
+        "en": "King Bu Jiang"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "不降",
+          "en": "Bu Jiang"
+        },
+        "wiki": {
+          "zh": "不降",
+          "en": "Bu_Jiang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "夏朝在位最久之君、西征九苑與兄終弟及",
+          "en": "Longest-Reigning Xia King & Campaigns Against Jiuyuan"
+        },
+        "detail": {
+          "zh": "泄之子，傳世在位長達五十九年，曾多次親征西北九苑方國；晚年內禪王位予弟扃，打破父死子繼慣例。",
+          "en": "Reigned a traditional 59 years, campaigning against the northwestern Jiuyuan tribes before abdicating in favor of his younger brother Jiong."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "兄終弟及",
+              "en": "Agnatic seniority"
+            },
+            "wiki": {
+              "zh": "兄終弟及",
+              "en": "Agnatic_seniority"
+            }
+          },
+          {
+            "label": {
+              "zh": "不降",
+              "en": "Campaign Against Jiuyuan"
+            },
+            "wiki": {
+              "zh": "不降",
+              "en": "Bu_Jiang"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏不降",
+              "en": "Bu Jiang"
+            },
+            "wiki": {
+              "zh": "不降",
+              "en": "Bu_Jiang"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化三期",
+              "en": "Erlitou Period III"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "西北羌戎邊患",
+              "en": "Qiang (historical people)"
+            },
+            "wiki": {
+              "zh": "古羌人",
+              "en": "Qiang_(historical_people)"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭都邑高峰",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          },
+          {
+            "label": {
+              "zh": "扃",
+              "en": "Jiong of Xia"
+            },
+            "wiki": {
+              "zh": "扃",
+              "en": "Jiong_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "宗法制度",
+              "en": "Zongfa"
+            },
+            "wiki": {
+              "zh": "宗法",
+              "en": "Patriarchal_clan_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里崗文化",
+              "en": "Erligang culture"
+            },
+            "wiki": {
+              "zh": "二里岗文化",
+              "en": "Erligang_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國史前文化",
+              "en": "prehistory in China"
+            },
+            "wiki": {
+              "zh": "中國史前文化",
+              "en": "Prehistory_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳石文化",
+              "en": "Yueshi culture"
+            },
+            "wiki": {
+              "zh": "岳石文化",
+              "en": "Yueshi_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "下七垣文化",
+              "en": "Xiaqiyuan culture"
+            },
+            "wiki": {
+              "zh": "下七垣文化",
+              "en": "Xiaqiyuan_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國青銅器",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "安納托利亞／埃及",
+          "en": "Anatolia / Egypt"
+        },
+        "title": {
+          "zh": "西臺古王國興起與埃及喜克索斯人入侵",
+          "en": "Rise of the Hittite Old Kingdom & Hyksos in Egypt"
+        },
+        "detail": {
+          "zh": "安納托利亞西臺人建立以哈圖沙為都的強權；西亞喜克索斯人憑戰車與複合弓入主尼羅河三角洲。",
+          "en": "The Hittites established their Old Kingdom at Hattusa in Anatolia while the Hyksos introduced horse-drawn chariots and seized northern Egypt."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "赫梯",
+              "en": "Hittites"
+            },
+            "wiki": {
+              "zh": "赫梯",
+              "en": "Hittites"
+            }
+          },
+          {
+            "label": {
+              "zh": "喜克索斯人",
+              "en": "Hyksos"
+            },
+            "wiki": {
+              "zh": "喜克索斯人",
+              "en": "Hyksos"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈圖沙",
+              "en": "Hattusa"
+            },
+            "wiki": {
+              "zh": "哈图沙",
+              "en": "Hattusa"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬戰車",
+              "en": "Chariot"
+            },
+            "wiki": {
+              "zh": "雙輪戰車",
+              "en": "Chariot"
+            }
+          },
+          {
+            "label": {
+              "zh": "前2千紀",
+              "en": "2nd millennium BC"
+            },
+            "wiki": {
+              "zh": "前2千纪",
+              "en": "2nd_millennium_BC"
+            }
+          },
+          {
+            "label": {
+              "zh": "加喜特人",
+              "en": "Kassites"
+            },
+            "wiki": {
+              "zh": "加喜特人",
+              "en": "Kassites"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及歷史",
+              "en": "history of ancient Egypt"
+            },
+            "wiki": {
+              "zh": "古埃及历史",
+              "en": "History_of_ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二中間時期",
+              "en": "Second Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第二中间时期",
+              "en": "Second_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十七王朝",
+              "en": "Seventeenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十七王朝",
+              "en": "Seventeenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及歷史",
+              "en": "history of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及歷史",
+              "en": "History_of_Egypt"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "卡摩斯",
+            "en": "Kamose"
+          },
+          "wiki": {
+            "zh": "卡摩斯",
+            "en": "Kamose"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "哈圖西里一世",
+            "en": "Hattusili I"
+          },
+          "wiki": {
+            "zh": "哈图西里一世",
+            "en": "Hattusili_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏不降",
+            "en": "Bu Jiang"
+          },
+          "wiki": {
+            "zh": "不降",
+            "en": "Bu_Jiang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏廑",
+            "en": "Jin of Xia"
+          },
+          "wiki": {
+            "zh": "廑",
+            "en": "Jin_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏扃",
+            "en": "Jiong of Xia"
+          },
+          "wiki": {
+            "zh": "扃",
+            "en": "Jiong_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "穆爾西里一世",
+            "en": "Mursili I"
+          },
+          "wiki": {
+            "zh": "穆爾西里一世",
+            "en": "Mursili_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "薩利提斯",
+            "en": "Salitis"
+          },
+          "wiki": {
+            "zh": "喜克索斯人",
+            "en": "Hyksos"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "西臺帝國",
+            "en": "Labarna I"
+          },
+          "wiki": {
+            "zh": "西臺帝國",
+            "en": "Hittites"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "不降被視為夏朝中晚期最後一位強勢君主，其退位內禪引發後續支系王位更迭，漸成夏室衰落伏筆。",
+        "en": "Bu Jiang is viewed as the last strong ruler of late-middle Xia; his fraternal succession set the stage for later dynastic disputes."
+      },
+      "impact": {
+        "zh": "在位近一甲子並內禪其弟，展現早期王權在「父死子繼」與「兄終弟及」間的彈性過渡。",
+        "en": "Reigned nearly six decades before abdicating to his brother, showing the flexible interplay between filial and fraternal succession in early kingship."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里崗文化",
+            "en": "Erligang culture"
+          },
+          "wiki": {
+            "zh": "二里岗文化",
+            "en": "Erligang_culture"
+          },
+          "lat": 34.754,
+          "lng": 113.676
+        },
+        {
+          "name": {
+            "zh": "下七垣文化",
+            "en": "Xiaqiyuan culture"
+          },
+          "wiki": {
+            "zh": "下七垣文化",
+            "en": "Xiaqiyuan_culture"
+          },
+          "lat": 36.263,
+          "lng": 114.2703
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-12",
+        "dd-xia-13",
+        "dd-shang-1"
+      ]
+    },
+    {
+      "id": "dd-xia-12",
+      "sortYear": -1643,
+      "categories": [
+        "politics",
+        "science",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "約 1643–1626 BCE",
+        "en": "c. 1643–1626 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 扃",
+        "en": "King Jiong of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "扃",
+          "en": "Jiong of Xia"
+        },
+        "wiki": {
+          "zh": "扃",
+          "en": "Jiong_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "兄終弟及守成時期",
+          "en": "Fraternal Succession & Quiet Reign"
+        },
+        "detail": {
+          "zh": "不降之弟，接受兄長內禪即位，在位期間政局大體平穩，卒後傳位於子廑。",
+          "en": "Younger brother of Bu Jiang who inherited the throne peacefully; historical records note a relatively uneventful reign before passing power to his son Jin."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "夏扃",
+              "en": "Jiong of Xia"
+            },
+            "wiki": {
+              "zh": "扃",
+              "en": "Jiong_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "兄終弟及",
+              "en": "Fraternal Succession"
+            },
+            "wiki": {
+              "zh": "兄終弟及",
+              "en": "Agnatic_seniority"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou Bronzes"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭青銅鼎",
+              "en": "Ding (vessel)"
+            },
+            "wiki": {
+              "zh": "鼎",
+              "en": "Ding_(vessel)"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏代酒器爵與斝",
+              "en": "Chinese ritual bronzes"
+            },
+            "wiki": {
+              "zh": "中国青铜器",
+              "en": "Chinese_ritual_bronzes"
+            }
+          },
+          {
+            "label": {
+              "zh": "中原青銅冶金擴散",
+              "en": "Bronze Age"
+            },
+            "wiki": {
+              "zh": "青銅時代",
+              "en": "Bronze_Age"
+            }
+          },
+          {
+            "label": {
+              "zh": "失蠟法",
+              "en": "Lost-wax casting"
+            },
+            "wiki": {
+              "zh": "失蜡法",
+              "en": "Lost-wax_casting"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭遺址",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國史前文化",
+              "en": "prehistory in China"
+            },
+            "wiki": {
+              "zh": "中國史前文化",
+              "en": "Prehistory_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "岳石文化",
+              "en": "Yueshi culture"
+            },
+            "wiki": {
+              "zh": "岳石文化",
+              "en": "Yueshi_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "盤龍城遺址",
+              "en": "Panlongcheng"
+            },
+            "wiki": {
+              "zh": "盘龙城遗址",
+              "en": "Panlongcheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "屈家嶺文化",
+              "en": "Qujialing culture"
+            },
+            "wiki": {
+              "zh": "屈家嶺文化",
+              "en": "Qujialing_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "愛琴海錫拉島（聖托里尼）火山爆發前夕",
+          "en": "Aegean Bronze Age Ahead of the Thera Eruption"
+        },
+        "detail": {
+          "zh": "米諾斯新王宮文明與阿克羅蒂里繁榮發展，壁畫藝術與海上貿易遍及東地中海。",
+          "en": "Minoan Neopalatial society and Akrotiri on Thera flourished with vibrant frescoes and far-reaching eastern Mediterranean trade."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "米諾斯火山爆發",
+              "en": "Minoan eruption"
+            },
+            "wiki": {
+              "zh": "米诺斯火山爆发",
+              "en": "Minoan_eruption"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖托里尼",
+              "en": "Santorini (Thera)"
+            },
+            "wiki": {
+              "zh": "聖托里尼",
+              "en": "Santorini"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿克羅蒂里",
+              "en": "Akrotiri (Santorini)"
+            },
+            "wiki": {
+              "zh": "阿克罗蒂里_(考古遗址)",
+              "en": "Akrotiri_(prehistoric_city)"
+            }
+          },
+          {
+            "label": {
+              "zh": "米諾斯文明",
+              "en": "Minoan Civilization"
+            },
+            "wiki": {
+              "zh": "米諾斯文明",
+              "en": "Minoan_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿克羅蒂里壁畫遺址",
+              "en": "Akrotiri (prehistoric city)"
+            },
+            "wiki": {
+              "zh": "阿克罗蒂里_(考古遗址)",
+              "en": "Akrotiri_(prehistoric_city)"
+            }
+          },
+          {
+            "label": {
+              "zh": "火山灰氣候降溫",
+              "en": "Volcanic winter"
+            },
+            "wiki": {
+              "zh": "火山冬天",
+              "en": "Volcanic_winter"
+            }
+          },
+          {
+            "label": {
+              "zh": "克諾索斯",
+              "en": "Knossos"
+            },
+            "wiki": {
+              "zh": "克諾索斯",
+              "en": "Knossos"
+            }
+          },
+          {
+            "label": {
+              "zh": "克諾索斯御座廳",
+              "en": "Throne Room, Knossos"
+            },
+            "wiki": {
+              "zh": "克诺索斯御座厅",
+              "en": "Throne_Room,_Knossos"
+            }
+          },
+          {
+            "label": {
+              "zh": "克里特島",
+              "en": "Crete"
+            },
+            "wiki": {
+              "zh": "克里特島",
+              "en": "Crete"
+            }
+          },
+          {
+            "label": {
+              "zh": "基克拉澤斯文明",
+              "en": "Cycladic civilization"
+            },
+            "wiki": {
+              "zh": "基克拉泽斯文明",
+              "en": "Cycladic_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "邁錫尼文明",
+              "en": "Mycenaean Greece"
+            },
+            "wiki": {
+              "zh": "邁錫尼文明",
+              "en": "Mycenaean_Greece"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛琴文明",
+              "en": "Aegean civilization"
+            },
+            "wiki": {
+              "zh": "愛琴文明",
+              "en": "Aegean_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "斐斯托斯",
+              "en": "Phaistos"
+            },
+            "wiki": {
+              "zh": "斐斯托斯",
+              "en": "Phaistos"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "哈圖西里一世",
+            "en": "Hattusili I"
+          },
+          "wiki": {
+            "zh": "哈图西里一世",
+            "en": "Hattusili_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏不降",
+            "en": "Bu Jiang"
+          },
+          "wiki": {
+            "zh": "不降",
+            "en": "Bu_Jiang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏孔甲",
+            "en": "Kong Jia"
+          },
+          "wiki": {
+            "zh": "孔甲",
+            "en": "Kong_Jia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏廑",
+            "en": "Jin of Xia"
+          },
+          "wiki": {
+            "zh": "廑",
+            "en": "Jin_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏扃",
+            "en": "Jiong of Xia"
+          },
+          "wiki": {
+            "zh": "扃",
+            "en": "Jiong_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "拉巴爾納一世",
+            "en": "Labarna I"
+          },
+          "wiki": {
+            "zh": "拉巴尔那一世",
+            "en": "Labarna_I"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "《竹書紀年》載不降退位後十年方卒，扃在位期間仍居都城老丘，維持夏代基本秩序。",
+        "en": "The Bamboo Annals records that Bu Jiang lived ten more years after abdicating while Jiong maintained the capital at Laoqiu."
+      },
+      "impact": {
+        "zh": "延續兄終弟及的和平交接，但亦埋下日後直系與旁系支脈爭奪王位的隱患。",
+        "en": "Maintained peaceful fraternal succession, though it sowed future tensions between senior and junior royal branches."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "盤龍城遺址",
+            "en": "Panlongcheng"
+          },
+          "wiki": {
+            "zh": "盘龙城遗址",
+            "en": "Panlongcheng"
+          },
+          "lat": 30.6944,
+          "lng": 114.2656
+        },
+        {
+          "name": {
+            "zh": "克諾索斯",
+            "en": "Knossos"
+          },
+          "wiki": {
+            "zh": "克諾索斯",
+            "en": "Knossos"
+          },
+          "lat": 35.298,
+          "lng": 25.1632
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-11",
+        "dd-xia-3",
+        "dd-xia-13"
+      ]
+    },
+    {
+      "id": "dd-xia-13",
+      "sortYear": -1622,
+      "categories": [
+        "politics",
+        "science",
+        "environment"
+      ],
+      "year": {
+        "zh": "約 1622–1615 BCE",
+        "en": "c. 1622–1615 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 廑",
+        "en": "King Jin of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "廑",
+          "en": "Jin of Xia"
+        },
+        "wiki": {
+          "zh": "廑",
+          "en": "Jin_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "遷都西河、氣候異象與早逝",
+          "en": "Move to Xihe, Drought Anomalies & Early Death"
+        },
+        "detail": {
+          "zh": "扃之子，一作胤甲，遷都西河；《竹書紀年》記其在位末年天大旱、「十日並出」，不久病逝，王位重歸不降一脈。",
+          "en": "Son of Jiong who moved the capital to Xihe; the Bamboo Annals records severe drought and ominous solar phenomena before his early death."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "廑",
+              "en": "Xihe (Xia Capital)"
+            },
+            "wiki": {
+              "zh": "廑",
+              "en": "Jin_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏廑",
+              "en": "Jin of Xia"
+            },
+            "wiki": {
+              "zh": "廑",
+              "en": "Jin_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "竹書紀年",
+              "en": "Bamboo Annals"
+            },
+            "wiki": {
+              "zh": "竹書紀年",
+              "en": "Bamboo_Annals"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏代晚期都邑遷移",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "旱災",
+              "en": "Drought"
+            },
+            "wiki": {
+              "zh": "乾旱",
+              "en": "Drought"
+            }
+          },
+          {
+            "label": {
+              "zh": "有虞氏",
+              "en": "Youyu-shi"
+            },
+            "wiki": {
+              "zh": "有虞氏",
+              "en": "Youyu_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國神話",
+              "en": "Chinese mythology"
+            },
+            "wiki": {
+              "zh": "中國神話",
+              "en": "Chinese_mythology"
+            }
+          },
+          {
+            "label": {
+              "zh": "斟鄩",
+              "en": "Zhenxun"
+            },
+            "wiki": {
+              "zh": "斟鄩",
+              "en": "Zhenxun"
+            }
+          },
+          {
+            "label": {
+              "zh": "鯀禹治水",
+              "en": "Great Flood"
+            },
+            "wiki": {
+              "zh": "鲧禹治水",
+              "en": "Great_Flood_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭遺址",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古埃及",
+          "en": "Ancient Egypt"
+        },
+        "title": {
+          "zh": "埃及第二中間期與底比斯割據",
+          "en": "Egypt's Second Intermediate Period"
+        },
+        "detail": {
+          "zh": "喜克索斯第十五王朝統治下埃及，本土政權退守南方底比斯，雙方展開長期對峙。",
+          "en": "While the Hyksos Fifteenth Dynasty ruled Lower Egypt, native Egyptian rulers consolidated power in Upper Egypt at Thebes."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "第二中間期",
+              "en": "Second Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第二中间时期",
+              "en": "Second_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "底比斯 (埃及)",
+              "en": "Thebes, Egypt"
+            },
+            "wiki": {
+              "zh": "底比斯_(埃及)",
+              "en": "Thebes,_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿瓦里斯",
+              "en": "Avaris"
+            },
+            "wiki": {
+              "zh": "阿瓦里斯",
+              "en": "Avaris"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十七王朝",
+              "en": "Seventeenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十七王朝",
+              "en": "Seventeenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡摩斯反攻喜克索斯",
+              "en": "Kamose"
+            },
+            "wiki": {
+              "zh": "卡摩斯",
+              "en": "Kamose"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼羅河",
+              "en": "Nile"
+            },
+            "wiki": {
+              "zh": "尼羅河",
+              "en": "Nile"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十三王朝",
+              "en": "Thirteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十三王朝",
+              "en": "Thirteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二中間時期",
+              "en": "Second Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第二中间时期",
+              "en": "Second_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "喜克索斯人",
+              "en": "Hyksos"
+            },
+            "wiki": {
+              "zh": "喜克索斯人",
+              "en": "Hyksos"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三中間時期",
+              "en": "Third Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第三中間時期",
+              "en": "Third_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及",
+              "en": "Ancient Egypt"
+            },
+            "wiki": {
+              "zh": "古埃及",
+              "en": "Ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十五王朝",
+              "en": "Fifteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十五王朝",
+              "en": "Fifteenth_Dynasty_of_Egypt"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "卡摩斯",
+            "en": "Kamose"
+          },
+          "wiki": {
+            "zh": "卡摩斯",
+            "en": "Kamose"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "商湯",
+            "en": "Tang"
+          },
+          "wiki": {
+            "zh": "商湯",
+            "en": "Tang_of_Shang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "塞納赫特里·雅赫摩斯",
+            "en": "Senakhtenre Ahmose"
+          },
+          "wiki": {
+            "zh": "塞纳赫特里·雅赫摩斯",
+            "en": "Senakhtenre_Ahmose"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏不降",
+            "en": "Bu Jiang"
+          },
+          "wiki": {
+            "zh": "不降",
+            "en": "Bu_Jiang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏孔甲",
+            "en": "Kong Jia"
+          },
+          "wiki": {
+            "zh": "孔甲",
+            "en": "Kong_Jia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏廑",
+            "en": "Jin of Xia"
+          },
+          "wiki": {
+            "zh": "廑",
+            "en": "Jin_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿波菲斯 (法老)",
+            "en": "Apophis (Pharaoh)"
+          },
+          "wiki": {
+            "zh": "阿波比",
+            "en": "Apepi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陶二世",
+            "en": "Seqenenre Tao"
+          },
+          "wiki": {
+            "zh": "陶二世",
+            "en": "Seqenenre_Tao"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "學界推測「十日並出」或與嚴重乾旱、大氣塵埃或愛琴海錫拉火山爆發引發的全球氣候異常有關。",
+        "en": "Some researchers link late-Xia drought and sky anomalies in the Bamboo Annals to major volcanic climate disruptions of the late 17th century BCE."
+      },
+      "impact": {
+        "zh": "遷都西河與異常乾旱氣候疊加，反映夏代中後期生態壓力與統治中心動搖。",
+        "en": "Relocation of the capital amid severe climatic anomalies reflected growing ecological strain and political fragility in late Xia."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "鯀禹治水",
+            "en": "Great Flood"
+          },
+          "wiki": {
+            "zh": "鲧禹治水",
+            "en": "Great_Flood_(China)"
+          },
+          "lat": 36.1242,
+          "lng": 116.0977
+        },
+        {
+          "name": {
+            "zh": "古埃及",
+            "en": "Ancient Egypt"
+          },
+          "wiki": {
+            "zh": "古埃及",
+            "en": "Ancient_Egypt"
+          },
+          "lat": 29.8,
+          "lng": 31.3
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-11",
+        "dd-shang-1",
+        "dd-xia-12"
+      ]
+    },
+    {
+      "id": "dd-xia-14",
+      "sortYear": -1612,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "約 1612–1604 BCE",
+        "en": "c. 1612–1604 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 孔甲",
+        "en": "King Kong Jia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "孔甲",
+          "en": "Kong Jia"
+        },
+        "wiki": {
+          "zh": "孔甲",
+          "en": "Kong_Jia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「好方鬼神、事淫亂」與夏朝由盛轉衰",
+          "en": "Superstition, Misrule & Onset of Xia Decline"
+        },
+        "detail": {
+          "zh": "不降之子、廑之堂兄；《史記》稱其沉迷鬼神巫術與享樂，諸侯漸生離心，夏朝國勢自此急劇下滑。",
+          "en": "Son of Bu Jiang; the Shiji blames his obsession with spirits and extravagance for alienating vassal states and triggering the Xia dynasty's decline."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "劉累",
+              "en": "Liu Lei"
+            },
+            "wiki": {
+              "zh": "劉累",
+              "en": "Kong_Jia"
+            }
+          },
+          {
+            "label": {
+              "zh": "孔甲亂夏",
+              "en": "Decline under Kong Jia"
+            },
+            "wiki": {
+              "zh": "孔甲",
+              "en": "Kong_Jia"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝衰落",
+              "en": "Late Xia Dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "孔甲",
+              "en": "Kong Jia"
+            },
+            "wiki": {
+              "zh": "孔甲",
+              "en": "Kong_Jia"
+            }
+          },
+          {
+            "label": {
+              "zh": "豢龍氏傳說",
+              "en": "Chinese dragon"
+            },
+            "wiki": {
+              "zh": "龍",
+              "en": "Chinese_dragon"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏室諸侯叛離",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "早期音樂破斧之歌",
+              "en": "Music of China"
+            },
+            "wiki": {
+              "zh": "中國音樂",
+              "en": "Music_of_China"
+            }
+          },
+          {
+            "label": {
+              "zh": "鬼神",
+              "en": "Chinese folk religion"
+            },
+            "wiki": {
+              "zh": "鬼神",
+              "en": "Gwisin"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "有虞氏",
+              "en": "Youyu-shi"
+            },
+            "wiki": {
+              "zh": "有虞氏",
+              "en": "Youyu_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "鯀禹治水",
+              "en": "Great Flood"
+            },
+            "wiki": {
+              "zh": "鲧禹治水",
+              "en": "Great_Flood_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "土方",
+              "en": "Tufang"
+            },
+            "wiki": {
+              "zh": "土方",
+              "en": "Tufang_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國神話",
+              "en": "Chinese mythology"
+            },
+            "wiki": {
+              "zh": "中國神話",
+              "en": "Chinese_mythology"
+            }
+          },
+          {
+            "label": {
+              "zh": "鳴條之戰",
+              "en": "Battle of Mingtiao"
+            },
+            "wiki": {
+              "zh": "鳴條之戰",
+              "en": "Battle_of_Mingtiao"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "近東",
+          "en": "Near East"
+        },
+        "title": {
+          "zh": "西臺國王哈圖西里一世擴張敘利亞",
+          "en": "Hattusili I Expands the Hittite Realm"
+        },
+        "detail": {
+          "zh": "西臺國王哈圖西里一世越過托羅斯山脈進軍敘利亞北部，奠定西臺介入近東爭霸的基礎。",
+          "en": "Hittite king Hattusili I crossed the Taurus Mountains into northern Syria, projecting Anatolian power across the Near East."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "哈圖西里一世",
+              "en": "Hattusili I"
+            },
+            "wiki": {
+              "zh": "哈图西里一世",
+              "en": "Hattusili_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "西臺古王國",
+              "en": "Hittite Old Kingdom"
+            },
+            "wiki": {
+              "zh": "西臺帝國",
+              "en": "Hittites"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿勒頗",
+              "en": "Aleppo (Yamhad)"
+            },
+            "wiki": {
+              "zh": "亚姆哈德王国",
+              "en": "Yamhad"
+            }
+          },
+          {
+            "label": {
+              "zh": "安納托利亞",
+              "en": "Anatolia"
+            },
+            "wiki": {
+              "zh": "安納托利亞",
+              "en": "Anatolia"
+            }
+          },
+          {
+            "label": {
+              "zh": "敘利亞北部亞姆哈德王國",
+              "en": "Yamhad"
+            },
+            "wiki": {
+              "zh": "亚姆哈德王国",
+              "en": "Yamhad"
+            }
+          },
+          {
+            "label": {
+              "zh": "赫梯",
+              "en": "Old Hittite Kingdom"
+            },
+            "wiki": {
+              "zh": "赫梯",
+              "en": "Old_Hittite_Kingdom"
+            }
+          },
+          {
+            "label": {
+              "zh": "哈圖沙",
+              "en": "Hattusa"
+            },
+            "wiki": {
+              "zh": "哈图沙",
+              "en": "Hattusa"
+            }
+          },
+          {
+            "label": {
+              "zh": "敘利亞北部古村落群",
+              "en": "Dead Cities"
+            },
+            "wiki": {
+              "zh": "叙利亚北部古村落群",
+              "en": "Dead_Cities"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿勒頗大清真寺",
+              "en": "Great Mosque of Aleppo"
+            },
+            "wiki": {
+              "zh": "阿勒頗大清真寺",
+              "en": "Great_Mosque_of_Aleppo"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿勒頗伊蒂哈德艾阿里體育會",
+              "en": "Ahli of Aleppo SC"
+            },
+            "wiki": {
+              "zh": "阿勒頗伊蒂哈德艾阿里體育會",
+              "en": "Al_Ittihad_Ahli_of_Aleppo_SC"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿薩爾大屠殺",
+              "en": "Khan al-Assal massacre"
+            },
+            "wiki": {
+              "zh": "阿萨尔大屠杀",
+              "en": "Khan_al-Assal_massacre"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿勒頗大學",
+              "en": "University of Aleppo"
+            },
+            "wiki": {
+              "zh": "阿勒頗大學",
+              "en": "University_of_Aleppo"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖城旅",
+              "en": "Liwa Al-Quds"
+            },
+            "wiki": {
+              "zh": "聖城旅_(敘利亞)",
+              "en": "Liwa_al-Quds"
+            }
+          },
+          {
+            "label": {
+              "zh": "努爾丁·贊吉運動",
+              "en": "Nour al-Din al-Zenki Movement"
+            },
+            "wiki": {
+              "zh": "努爾丁·贊吉運動",
+              "en": "Nour_al-Din_al-Zenki_Movement"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉累",
+            "en": "Liu Lei"
+          },
+          "wiki": {
+            "zh": "劉累",
+            "en": "Kong_Jia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "哈圖西里一世",
+            "en": "Hattusili I"
+          },
+          "wiki": {
+            "zh": "哈图西里一世",
+            "en": "Hattusili_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏孔甲",
+            "en": "Kong Jia"
+          },
+          "wiki": {
+            "zh": "孔甲",
+            "en": "Kong_Jia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏皋",
+            "en": "Gao of Xia"
+          },
+          "wiki": {
+            "zh": "皋",
+            "en": "Gao_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "穆爾西里一世",
+            "en": "Mursili I"
+          },
+          "wiki": {
+            "zh": "穆爾西里一世",
+            "en": "Mursili_I"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《史記・夏本紀》明確指出「夏后氏德衰，諸侯畔之」始於孔甲，且其名含天干「甲」，反映商族文化影響漸滲中原。",
+        "en": "The Shiji pinpoints Kong Jia's reign as the start of Xia moral decline; his heavenly-stem name ('Jia') also hints at growing Shang cultural influence."
+      },
+      "impact": {
+        "zh": "迷信鬼神、疏於政事導致諸侯離心，成為夏朝由盛轉衰的關鍵轉折點。",
+        "en": "Excessive superstition and neglect of governance alienated vassal clans, marking the decisive turning point in Xia's decline."
+      },
+      "primaryQuote": {
+        "zh": "「帝孔甲立，好方鬼神，事淫亂。夏后氏德衰，諸侯畔之。」",
+        "en": "\"When King Kongjia ascended, he was fond of spirits and given to excess; the virtue of Xia declined, and the lords rebelled.\"",
+        "source": {
+          "zh": "《史記・夏本紀》",
+          "en": "Records of the Grand Historian (Shiji), Basic Annals of Xia"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里頭文化",
+            "en": "Erlitou culture"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7018,
+          "lng": 112.6971
+        },
+        {
+          "name": {
+            "zh": "鯀禹治水",
+            "en": "Great Flood"
+          },
+          "wiki": {
+            "zh": "鲧禹治水",
+            "en": "Great_Flood_(China)"
+          },
+          "lat": 36.1242,
+          "lng": 116.0977
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-15",
+        "dd-xia-11",
+        "dd-xia-13"
+      ]
+    },
+    {
+      "id": "dd-xia-15",
+      "sortYear": -1601,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "約 1601–1599 BCE",
+        "en": "c. 1601–1599 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 皋",
+        "en": "King Gao of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "皋",
+          "en": "Gao of Xia"
+        },
+        "wiki": {
+          "zh": "皋",
+          "en": "Gao_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "夏末衰世與殽山陵墓傳說",
+          "en": "Late Xia Decline & Burial at Mount Yao"
+        },
+        "detail": {
+          "zh": "孔甲之子，在位短促、史載甚簡，夏王室對諸侯的統攝力持續削弱；《左傳》記載其陵墓位於殽山南陵。",
+          "en": "Son of Kong Jia whose brief reign saw continued erosion of Xia authority; the Zuo Zhuan famously locates his tomb at the southern pass of Mount Yao."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "夏皋",
+              "en": "Gao of Xia"
+            },
+            "wiki": {
+              "zh": "皋",
+              "en": "Gao_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "殽山",
+              "en": "Mount Xiao"
+            },
+            "wiki": {
+              "zh": "崤山",
+              "en": "Xiao_Mountains"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏商交替",
+              "en": "Xia–Shang Transition"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "殽山古戰道與陵墓",
+              "en": "Xiao Mountains"
+            },
+            "wiki": {
+              "zh": "崤山",
+              "en": "Xiao_Mountains"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭四期衰落",
+              "en": "Erlitou"
+            },
+            "wiki": {
+              "zh": "二里头遗址",
+              "en": "Erlitou"
+            }
+          },
+          {
+            "label": {
+              "zh": "商族勢力東起",
+              "en": "Shang dynasty"
+            },
+            "wiki": {
+              "zh": "商朝",
+              "en": "Shang_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "陵墓",
+              "en": "Mausoleum"
+            },
+            "wiki": {
+              "zh": "陵墓",
+              "en": "Mausoleum"
+            }
+          },
+          {
+            "label": {
+              "zh": "喪葬",
+              "en": "Funeral"
+            },
+            "wiki": {
+              "zh": "葬禮",
+              "en": "Funeral"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里頭文化",
+              "en": "Erlitou culture"
+            },
+            "wiki": {
+              "zh": "二里頭文化",
+              "en": "Erlitou_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "有虞氏",
+              "en": "Youyu-shi"
+            },
+            "wiki": {
+              "zh": "有虞氏",
+              "en": "Youyu_clan"
+            }
+          },
+          {
+            "label": {
+              "zh": "鳴條之戰",
+              "en": "Battle of Mingtiao"
+            },
+            "wiki": {
+              "zh": "鳴條之戰",
+              "en": "Battle_of_Mingtiao"
+            }
+          },
+          {
+            "label": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            },
+            "wiki": {
+              "zh": "東夷",
+              "en": "Dongyi"
+            }
+          },
+          {
+            "label": {
+              "zh": "土方",
+              "en": "Tufang"
+            },
+            "wiki": {
+              "zh": "土方",
+              "en": "Tufang_(state)"
+            }
+          },
+          {
+            "label": {
+              "zh": "鯀禹治水",
+              "en": "Great Flood"
+            },
+            "wiki": {
+              "zh": "鲧禹治水",
+              "en": "Great_Flood_(China)"
+            }
+          },
+          {
+            "label": {
+              "zh": "定陶區",
+              "en": "Dingtao District"
+            },
+            "wiki": {
+              "zh": "定陶区",
+              "en": "Dingtao,_Heze"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美索不達米亞",
+          "en": "Mesopotamia"
+        },
+        "title": {
+          "zh": "西臺洗劫巴比倫與古巴比倫滅亡（約 1595 BCE）",
+          "en": "Hittite Sack of Babylon (c. 1595 BCE)"
+        },
+        "detail": {
+          "zh": "西臺國王穆爾西里一世遠征攻破巴比倫，終結漢摩拉比創立的第一王朝，加喜特人隨後入主巴比倫。",
+          "en": "Hittite king Mursili I raided and sacked Babylon, ending Hammurabi's dynasty and opening the door to Kassite rule."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "加喜特人",
+              "en": "Kassites"
+            },
+            "wiki": {
+              "zh": "加喜特人",
+              "en": "Kassites"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴比倫陷落 (1595 BCE)",
+              "en": "Sack of Babylon (1595 BC)"
+            },
+            "wiki": {
+              "zh": "穆尔西里一世",
+              "en": "Mursili_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "穆爾西里一世",
+              "en": "Mursili I"
+            },
+            "wiki": {
+              "zh": "穆爾西里一世",
+              "en": "Mursili_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "西臺帝國",
+              "en": "Hittite Empire"
+            },
+            "wiki": {
+              "zh": "西臺帝國",
+              "en": "Hittites"
+            }
+          },
+          {
+            "label": {
+              "zh": "古巴比倫王朝覆滅",
+              "en": "Fall of Babylon"
+            },
+            "wiki": {
+              "zh": "巴比倫陷落",
+              "en": "Fall_of_Babylon"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴比倫黑暗時代",
+              "en": "Babylonia"
+            },
+            "wiki": {
+              "zh": "巴比倫尼亞",
+              "en": "Babylonia"
+            }
+          },
+          {
+            "label": {
+              "zh": "馬爾杜克",
+              "en": "Marduk"
+            },
+            "wiki": {
+              "zh": "馬爾杜克",
+              "en": "Marduk"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴比倫神話",
+              "en": "Babylonian mythology"
+            },
+            "wiki": {
+              "zh": "巴比倫宗教",
+              "en": "Babylonian_religion"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "加喜特王朝",
+              "en": "Kassite dynasty"
+            },
+            "wiki": {
+              "zh": "加喜特王朝",
+              "en": "Kassite_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞述",
+              "en": "Assyrian Empire"
+            },
+            "wiki": {
+              "zh": "亚述",
+              "en": "Assyria"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "商湯",
+            "en": "Tang"
+          },
+          "wiki": {
+            "zh": "商湯",
+            "en": "Tang_of_Shang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏桀",
+            "en": "Jie of Xia"
+          },
+          "wiki": {
+            "zh": "夏桀",
+            "en": "Jie_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏發",
+            "en": "Fa of Xia"
+          },
+          "wiki": {
+            "zh": "發_(夏朝)",
+            "en": "Fa_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏皋",
+            "en": "Gao of Xia"
+          },
+          "wiki": {
+            "zh": "皋",
+            "en": "Gao_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿古姆二世",
+            "en": "Agum II"
+          },
+          "wiki": {
+            "zh": "阿古姆二世",
+            "en": "Agum_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "穆爾西里一世",
+            "en": "Mursili I"
+          },
+          "wiki": {
+            "zh": "穆爾西里一世",
+            "en": "Mursili_I"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "《左傳・僖公三十二年》蹇叔哭師提及「殽有二陵焉，其南陵，夏后皋之墓也」，可見春秋時期仍流傳夏王地理記憶。",
+        "en": "The Zuo Zhuan cites Mount Yao's southern pass as King Gao's tomb, showing living geographic memory of Xia kings in the Spring and Autumn period."
+      },
+      "impact": {
+        "zh": "夏室威望進一步滑落，無力遏止東方商族部落的坐大與擴張。",
+        "en": "Further erosion of royal prestige left Xia unable to check the rising power of the Shang clan to the east."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "二里頭文化",
+            "en": "Erlitou culture"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7018,
+          "lng": 112.6971
+        },
+        {
+          "name": {
+            "zh": "鯀禹治水",
+            "en": "Great Flood"
+          },
+          "wiki": {
+            "zh": "鲧禹治水",
+            "en": "Great_Flood_(China)"
+          },
+          "lat": 36.1242,
+          "lng": 116.0977
+        }
+      ],
+      "relatedIds": [
+        "dd-xia-14",
+        "dd-xia-13",
+        "dd-shang-3"
+      ]
+    },
+    {
+      "id": "dd-xia-16",
+      "sortYear": -1596,
+      "categories": [
+        "politics",
+        "science",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "約 1596–1590 BCE",
+        "en": "c. 1596–1590 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 發",
+        "en": "King Fa of Xia"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "發",
+          "en": "Fa of Xia"
+        },
+        "wiki": {
+          "zh": "發_(夏朝)",
+          "en": "Fa_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "泰山地震紀錄與夏商力量消長",
+          "en": "Mount Tai Earthquake & Rising Shang Power"
+        },
+        "detail": {
+          "zh": "皋之子，《竹書紀年》記其七年發生「泰山震」，被視為中國最早地震文獻紀錄；此時東方商族已羽翼漸豐。",
+          "en": "Son of Gao; the Bamboo Annals records the Mount Tai earthquake in his seventh year—often cited as China's earliest recorded quake—as Shang power grew."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "發_",
+              "en": "Mount Tai earthquake"
+            },
+            "wiki": {
+              "zh": "發_(夏朝)",
+              "en": "Fa_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏發",
+              "en": "Fa of Xia"
+            },
+            "wiki": {
+              "zh": "發_(夏朝)",
+              "en": "Fa_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "商部落崛起",
+              "en": "Rise of the Shang"
+            },
+            "wiki": {
+              "zh": "商朝",
+              "en": "Shang_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "竹書紀年",
+              "en": "Bamboo Annals"
+            },
+            "wiki": {
+              "zh": "竹書紀年",
+              "en": "Bamboo_Annals"
+            }
+          },
+          {
+            "label": {
+              "zh": "中國最早地震文獻記載",
+              "en": "History of seismology"
+            },
+            "wiki": {
+              "zh": "地震學",
+              "en": "History_of_seismology"
+            }
+          },
+          {
+            "label": {
+              "zh": "葛伯與商湯征伐",
+              "en": "Tang of Shang"
+            },
+            "wiki": {
+              "zh": "商湯",
+              "en": "Tang_of_Shang"
+            }
+          },
+          {
+            "label": {
+              "zh": "二里崗文化前夜",
+              "en": "Erligang culture"
+            },
+            "wiki": {
+              "zh": "二里岗文化",
+              "en": "Erligang_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰山",
+              "en": "Mount Tai"
+            },
+            "wiki": {
+              "zh": "泰山",
+              "en": "Mount_Tai"
+            }
+          },
+          {
+            "label": {
+              "zh": "地震",
+              "en": "Earthquake"
+            },
+            "wiki": {
+              "zh": "地震",
+              "en": "Earthquake"
+            }
+          },
+          {
+            "label": {
+              "zh": "甲骨文",
+              "en": "oracle bone script"
+            },
+            "wiki": {
+              "zh": "甲骨文",
+              "en": "Oracle_bone_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "殷墟",
+              "en": "Yinxu"
+            },
+            "wiki": {
+              "zh": "殷墟",
+              "en": "Yinxu"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "愛琴海",
+          "en": "Aegean"
+        },
+        "title": {
+          "zh": "希臘本土邁錫尼豎井墓文明興起",
+          "en": "Rise of Mycenaean Shaft Grave Civilization"
+        },
+        "detail": {
+          "zh": "伯羅奔尼撒半島邁錫尼貴族興建滿載黃金面具與青銅劍的豎井墓，標誌早期希臘語文明登上歷史舞台。",
+          "en": "Wealthy Mycenaean elites in mainland Greece built shaft graves filled with gold death masks and bronze weapons, launching Mycenaean civilization."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "邁錫尼文明",
+              "en": "Mycenaean Greece"
+            },
+            "wiki": {
+              "zh": "邁錫尼文明",
+              "en": "Mycenaean_Greece"
+            }
+          },
+          {
+            "label": {
+              "zh": "邁錫尼",
+              "en": "Grave Circle A, Mycenae"
+            },
+            "wiki": {
+              "zh": "邁錫尼",
+              "en": "Mycenae"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿伽門農面具",
+              "en": "Mask of Agamemnon"
+            },
+            "wiki": {
+              "zh": "阿伽门农的面具",
+              "en": "Mask_of_Agamemnon"
+            }
+          },
+          {
+            "label": {
+              "zh": "愛琴文明",
+              "en": "Aegean civilization"
+            },
+            "wiki": {
+              "zh": "愛琴文明",
+              "en": "Aegean_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "米諾斯文明",
+              "en": "Minoan civilization"
+            },
+            "wiki": {
+              "zh": "米諾斯文明",
+              "en": "Minoan_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘文明",
+              "en": "Helladic period"
+            },
+            "wiki": {
+              "zh": "希臘文明",
+              "en": "Helladic_chronology"
+            }
+          },
+          {
+            "label": {
+              "zh": "基克拉澤斯文明",
+              "en": "Cycladic civilization"
+            },
+            "wiki": {
+              "zh": "基克拉泽斯文明",
+              "en": "Cycladic_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "克諾索斯",
+              "en": "Knossos"
+            },
+            "wiki": {
+              "zh": "克諾索斯",
+              "en": "Knossos"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘黑暗時代",
+              "en": "Greek Dark Ages"
+            },
+            "wiki": {
+              "zh": "希腊黑暗时代",
+              "en": "Greek_Dark_Ages"
+            }
+          },
+          {
+            "label": {
+              "zh": "設計史",
+              "en": "design history"
+            },
+            "wiki": {
+              "zh": "設計史",
+              "en": "Design_history"
+            }
+          },
+          {
+            "label": {
+              "zh": "希臘歷史",
+              "en": "history of Greece"
+            },
+            "wiki": {
+              "zh": "希腊历史",
+              "en": "History_of_Greece"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伊尹",
+            "en": "Yi Yin"
+          },
+          "wiki": {
+            "zh": "伊尹",
+            "en": "Yi_Yin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "商湯",
+            "en": "Tang of Shang"
+          },
+          "wiki": {
+            "zh": "商湯",
+            "en": "Tang_of_Shang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏桀",
+            "en": "Jie of Xia"
+          },
+          "wiki": {
+            "zh": "桀",
+            "en": "Jie_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏發",
+            "en": "Fa of Xia"
+          },
+          "wiki": {
+            "zh": "發_(夏朝)",
+            "en": "Fa_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "太戊",
+            "en": "Tai Wu"
+          },
+          "wiki": {
+            "zh": "太戊",
+            "en": "Tai_Wu"
+          },
+          "role": "ruler"
+        }
+      ],
+      "evidence": {
+        "zh": "中國歷史地震目錄多將「夏發七年泰山震」列為有史可稽的首次地震記載。",
+        "en": "Chinese historical seismology catalogs frequently list the Mount Tai tremor under King Fa as the earliest recorded earthquake in China."
+      },
+      "impact": {
+        "zh": "留存中國文獻最早的泰山地震紀錄之一，此時夏商實力對比已逼近臨界點。",
+        "en": "Left one of China's earliest recorded earthquakes near Mount Tai as the balance of power tipped decisively toward the Shang."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "殷墟",
+            "en": "Yinxu"
+          },
+          "wiki": {
+            "zh": "殷墟",
+            "en": "Yinxu"
+          },
+          "lat": 36.1225,
+          "lng": 114.3186
+        },
+        {
+          "name": {
+            "zh": "米諾斯文明",
+            "en": "Minoan civilization"
+          },
+          "wiki": {
+            "zh": "米諾斯文明",
+            "en": "Minoan_civilization"
+          },
+          "lat": 35.3097,
+          "lng": 24.8933
+        }
+      ],
+      "relatedIds": [
+        "dd-shang-2",
+        "dd-shang-8",
+        "dd-shang-1"
+      ]
+    },
+    {
+      "id": "dd-xia-17",
+      "sortYear": -1589,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "religion"
+      ],
+      "year": {
+        "zh": "約 1589–1559 BCE",
+        "en": "c. 1589–1559 BCE"
+      },
+      "dynasty": {
+        "zh": "夏王 履癸（夏桀）",
+        "en": "King Jie of Xia (Lu Gui)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "夏桀",
+          "en": "Jie of Xia"
+        },
+        "wiki": {
+          "zh": "桀",
+          "en": "Jie_of_Xia"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "暴政失民、鳴條之戰與商湯滅夏",
+          "en": "Tyranny, Battle of Mingtiao & Fall of Xia"
+        },
+        "detail": {
+          "zh": "夏朝末代君主，史載其大興瑤台、寵信妺喜、殺諫臣關龍逢；商湯與伊尹起兵，於鳴條之戰大破夏軍，桀流亡南巢而死，夏亡。",
+          "en": "Last ruler of Xia, remembered for tyranny and extravagance; defeated by Shang Tang and minister Yi Yin at the Battle of Mingtiao, ending the Xia dynasty."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "鳴條之戰",
+              "en": "Battle of Mingtiao"
+            },
+            "wiki": {
+              "zh": "鳴條之戰",
+              "en": "Battle_of_Mingtiao"
+            }
+          },
+          {
+            "label": {
+              "zh": "商湯",
+              "en": "Tang of Shang"
+            },
+            "wiki": {
+              "zh": "商湯",
+              "en": "Tang_of_Shang"
+            }
+          },
+          {
+            "label": {
+              "zh": "桀",
+              "en": "Nanchao (Exile of Jie)"
+            },
+            "wiki": {
+              "zh": "桀",
+              "en": "Jie_of_Xia"
+            }
+          },
+          {
+            "label": {
+              "zh": "天命革命觀念萌芽",
+              "en": "Mandate of Heaven"
+            },
+            "wiki": {
+              "zh": "天命",
+              "en": "Mandate_of_Heaven"
+            }
+          },
+          {
+            "label": {
+              "zh": "有施氏與妺喜",
+              "en": "Mo Xi"
+            },
+            "wiki": {
+              "zh": "妺喜",
+              "en": "Mo_Xi"
+            }
+          },
+          {
+            "label": {
+              "zh": "尚書",
+              "en": "Shangshu"
+            },
+            "wiki": {
+              "zh": "尚書_(書)",
+              "en": "Shangshu"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏商斷代工程",
+              "en": "Xia–Shang–Zhou Chronology Project"
+            },
+            "wiki": {
+              "zh": "夏商周断代工程",
+              "en": "Xia–Shang–Zhou_Chronology_Project"
+            }
+          },
+          {
+            "label": {
+              "zh": "九鼎",
+              "en": "Nine Tripod Cauldrons"
+            },
+            "wiki": {
+              "zh": "九鼎",
+              "en": "Nine_Tripod_Cauldrons"
+            }
+          },
+          {
+            "label": {
+              "zh": "商朝",
+              "en": "Shang dynasty"
+            },
+            "wiki": {
+              "zh": "商朝",
+              "en": "Shang_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "夏朝",
+              "en": "Xia dynasty"
+            },
+            "wiki": {
+              "zh": "夏朝",
+              "en": "Xia_dynasty"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古埃及",
+          "en": "Ancient Egypt"
+        },
+        "title": {
+          "zh": "雅赫摩斯一世驅逐喜克索斯人、建立埃及新王國（約 1550 BCE）",
+          "en": "Ahmose I Expels the Hyksos & Founds Egypt's New Kingdom"
+        },
+        "detail": {
+          "zh": "底比斯法老雅赫摩斯一世攻克阿瓦里斯，統一上下埃及，開啟埃及帝國最輝煌的新王國時代。",
+          "en": "Pharaoh Ahmose I captured Avaris, expelled the Hyksos, and reunited Egypt to launch the golden age of the New Kingdom."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "埃及新王國時期",
+              "en": "New Kingdom of Egypt"
+            },
+            "wiki": {
+              "zh": "新王國時期",
+              "en": "New_Kingdom_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第十八王朝",
+              "en": "Eighteenth_Dynasty_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "驅逐喜克索斯人",
+              "en": "Expulsion of the Hyksos"
+            },
+            "wiki": {
+              "zh": "喜克索斯人",
+              "en": "Hyksos"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡納克神廟",
+              "en": "Karnak"
+            },
+            "wiki": {
+              "zh": "卡納克神廟",
+              "en": "Karnak"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿瓦里斯攻城戰",
+              "en": "Ahmose I"
+            },
+            "wiki": {
+              "zh": "雅赫摩斯一世",
+              "en": "Ahmose_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及常備軍形成",
+              "en": "Ancient Egyptian military"
+            },
+            "wiki": {
+              "zh": "古埃及",
+              "en": "Ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "帝王谷",
+              "en": "Valley of the Kings"
+            },
+            "wiki": {
+              "zh": "帝王谷",
+              "en": "Valley_of_the_Kings"
+            }
+          },
+          {
+            "label": {
+              "zh": "第二中間時期",
+              "en": "Second Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第二中间时期",
+              "en": "Second_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "第三中間時期",
+              "en": "Third Intermediate Period of Egypt"
+            },
+            "wiki": {
+              "zh": "第三中間時期",
+              "en": "Third_Intermediate_Period_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "古埃及歷史",
+              "en": "history of ancient Egypt"
+            },
+            "wiki": {
+              "zh": "古埃及历史",
+              "en": "History_of_ancient_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及歷史",
+              "en": "history of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及歷史",
+              "en": "History_of_Egypt"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿蒙大祭司",
+              "en": "High Priest of Amun"
+            },
+            "wiki": {
+              "zh": "阿蒙大祭司",
+              "en": "High_Priest_of_Amun"
+            }
+          },
+          {
+            "label": {
+              "zh": "埃及第二十二王朝",
+              "en": "Twenty-second Dynasty of Egypt"
+            },
+            "wiki": {
+              "zh": "埃及第二十二王朝",
+              "en": "Twenty-second_Dynasty_of_Egypt"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "伊尹",
+            "en": "Yi Yin"
+          },
+          "wiki": {
+            "zh": "伊尹",
+            "en": "Yi_Yin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "卡摩斯",
+            "en": "Kamose"
+          },
+          "wiki": {
+            "zh": "卡摩斯",
+            "en": "Kamose"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "商湯",
+            "en": "Tang of Shang"
+          },
+          "wiki": {
+            "zh": "商湯",
+            "en": "Tang_of_Shang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "圖特摩斯二世",
+            "en": "Thutmose II"
+          },
+          "wiki": {
+            "zh": "图特摩斯二世",
+            "en": "Thutmose_II"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "塞格嫩拉·陶",
+            "en": "Seqenenre Tao"
+          },
+          "wiki": {
+            "zh": "塞格嫩拉·陶",
+            "en": "Seqenenre_Tao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏桀",
+            "en": "Jie of Xia"
+          },
+          "wiki": {
+            "zh": "桀",
+            "en": "Jie_of_Xia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "盤庚",
+            "en": "Pan Geng"
+          },
+          "wiki": {
+            "zh": "盤庚",
+            "en": "Pan_Geng"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "雅赫摩斯一世",
+            "en": "Ahmose I"
+          },
+          "wiki": {
+            "zh": "雅赫摩斯一世",
+            "en": "Ahmose_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "仲虺",
+            "en": "Zhong Hui (Shang)"
+          },
+          "wiki": {
+            "zh": "仲虺",
+            "en": "Zhong_Hui_(Shang_dynasty)"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "妺喜",
+            "en": "Mo Xi"
+          },
+          "wiki": {
+            "zh": "妺喜",
+            "en": "Mo_Xi"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "關龍逄",
+            "en": "Guan Longpeng"
+          },
+          "wiki": {
+            "zh": "關龍逄",
+            "en": ""
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "阿蒙霍特普一世",
+            "en": "Amenhotep I"
+          },
+          "wiki": {
+            "zh": "阿蒙霍特普一世",
+            "en": "Amenhotep_I"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "「夏桀商紂」並稱中國歷史暴君典範；夏商周斷代工程將商湯滅夏定於約公元前 1600 年，與二里頭文化轉向二里岡文化時期相呼應。",
+        "en": "The Xia–Shang–Zhou Chronology Project places the fall of Xia around 1600 BCE, broadly aligning with the archaeological transition from Erlitou to Erligang."
+      },
+      "impact": {
+        "zh": "鳴條之戰敗亡不僅終結夏朝，更促成後世「天命無常、唯德是輔」的革命合法性理論。",
+        "en": "His defeat at Mingtiao ended the Xia dynasty and inspired the enduring Chinese political doctrine that Heaven's Mandate shifts away from tyrants."
+      },
+      "primaryQuote": {
+        "zh": "「時日曷喪，予及汝皆亡！」",
+        "en": "\"When will this sun perish? We would gladly perish along with you!\"",
+        "source": {
+          "zh": "《尚書・湯誓》",
+          "en": "Book of Documents (Shangshu), Speech of Tang"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "斟鄩／二里頭（今河南偃師）",
+            "en": "Zhenxun / Erlitou (modern Yanshi, Henan)"
+          },
+          "wiki": {
+            "zh": "二里頭文化",
+            "en": "Erlitou_culture"
+          },
+          "lat": 34.7,
+          "lng": 112.695
+        },
+        {
+          "name": {
+            "zh": "亳（今河南鄭州／商丘一帶）",
+            "en": "Bo (modern Zhengzhou / Shangqiu area, Henan)"
+          },
+          "wiki": {
+            "zh": "亳",
+            "en": "Bo_(Shang_dynasty_capital)"
+          },
+          "lat": 34.7466,
+          "lng": 113.6253
+        },
+        {
+          "name": {
+            "zh": "商朝",
+            "en": "Shang dynasty"
+          },
+          "wiki": {
+            "zh": "商朝",
+            "en": "Shang_dynasty"
+          },
+          "lat": 36.1208,
+          "lng": 114.325
+        },
+        {
+          "name": {
+            "zh": "古埃及",
+            "en": "Ancient Egypt"
+          },
+          "wiki": {
+            "zh": "古埃及",
+            "en": "Ancient_Egypt"
+          },
+          "lat": 29.8,
+          "lng": 31.3
+        }
+      ],
+      "relatedIds": [
+        "dd-shang-1",
+        "p1-3",
+        "dd-shang-2"
+      ]
+    }
+  ]
+}

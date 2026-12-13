@@ -1,0 +1,4570 @@
+{
+  "entries": [
+    {
+      "id": "dd-tk-1",
+      "sortYear": 220,
+      "categories": [
+        "politics",
+        "culture",
+        "society",
+        "law",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "220–226 CE",
+        "en": "220–226 CE"
+      },
+      "dynasty": {
+        "zh": "曹魏・魏文帝 曹丕",
+        "en": "Emperor Wen of Cao Wei (Cao Pi)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "曹丕",
+          "en": "Cao Pi"
+        },
+        "wiki": {
+          "zh": "曹丕",
+          "en": "Cao_Pi"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "受禪建魏、九品中正制與《典論・論文》",
+          "en": "Founding of Cao Wei, Nine-Rank System & Literary Criticism"
+        },
+        "detail": {
+          "zh": "迫漢獻帝禪讓建立曹魏定都洛陽（追尊父曹操為魏武帝），採九品中正制選官，並開創中國文學批評先河。",
+          "en": "Founded Cao Wei at Luoyang, instituted the Nine-Rank official selection system, and authored China's earliest literary criticism."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "九品中正制",
+              "en": "Nine-rank system"
+            },
+            "wiki": {
+              "zh": "九品中正制",
+              "en": "Nine-rank_system"
+            }
+          },
+          {
+            "label": {
+              "zh": "典論·論文",
+              "en": "Essay on Literature (Cao Pi)"
+            },
+            "wiki": {
+              "zh": "典論",
+              "en": "Cao_Pi"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹魏建立",
+              "en": "Cao Wei"
+            },
+            "wiki": {
+              "zh": "曹魏",
+              "en": "Cao_Wei"
+            }
+          },
+          {
+            "label": {
+              "zh": "建安文學",
+              "en": "Jian'an Poetry"
+            },
+            "wiki": {
+              "zh": "建安文學",
+              "en": "Jian'an_poetry"
+            }
+          },
+          {
+            "label": {
+              "zh": "鍾繇楷書鼻祖",
+              "en": "Zhong Yao"
+            },
+            "wiki": {
+              "zh": "鍾繇",
+              "en": "Zhong_Yao"
+            }
+          },
+          {
+            "label": {
+              "zh": "洛神賦",
+              "en": "Cao Zhi"
+            },
+            "wiki": {
+              "zh": "洛神賦",
+              "en": "Ode_to_Luoshen"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "波斯",
+          "en": "Persia"
+        },
+        "title": {
+          "zh": "薩珊波斯帝國建立（224 CE）",
+          "en": "Founding of the Sasanian Empire (224 CE)"
+        },
+        "detail": {
+          "zh": "阿爾達希爾一世推翻安息建立薩珊波斯，成為羅馬四百年勁敵。",
+          "en": "Ardashir I overthrew Parthia to establish the Sasanian Persian Empire."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "薩珊王朝",
+              "en": "Sasanian Empire"
+            },
+            "wiki": {
+              "zh": "薩珊王朝",
+              "en": "Sasanian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿爾達希爾一世",
+              "en": "Ardashir I"
+            },
+            "wiki": {
+              "zh": "阿爾達希爾一世",
+              "en": "Ardashir_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑣羅亞斯德教復興",
+              "en": "Zoroastrianism"
+            },
+            "wiki": {
+              "zh": "瑣羅亞斯德教",
+              "en": "Zoroastrianism"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰西封",
+              "en": "Ctesiphon"
+            },
+            "wiki": {
+              "zh": "泰西封",
+              "en": "Ctesiphon"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯阿維斯陀聖典整理",
+              "en": "Avesta"
+            },
+            "wiki": {
+              "zh": "波斯古經",
+              "en": "Avesta"
+            }
+          },
+          {
+            "label": {
+              "zh": "摩尼教誕生前夜",
+              "en": "Manichaeism"
+            },
+            "wiki": {
+              "zh": "摩尼教",
+              "en": "Manichaeism"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗",
+              "en": "Iran"
+            },
+            "wiki": {
+              "zh": "伊朗_(國名)",
+              "en": "Iran_(word)"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯",
+              "en": "Persian Empire"
+            },
+            "wiki": {
+              "zh": "阿契美尼德王朝",
+              "en": "Persian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "塞迦斯坦",
+              "en": "Sakastan"
+            },
+            "wiki": {
+              "zh": "塞迦斯坦_(薩珊王朝行省)",
+              "en": "Sakastan_(Sasanian_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯人",
+              "en": "Persians"
+            },
+            "wiki": {
+              "zh": "波斯人",
+              "en": "Persians"
+            }
+          },
+          {
+            "label": {
+              "zh": "伊朗阿塞拜疆",
+              "en": "Azerbaijan (Iran)"
+            },
+            "wiki": {
+              "zh": "伊朗阿塞拜疆",
+              "en": "Azerbaijan_(Iran)"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩曼王朝",
+              "en": "Samanid dynasty"
+            },
+            "wiki": {
+              "zh": "薩曼王朝",
+              "en": "Samanid_dynasty"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "丁儀",
+            "en": "Ding Yi"
+          },
+          "wiki": {
+            "zh": "丁仪_(东汉)",
+            "en": "Ding_Yi_(Han_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬懿",
+            "en": "Sima Yi"
+          },
+          "wiki": {
+            "zh": "司馬懿",
+            "en": "Sima_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "呼廚泉",
+            "en": "Huchuquan"
+          },
+          "wiki": {
+            "zh": "呼廚泉",
+            "en": "Huchuquan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "和洽",
+            "en": "He Qia"
+          },
+          "wiki": {
+            "zh": "和洽",
+            "en": "He_Qia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹丕",
+            "en": "Cao Pi"
+          },
+          "wiki": {
+            "zh": "曹丕",
+            "en": "Cao_Pi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "杜襲",
+            "en": "Du Xi"
+          },
+          "wiki": {
+            "zh": "杜襲",
+            "en": "Du_Xi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿爾達希爾一世",
+            "en": "Ardashir I"
+          },
+          "wiki": {
+            "zh": "阿爾達希爾一世",
+            "en": "Ardashir_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陳群",
+            "en": "Chen Qun"
+          },
+          "wiki": {
+            "zh": "陳群_(曹魏)",
+            "en": "Chen_Qun"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "摩尼",
+            "en": "Mani (prophet)"
+          },
+          "wiki": {
+            "zh": "摩尼",
+            "en": "Mani_(prophet)"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "曹植",
+            "en": "Cao Zhi"
+          },
+          "wiki": {
+            "zh": "曹植",
+            "en": "Cao_Zhi"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "王粲",
+            "en": "Wang Can"
+          },
+          "wiki": {
+            "zh": "王粲",
+            "en": "Wang_Can"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "鍾繇",
+            "en": "Zhong Yao"
+          },
+          "wiki": {
+            "zh": "鍾繇",
+            "en": "Zhong_Yao"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "九品中正制日後演變為「上品無寒門，下品無勢族」的門閥政治基礎。",
+        "en": "The Nine-Rank system later entrenched hereditary aristocratic clans across Wei and Jin."
+      },
+      "impact": {
+        "zh": "建立曹魏並推行九品中正制，雖收編士族支持卻意外造就魏晉南北朝三百年門閥士族政治；《典論・論文》開啟中國文學自覺時代。",
+        "en": "Founded Cao Wei and instituted the Nine-Rank System—inadvertently entrenching aristocratic clan dominance for three centuries—while pioneering literary criticism."
+      },
+      "primaryQuote": {
+        "zh": "「蓋文章，經國之大業，不朽之盛事。」",
+        "en": "\"Literature is indeed a great enterprise in governing the state, an imperishable and splendid undertaking.\"",
+        "source": {
+          "zh": "曹丕《典論・論文》",
+          "en": "Cao Pi, Essay on Literature (Dianlun: Lunwen)"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "許昌（今河南許昌）",
+            "en": "Xuchang (modern Xuchang, Henan)"
+          },
+          "wiki": {
+            "zh": "許昌市",
+            "en": "Xuchang"
+          },
+          "lat": 34.0355,
+          "lng": 113.8526
+        },
+        {
+          "name": {
+            "zh": "波斯",
+            "en": "Persian Empire"
+          },
+          "wiki": {
+            "zh": "波斯",
+            "en": "Persian_Empire"
+          },
+          "lat": 33.0,
+          "lng": 53.0
+        }
+      ],
+      "relatedIds": [
+        "p4-40",
+        "dd-han-30",
+        "p3-31"
+      ]
+    },
+    {
+      "id": "dd-tk-2",
+      "sortYear": 226,
+      "categories": [
+        "politics",
+        "war",
+        "science",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "226–239 CE",
+        "en": "226–239 CE"
+      },
+      "dynasty": {
+        "zh": "曹魏・魏明帝 曹叡",
+        "en": "Emperor Ming of Cao Wei (Cao Rui)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "曹叡",
+          "en": "Cao Rui"
+        },
+        "wiki": {
+          "zh": "曹叡",
+          "en": "Cao_Rui"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "抵禦諸葛亮北伐、平定遼東與賜倭女王金印",
+          "en": "Repelling Zhuge Liang & Contact with Queen Himiko"
+        },
+        "detail": {
+          "zh": "重用司馬懿成功抵禦諸葛亮北伐並平定遼東公孫淵，239 CE 封日本邪馬台國女王卑彌呼為「親魏倭王」。",
+          "en": "Successfully defended Wei against Zhuge Liang's northern expeditions and invested Japanese Queen Himiko in 239 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "魏滅燕之戰",
+              "en": "Sima Yi's Liaodong Campaign"
+            },
+            "wiki": {
+              "zh": "魏滅燕之戰",
+              "en": "Sima_Yi's_Liaodong_campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏志倭人傳",
+              "en": "Wajinden"
+            },
+            "wiki": {
+              "zh": "魏志倭人傳",
+              "en": "Wajinden"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹魏洛陽大興宮室",
+              "en": "Cao Rui"
+            },
+            "wiki": {
+              "zh": "曹叡",
+              "en": "Cao_Rui"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏律",
+              "en": "Cao Wei"
+            },
+            "wiki": {
+              "zh": "魏律",
+              "en": "Cao_Wei"
+            }
+          },
+          {
+            "label": {
+              "zh": "三韓",
+              "en": "Samhan"
+            },
+            "wiki": {
+              "zh": "三韓",
+              "en": "Samhan"
+            }
+          },
+          {
+            "label": {
+              "zh": "神獸鏡",
+              "en": "shinjū-kyō"
+            },
+            "wiki": {
+              "zh": "神獸鏡",
+              "en": "Shinju-kyo"
+            }
+          },
+          {
+            "label": {
+              "zh": "帶方郡",
+              "en": "Daifang Commandery"
+            },
+            "wiki": {
+              "zh": "帶方郡",
+              "en": "Daifang_Commandery"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "羅馬「三世紀危機」爆發（235 CE）",
+          "en": "Crisis of the Third Century Begins (235 CE)"
+        },
+        "detail": {
+          "zh": "塞維魯王朝覆滅，羅馬陷入長達五十年的軍人皇帝混戰與分裂危機。",
+          "en": "Rome plunged into fifty years of civil war, inflation, and barracks emperors."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "三世紀危機",
+              "en": "Crisis of the Third Century"
+            },
+            "wiki": {
+              "zh": "三世紀危機",
+              "en": "Crisis_of_the_Third_Century"
+            }
+          },
+          {
+            "label": {
+              "zh": "邪馬台國",
+              "en": "Yamatai"
+            },
+            "wiki": {
+              "zh": "邪馬台國",
+              "en": "Yamatai"
+            }
+          },
+          {
+            "label": {
+              "zh": "日本邪馬台國女王卑彌呼",
+              "en": "Himiko"
+            },
+            "wiki": {
+              "zh": "卑彌呼",
+              "en": "Himiko"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德人與法蘭克人部落聯盟",
+              "en": "Franks"
+            },
+            "wiki": {
+              "zh": "法蘭克人",
+              "en": "Franks"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯摩尼創立摩尼教",
+              "en": "Mani (prophet)"
+            },
+            "wiki": {
+              "zh": "摩尼",
+              "en": "Mani_(prophet)"
+            }
+          },
+          {
+            "label": {
+              "zh": "新柏拉圖主義",
+              "en": "Neoplatonism"
+            },
+            "wiki": {
+              "zh": "新柏拉圖主義",
+              "en": "Neoplatonism"
+            }
+          },
+          {
+            "label": {
+              "zh": "倭國",
+              "en": "Wakoku"
+            },
+            "wiki": {
+              "zh": "倭国",
+              "en": "Wakoku"
+            }
+          },
+          {
+            "label": {
+              "zh": "狗奴國",
+              "en": "Kununokuni"
+            },
+            "wiki": {
+              "zh": "狗奴國",
+              "en": "Kununokuni"
+            }
+          },
+          {
+            "label": {
+              "zh": "倭國大亂",
+              "en": "Civil War of Wa"
+            },
+            "wiki": {
+              "zh": "倭國大亂",
+              "en": "Civil_War_of_Wa"
+            }
+          },
+          {
+            "label": {
+              "zh": "倭",
+              "en": "Wa"
+            },
+            "wiki": {
+              "zh": "倭",
+              "en": "Wa_(name_of_Japan)"
+            }
+          },
+          {
+            "label": {
+              "zh": "倭人",
+              "en": "Wajin"
+            },
+            "wiki": {
+              "zh": "倭人",
+              "en": "Wajin_(ancient_people)"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "公孫淵",
+            "en": "Gongsun Yuan"
+          },
+          "wiki": {
+            "zh": "公孫淵",
+            "en": "Gongsun_Yuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "卑彌呼",
+            "en": "Himiko"
+          },
+          "wiki": {
+            "zh": "卑彌呼",
+            "en": "Himiko"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬懿",
+            "en": "Sima Yi"
+          },
+          "wiki": {
+            "zh": "司馬懿",
+            "en": "Sima_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹叡",
+            "en": "Cao Rui"
+          },
+          "wiki": {
+            "zh": "曹叡",
+            "en": "Cao_Rui"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "臺與",
+            "en": "Toyo"
+          },
+          "wiki": {
+            "zh": "臺與",
+            "en": "Toyo_(queen)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "摩尼",
+            "en": "Mani (prophet)"
+          },
+          "wiki": {
+            "zh": "摩尼",
+            "en": "Mani_(prophet)"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "馬鈞",
+            "en": "Ma Jun"
+          },
+          "wiki": {
+            "zh": "馬鈞",
+            "en": "Ma_Jun_(mechanical_engineer)"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "臨終託孤曹爽與司馬懿，卻因二人權鬥最終令曹魏大權旁落司馬氏。",
+        "en": "His dual regency of Cao Shuang and Sima Yi triggered the coup that handed Wei to the Sima clan."
+      },
+      "impact": {
+        "zh": "穩守關中抵禦諸葛亮北伐、司馬懿平定遼東並冊封邪馬台國女王卑彌呼，穩固曹魏在東北亞的軍事與外交優勢。",
+        "en": "Defended against Zhuge Liang's northern expeditions, subdued Liaodong, and conferred a gold seal on Queen Himiko of Yamatai."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        }
+      ],
+      "relatedIds": [
+        "p3-23",
+        "dd-tk-1",
+        "p3-33"
+      ]
+    },
+    {
+      "id": "dd-tk-3",
+      "sortYear": 239,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "religion",
+        "arts"
+      ],
+      "year": {
+        "zh": "239–254 CE",
+        "en": "239–254 CE"
+      },
+      "dynasty": {
+        "zh": "曹魏・齊王／邵陵厲公 曹芳",
+        "en": "Cao Fang (Duke of Shaoling)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "曹芳",
+          "en": "Cao Fang"
+        },
+        "wiki": {
+          "zh": "曹芳",
+          "en": "Cao_Fang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "高平陵之變（249 CE）與司馬氏奪權",
+          "en": "Incident at Gaoping Tombs (249 CE) & Sima Dominance"
+        },
+        "detail": {
+          "zh": "八歲即位，249 CE 司馬懿發動高平陵之變誅殺曹爽，曹魏實權盡入司馬氏之手；254 CE 被司馬師廢為齊王。",
+          "en": "Enthroned at age eight; Sima Yi's 249 CE coup eliminated Cao Shuang, and Sima Shi deposed Cao Fang in 254 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "高平陵之變",
+              "en": "Incident at the Gaoping Tombs"
+            },
+            "wiki": {
+              "zh": "高平陵之變",
+              "en": "Incident_at_the_Gaoping_Tombs"
+            }
+          },
+          {
+            "label": {
+              "zh": "正始玄學",
+              "en": "Zhengshi Xuanxue (Neo-Daoism)"
+            },
+            "wiki": {
+              "zh": "玄學",
+              "en": "Xuanxue"
+            }
+          },
+          {
+            "label": {
+              "zh": "竹林七賢",
+              "en": "Seven Sages of the Bamboo Grove"
+            },
+            "wiki": {
+              "zh": "竹林七賢",
+              "en": "Seven_Sages_of_the_Bamboo_Grove"
+            }
+          },
+          {
+            "label": {
+              "zh": "淮南三叛",
+              "en": "Three Rebellions in Shouchun"
+            },
+            "wiki": {
+              "zh": "淮南三叛",
+              "en": "Three_Rebellions_in_Shouchun"
+            }
+          },
+          {
+            "label": {
+              "zh": "王弼注老子與周易",
+              "en": "Wang Bi"
+            },
+            "wiki": {
+              "zh": "王弼",
+              "en": "Wang_Bi"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏晉玄學貴無派",
+              "en": "Xuanxue"
+            },
+            "wiki": {
+              "zh": "玄學",
+              "en": "Xuanxue"
+            }
+          },
+          {
+            "label": {
+              "zh": "興勢之戰",
+              "en": "Battle of Xingshi"
+            },
+            "wiki": {
+              "zh": "兴势之战",
+              "en": "Battle_of_Xingshi"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹魏",
+              "en": "Cao Wei"
+            },
+            "wiki": {
+              "zh": "曹魏",
+              "en": "Cao_Wei"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "歐洲",
+          "en": "Europe"
+        },
+        "title": {
+          "zh": "哥德人跨越羅馬多瑙河邊境（251 CE）",
+          "en": "Battle of Abritus (251 CE)"
+        },
+        "detail": {
+          "zh": "羅馬皇帝德西烏斯在與哥德人交戰中陣亡，乃首位戰死沙場的羅馬皇帝。",
+          "en": "Emperor Decius was killed fighting the Goths, the first Roman emperor to die in battle against foreign foes."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "阿布里圖斯戰役 (251 CE)",
+              "en": "Battle of Abritus"
+            },
+            "wiki": {
+              "zh": "阿伯里圖斯戰役",
+              "en": "Battle_of_Abritus"
+            }
+          },
+          {
+            "label": {
+              "zh": "哥德人入侵",
+              "en": "Goths"
+            },
+            "wiki": {
+              "zh": "哥德人",
+              "en": "Goths"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬多瑙河防線",
+              "en": "Danubian Limes"
+            },
+            "wiki": {
+              "zh": "多瑙河界牆",
+              "en": "Danubian_Limes"
+            }
+          },
+          {
+            "label": {
+              "zh": "新柏拉圖主義普羅提諾",
+              "en": "Plotinus"
+            },
+            "wiki": {
+              "zh": "普罗提诺",
+              "en": "Plotinus"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴拉那河",
+              "en": "Paraná River"
+            },
+            "wiki": {
+              "zh": "巴拉那河",
+              "en": "Paraná_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "尼日爾河",
+              "en": "Niger River"
+            },
+            "wiki": {
+              "zh": "尼日爾河",
+              "en": "Niger_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "湄公河",
+              "en": "Mekong River"
+            },
+            "wiki": {
+              "zh": "湄公河",
+              "en": "Mekong"
+            }
+          },
+          {
+            "label": {
+              "zh": "漢江",
+              "en": "Han River"
+            },
+            "wiki": {
+              "zh": "漢江_(中國)",
+              "en": "Han_River_(Hubei_and_Shaanxi)"
+            }
+          },
+          {
+            "label": {
+              "zh": "黃河",
+              "en": "Yellow River"
+            },
+            "wiki": {
+              "zh": "黃河",
+              "en": "Yellow_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "布拉馬普特拉河",
+              "en": "Brahmaputra River"
+            },
+            "wiki": {
+              "zh": "布拉馬普特拉河",
+              "en": "Brahmaputra_River"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒂薩河",
+              "en": "Tisza"
+            },
+            "wiki": {
+              "zh": "蒂薩河",
+              "en": "Tisza"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "何晏",
+            "en": "He Yan"
+          },
+          "wiki": {
+            "zh": "何晏",
+            "en": "He_Yan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬師",
+            "en": "Sima Shi"
+          },
+          "wiki": {
+            "zh": "司馬師",
+            "en": "Sima_Shi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏侯玄",
+            "en": "Xiahou Xuan"
+          },
+          "wiki": {
+            "zh": "夏侯玄",
+            "en": "Xiahou_Xuan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹爽",
+            "en": "Cao Shuang"
+          },
+          "wiki": {
+            "zh": "曹爽",
+            "en": "Cao_Shuang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹芳",
+            "en": "Cao Fang"
+          },
+          "wiki": {
+            "zh": "曹芳",
+            "en": "Cao_Fang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王平",
+            "en": "Wang Ping"
+          },
+          "wiki": {
+            "zh": "王平_(蜀漢)",
+            "en": "Wang_Ping_(Three_Kingdoms)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "夏侯霸",
+            "en": "Xiahou Ba"
+          },
+          "wiki": {
+            "zh": "夏侯霸",
+            "en": "Xiahou_Ba"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "嵇康",
+            "en": "Xi Kang"
+          },
+          "wiki": {
+            "zh": "嵇康",
+            "en": "Ji_Kang"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "普羅提諾",
+            "en": "Plotinus"
+          },
+          "wiki": {
+            "zh": "普罗提诺",
+            "en": "Plotinus"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "王弼",
+            "en": "Wang Bi"
+          },
+          "wiki": {
+            "zh": "王弼",
+            "en": "Wang_Bi"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "阮籍",
+            "en": "Ruan Ji"
+          },
+          "wiki": {
+            "zh": "阮籍",
+            "en": "Ruan_Ji"
+          },
+          "role": "thinker"
+        }
+      ],
+      "evidence": {
+        "zh": "高平陵之變徹底改寫三國結局，使北方政權從曹氏轉向司馬氏。",
+        "en": "The Gaoping Tombs coup effectively ended real Cao family rule in northern China."
+      },
+      "impact": {
+        "zh": "249 年高平陵之變中司馬懿誅滅曹爽集團，曹魏軍政實權徹底轉移至司馬氏手中。",
+        "en": "The 249 CE Incident at Gaoping Tombs saw Sima Yi purge Cao Shuang, irreversibly transferring Wei's power to the Sima clan."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "巴拉那河",
+            "en": "Paraná River"
+          },
+          "wiki": {
+            "zh": "巴拉那河",
+            "en": "Paraná_River"
+          },
+          "lat": -20.085,
+          "lng": -51.0006
+        },
+        {
+          "name": {
+            "zh": "尼日爾河",
+            "en": "Niger River"
+          },
+          "wiki": {
+            "zh": "尼日爾河",
+            "en": "Niger_River"
+          },
+          "lat": 9.0972,
+          "lng": -10.6828
+        }
+      ],
+      "relatedIds": [
+        "dd-tk-4",
+        "p4-1",
+        "p3-33"
+      ]
+    },
+    {
+      "id": "dd-tk-4",
+      "sortYear": 254,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "254–260 CE",
+        "en": "254–260 CE"
+      },
+      "dynasty": {
+        "zh": "曹魏・高貴鄉公 曹髦",
+        "en": "Cao Mao (Duke of Gaoguixiang)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "曹髦",
+          "en": "Cao Mao"
+        },
+        "wiki": {
+          "zh": "曹髦",
+          "en": "Cao_Mao"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "「司馬昭之心，路人皆知」與討伐司馬昭遇弒",
+          "en": "Defiance Against Sima Zhao & Assassination"
+        },
+        "detail": {
+          "zh": "才智果敢不甘為傀儡，260 CE 率宮人親討司馬昭，於宮門外遭成濟刺殺，年僅二十歲。",
+          "en": "Fiercely independent young emperor who marched against regent Sima Zhao in 260 CE and was slain in the streets of Luoyang."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "曹髦",
+              "en": "Coup of Cao Mao (260 AD)"
+            },
+            "wiki": {
+              "zh": "曹髦",
+              "en": "Cao_Mao"
+            }
+          },
+          {
+            "label": {
+              "zh": "司馬昭之心路人皆知",
+              "en": "Sima Zhao's Ambition"
+            },
+            "wiki": {
+              "zh": "司馬昭",
+              "en": "Sima_Zhao"
+            }
+          },
+          {
+            "label": {
+              "zh": "嵇康廣陵散",
+              "en": "Xi Kang and Guangling San"
+            },
+            "wiki": {
+              "zh": "嵇康",
+              "en": "Xi_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "嵇康與山巨源絕交書",
+              "en": "Xi Kang"
+            },
+            "wiki": {
+              "zh": "嵇康",
+              "en": "Xi_Kang"
+            }
+          },
+          {
+            "label": {
+              "zh": "玄學",
+              "en": "Xuanxue"
+            },
+            "wiki": {
+              "zh": "玄學",
+              "en": "Xuanxue"
+            }
+          },
+          {
+            "label": {
+              "zh": "廣陵散",
+              "en": "Guangling San"
+            },
+            "wiki": {
+              "zh": "廣陵散",
+              "en": ""
+            }
+          },
+          {
+            "label": {
+              "zh": "古琴",
+              "en": "Guqin"
+            },
+            "wiki": {
+              "zh": "古琴",
+              "en": "Guqin"
+            }
+          },
+          {
+            "label": {
+              "zh": "竹林七賢",
+              "en": "Seven Sages of the Bamboo Grove"
+            },
+            "wiki": {
+              "zh": "竹林七賢",
+              "en": "Seven_Sages_of_the_Bamboo_Grove"
+            }
+          },
+          {
+            "label": {
+              "zh": "賈充弒君",
+              "en": "Coup of Cao Mao"
+            },
+            "wiki": {
+              "zh": "贾充弑君",
+              "en": "Sima_Zhao's_regicide_of_Cao_Mao"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹魏",
+              "en": "Cao Wei"
+            },
+            "wiki": {
+              "zh": "曹魏",
+              "en": "Cao_Wei"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "近東",
+          "en": "Near East"
+        },
+        "title": {
+          "zh": "波斯沙普爾一世俘虜羅馬皇帝瓦勒良（260 CE）",
+          "en": "Sasanian Capture of Roman Emperor Valerian (260 CE)"
+        },
+        "detail": {
+          "zh": "薩珊波斯於埃德薩之戰生擒羅馬皇帝瓦勒良，震動整個地中海世界。",
+          "en": "Shapur I captured Roman Emperor Valerian at Edessa, shocking the Roman world."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "埃德薩戰役 (260 CE)",
+              "en": "Battle of Edessa"
+            },
+            "wiki": {
+              "zh": "埃德萨之战",
+              "en": "Battle_of_Edessa"
+            }
+          },
+          {
+            "label": {
+              "zh": "納克什魯斯塔姆浮雕",
+              "en": "Naqsh-e Rostam"
+            },
+            "wiki": {
+              "zh": "納克什魯斯塔姆",
+              "en": "Naqsh-e_Rostam"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬—波斯戰爭",
+              "en": "Roman–Persian Wars"
+            },
+            "wiki": {
+              "zh": "羅馬-波斯戰爭",
+              "en": "Roman–Persian_Wars"
+            }
+          },
+          {
+            "label": {
+              "zh": "沙普爾一世",
+              "en": "Shapur I"
+            },
+            "wiki": {
+              "zh": "沙普尔一世",
+              "en": "Shapur_I"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦勒良",
+              "en": "Valerian (emperor)"
+            },
+            "wiki": {
+              "zh": "瓦勒良",
+              "en": "Valerian_(emperor)"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿爾薩息王朝",
+              "en": "Arsacid dynasty of Armenia"
+            },
+            "wiki": {
+              "zh": "阿尔萨息王朝_(亚美尼亚)",
+              "en": "Arsacid_dynasty_of_Armenia"
+            }
+          },
+          {
+            "label": {
+              "zh": "美索不達米亞",
+              "en": "Mesopotamia"
+            },
+            "wiki": {
+              "zh": "美索不達米亞_(羅馬行省)",
+              "en": "Mesopotamia_(Roman_province)"
+            }
+          },
+          {
+            "label": {
+              "zh": "安息帝國",
+              "en": "Parthian Empire"
+            },
+            "wiki": {
+              "zh": "安息帝國",
+              "en": "Parthian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "西羅馬帝國",
+              "en": "Western Roman Empire"
+            },
+            "wiki": {
+              "zh": "西羅馬帝國",
+              "en": "Western_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞美尼亞王國",
+              "en": "Kingdom of Armenia"
+            },
+            "wiki": {
+              "zh": "亞美尼亞王國",
+              "en": "Kingdom_of_Armenia_(antiquity)"
+            }
+          },
+          {
+            "label": {
+              "zh": "查士丁尼王朝",
+              "en": "Byzantine Empire under the Justinian dynasty"
+            },
+            "wiki": {
+              "zh": "查士丁尼王朝",
+              "en": "Byzantine_Empire_under_the_Justinian_dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "波斯",
+              "en": "Persian Empire"
+            },
+            "wiki": {
+              "zh": "阿契美尼德王朝",
+              "en": "Persian_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "司馬師",
+            "en": "Sima Shi"
+          },
+          "wiki": {
+            "zh": "司馬師",
+            "en": "Sima_Shi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬昭",
+            "en": "Sima Zhao"
+          },
+          "wiki": {
+            "zh": "司馬昭",
+            "en": "Sima_Zhao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "向秀",
+            "en": "Xiang Xiu"
+          },
+          "wiki": {
+            "zh": "向秀",
+            "en": "Xiang_Xiu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹奐",
+            "en": "Cao Huan"
+          },
+          "wiki": {
+            "zh": "曹奐",
+            "en": "Cao_Huan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹髦",
+            "en": "Cao Mao"
+          },
+          "wiki": {
+            "zh": "曹髦",
+            "en": "Cao_Mao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "沙普爾一世",
+            "en": "Shapur I"
+          },
+          "wiki": {
+            "zh": "沙普尔一世",
+            "en": "Shapur_I"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "瓦勒良",
+            "en": "Valerian (Emperor)"
+          },
+          "wiki": {
+            "zh": "瓦勒良",
+            "en": "Valerian_(emperor)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "賈充",
+            "en": "Jia Chong"
+          },
+          "wiki": {
+            "zh": "賈充",
+            "en": "Jia_Chong"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "嵇康",
+            "en": "Xi Kang"
+          },
+          "wiki": {
+            "zh": "嵇康",
+            "en": "Xi_Kang"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "鍾會",
+            "en": "Zhong Hui"
+          },
+          "wiki": {
+            "zh": "鍾會",
+            "en": "Zhong_Hui"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "明元郭皇后",
+            "en": "Empress Guo"
+          },
+          "wiki": {
+            "zh": "明元郭皇后",
+            "en": "Empress_Guo_(Cao_Rui's_wife)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "曹髦臨行前名言「司馬昭之心，路人所知也」流傳至今。",
+        "en": "Cao Mao's warning—'Sima Zhao's ambition is known to every passerby'—remains a famous idiom."
+      },
+      "impact": {
+        "zh": "率宿衛討伐司馬昭遇弒，留下「司馬昭之心，路人所知也」千古名言，徹底撕破魏晉禪代溫情面紗。",
+        "en": "Killed leading palace guards against Sima Zhao after declaring 'Every passerby knows Sima Zhao's ambition,' stripping away the fiction of peaceful succession."
+      },
+      "primaryQuote": {
+        "zh": "「司馬昭之心，路人所知也。吾不能坐受廢辱！」",
+        "en": "\"Every passerby in the street knows Sima Zhao's ambition. I cannot sit idle and endure deposition and disgrace!\"",
+        "source": {
+          "zh": "《三國志・魏書・三少帝紀》注引《漢晉春秋》",
+          "en": "Records of the Three Kingdoms (Sanguozhi), citing Annals of Han and Jin"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "阿爾薩息王朝",
+            "en": "Arsacid dynasty of Armenia"
+          },
+          "wiki": {
+            "zh": "阿尔萨息王朝_(亚美尼亚)",
+            "en": "Arsacid_dynasty_of_Armenia"
+          },
+          "lat": 40.98,
+          "lng": 44.21
+        },
+        {
+          "name": {
+            "zh": "美索不達米亞",
+            "en": "Mesopotamia"
+          },
+          "wiki": {
+            "zh": "美索不達米亞_(羅馬行省)",
+            "en": "Mesopotamia_(Roman_province)"
+          },
+          "lat": 37.0,
+          "lng": 41.0
+        }
+      ],
+      "relatedIds": [
+        "dd-tk-5",
+        "dd-tk-3",
+        "dd-jin-8"
+      ]
+    },
+    {
+      "id": "dd-tk-5",
+      "sortYear": 260,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "260–265 CE",
+        "en": "260–265 CE"
+      },
+      "dynasty": {
+        "zh": "曹魏・魏元帝 曹奐",
+        "en": "Emperor Yuan of Cao Wei (Cao Huan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "曹奐",
+          "en": "Cao Huan"
+        },
+        "wiki": {
+          "zh": "曹奐",
+          "en": "Cao_Huan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "魏滅蜀漢（263 CE）與禪讓司馬炎（265 CE）",
+          "en": "Conquest of Shu Han (263 CE) & Abdication to Jin (265 CE)"
+        },
+        "detail": {
+          "zh": "司馬昭主導鄧艾、鍾會於 263 CE 滅亡蜀漢；265 CE 曹奐被迫禪位於司馬炎，曹魏亡、西晉建。",
+          "en": "Under Sima Zhao's control, Wei conquered Shu Han in 263 CE; Cao Huan abdicated to Sima Yan in 265 CE, founding Western Jin."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "魏滅蜀之戰 (263 CE)",
+              "en": "Conquest of Shu by Wei"
+            },
+            "wiki": {
+              "zh": "魏滅蜀之戰",
+              "en": "Conquest_of_Shu_by_Wei"
+            }
+          },
+          {
+            "label": {
+              "zh": "鄧艾",
+              "en": "Deng Ai's Yinping March"
+            },
+            "wiki": {
+              "zh": "鄧艾",
+              "en": "Deng_Ai"
+            }
+          },
+          {
+            "label": {
+              "zh": "魏晉禪代 (265 CE)",
+              "en": "Founding of Western Jin"
+            },
+            "wiki": {
+              "zh": "西晉",
+              "en": "Western_Jin_Dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉徽九章算術注與割圓術",
+              "en": "Liu Hui"
+            },
+            "wiki": {
+              "zh": "劉徽",
+              "en": "Liu_Hui"
+            }
+          },
+          {
+            "label": {
+              "zh": "鍾會鄧艾之亂",
+              "en": "Zhong Hui's rebellion"
+            },
+            "wiki": {
+              "zh": "鍾會",
+              "en": "Zhong_Hui"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹魏四十五年終結",
+              "en": "Cao Huan"
+            },
+            "wiki": {
+              "zh": "曹奐",
+              "en": "Cao_Huan"
+            }
+          },
+          {
+            "label": {
+              "zh": "九章算術注",
+              "en": "The Nine Chapters on the Mathematical Art"
+            },
+            "wiki": {
+              "zh": "九章算术",
+              "en": "The_Nine_Chapters_on_the_Mathematical_Art"
+            }
+          },
+          {
+            "label": {
+              "zh": "鍾會之亂",
+              "en": "Zhong Hui's Rebellion"
+            },
+            "wiki": {
+              "zh": "鍾會之亂",
+              "en": "Zhong_Hui's_Rebellion"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "羅馬分裂為高盧帝國與帕爾米拉王國",
+          "en": "Gallic & Palmyrene Breakaway Empires"
+        },
+        "detail": {
+          "zh": "羅馬帝國在三世紀危機中一度裂為三塊，與中國三國鼎立遙相呼應。",
+          "en": "The Roman Empire temporarily fractured into three rival realms during the Crisis of the Third Century."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "高盧帝國",
+              "en": "Gallic Empire"
+            },
+            "wiki": {
+              "zh": "高盧帝國",
+              "en": "Gallic_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "帕爾米拉帝國",
+              "en": "Palmyrene Empire"
+            },
+            "wiki": {
+              "zh": "帕米拉帝國",
+              "en": "Palmyrene_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "三世紀危機",
+              "en": "Crisis of the Third Century"
+            },
+            "wiki": {
+              "zh": "三世紀危機",
+              "en": "Crisis_of_the_Third_Century"
+            }
+          },
+          {
+            "label": {
+              "zh": "西羅馬帝國",
+              "en": "Western Roman Empire"
+            },
+            "wiki": {
+              "zh": "西羅馬帝國",
+              "en": "Western_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國的衰落",
+              "en": "fall of the western Roman Empire"
+            },
+            "wiki": {
+              "zh": "罗马帝国的衰落",
+              "en": "Fall_of_the_Western_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國歷史",
+              "en": "history of the Roman Empire"
+            },
+            "wiki": {
+              "zh": "羅馬帝國歷史",
+              "en": "History_of_the_Roman_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬—波斯戰爭",
+              "en": "Roman–Persian Wars"
+            },
+            "wiki": {
+              "zh": "罗马—波斯战争",
+              "en": "Roman–Persian_wars"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "司馬昭",
+            "en": "Sima Zhao"
+          },
+          "wiki": {
+            "zh": "司馬昭",
+            "en": "Sima_Zhao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "姜維",
+            "en": "Jiang Wei"
+          },
+          "wiki": {
+            "zh": "姜維",
+            "en": "Jiang_Wei"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "晉武帝",
+            "en": "Emperor Wu of Jin"
+          },
+          "wiki": {
+            "zh": "晉武帝",
+            "en": "Emperor_Wu_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "曹奐",
+            "en": "Cao Huan"
+          },
+          "wiki": {
+            "zh": "曹奐",
+            "en": "Cao_Huan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "諸葛瞻",
+            "en": "Zhuge Zhan"
+          },
+          "wiki": {
+            "zh": "諸葛瞻",
+            "en": "Zhuge_Zhan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陳泰",
+            "en": "Chen Tai"
+          },
+          "wiki": {
+            "zh": "陳泰_(三國)",
+            "en": "Chen_Tai"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "鄧艾",
+            "en": "Deng Ai"
+          },
+          "wiki": {
+            "zh": "鄧艾",
+            "en": "Deng_Ai"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "鍾會",
+            "en": "Zhong Hui"
+          },
+          "wiki": {
+            "zh": "鍾會",
+            "en": "Zhong_Hui"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "劉徽",
+            "en": "Liu Hui"
+          },
+          "wiki": {
+            "zh": "劉徽",
+            "en": "Liu_Hui"
+          },
+          "role": "science"
+        }
+      ],
+      "evidence": {
+        "zh": "退位封陳留王，善終西晉，與漢獻帝命運如出一轍。",
+        "en": "Retired safely as Prince of Chenliu, mirroring Emperor Xian of Han."
+      },
+      "impact": {
+        "zh": "在位期間鄧艾鍾會滅蜀漢（263 CE），兩年後禪讓司馬炎，為西晉重新統一中國奠定決定性優勢。",
+        "en": "Oversaw Wei's 263 CE conquest of Shu Han before abdicating to Sima Yan in 265 CE, setting up Western Jin's reunification."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "洛陽（今河南洛陽）",
+            "en": "Luoyang (modern Luoyang, Henan)"
+          },
+          "wiki": {
+            "zh": "洛陽市",
+            "en": "Luoyang"
+          },
+          "lat": 34.6197,
+          "lng": 112.454
+        },
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "西羅馬帝國",
+            "en": "Western Roman Empire"
+          },
+          "wiki": {
+            "zh": "西羅馬帝國",
+            "en": "Western_Roman_Empire"
+          },
+          "lat": 41.8931,
+          "lng": 12.4828
+        }
+      ],
+      "relatedIds": [
+        "p3-33",
+        "dd-tk-4",
+        "p4-18"
+      ]
+    },
+    {
+      "id": "dd-tk-6",
+      "sortYear": 221,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "society",
+        "law",
+        "arts"
+      ],
+      "year": {
+        "zh": "221–223 CE",
+        "en": "221–223 CE"
+      },
+      "dynasty": {
+        "zh": "蜀漢・漢昭烈帝 劉備",
+        "en": "Emperor Zhaolie of Shu Han (Liu Bei)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "劉備",
+          "en": "Liu Bei"
+        },
+        "wiki": {
+          "zh": "劉備",
+          "en": "Liu_Bei"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "三顧茅廬、成都稱帝延續漢統與夷陵之敗",
+          "en": "Founding of Shu Han, Zhuge Liang & Battle of Xiaoting"
+        },
+        "detail": {
+          "zh": "以漢室宗親號召天下，得諸葛亮、關羽、張飛輔佐，赤壁後據荊益稱帝；為報關羽之仇東征孫吳，夷陵大敗病逝白帝城。",
+          "en": "Rallied loyalists with Zhuge Liang, Guan Yu, and Zhang Fei to establish Shu Han in Chengdu (221 CE); died at Baidicheng after defeat at Xiaoting."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "夷陵之戰",
+              "en": "Battle of Xiaoting"
+            },
+            "wiki": {
+              "zh": "夷陵之戰",
+              "en": "Battle_of_Xiaoting"
+            }
+          },
+          {
+            "label": {
+              "zh": "隆中對",
+              "en": "Longzhong Plan"
+            },
+            "wiki": {
+              "zh": "隆中對",
+              "en": "Longzhong_Plan"
+            }
+          },
+          {
+            "label": {
+              "zh": "白帝城託孤",
+              "en": "Baidicheng Entrustment"
+            },
+            "wiki": {
+              "zh": "白帝城",
+              "en": "Baidicheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "蜀漢建立",
+              "en": "Shu Han"
+            },
+            "wiki": {
+              "zh": "蜀漢",
+              "en": "Shu_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "蜀錦官營財政支撐",
+              "en": "Shu brocade"
+            },
+            "wiki": {
+              "zh": "蜀绣",
+              "en": "Shu_brocade"
+            }
+          },
+          {
+            "label": {
+              "zh": "蜀科法制治蜀",
+              "en": "Fa Zheng"
+            },
+            "wiki": {
+              "zh": "法正",
+              "en": "Fa_Zheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "漢中爭奪戰",
+              "en": "Hanzhong Campaign"
+            },
+            "wiki": {
+              "zh": "漢中之戰",
+              "en": "Hanzhong_Campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "蜀科",
+              "en": "Zhuge Liang"
+            },
+            "wiki": {
+              "zh": "蜀科",
+              "en": "Zhuge_Liang"
+            }
+          },
+          {
+            "label": {
+              "zh": "樊城之戰",
+              "en": "Battle of Fancheng"
+            },
+            "wiki": {
+              "zh": "樊城之戰",
+              "en": "Battle_of_Fancheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "江陵之戰",
+              "en": "Battle of Jiangling"
+            },
+            "wiki": {
+              "zh": "江陵之战_(223年)",
+              "en": "Battle_of_Jiangling_(223)"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳",
+              "en": "Eastern Wu"
+            },
+            "wiki": {
+              "zh": "孫吳",
+              "en": "Eastern_Wu"
+            }
+          },
+          {
+            "label": {
+              "zh": "曹丕伐吳",
+              "en": "Cao Pi's invasions of Eastern Wu"
+            },
+            "wiki": {
+              "zh": "曹丕伐吴",
+              "en": "Cao_Pi's_invasions_of_Eastern_Wu"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "波斯",
+          "en": "Persia"
+        },
+        "title": {
+          "zh": "安息帝國衰亡前夕",
+          "en": "Final Years of Parthian Empire"
+        },
+        "detail": {
+          "zh": "伊朗高原安息帝國正遭薩珊波斯挑戰，絲路西端格局即將重塑。",
+          "en": "The Parthian Empire collapsed as Sasanian Persia rose in Iran."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "安息帝國衰亡",
+              "en": "Parthian Empire"
+            },
+            "wiki": {
+              "zh": "安息帝國",
+              "en": "Parthian_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "霍爾木茲甘戰役 (224 CE)",
+              "en": "Battle of Hormozdgan"
+            },
+            "wiki": {
+              "zh": "荷姆茲甘戰役",
+              "en": "Battle_of_Hormozdgan"
+            }
+          },
+          {
+            "label": {
+              "zh": "絲綢之路中段易主",
+              "en": "Silk Road"
+            },
+            "wiki": {
+              "zh": "絲綢之路",
+              "en": "Silk_Road"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬亞歷山大·塞維魯即位",
+              "en": "Severus Alexander"
+            },
+            "wiki": {
+              "zh": "亞歷山大·塞維魯",
+              "en": "Severus_Alexander"
+            }
+          },
+          {
+            "label": {
+              "zh": "俄利根",
+              "en": "Origen"
+            },
+            "wiki": {
+              "zh": "俄利根",
+              "en": "Origen"
+            }
+          },
+          {
+            "label": {
+              "zh": "泰西封",
+              "en": "Ctesiphon"
+            },
+            "wiki": {
+              "zh": "泰西封",
+              "en": "Ctesiphon"
+            }
+          },
+          {
+            "label": {
+              "zh": "帕尼人",
+              "en": "Parni"
+            },
+            "wiki": {
+              "zh": "帕尼人",
+              "en": "Parni"
+            }
+          },
+          {
+            "label": {
+              "zh": "薩珊帝國",
+              "en": "Sasanian Empire"
+            },
+            "wiki": {
+              "zh": "薩珊帝國",
+              "en": "Sasanian_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉備",
+            "en": "Liu Bei"
+          },
+          "wiki": {
+            "zh": "劉備",
+            "en": "Liu_Bei"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "法正",
+            "en": "Fa Zheng"
+          },
+          "wiki": {
+            "zh": "法正",
+            "en": "Fa_Zheng"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "諸葛瑾",
+            "en": "Zhuge Jin"
+          },
+          "wiki": {
+            "zh": "諸葛瑾",
+            "en": "Zhuge_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "阿爾達班四世",
+            "en": "Artabanus IV of Parthia"
+          },
+          "wiki": {
+            "zh": "阿爾達班四世",
+            "en": "Artabanus_IV_of_Parthia"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陸遜",
+            "en": "Lu Xun"
+          },
+          "wiki": {
+            "zh": "陸遜",
+            "en": "Lu_Xun_(Eastern_Wu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "黃權",
+            "en": "Huang Quan"
+          },
+          "wiki": {
+            "zh": "黃權",
+            "en": "Huang_Quan_(general)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張飛",
+            "en": "Zhang Fei"
+          },
+          "wiki": {
+            "zh": "張飛",
+            "en": "Zhang_Fei"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "關羽",
+            "en": "Guan Yu"
+          },
+          "wiki": {
+            "zh": "關羽",
+            "en": "Guan_Yu"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "俄利根",
+            "en": "Origen"
+          },
+          "wiki": {
+            "zh": "俄利根",
+            "en": "Origen"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "諸葛亮",
+            "en": "Zhuge Liang"
+          },
+          "wiki": {
+            "zh": "諸葛亮",
+            "en": "Zhuge_Liang"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "廖化",
+            "en": "Liao Hua"
+          },
+          "wiki": {
+            "zh": "廖化",
+            "en": "Liao_Hua"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "白帝城託孤成為中國君臣信任的千古佳話，深刻影響《三國演義》文化形象。",
+        "en": "His deathbed entrusting of his son to Zhuge Liang became an enduring ideal of loyalty."
+      },
+      "impact": {
+        "zh": "以「興復漢室」號召建立蜀漢、與諸葛亮君臣相得，雖夷陵大敗而終，其忠義仁德敘事深刻塑造中華文化千餘年。",
+        "en": "Founded Shu Han in Chengdu to uphold Han legitimacy alongside Zhuge Liang; despite defeat at Xiaoting, his ideals of loyalty deeply shaped East Asian culture."
+      },
+      "primaryQuote": {
+        "zh": "「勿以惡小而為之，勿以善小而不為。惟賢惟德，能服於人。」",
+        "en": "\"Do not commit an evil act because it seems small; do not omit a good act because it seems small. Only worthiness and virtue can win people over.\"",
+        "source": {
+          "zh": "《三國志・蜀書・先主傳》注引《諸葛亮集》",
+          "en": "Records of the Three Kingdoms (Sanguozhi), Liu Bei's deathbed edict"
+        }
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "赤壁（今湖北赤壁一帶）",
+            "en": "Red Cliffs / Chibi (modern Hubei)"
+          },
+          "wiki": {
+            "zh": "赤壁之戰",
+            "en": "Battle_of_Red_Cliffs"
+          },
+          "lat": 29.8736,
+          "lng": 113.6214
+        },
+        {
+          "name": {
+            "zh": "樊城之戰",
+            "en": "Battle of Fancheng"
+          },
+          "wiki": {
+            "zh": "樊城之戰",
+            "en": "Battle_of_Fancheng"
+          },
+          "lat": 32.045,
+          "lng": 112.136
+        },
+        {
+          "name": {
+            "zh": "孫吳",
+            "en": "Eastern Wu"
+          },
+          "wiki": {
+            "zh": "孫吳",
+            "en": "Eastern_Wu"
+          },
+          "lat": 32.0584,
+          "lng": 118.7965
+        }
+      ],
+      "relatedIds": [
+        "p3-13",
+        "p3-33",
+        "dd-tk-8"
+      ]
+    },
+    {
+      "id": "dd-tk-7",
+      "sortYear": 223,
+      "categories": [
+        "politics",
+        "war",
+        "economy",
+        "science",
+        "society",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "223–263 CE",
+        "en": "223–263 CE"
+      },
+      "dynasty": {
+        "zh": "蜀漢・後主 劉禪",
+        "en": "Liu Shan (Emperor Xiaohuai of Shu Han)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "劉禪",
+          "en": "Liu Shan"
+        },
+        "wiki": {
+          "zh": "劉禪",
+          "en": "Liu_Shan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "諸葛亮北伐、在位四十載與「樂不思蜀」",
+          "en": "Zhuge Liang's Expeditions, 40-Year Reign & Fall of Shu"
+        },
+        "detail": {
+          "zh": "在位四十年為三國最長；前期委政諸葛亮、蔣琬、費禕，後期親信黃皓；263 CE 鄧艾偷渡陰平兵臨成都，劉禪開城投降。",
+          "en": "Reigned 40 years, longest of any Three Kingdoms ruler; after Zhuge Liang's era, surrendered Chengdu to Deng Ai in 263 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "諸葛亮北伐",
+              "en": "Zhuge Liang's Northern Expeditions"
+            },
+            "wiki": {
+              "zh": "諸葛亮北伐",
+              "en": "Zhuge_Liang's_Northern_Expeditions"
+            }
+          },
+          {
+            "label": {
+              "zh": "出師表",
+              "en": "Chu Shi Biao"
+            },
+            "wiki": {
+              "zh": "出師表",
+              "en": "Chu_Shi_Biao"
+            }
+          },
+          {
+            "label": {
+              "zh": "五丈原之戰",
+              "en": "Battle of Wuzhang Plains"
+            },
+            "wiki": {
+              "zh": "五丈原之戰",
+              "en": "Battle_of_Wuzhang_Plains"
+            }
+          },
+          {
+            "label": {
+              "zh": "劉禪",
+              "en": "Too Happy to Think of Shu"
+            },
+            "wiki": {
+              "zh": "劉禪",
+              "en": "Liu_Shan"
+            }
+          },
+          {
+            "label": {
+              "zh": "木牛流馬與諸葛連弩",
+              "en": "Wooden ox"
+            },
+            "wiki": {
+              "zh": "木牛流马",
+              "en": "Wooden_ox"
+            }
+          },
+          {
+            "label": {
+              "zh": "七擒孟獲南中平定",
+              "en": "Zhuge Liang's Southern Campaign"
+            },
+            "wiki": {
+              "zh": "諸葛亮南征",
+              "en": "Zhuge_Liang's_Southern_Campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "蜀漢四十二年休養生息",
+              "en": "Shu Han"
+            },
+            "wiki": {
+              "zh": "蜀漢",
+              "en": "Shu_Han"
+            }
+          },
+          {
+            "label": {
+              "zh": "武侯祠",
+              "en": "Wuhou Shrine"
+            },
+            "wiki": {
+              "zh": "成都武侯祠",
+              "en": "Wuhou_Shrine,_Chengdu"
+            }
+          },
+          {
+            "label": {
+              "zh": "祁山之戰",
+              "en": "Battle of Mount Qi"
+            },
+            "wiki": {
+              "zh": "祁山之战",
+              "en": "Battle_of_Mount_Qi"
+            }
+          },
+          {
+            "label": {
+              "zh": "街亭之戰",
+              "en": "Battle of Jieting"
+            },
+            "wiki": {
+              "zh": "街亭之戰",
+              "en": "Battle_of_Jieting"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "羅馬帝國危機加劇與塞浦路斯瘟疫",
+          "en": "Plague of Cyprian in Rome"
+        },
+        "detail": {
+          "zh": "嚴重瘟疫與通貨膨脹重創羅馬城邦經濟。",
+          "en": "Epidemics and runaway inflation devastated the Roman economy."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "塞浦路斯瘟疫",
+              "en": "Plague of Cyprian"
+            },
+            "wiki": {
+              "zh": "西普里安瘟疫",
+              "en": "Plague_of_Cyprian"
+            }
+          },
+          {
+            "label": {
+              "zh": "三世紀危機",
+              "en": "Crisis of the Third Century"
+            },
+            "wiki": {
+              "zh": "三世紀危機",
+              "en": "Crisis_of_the_Third_Century"
+            }
+          },
+          {
+            "label": {
+              "zh": "貨幣",
+              "en": "Roman Currency Debasement"
+            },
+            "wiki": {
+              "zh": "貨幣",
+              "en": "Money"
+            }
+          },
+          {
+            "label": {
+              "zh": "安東尼尼安努斯",
+              "en": "Antoninianus"
+            },
+            "wiki": {
+              "zh": "安东尼尼安努斯",
+              "en": "Antoninianus"
+            }
+          },
+          {
+            "label": {
+              "zh": "迦太基主教聖居普良",
+              "en": "Cyprian"
+            },
+            "wiki": {
+              "zh": "居普良",
+              "en": "Cyprian"
+            }
+          },
+          {
+            "label": {
+              "zh": "早期基督教慈善互助網",
+              "en": "Early Christianity"
+            },
+            "wiki": {
+              "zh": "早期基督教",
+              "en": "Early_Christianity"
+            }
+          },
+          {
+            "label": {
+              "zh": "基督教歷史",
+              "en": "history of Christianity"
+            },
+            "wiki": {
+              "zh": "基督教歷史",
+              "en": "History_of_Christianity"
+            }
+          },
+          {
+            "label": {
+              "zh": "大公教會",
+              "en": "catholicity"
+            },
+            "wiki": {
+              "zh": "大公教會",
+              "en": "Catholicity"
+            }
+          },
+          {
+            "label": {
+              "zh": "教宗",
+              "en": "Pope"
+            },
+            "wiki": {
+              "zh": "教宗",
+              "en": "Pope"
+            }
+          },
+          {
+            "label": {
+              "zh": "東正教",
+              "en": "Eastern Orthodox Church"
+            },
+            "wiki": {
+              "zh": "東正教",
+              "en": "Eastern_Orthodox_Church"
+            }
+          },
+          {
+            "label": {
+              "zh": "聖像破壞運動",
+              "en": "Byzantine Iconoclasm"
+            },
+            "wiki": {
+              "zh": "聖像破壞運動_(東羅馬帝國)",
+              "en": "Byzantine_Iconoclasm"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "劉禪",
+            "en": "Liu Shan"
+          },
+          "wiki": {
+            "zh": "劉禪",
+            "en": "Liu_Shan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬懿",
+            "en": "Sima Yi"
+          },
+          "wiki": {
+            "zh": "司馬懿",
+            "en": "Sima_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "姜維",
+            "en": "Jiang Wei"
+          },
+          "wiki": {
+            "zh": "姜維",
+            "en": "Jiang_Wei"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王平",
+            "en": "Wang Ping"
+          },
+          "wiki": {
+            "zh": "王平_(蜀漢)",
+            "en": "Wang_Ping_(Three_Kingdoms)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "蔣琬",
+            "en": "Jiang Wan"
+          },
+          "wiki": {
+            "zh": "蔣琬",
+            "en": "Jiang_Wan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "費禕",
+            "en": "Fei Yi"
+          },
+          "wiki": {
+            "zh": "費禕",
+            "en": "Fei_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張郃",
+            "en": "Zhang He"
+          },
+          "wiki": {
+            "zh": "張郃",
+            "en": "Zhang_He"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "居普良",
+            "en": "Cyprian"
+          },
+          "wiki": {
+            "zh": "居普良",
+            "en": "Cyprian"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "諸葛亮",
+            "en": "Zhuge Liang"
+          },
+          "wiki": {
+            "zh": "諸葛亮",
+            "en": "Zhuge_Liang"
+          },
+          "role": "science"
+        },
+        {
+          "label": {
+            "zh": "高翔",
+            "en": "Gao Xiang"
+          },
+          "wiki": {
+            "zh": "高翔_(三國)",
+            "en": "Gao_Xiang_(Three_Kingdoms)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "降魏後封安樂公，對司馬昭一句「此間樂，不思蜀」或為明哲保身之策。",
+        "en": "His famous 'Too happy here to miss Shu' likely saved his life under Sima Zhao."
+      },
+      "impact": {
+        "zh": "信任諸葛亮、蔣琬、費禕等賢臣穩守益州四十餘年，開創三國最長單一君主統治，並推動巴蜀與南中經濟開發。",
+        "en": "Entrusted governance to Zhuge Liang and his successors for over forty years—the longest reign of the Three Kingdoms—developing Sichuan and the southwest."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "成都（今四川成都）",
+            "en": "Chengdu (modern Chengdu, Sichuan)"
+          },
+          "wiki": {
+            "zh": "成都市",
+            "en": "Chengdu"
+          },
+          "lat": 30.5728,
+          "lng": 104.0668
+        },
+        {
+          "name": {
+            "zh": "祁山之戰",
+            "en": "Battle of Mount Qi"
+          },
+          "wiki": {
+            "zh": "祁山之战",
+            "en": "Battle_of_Mount_Qi"
+          },
+          "lat": 33.3956,
+          "lng": 104.9189
+        },
+        {
+          "name": {
+            "zh": "街亭之戰",
+            "en": "Battle of Jieting"
+          },
+          "wiki": {
+            "zh": "街亭之戰",
+            "en": "Battle_of_Jieting"
+          },
+          "lat": 35.002,
+          "lng": 105.9719
+        }
+      ],
+      "relatedIds": [
+        "p3-33",
+        "dd-han-30",
+        "p3-8"
+      ]
+    },
+    {
+      "id": "dd-tk-8",
+      "sortYear": 229,
+      "categories": [
+        "politics",
+        "economy",
+        "science",
+        "society",
+        "arts",
+        "environment"
+      ],
+      "year": {
+        "zh": "229–252 CE",
+        "en": "229–252 CE"
+      },
+      "dynasty": {
+        "zh": "孫吳・吳大帝 孫權",
+        "en": "Emperor Da of Eastern Wu (Sun Quan)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "孫權",
+          "en": "Sun Quan"
+        },
+        "wiki": {
+          "zh": "孫權",
+          "en": "Sun_Quan"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "赤壁聯劉抗曹、建都建業與開發江南海上貿易",
+          "en": "Red Cliffs, Founding of Eastern Wu & Maritime Expansion"
+        },
+        "detail": {
+          "zh": "坐斷東南、聯劉破曹於赤壁，229 CE 正式稱帝定都建業（南京）；開發江南山越，並遣衛溫航赴夷洲（台灣）及使節出使扶南。",
+          "en": "Allied with Liu Bei at Red Cliffs, proclaimed Emperor at Jianye (Nanjing) in 229 CE, developed Jiangnan, and sent maritime expeditions to Taiwan and Southeast Asia."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "建業",
+              "en": "Jianye"
+            },
+            "wiki": {
+              "zh": "建業",
+              "en": "Nanjing"
+            }
+          },
+          {
+            "label": {
+              "zh": "赤壁之戰",
+              "en": "Battle of Red Cliffs"
+            },
+            "wiki": {
+              "zh": "赤壁之戰",
+              "en": "Battle_of_Red_Cliffs"
+            }
+          },
+          {
+            "label": {
+              "zh": "衛溫浮海夷洲",
+              "en": "Eastern Wu Maritime Expedition to Yizhou (230 AD)"
+            },
+            "wiki": {
+              "zh": "孫吳",
+              "en": "Eastern_Wu"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳開發江南",
+              "en": "Eastern Wu"
+            },
+            "wiki": {
+              "zh": "孫吳",
+              "en": "Eastern_Wu"
+            }
+          },
+          {
+            "label": {
+              "zh": "韋溫",
+              "en": "Wei Wen"
+            },
+            "wiki": {
+              "zh": "韦温_(曹国公)",
+              "en": "Wei_Wen"
+            }
+          },
+          {
+            "label": {
+              "zh": "康泰朱應出使扶南",
+              "en": "Funan"
+            },
+            "wiki": {
+              "zh": "扶南",
+              "en": "Funan"
+            }
+          },
+          {
+            "label": {
+              "zh": "越窯青瓷成熟",
+              "en": "Celadon"
+            },
+            "wiki": {
+              "zh": "青瓷",
+              "en": "Celadon"
+            }
+          },
+          {
+            "label": {
+              "zh": "越窯",
+              "en": "Yue ware"
+            },
+            "wiki": {
+              "zh": "越窯",
+              "en": "Yue_ware"
+            }
+          },
+          {
+            "label": {
+              "zh": "江陵之戰",
+              "en": "Battle of Jiangling"
+            },
+            "wiki": {
+              "zh": "江陵之战_(208年)",
+              "en": "Battle_of_Jiangling_(208)"
+            }
+          },
+          {
+            "label": {
+              "zh": "借荊州",
+              "en": "Sun–Liu territorial dispute"
+            },
+            "wiki": {
+              "zh": "借荊州",
+              "en": "Sun–Liu_territorial_dispute"
+            }
+          },
+          {
+            "label": {
+              "zh": "樊城之戰",
+              "en": "Battle of Fancheng"
+            },
+            "wiki": {
+              "zh": "樊城之戰",
+              "en": "Battle_of_Fancheng"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國演義",
+              "en": "The Romance of the Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "三國演義",
+              "en": "Romance_of_the_Three_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國",
+              "en": "Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "三國",
+              "en": "Three_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "濡須之戰",
+              "en": "Battle of Ruxukou"
+            },
+            "wiki": {
+              "zh": "濡须之战_(213年)",
+              "en": "Battle_of_Ruxu_(213)"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "美洲／近東",
+          "en": "Americas / Near East"
+        },
+        "title": {
+          "zh": "瑪雅古典期開啟（約 250 CE）",
+          "en": "Dawn of the Classic Maya Period (c. 250 CE)"
+        },
+        "detail": {
+          "zh": "中美洲蒂卡爾與卡拉克穆爾等瑪雅石造城邦步入古典繁榮期。",
+          "en": "Mesoamerican Maya city-states such as Tikal entered their Classic golden age."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "瑪雅古典期",
+              "en": "Classic Maya Civilization"
+            },
+            "wiki": {
+              "zh": "瑪雅文明",
+              "en": "Maya_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "蒂卡爾",
+              "en": "Tikal"
+            },
+            "wiki": {
+              "zh": "蒂卡爾",
+              "en": "Tikal"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑪雅文字",
+              "en": "Maya Script"
+            },
+            "wiki": {
+              "zh": "瑪雅文字",
+              "en": "Maya_script"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑪雅象形文字與長紀年曆",
+              "en": "Maya civilization"
+            },
+            "wiki": {
+              "zh": "瑪雅文明",
+              "en": "Maya_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑪雅數學零的概念萌芽",
+              "en": "Maya numerals"
+            },
+            "wiki": {
+              "zh": "玛雅数字",
+              "en": "Maya_numerals"
+            }
+          },
+          {
+            "label": {
+              "zh": "中美洲古典文明開花",
+              "en": "Mesoamerica"
+            },
+            "wiki": {
+              "zh": "中部美洲",
+              "en": "Mesoamerica"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑪雅文明歷史",
+              "en": "history of the Maya civilization"
+            },
+            "wiki": {
+              "zh": "玛雅文明历史",
+              "en": "History_of_the_Maya_civilization"
+            }
+          },
+          {
+            "label": {
+              "zh": "卡拉克穆爾",
+              "en": "Calakmul"
+            },
+            "wiki": {
+              "zh": "卡拉克穆尔",
+              "en": "Calakmul"
+            }
+          },
+          {
+            "label": {
+              "zh": "科潘",
+              "en": "Copán"
+            },
+            "wiki": {
+              "zh": "科潘",
+              "en": "Copán"
+            }
+          },
+          {
+            "label": {
+              "zh": "瑪雅建築",
+              "en": "Maya architecture"
+            },
+            "wiki": {
+              "zh": "瑪雅建築",
+              "en": "Maya_architecture"
+            }
+          },
+          {
+            "label": {
+              "zh": "亞斯奇蘭",
+              "en": "Yaxchilan"
+            },
+            "wiki": {
+              "zh": "亚斯奇兰",
+              "en": "Yaxchilan"
+            }
+          },
+          {
+            "label": {
+              "zh": "庫庫爾坎",
+              "en": "Kukulkan"
+            },
+            "wiki": {
+              "zh": "庫庫爾坎",
+              "en": "Kukulkan"
+            }
+          },
+          {
+            "label": {
+              "zh": "奎略",
+              "en": "Cuello"
+            },
+            "wiki": {
+              "zh": "奎略_(伯利兹)",
+              "en": "Cuello"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "孫權",
+            "en": "Sun Quan"
+          },
+          "wiki": {
+            "zh": "孫權",
+            "en": "Sun_Quan"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "文聘",
+            "en": "Wen Ping"
+          },
+          "wiki": {
+            "zh": "文聘",
+            "en": "Wen_Ping"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "諸葛瑾",
+            "en": "Zhuge Jin"
+          },
+          "wiki": {
+            "zh": "諸葛瑾",
+            "en": "Zhuge_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陸遜",
+            "en": "Lu Xun"
+          },
+          "wiki": {
+            "zh": "陸遜",
+            "en": "Lu_Xun_(Eastern_Wu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "魯肅",
+            "en": "Lu Su"
+          },
+          "wiki": {
+            "zh": "魯肅",
+            "en": "Lu_Su"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "周泰",
+            "en": "Zhou Tai"
+          },
+          "wiki": {
+            "zh": "周泰",
+            "en": "Zhou_Tai"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "周瑜",
+            "en": "Zhou Yu"
+          },
+          "wiki": {
+            "zh": "周瑜",
+            "en": "Zhou_Yu"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "晚年陷入「二宮之爭」重創東吳朝局，惟其奠定的六朝建康基業影響深遠。",
+        "en": "Late succession feuds weakened Wu, though his capital at Nanjing became China's southern hub for centuries."
+      },
+      "impact": {
+        "zh": "赤壁破曹、定都建業（南京）並派衛溫航抵夷洲、朱應出使扶南，開啟江南大規模開發與中國早期海洋貿易格局。",
+        "en": "Defeated Cao Cao at Red Cliffs, made Nanjing an imperial capital, and sent maritime expeditions to Taiwan and Southeast Asia, launching Jiangnan's historic rise."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "赤壁（今湖北赤壁一帶）",
+            "en": "Red Cliffs / Chibi (modern Hubei)"
+          },
+          "wiki": {
+            "zh": "赤壁之戰",
+            "en": "Battle_of_Red_Cliffs"
+          },
+          "lat": 29.8736,
+          "lng": 113.6214
+        },
+        {
+          "name": {
+            "zh": "江陵之戰",
+            "en": "Battle of Jiangling"
+          },
+          "wiki": {
+            "zh": "江陵之战_(208年)",
+            "en": "Battle_of_Jiangling_(208)"
+          },
+          "lat": 32.0089,
+          "lng": 120.2631
+        },
+        {
+          "name": {
+            "zh": "樊城之戰",
+            "en": "Battle of Fancheng"
+          },
+          "wiki": {
+            "zh": "樊城之戰",
+            "en": "Battle_of_Fancheng"
+          },
+          "lat": 32.045,
+          "lng": 112.136
+        }
+      ],
+      "relatedIds": [
+        "p3-13",
+        "p3-8",
+        "p4-46"
+      ]
+    },
+    {
+      "id": "dd-tk-9",
+      "sortYear": 252,
+      "categories": [
+        "politics",
+        "war",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "252–258 CE",
+        "en": "252–258 CE"
+      },
+      "dynasty": {
+        "zh": "孫吳・會稽王 孫亮",
+        "en": "Sun Liang (Prince of Kuaiji)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "孫亮",
+          "en": "Sun Liang"
+        },
+        "wiki": {
+          "zh": "孫亮",
+          "en": "Sun_Liang"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "幼帝遭權臣諸葛恪、孫綝專權廢黜",
+          "en": "Child Emperor Deposed by Regent Sun Chen"
+        },
+        "detail": {
+          "zh": "十歲即位，先後受制於諸葛恪、孫峻與孫綝等宗室權臣；258 CE 圖謀誅殺孫綝敗露被廢為會稽王。",
+          "en": "Enthroned at age ten under powerful regents; deposed by Sun Chen in 258 CE after plotting to reclaim authority."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "東興之戰 (252 CE)",
+              "en": "Battle of Dongxing"
+            },
+            "wiki": {
+              "zh": "東興之戰",
+              "en": "Battle_of_Dongxing"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳政治動盪",
+              "en": "Eastern Wu Regency Crisis"
+            },
+            "wiki": {
+              "zh": "孫亮",
+              "en": "Sun_Liang"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫綝專權",
+              "en": "Sun Chen's Coup"
+            },
+            "wiki": {
+              "zh": "孫綝",
+              "en": "Sun_Chen"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳宗室與江東世族博弈",
+              "en": "Sun Liang"
+            },
+            "wiki": {
+              "zh": "孫亮",
+              "en": "Sun_Liang"
+            }
+          },
+          {
+            "label": {
+              "zh": "合肥新城之戰",
+              "en": "Battle of Hefei (253)"
+            },
+            "wiki": {
+              "zh": "合肥之戰",
+              "en": "Battle_of_Xiaoyao_Ford"
+            }
+          },
+          {
+            "label": {
+              "zh": "陸機",
+              "en": "Lu Ji"
+            },
+            "wiki": {
+              "zh": "陸機",
+              "en": "Lu_Ji_(Shiheng)"
+            }
+          },
+          {
+            "label": {
+              "zh": "江南文化",
+              "en": "Jiangnan"
+            },
+            "wiki": {
+              "zh": "吳越文化",
+              "en": "Wuyue_culture"
+            }
+          },
+          {
+            "label": {
+              "zh": "壽春三叛",
+              "en": "Three Rebellions in Shouchun"
+            },
+            "wiki": {
+              "zh": "壽春三叛",
+              "en": "Three_Rebellions_in_Shouchun"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳",
+              "en": "Eastern Wu"
+            },
+            "wiki": {
+              "zh": "孫吳",
+              "en": "Eastern_Wu"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "地中海",
+          "en": "Mediterranean"
+        },
+        "title": {
+          "zh": "羅馬加里恩努斯與邊疆防禦危機",
+          "en": "Roman Frontier Crisis Under Gallienus"
+        },
+        "detail": {
+          "zh": "法蘭克人與阿拉曼尼人頻頻越過萊茵河襲擊高盧。",
+          "en": "Frankish and Alemannic tribes raided Roman Gaul across the Rhine."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "加里恩努斯軍改",
+              "en": "Gallienus"
+            },
+            "wiki": {
+              "zh": "加里恩努斯",
+              "en": "Gallienus"
+            }
+          },
+          {
+            "label": {
+              "zh": "阿勒曼尼人入侵",
+              "en": "Alemanni"
+            },
+            "wiki": {
+              "zh": "阿勒曼尼人",
+              "en": "Alemanni"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬騎兵軍團",
+              "en": "Comitatenses"
+            },
+            "wiki": {
+              "zh": "羅馬陸軍",
+              "en": "Roman_army"
+            }
+          },
+          {
+            "label": {
+              "zh": "停止迫害基督教寬容令",
+              "en": "Edict of Gallienus"
+            },
+            "wiki": {
+              "zh": "宗教迫害",
+              "en": "Religious_persecution"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬元老退出軍職",
+              "en": "Roman army"
+            },
+            "wiki": {
+              "zh": "羅馬陸軍",
+              "en": "Roman_army"
+            }
+          },
+          {
+            "label": {
+              "zh": "多米那特制",
+              "en": "Dominate"
+            },
+            "wiki": {
+              "zh": "多米那特制",
+              "en": "Dominate"
+            }
+          },
+          {
+            "label": {
+              "zh": "古羅馬軍事結構發展史",
+              "en": "structural history the Roman military"
+            },
+            "wiki": {
+              "zh": "古罗马军事结构发展史",
+              "en": "Structural_history_of_the_Roman_military"
+            }
+          },
+          {
+            "label": {
+              "zh": "三世紀危機",
+              "en": "Crisis of the Third Century"
+            },
+            "wiki": {
+              "zh": "三世紀危機",
+              "en": "Crisis_of_the_Third_Century"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬帝國",
+              "en": "Roman Empire"
+            },
+            "wiki": {
+              "zh": "羅馬帝國",
+              "en": "Roman_Empire"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "丁奉",
+            "en": "Ding Feng"
+          },
+          "wiki": {
+            "zh": "丁奉_(三國)",
+            "en": "Ding_Feng_(general)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "加里恩努斯",
+            "en": "Gallienus"
+          },
+          "wiki": {
+            "zh": "加里恩努斯",
+            "en": "Gallienus"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫亮",
+            "en": "Sun Liang"
+          },
+          "wiki": {
+            "zh": "孫亮",
+            "en": "Sun_Liang"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫峻",
+            "en": "Sun Jun"
+          },
+          "wiki": {
+            "zh": "孫峻",
+            "en": "Sun_Jun_(Eastern_Wu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫綝",
+            "en": "Sun Chen"
+          },
+          "wiki": {
+            "zh": "孫綝",
+            "en": "Sun_Chen"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "滕胤",
+            "en": "Teng Yin"
+          },
+          "wiki": {
+            "zh": "滕胤",
+            "en": "Teng_Yin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "諸葛恪",
+            "en": "Zhuge Ke"
+          },
+          "wiki": {
+            "zh": "諸葛恪",
+            "en": "Zhuge_Ke"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "普羅提諾",
+            "en": "Plotinus"
+          },
+          "wiki": {
+            "zh": "普罗提诺",
+            "en": "Plotinus"
+          },
+          "role": "thinker"
+        },
+        {
+          "label": {
+            "zh": "朱異",
+            "en": "Zhu Yi"
+          },
+          "wiki": {
+            "zh": "朱異",
+            "en": "Zhu_Yi_(Eastern_Wu)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "孫亮被廢後改由其兄孫休繼位。",
+        "en": "Following his deposition, his elder brother Sun Xiu took the throne."
+      },
+      "impact": {
+        "zh": "幼帝受制於諸葛恪、孫綝等宗室權臣而遭廢黜，暴露孫吳後期宗室與江南豪族內耗。",
+        "en": "Deposed amid power struggles between regents Zhuge Ke and Sun Chen, exposing Eastern Wu's internal fractures."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "孫吳",
+            "en": "Eastern Wu"
+          },
+          "wiki": {
+            "zh": "孫吳",
+            "en": "Eastern_Wu"
+          },
+          "lat": 32.0584,
+          "lng": 118.7965
+        },
+        {
+          "name": {
+            "zh": "羅馬帝國",
+            "en": "Roman Empire"
+          },
+          "wiki": {
+            "zh": "羅馬帝國",
+            "en": "Roman_Empire"
+          },
+          "lat": 41.9,
+          "lng": 12.5
+        }
+      ],
+      "relatedIds": [
+        "p4-27",
+        "p3-9",
+        "dd-tk-10"
+      ]
+    },
+    {
+      "id": "dd-tk-10",
+      "sortYear": 258,
+      "categories": [
+        "politics",
+        "economy",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "258–264 CE",
+        "en": "258–264 CE"
+      },
+      "dynasty": {
+        "zh": "孫吳・吳景帝 孫休",
+        "en": "Emperor Jing of Eastern Wu (Sun Xiu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "孫休",
+          "en": "Sun Xiu"
+        },
+        "wiki": {
+          "zh": "孫休",
+          "en": "Sun_Xiu"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "誅除權臣孫綝、興辦太學與未能救蜀",
+          "en": "Purge of Sun Chen & Promotion of Education"
+        },
+        "detail": {
+          "zh": "即位後迅速誅殺專橫的孫綝，提倡文教並設國學；惟面對曹魏伐蜀未能有效救援，264 CE 病逝。",
+          "en": "Executed overbearing regent Sun Chen and promoted scholarship, though unable to prevent Shu Han's fall in 263 CE."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "孫休誅孫綝",
+              "en": "Sun Xiu's Coup Against Sun Chen"
+            },
+            "wiki": {
+              "zh": "孫休",
+              "en": "Sun_Xiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳太學",
+              "en": "Imperial Academy of Eastern Wu"
+            },
+            "wiki": {
+              "zh": "孫休",
+              "en": "Sun_Xiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "交趾叛亂",
+              "en": "Jiaozhi Rebellion"
+            },
+            "wiki": {
+              "zh": "交州",
+              "en": "Jiaozhou_(region)"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫休興學設五經博士",
+              "en": "Sun Xiu"
+            },
+            "wiki": {
+              "zh": "孫休",
+              "en": "Sun_Xiu"
+            }
+          },
+          {
+            "label": {
+              "zh": "韋昭撰吳書",
+              "en": "Wei Zhao"
+            },
+            "wiki": {
+              "zh": "吳書_(韋昭)",
+              "en": "Book_of_Wu"
+            }
+          },
+          {
+            "label": {
+              "zh": "交州嶺南海上貿易",
+              "en": "Jiaozhi"
+            },
+            "wiki": {
+              "zh": "交趾郡",
+              "en": "Jiaozhi"
+            }
+          },
+          {
+            "label": {
+              "zh": "太學",
+              "en": "Taixue"
+            },
+            "wiki": {
+              "zh": "太學",
+              "en": "Taixue"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國志",
+              "en": "Records of the Three Kingdoms"
+            },
+            "wiki": {
+              "zh": "三國志",
+              "en": "Records_of_the_Three_Kingdoms"
+            }
+          },
+          {
+            "label": {
+              "zh": "越南第二次北屬時期",
+              "en": "Second Chinese domination of Vietnam"
+            },
+            "wiki": {
+              "zh": "越南第二次北屬時期",
+              "en": "Second_Era_of_Northern_Domination"
+            }
+          },
+          {
+            "label": {
+              "zh": "交阯之亂",
+              "en": "Jiao Province Campaign"
+            },
+            "wiki": {
+              "zh": "交阯之亂",
+              "en": "Jiao_Province_Campaign"
+            }
+          },
+          {
+            "label": {
+              "zh": "孫吳",
+              "en": "Eastern Wu"
+            },
+            "wiki": {
+              "zh": "孫吳",
+              "en": "Eastern_Wu"
+            }
+          },
+          {
+            "label": {
+              "zh": "靜海軍",
+              "en": "Jinghai Jiedushi"
+            },
+            "wiki": {
+              "zh": "靜海軍_(安南)",
+              "en": "Tĩnh_Hải_quân"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "帕爾米拉女王芝諾比婭崛起前夕",
+          "en": "Rise of Palmyra in Roman East"
+        },
+        "detail": {
+          "zh": "敘利亞商貿綠洲帕爾米拉協助羅馬抵禦波斯，成為東地中海強權。",
+          "en": "The Syrian caravan city of Palmyra grew into a major eastern Mediterranean power."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "帕爾米拉古城",
+              "en": "Palmyra"
+            },
+            "wiki": {
+              "zh": "帕尔米拉",
+              "en": "Palmyra"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧登納圖斯",
+              "en": "Odaenathus"
+            },
+            "wiki": {
+              "zh": "奥登纳图斯",
+              "en": "Odaenathus"
+            }
+          },
+          {
+            "label": {
+              "zh": "巴爾米拉",
+              "en": "Caravan Cities"
+            },
+            "wiki": {
+              "zh": "帕尔米拉",
+              "en": "Palmyra"
+            }
+          },
+          {
+            "label": {
+              "zh": "芝諾比婭征服埃及與小亞細亞",
+              "en": "Zenobia"
+            },
+            "wiki": {
+              "zh": "芝诺比娅",
+              "en": "Zenobia"
+            }
+          },
+          {
+            "label": {
+              "zh": "歐亞絲路西端沙漠綠洲",
+              "en": "Syrian Desert"
+            },
+            "wiki": {
+              "zh": "叙利亚沙漠",
+              "en": "Syrian_Desert"
+            }
+          },
+          {
+            "label": {
+              "zh": "帕爾米拉多神廟建築",
+              "en": "Temple of Bel"
+            },
+            "wiki": {
+              "zh": "貝爾廟",
+              "en": "Temple_of_Bel"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "奧登納圖斯",
+            "en": "Odaenathus"
+          },
+          "wiki": {
+            "zh": "奥登纳图斯",
+            "en": "Odaenathus"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫休",
+            "en": "Sun Xiu"
+          },
+          "wiki": {
+            "zh": "孫休",
+            "en": "Sun_Xiu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫峻",
+            "en": "Sun Jun"
+          },
+          "wiki": {
+            "zh": "孫峻",
+            "en": "Sun_Jun_(Eastern_Wu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "張布",
+            "en": "Zhang Bu"
+          },
+          "wiki": {
+            "zh": "孫休",
+            "en": "Sun_Xiu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "濮陽興",
+            "en": "Puyang Xing"
+          },
+          "wiki": {
+            "zh": "濮陽興",
+            "en": "Puyang_Xing"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "虞汜",
+            "en": "Yu Si"
+          },
+          "wiki": {
+            "zh": "虞汜",
+            "en": "Yu_Si"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "霍弋",
+            "en": "Huo Yi"
+          },
+          "wiki": {
+            "zh": "霍弋",
+            "en": "Huo_Yi"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "韋昭",
+            "en": "Wei Zhao"
+          },
+          "wiki": {
+            "zh": "韋昭",
+            "en": "Wei_Zhao_(Eastern_Wu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "芝諾比婭",
+            "en": "Zenobia"
+          },
+          "wiki": {
+            "zh": "芝诺比娅",
+            "en": "Zenobia"
+          },
+          "role": "society"
+        },
+        {
+          "label": {
+            "zh": "陶璜",
+            "en": "Tao Huang"
+          },
+          "wiki": {
+            "zh": "陶璜",
+            "en": "Tao_Huang_(general)"
+          },
+          "role": "society"
+        }
+      ],
+      "evidence": {
+        "zh": "孫休曾為四子創造生僻字命名，展現東吳帝室重視文字學風氣。",
+        "en": "Sun Xiu famously coined rare Chinese characters for his four sons' names."
+      },
+      "impact": {
+        "zh": "果斷誅除權臣孫綝並興辦太學，但未能及時援救蜀漢，使孫吳陷入孤立面對北方大一統勢力的險境。",
+        "en": "Purged regent Sun Chen and promoted education, yet failed to save Shu Han, leaving Wu isolated against northern unification."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "孫吳",
+            "en": "Eastern Wu"
+          },
+          "wiki": {
+            "zh": "孫吳",
+            "en": "Eastern_Wu"
+          },
+          "lat": 32.0584,
+          "lng": 118.7965
+        }
+      ],
+      "relatedIds": [
+        "dd-tk-9",
+        "p3-35",
+        "p3-12"
+      ]
+    },
+    {
+      "id": "dd-tk-11",
+      "sortYear": 264,
+      "categories": [
+        "politics",
+        "war",
+        "culture",
+        "society",
+        "arts"
+      ],
+      "year": {
+        "zh": "264–280 CE",
+        "en": "264–280 CE"
+      },
+      "dynasty": {
+        "zh": "孫吳・末帝／烏程侯 孫皓",
+        "en": "Sun Hao (Last Emperor of Eastern Wu)"
+      },
+      "rulerWiki": {
+        "label": {
+          "zh": "孫皓",
+          "en": "Sun Hao"
+        },
+        "wiki": {
+          "zh": "孫皓",
+          "en": "Sun_Hao"
+        }
+      },
+      "china": {
+        "title": {
+          "zh": "嚴刑暴政、王濬樓船下益州與三國歸晉（280 CE）",
+          "en": "Tyranny, Jin Naval Invasion & Reunification of China (280 CE)"
+        },
+        "detail": {
+          "zh": "初年尚有作為，後轉趨猜忌殘暴並大興土木；280 CE 西晉六路大軍順江而下，孫皓出降，三國時代正式結束。",
+          "en": "Started promisingly before descending into cruelty and extravagance; surrendered to Western Jin's 280 CE river invasion, reunifying China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "晉滅吳之戰",
+              "en": "Conquest of Wu by Jin"
+            },
+            "wiki": {
+              "zh": "晉滅吳之戰",
+              "en": "Conquest_of_Wu_by_Jin"
+            }
+          },
+          {
+            "label": {
+              "zh": "西陵之戰",
+              "en": "Battle of Xiling (272 AD)"
+            },
+            "wiki": {
+              "zh": "西陵之戰",
+              "en": "Battle_of_Xiling"
+            }
+          },
+          {
+            "label": {
+              "zh": "三國歸晉 (280 CE)",
+              "en": "Unification under Western Jin"
+            },
+            "wiki": {
+              "zh": "西晉",
+              "en": "Western_Jin_Dynasty"
+            }
+          },
+          {
+            "label": {
+              "zh": "羊祜與陸抗羊陸之交",
+              "en": "Yang Hu"
+            },
+            "wiki": {
+              "zh": "羊祜",
+              "en": "Yang_Hu"
+            }
+          },
+          {
+            "label": {
+              "zh": "陳壽撰三國志前奏",
+              "en": "Chen Shou"
+            },
+            "wiki": {
+              "zh": "陳壽",
+              "en": "Chen_Shou"
+            }
+          },
+          {
+            "label": {
+              "zh": "江南六朝文化奠基",
+              "en": "Six Dynasties"
+            },
+            "wiki": {
+              "zh": "六朝",
+              "en": "Six_Dynasties"
+            }
+          },
+          {
+            "label": {
+              "zh": "文賦",
+              "en": "Lu Ji"
+            },
+            "wiki": {
+              "zh": "文賦",
+              "en": "Wen_fu"
+            }
+          },
+          {
+            "label": {
+              "zh": "南京市",
+              "en": "Jiankang"
+            },
+            "wiki": {
+              "zh": "南京市",
+              "en": "Nanjing"
+            }
+          }
+        ]
+      },
+      "global": {
+        "region": {
+          "zh": "古羅馬",
+          "en": "Ancient Rome"
+        },
+        "title": {
+          "zh": "奧勒良重新統一羅馬帝國（274 CE）",
+          "en": "Aurelian Reunifies the Roman Empire (274 CE)"
+        },
+        "detail": {
+          "zh": "羅馬皇帝奧勒良收復帕爾米拉與高盧帝國，幾乎與西晉同時結束帝國分裂。",
+          "en": "Emperor Aurelian reunited Rome in 274 CE, closely paralleling Jin's reunification of China."
+        },
+        "keywords": [
+          {
+            "label": {
+              "zh": "奧勒良城牆",
+              "en": "Aurelian Walls"
+            },
+            "wiki": {
+              "zh": "奥勒良城墙",
+              "en": "Aurelian_Walls"
+            }
+          },
+          {
+            "label": {
+              "zh": "奧勒良",
+              "en": "Aurelian"
+            },
+            "wiki": {
+              "zh": "奥勒良",
+              "en": "Aurelian"
+            }
+          },
+          {
+            "label": {
+              "zh": "帕爾米拉陷落 (272 CE)",
+              "en": "Fall of Palmyrene Empire"
+            },
+            "wiki": {
+              "zh": "帕米拉帝國",
+              "en": "Palmyrene_Empire"
+            }
+          },
+          {
+            "label": {
+              "zh": "無敵太陽神崇拜",
+              "en": "Sol Invictus"
+            },
+            "wiki": {
+              "zh": "无敌者索尔",
+              "en": "Sol_Invictus"
+            }
+          },
+          {
+            "label": {
+              "zh": "放棄達契亞收縮防線",
+              "en": "Roman Dacia"
+            },
+            "wiki": {
+              "zh": "達契亞行省",
+              "en": "Roman_Dacia"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬行省",
+              "en": "Roman province"
+            },
+            "wiki": {
+              "zh": "罗马行省",
+              "en": "Roman_province"
+            }
+          },
+          {
+            "label": {
+              "zh": "達契亞",
+              "en": "Dacia"
+            },
+            "wiki": {
+              "zh": "達契亞",
+              "en": "Dacia"
+            }
+          },
+          {
+            "label": {
+              "zh": "特蘭西瓦尼亞",
+              "en": "Transylvania"
+            },
+            "wiki": {
+              "zh": "特蘭西瓦尼亞",
+              "en": "Transylvania"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬尼亞歷史",
+              "en": "history of Romania"
+            },
+            "wiki": {
+              "zh": "羅馬尼亞歷史",
+              "en": "History_of_Romania"
+            }
+          },
+          {
+            "label": {
+              "zh": "瓦拉幾亞",
+              "en": "Wallachia"
+            },
+            "wiki": {
+              "zh": "瓦拉幾亞",
+              "en": "Wallachia"
+            }
+          },
+          {
+            "label": {
+              "zh": "羅馬尼亞",
+              "en": "Romania"
+            },
+            "wiki": {
+              "zh": "羅馬尼亞",
+              "en": "Romania"
+            }
+          },
+          {
+            "label": {
+              "zh": "西班尼亞",
+              "en": "Spania"
+            },
+            "wiki": {
+              "zh": "西班尼亚",
+              "en": "Spania"
+            }
+          }
+        ]
+      },
+      "figures": [
+        {
+          "label": {
+            "zh": "何攀",
+            "en": "He Pan"
+          },
+          "wiki": {
+            "zh": "何攀",
+            "en": "He_Pan_(Jin_dynasty)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "司馬炎",
+            "en": "Emperor Wu of Jin"
+          },
+          "wiki": {
+            "zh": "司馬炎",
+            "en": "Emperor_Wu_of_Jin"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "奧勒良",
+            "en": "Aurelian"
+          },
+          "wiki": {
+            "zh": "奥勒良",
+            "en": "Aurelian"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "孫皓",
+            "en": "Sun Hao"
+          },
+          "wiki": {
+            "zh": "孫皓",
+            "en": "Sun_Hao"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "杜預",
+            "en": "Du Yu"
+          },
+          "wiki": {
+            "zh": "杜預",
+            "en": "Du_Yu"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王渾",
+            "en": "Wang Hun"
+          },
+          "wiki": {
+            "zh": "王浑_(京陵公)",
+            "en": "Wang_Hun_(general)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "陸抗",
+            "en": "Lu Kang"
+          },
+          "wiki": {
+            "zh": "陸抗",
+            "en": "Lu_Kang_(Eastern_Wu)"
+          },
+          "role": "ruler"
+        },
+        {
+          "label": {
+            "zh": "王濬",
+            "en": "Wang Jun (Jin General)"
+          },
+          "wiki": {
+            "zh": "王濬",
+            "en": "Wang_Jun_(Jin_dynasty)"
+          },
+          "role": "military"
+        },
+        {
+          "label": {
+            "zh": "羊祜",
+            "en": "Yang Hu"
+          },
+          "wiki": {
+            "zh": "羊祜",
+            "en": "Yang_Hu"
+          },
+          "role": "arts"
+        },
+        {
+          "label": {
+            "zh": "陳壽",
+            "en": "Chen Shou"
+          },
+          "wiki": {
+            "zh": "陳壽",
+            "en": "Chen_Shou"
+          },
+          "role": "arts"
+        }
+      ],
+      "evidence": {
+        "zh": "劉禹錫名句「王濬樓船下益州，金陵王氣黯然收」即詠 280 CE 滅吳之役。",
+        "en": "Tang poet Liu Yuxi immortalized the 280 CE Jin fleet's descent to Nanjing."
+      },
+      "impact": {
+        "zh": "嚴刑酷政盡失江南民心，280 年西晉王濬樓船順江而下克建業，終結東漢末以來近百年戰亂分裂。",
+        "en": "His cruelty alienated Jiangnan elites; Western Jin's 280 CE riverine assault on Jianye ended nearly a century of civil war and division."
+      },
+      "locations": [
+        {
+          "name": {
+            "zh": "建業／建康（今江蘇南京）",
+            "en": "Jianye / Jiankang (modern Nanjing, Jiangsu)"
+          },
+          "wiki": {
+            "zh": "建康",
+            "en": "Nanjing"
+          },
+          "lat": 32.0603,
+          "lng": 118.7969
+        },
+        {
+          "name": {
+            "zh": "達契亞",
+            "en": "Dacia"
+          },
+          "wiki": {
+            "zh": "達契亞",
+            "en": "Dacia"
+          },
+          "lat": 45.7,
+          "lng": 26.5
+        },
+        {
+          "name": {
+            "zh": "特蘭西瓦尼亞",
+            "en": "Transylvania"
+          },
+          "wiki": {
+            "zh": "特蘭西瓦尼亞",
+            "en": "Transylvania"
+          },
+          "lat": 46.7667,
+          "lng": 23.5833
+        }
+      ],
+      "relatedIds": [
+        "dd-jin-1",
+        "p3-33",
+        "p3-35"
+      ]
+    }
+  ]
+}
