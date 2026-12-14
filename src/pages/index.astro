@@ -1,60 +1,28 @@
 ---
-import fs from 'node:fs';
-import path from 'node:path';
 import '../styles/global.css';
 import HistoryTimeline from '../components/HistoryTimeline.jsx';
 
 const title = '中外歷史同步年表｜history.3hk.fyi';
 const description =
-  '互動式中國與全球同步歷史年表（史前 20,000 BCE 至 2026 CE），支援繁英雙語切換、11 大時代、22 個歷代帝王與專題深潛年表、4,515 位人物索引及即時維基百科探索。';
+  '互動式中國與全球同步歷史年表（史前至 2026 年），支援繁英雙語切換、歷代帝王年表專頁、人物索引及即時維基百科探索。';
 const canonicalUrl = 'https://history.3hk.fyi/';
-
-let manifest = { eras: [], deepDives: [] };
-try {
-  const manifestPath = path.resolve(process.cwd(), 'public/data/history/manifest.json');
-  manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8'));
-} catch {
-  // Fallback safely if manifest is unavailable during isolated builds
-}
+const ogImageUrl = 'https://history.3hk.fyi/og-default.jpg';
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebApplication',
-      '@id': `${canonicalUrl}#app`,
-      name: '中外歷史同步年表',
-      alternateName: ['history.3hk.fyi', 'China & World Synchronized History Timeline'],
-      url: canonicalUrl,
-      description,
-      inLanguage: ['zh-HK', 'en'],
-      applicationCategory: 'EducationalApplication',
-      operatingSystem: 'Any',
-      isAccessibleForFree: true,
-      publisher: {
-        '@type': 'Organization',
-        name: '3hk.fyi',
-        url: 'https://3hk.fyi',
-      },
-    },
-    {
-      '@type': 'Dataset',
-      '@id': `${canonicalUrl}#dataset`,
-      name: '中外歷史同步年表數據庫（20,000 BCE – 2026 CE）',
-      alternateName: 'China & World Synchronized History Dataset (20,000 BCE – 2026 CE)',
-      description:
-        '涵蓋史前至 2026 年共 11 大時代、22 個帝王與專題深潛年表、997 條中外同步歷史條目及 4,515 位歷史人物索引的雙語結構化年表。',
-      url: canonicalUrl,
-      inLanguage: ['zh-HK', 'en'],
-      temporalCoverage: '-20000/2026',
-      isAccessibleForFree: true,
-      creator: {
-        '@type': 'Organization',
-        name: '3hk.fyi',
-        url: 'https://3hk.fyi',
-      },
-    },
-  ],
+  '@type': 'WebApplication',
+  name: '中外歷史同步年表',
+  alternateName: 'history.3hk.fyi',
+  url: canonicalUrl,
+  description,
+  inLanguage: ['zh-HK', 'en'],
+  applicationCategory: 'EducationalApplication',
+  isAccessibleForFree: true,
+  publisher: {
+    '@type': 'Organization',
+    name: '3hk.fyi',
+    url: 'https://3hk.fyi',
+  },
 };
 ---
 
@@ -63,10 +31,9 @@ const jsonLd = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F3F0FA" id="historyThemeColorMeta" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#46178F" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#250B4D" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:type" content="website" />
@@ -74,11 +41,10 @@ const jsonLd = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
     <meta property="og:locale" content="zh_HK" />
-    <meta property="og:locale:alternate" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -91,63 +57,21 @@ const jsonLd = {
     <script is:inline>
       try {
         const t = localStorage.getItem('theme');
-        if (
-          t === 'dark' ||
-          (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
-        ) {
+        if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
           document.documentElement.classList.add('dark');
-        }
-        const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
-        const savedLang = hashParams.get('lang') || localStorage.getItem('history-lang');
-        if (savedLang === 'en') {
-          document.documentElement.lang = 'en';
+          const tc = document.getElementById('historyThemeColorMeta');
+          if (tc) tc.setAttribute('content', '#190F33');
         }
       } catch {}
     </script>
   </head>
   <body class="m-0 p-0 overflow-x-hidden bg-[#F3F0FA] dark:bg-[#190F33] text-slate-900 dark:text-slate-100 font-sans antialiased">
-    <HistoryTimeline client:only="react" />
-
     <noscript>
-      <div class="max-w-4xl mx-auto p-6 space-y-6">
-        <header class="border-b border-purple-300 pb-4">
-          <h1 class="text-2xl font-bold">{title}</h1>
-          <p class="mt-2 text-sm text-slate-700">{description}</p>
-          <p class="mt-2 text-xs text-rose-700 font-semibold">
-            本互動式年表需要啟用 JavaScript。以下為 11 大時代與 22 個專題年表索引：
-          </p>
-        </header>
-        {Array.isArray(manifest.eras) && manifest.eras.length > 0 && (
-          <section>
-            <h2 class="text-lg font-bold mb-2">11 大時代總年表</h2>
-            <ul class="list-disc pl-6 space-y-1 text-sm">
-              {manifest.eras.map((era) => (
-                <li>
-                  <a href={`/#era=${era.id}`} class="underline text-purple-800">
-                    {era.num}. {era.zh}（{era.en}）
-                  </a>
-                  {era.spanZh ? ` — ${era.spanZh}` : ''}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-        {Array.isArray(manifest.deepDives) && manifest.deepDives.length > 0 && (
-          <section>
-            <h2 class="text-lg font-bold mb-2">22 個帝王與專題深潛年表</h2>
-            <ul class="list-disc pl-6 space-y-1 text-sm">
-              {manifest.deepDives.map((dd) => (
-                <li>
-                  <a href={`/#dd=${dd.id}`} class="underline text-purple-800">
-                    {dd.title?.zh}（{dd.title?.en}）
-                  </a>
-                  {dd.span?.zh ? ` — ${dd.span.zh}` : ''}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+      <div style="max-width:600px;margin:3rem auto;padding:1.5rem;text-align:center;font-family:sans-serif;">
+        <h1 style="font-size:1.25rem;font-weight:700;margin-bottom:0.5rem;">中外歷史同步年表｜history.3hk.fyi</h1>
+        <p style="font-size:0.9rem;opacity:0.8;">此互動歷史年表需要啟用 JavaScript 才能正常瀏覽，請在瀏覽器設定中開啟 JavaScript 後重新整理。</p>
       </div>
     </noscript>
+    <HistoryTimeline client:only="react" />
   </body>
 </html>

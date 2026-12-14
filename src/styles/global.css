@@ -21,8 +21,7 @@ html {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
-select:focus-visible,
-[role="button"]:focus-visible {
+select:focus-visible {
   outline: 2px solid #FACC15;
   outline-offset: 2px;
 }
@@ -31,14 +30,5 @@ select:focus-visible,
   body {
     background: #ffffff !important;
     color: #000000 !important;
-  }
-
-  .print-hidden {
-    display: none !important;
-  }
-
-  article {
-    break-inside: avoid;
-    page-break-inside: avoid;
   }
 }
