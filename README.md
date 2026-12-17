@@ -1,4 +1,4 @@
-# history.3hk.fyi — Standalone Interactive World & Chinese History Timeline (v1.0.6)
+# history.3hk.fyi — Standalone Interactive World & Chinese History Timeline (v1.0.7)
 
 Standalone Astro v5 + React 19 + Tailwind CSS v4 deployment package for **https://history.3hk.fyi** (`https://github.com/carlli98-jpg/history.git`).
 
