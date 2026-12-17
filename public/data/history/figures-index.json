@@ -958,8 +958,8 @@
         "en": "Narmer"
       },
       "role": "ruler",
-      "birthYear": -3200,
-      "deathYear": -3050,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -10000,
       "lastYear": -3300,
       "eraIds": [
@@ -1405,8 +1405,8 @@
         "en": "Khufu"
       },
       "role": "ruler",
-      "birthYear": -2700,
-      "deathYear": -2566,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -3300,
       "lastYear": -3300,
       "eraIds": [
@@ -3777,8 +3777,8 @@
         "en": "Peng_Zu"
       },
       "role": "society",
-      "birthYear": -1900,
-      "deathYear": -1066,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -3000,
       "lastYear": -2100,
       "eraIds": [
@@ -3936,8 +3936,8 @@
         "en": "Da_Ding"
       },
       "role": "ruler",
-      "birthYear": -1900,
-      "deathYear": -1741,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1730,
       "lastYear": -1730,
       "eraIds": [
@@ -3972,8 +3972,8 @@
         "en": "Tai_Ding"
       },
       "role": "ruler",
-      "birthYear": -1900,
-      "deathYear": -1741,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1550,
       "lastYear": -1550,
       "eraIds": [
@@ -4419,8 +4419,8 @@
         "en": "Wo_Ding"
       },
       "role": "ruler",
-      "birthYear": -1800,
-      "deathYear": -1592,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1550,
       "lastYear": -1550,
       "eraIds": [
@@ -5006,8 +5006,8 @@
         "en": "Tai_Wu"
       },
       "role": "ruler",
-      "birthYear": -1700,
-      "deathYear": -1562,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1600,
       "lastYear": -1450,
       "eraIds": [
@@ -5367,8 +5367,8 @@
         "en": "Ahmes"
       },
       "wiki": {
-        "zh": "沙特阿美",
-        "en": "Saudi_Aramco"
+        "zh": "阿摩斯",
+        "en": "Ahmes"
       },
       "role": "science",
       "birthYear": -1660,
@@ -6056,12 +6056,12 @@
         "en": "Senenmut"
       },
       "wiki": {
-        "zh": "詹姆斯·帕特森",
-        "en": "James_Patterson"
+        "zh": "森姆特",
+        "en": "Senenmut"
       },
       "role": "ruler",
-      "birthYear": -1600,
-      "deathYear": -1463,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1550,
       "lastYear": -1550,
       "eraIds": [
@@ -6233,8 +6233,8 @@
         "en": "Wo_Jia"
       },
       "role": "ruler",
-      "birthYear": -1600,
-      "deathYear": -1466,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1350,
       "lastYear": -1350,
       "eraIds": [
@@ -6997,8 +6997,8 @@
         "en": "Pan_Geng"
       },
       "role": "ruler",
-      "birthYear": -1500,
-      "deathYear": -1374,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -2500,
       "lastYear": -1300,
       "eraIds": [
@@ -7119,8 +7119,8 @@
         "en": "Xiao_Xin"
       },
       "role": "ruler",
-      "birthYear": -1500,
-      "deathYear": -1353,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1600,
       "lastYear": -1276,
       "eraIds": [
@@ -7312,8 +7312,8 @@
         "en": "Arnuwanda_I"
       },
       "role": "ruler",
-      "birthYear": -1500,
-      "deathYear": -1370,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1350,
       "lastYear": -1350,
       "eraIds": [
@@ -7388,8 +7388,8 @@
         "en": "Tushratta"
       },
       "role": "ruler",
-      "birthYear": -1500,
-      "deathYear": -1340,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1350,
       "lastYear": -1350,
       "eraIds": [
@@ -7702,7 +7702,7 @@
       },
       "wiki": {
         "zh": "阿拉拉",
-        "en": "Arara,_Paraíba"
+        "en": "Alara_of_Nubia"
       },
       "role": "ruler",
       "birthYear": null,
@@ -8192,8 +8192,8 @@
         "en": "Zu_Ji"
       },
       "role": "society",
-      "birthYear": -1400,
-      "deathYear": -1259,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1550,
       "lastYear": -1273,
       "eraIds": [
@@ -10048,8 +10048,8 @@
         "en": "Elam"
       },
       "role": "ruler",
-      "birthYear": -1300,
-      "deathYear": -1165,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1150,
       "lastYear": -1150,
       "eraIds": [
@@ -10580,8 +10580,8 @@
         "en": "Di_Yi"
       },
       "role": "ruler",
-      "birthYear": -1200,
-      "deathYear": -1076,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1457,
       "lastYear": -1075,
       "eraIds": [
@@ -10857,8 +10857,8 @@
         "en": "Ashur-bel-kala"
       },
       "role": "ruler",
-      "birthYear": -1200,
-      "deathYear": -1056,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1104,
       "lastYear": -1104,
       "eraIds": [
@@ -10895,8 +10895,8 @@
         "en": "Tiglath-Pileser_I"
       },
       "role": "ruler",
-      "birthYear": -1200,
-      "deathYear": -1076,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1104,
       "lastYear": -1104,
       "eraIds": [
@@ -10969,8 +10969,8 @@
         "en": "Ramesses_XI"
       },
       "role": "ruler",
-      "birthYear": -1200,
-      "deathYear": -1077,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1093,
       "lastYear": -1093,
       "eraIds": [
@@ -11005,8 +11005,8 @@
         "en": "Smendes"
       },
       "role": "ruler",
-      "birthYear": -1200,
-      "deathYear": -1052,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1042,
       "lastYear": -1042,
       "eraIds": [
@@ -11283,8 +11283,8 @@
         "en": "Hutelutush-Inshushinak"
       },
       "wiki": {
-        "zh": "胡舒立",
-        "en": "Hu_Shuli"
+        "zh": "胡特魯圖什-因舒希納克",
+        "en": "Hutelutush-Inshushinak"
       },
       "role": "society",
       "birthYear": -1120,
@@ -12872,8 +12872,8 @@
         "en": "Ashurnasirpal_II"
       },
       "role": "ruler",
-      "birthYear": -1000,
-      "deathYear": -859,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -1450,
       "lastYear": -899,
       "eraIds": [
@@ -13988,8 +13988,8 @@
         "en": "Duke_Huan_of_Zheng"
       },
       "role": "military",
-      "birthYear": -900,
-      "deathYear": -771,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -877,
       "lastYear": -781,
       "eraIds": [
@@ -14816,8 +14816,8 @@
         "en": "Duke_Huan_of_Qi"
       },
       "role": "ruler",
-      "birthYear": -800,
-      "deathYear": -643,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -719,
       "lastYear": -632,
       "eraIds": [
@@ -14899,8 +14899,8 @@
         "en": "Bao_Shuya"
       },
       "role": "ruler",
-      "birthYear": -800,
-      "deathYear": -644,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -696,
       "lastYear": -681,
       "eraIds": [
@@ -16099,8 +16099,8 @@
         "en": "Sextus_Tarquinius"
       },
       "role": "ruler",
-      "birthYear": -700,
-      "deathYear": -578,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -770,
       "lastYear": -770,
       "eraIds": [
@@ -21262,8 +21262,8 @@
         "en": "Judas_Maccabeus"
       },
       "role": "thinker",
-      "birthYear": -500,
-      "deathYear": -160,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -180,
       "lastYear": -180,
       "eraIds": [
@@ -22736,8 +22736,8 @@
         "en": "Pelopidas"
       },
       "wiki": {
-        "zh": "皮洛士",
-        "en": "Pyrrhus_of_Epirus"
+        "zh": "佩洛皮達斯",
+        "en": "Pelopidas"
       },
       "role": "military",
       "birthYear": -450,
@@ -24232,8 +24232,8 @@
         "en": "King_Nan_of_Zhou"
       },
       "role": "ruler",
-      "birthYear": -400,
-      "deathYear": -256,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -314,
       "lastYear": -314,
       "eraIds": [
@@ -25930,8 +25930,8 @@
         "en": "Emperor_Yi_of_Chu"
       },
       "role": "ruler",
-      "birthYear": -350,
-      "deathYear": -206,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -210,
       "lastYear": -207,
       "eraIds": [
@@ -27464,8 +27464,8 @@
         "en": "Shunga_Empire"
       },
       "role": "ruler",
-      "birthYear": -300,
-      "deathYear": -148,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -188,
       "lastYear": -188,
       "eraIds": [
@@ -30569,11 +30569,11 @@
       "id": "history-of-hong-kong",
       "label": {
         "zh": "王崇熙",
-        "en": "History of Hong Kong"
+        "en": "Wang Chongxi"
       },
       "wiki": {
         "zh": "王崇熙",
-        "en": "History_of_Hong_Kong"
+        "en": "Wang_Chongxi"
       },
       "role": "ruler",
       "birthYear": -221,
@@ -34848,8 +34848,8 @@
         "en": "Liu_Yan_(Bosheng)"
       },
       "role": "society",
-      "birthYear": -100,
-      "deathYear": 23,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 23,
       "lastYear": 23,
       "eraIds": [
@@ -34884,8 +34884,8 @@
         "en": "Liu_Yan_(Xin_dynasty)"
       },
       "role": "society",
-      "birthYear": -100,
-      "deathYear": 23,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 88,
       "lastYear": 88,
       "eraIds": [
@@ -35132,8 +35132,8 @@
         "en": "Thiruvalluvar"
       },
       "wiki": {
-        "zh": "瓦盧斯",
-        "en": "Publius_Quinctilius_Varus"
+        "zh": "提魯瓦盧瓦爾",
+        "en": "Thiruvalluvar"
       },
       "role": "thinker",
       "birthYear": null,
@@ -39572,8 +39572,8 @@
         "en": "Zhang_Daoling"
       },
       "role": "thinker",
-      "birthYear": 34,
-      "deathYear": 156,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -206,
       "lastYear": 125,
       "eraIds": [
@@ -42194,8 +42194,8 @@
         "en": "Galen"
       },
       "role": "science",
-      "birthYear": 129,
-      "deathYear": 300,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": -150,
       "lastYear": 146,
       "eraIds": [
@@ -51254,8 +51254,8 @@
         "en": "Cui_Hao"
       },
       "role": "arts",
-      "birthYear": 301,
-      "deathYear": 450,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 409,
       "lastYear": 433,
       "eraIds": [
@@ -57927,8 +57927,8 @@
         "en": "Li_Daoyuan"
       },
       "role": "arts",
-      "birthYear": 401,
-      "deathYear": 527,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 420,
       "lastYear": 499,
       "eraIds": [
@@ -58091,8 +58091,8 @@
         "en": "Empress_Dowager_Hu_(Northern_Wei)"
       },
       "role": "ruler",
-      "birthYear": 401,
-      "deathYear": 528,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 515,
       "lastYear": 515,
       "eraIds": [
@@ -60936,8 +60936,8 @@
         "en": "Ardaric"
       },
       "wiki": {
-        "zh": "阿加莎·克里斯蒂",
-        "en": "Agatha_Christie"
+        "zh": "阿爾達里克",
+        "en": "Ardaric"
       },
       "role": "society",
       "birthYear": null,
@@ -61187,8 +61187,8 @@
         "en": "Liberius (praetorian prefect)"
       },
       "wiki": {
-        "zh": "波利比烏斯",
-        "en": "Polybius"
+        "zh": "利比里烏斯",
+        "en": "Liberius_(praetorian_prefect)"
       },
       "role": "military",
       "birthYear": 465,
@@ -63332,8 +63332,8 @@
         "en": "Bonus_(patrician)"
       },
       "role": "society",
-      "birthYear": 501,
-      "deathYear": 627,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 422,
       "lastYear": 557,
       "eraIds": [
@@ -67522,8 +67522,8 @@
         "en": "Ŭlchi_Mundŏk"
       },
       "role": "military",
-      "birthYear": 550,
-      "deathYear": 700,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 612,
       "lastYear": 612,
       "eraIds": [
@@ -74294,8 +74294,8 @@
         "en": "Zheng_Tan"
       },
       "role": "ruler",
-      "birthYear": 701,
-      "deathYear": 842,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 756,
       "lastYear": 827,
       "eraIds": [
@@ -74340,8 +74340,8 @@
         "en": "Wang_Ya"
       },
       "role": "ruler",
-      "birthYear": 701,
-      "deathYear": 835,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 756,
       "lastYear": 756,
       "eraIds": [
@@ -74531,8 +74531,8 @@
         "en": "Wang_Shoucheng"
       },
       "role": "ruler",
-      "birthYear": 701,
-      "deathYear": 835,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 824,
       "lastYear": 824,
       "eraIds": [
@@ -74568,8 +74568,8 @@
         "en": "Li_Zongmin"
       },
       "role": "ruler",
-      "birthYear": 701,
-      "deathYear": 846,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 827,
       "lastYear": 827,
       "eraIds": [
@@ -74606,8 +74606,8 @@
         "en": "Qiu_Shiliang"
       },
       "role": "ruler",
-      "birthYear": 701,
-      "deathYear": 843,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 827,
       "lastYear": 827,
       "eraIds": [
@@ -74644,8 +74644,8 @@
         "en": "Zheng_Zhu"
       },
       "role": "society",
-      "birthYear": 701,
-      "deathYear": 835,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 827,
       "lastYear": 827,
       "eraIds": [
@@ -74682,8 +74682,8 @@
         "en": "Chen_Yixing"
       },
       "role": "ruler",
-      "birthYear": 701,
-      "deathYear": 844,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 840,
       "lastYear": 840,
       "eraIds": [
@@ -78300,8 +78300,8 @@
         "en": "Fatima al-Fihri"
       },
       "wiki": {
-        "zh": "法蒂赫",
-        "en": "Fatih"
+        "zh": "法蒂瑪·菲赫里",
+        "en": "Fatima_al-Fihri"
       },
       "role": "society",
       "birthYear": 800,
@@ -78862,8 +78862,8 @@
         "en": "Lu_Wenjin"
       },
       "role": "ruler",
-      "birthYear": 801,
-      "deathYear": 944,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 902,
       "lastYear": 951,
       "eraIds": [
@@ -78958,8 +78958,8 @@
         "en": "Ma_Shaohong"
       },
       "role": "society",
-      "birthYear": 801,
-      "deathYear": 932,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 904,
       "lastYear": 951,
       "eraIds": [
@@ -79029,8 +79029,8 @@
         "en": "Guo_Chongtao"
       },
       "role": "society",
-      "birthYear": 801,
-      "deathYear": 926,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 904,
       "lastYear": 923,
       "eraIds": [
@@ -79080,8 +79080,8 @@
         "en": "Li_Zhen_(Later_Liang)"
       },
       "role": "ruler",
-      "birthYear": 801,
-      "deathYear": 923,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 904,
       "lastYear": 904,
       "eraIds": [
@@ -79117,8 +79117,8 @@
         "en": "Constantine_II_of_Scotland"
       },
       "role": "ruler",
-      "birthYear": 801,
-      "deathYear": 952,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 907,
       "lastYear": 907,
       "eraIds": [
@@ -79155,8 +79155,8 @@
         "en": "Jing_Xiang_(politician)"
       },
       "role": "ruler",
-      "birthYear": 801,
-      "deathYear": 923,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 907,
       "lastYear": 907,
       "eraIds": [
@@ -79227,8 +79227,8 @@
         "en": "Yang_Guangyuan"
       },
       "role": "society",
-      "birthYear": 801,
-      "deathYear": 945,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 923,
       "lastYear": 923,
       "eraIds": [
@@ -82991,8 +82991,8 @@
         "en": "Imad al-Dawla"
       },
       "wiki": {
-        "zh": "阿里·哈梅內伊",
-        "en": "Ali_Khamenei"
+        "zh": "阿里·伊本·布韋希",
+        "en": "Imad_al-Dawla"
       },
       "role": "military",
       "birthYear": 892,
@@ -84171,8 +84171,8 @@
         "en": "Nasr II"
       },
       "wiki": {
-        "zh": "詹姆斯二世_(英格蘭)",
-        "en": "James_II_of_England"
+        "zh": "納斯爾二世",
+        "en": "Nasr_II"
       },
       "role": "society",
       "birthYear": 906,
@@ -85619,8 +85619,8 @@
         "en": "Ibn al-Nadim"
       },
       "wiki": {
-        "zh": "伊本·西那",
-        "en": "Avicenna"
+        "zh": "伊本·納迪姆",
+        "en": "Ibn_al-Nadim"
       },
       "role": "arts",
       "birthYear": 932,
@@ -87616,8 +87616,8 @@
         "en": "Murasaki_Shikibu"
       },
       "role": "thinker",
-      "birthYear": 970,
-      "deathYear": 1100,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 618,
       "lastYear": 1000,
       "eraIds": [
@@ -88120,8 +88120,8 @@
         "en": "Mas'ud I of Ghazni"
       },
       "wiki": {
-        "zh": "達馬希烏斯",
-        "en": "Damascius"
+        "zh": "馬斯烏德一世",
+        "en": "Mas'ud_I_of_Ghazni"
       },
       "role": "military",
       "birthYear": 998,
@@ -89014,8 +89014,8 @@
         "en": "Ramanuja"
       },
       "role": "thinker",
-      "birthYear": 1012,
-      "deathYear": 1137,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 1175,
       "lastYear": 1175,
       "eraIds": [
@@ -98010,8 +98010,8 @@
         "en": "Villard de Honnecourt"
       },
       "wiki": {
-        "zh": "奧維德",
-        "en": "Ovid"
+        "zh": "維拉爾·德·奧內庫爾",
+        "en": "Villard_de_Honnecourt"
       },
       "role": "science",
       "birthYear": 1200,
@@ -107893,8 +107893,8 @@
         "en": "Limahong"
       },
       "role": "society",
-      "birthYear": 1400,
-      "deathYear": 1575,
+      "birthYear": null,
+      "deathYear": null,
       "firstYear": 1450,
       "lastYear": 1450,
       "eraIds": [
@@ -133157,8 +133157,8 @@
         "en": "Carter Glass"
       },
       "wiki": {
-        "zh": "君特·格拉斯",
-        "en": "Günter_Grass"
+        "zh": "卡特·格拉斯",
+        "en": "Carter_Glass"
       },
       "role": "ruler",
       "birthYear": 1858,
@@ -135929,8 +135929,8 @@
         "en": "Montagu Norman"
       },
       "wiki": {
-        "zh": "諾曼人",
-        "en": "Normans"
+        "zh": "蒙塔古·諾曼",
+        "en": "Montagu_Norman"
       },
       "role": "ruler",
       "birthYear": 1871,
@@ -157034,8 +157034,8 @@
         "en": "Pierre Satre"
       },
       "wiki": {
-        "zh": "皮埃蒙特大區",
-        "en": "Piedmont"
+        "zh": "皮埃爾·薩特",
+        "en": "Pierre_Satre"
       },
       "role": "science",
       "birthYear": 1909,
@@ -159502,8 +159502,8 @@
         "en": "Malcom McLean"
       },
       "wiki": {
-        "zh": "格希萊恩·麥克斯韋爾",
-        "en": "Ghislaine_Maxwell"
+        "zh": "馬爾科姆·麥克萊恩",
+        "en": "Malcom_McLean"
       },
       "role": "science",
       "birthYear": 1913,
@@ -161147,8 +161147,8 @@
         "en": "Gaylord Nelson"
       },
       "wiki": {
-        "zh": "尼爾·蓋曼",
-        "en": "Neil_Gaiman"
+        "zh": "蓋洛德·尼爾森",
+        "en": "Gaylord_Nelson"
       },
       "role": "thinker",
       "birthYear": 1916,
@@ -164282,8 +164282,8 @@
         "en": "Roger L. Easton"
       },
       "wiki": {
-        "zh": "史帝夫·羅傑斯_(漫威電影宇宙)",
-        "en": "Steve_Rogers_(Marvel_Cinematic_Universe)"
+        "zh": "羅傑·伊斯頓",
+        "en": "Roger_L._Easton"
       },
       "role": "science",
       "birthYear": 1921,
@@ -176141,8 +176141,8 @@
         "en": "Azim Premji"
       },
       "wiki": {
-        "zh": "納吉·伊姆雷",
-        "en": "Imre_Nagy"
+        "zh": "阿齊姆·普雷姆吉",
+        "en": "Azim_Premji"
       },
       "role": "society",
       "birthYear": 1945,
@@ -178968,8 +178968,8 @@
         "en": "Michael D. Griffin"
       },
       "wiki": {
-        "zh": "麥高芬",
-        "en": "MacGuffin"
+        "zh": "麥可·格里芬",
+        "en": "Michael_D._Griffin"
       },
       "role": "science",
       "birthYear": 1949,
@@ -187021,8 +187021,8 @@
         "en": "John Krafcik"
       },
       "wiki": {
-        "zh": "H·P·洛夫克拉夫特",
-        "en": "H._P._Lovecraft"
+        "zh": "約翰·克拉夫奇克",
+        "en": "John_Krafcik"
       },
       "role": "society",
       "birthYear": 1961,
@@ -189759,8 +189759,8 @@
         "en": "Li Zexiang"
       },
       "wiki": {
-        "zh": "李澤鉅",
-        "en": "Victor_Li_Tzar-kuoi"
+        "zh": "李澤湘",
+        "en": "Li_Zexiang"
       },
       "role": "ruler",
       "birthYear": 1964,
@@ -191774,8 +191774,8 @@
         "en": "Simon Stiell"
       },
       "wiki": {
-        "zh": "丹·西蒙斯",
-        "en": "Dan_Simmons"
+        "zh": "西蒙·斯蒂爾",
+        "en": "Simon_Stiell"
       },
       "role": "ruler",
       "birthYear": 1968,
@@ -197708,8 +197708,8 @@
         "en": "Meng Fanchao"
       },
       "wiki": {
-        "zh": "吳孟超",
-        "en": "Wu_Mengchao"
+        "zh": "孟凡超",
+        "en": "Meng_Fanchao"
       },
       "role": "ruler",
       "birthYear": null,

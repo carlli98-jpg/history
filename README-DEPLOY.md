@@ -1,4 +1,4 @@
-# history.3hk.fyi — Deployment & Maintenance Guide (v1.0.16)
+# history.3hk.fyi — Deployment & Maintenance Guide (v1.0.24)
 
 ## Included Files
 - `src/components/HistoryTimeline.jsx` — Interactive 3-zone synchronized timeline (React 19 + Tailwind CSS v4) with URL hash deep-linking, multi-token global search (`⌘K`), historical figures index, and live bilingual Wikipedia drawer
@@ -12,7 +12,7 @@
 2. Commit and push to `main` on `carlli98-jpg/history`:
    ```bash
    git add .
-   git commit -m "Release history.3hk.fyi v1.0.16"
+   git commit -m "Release history.3hk.fyi v1.0.24"
    git push origin main
    ```
 3. Cloudflare Workers Builds runs `npm run build` and deploys `./dist` per `wrangler.jsonc`.

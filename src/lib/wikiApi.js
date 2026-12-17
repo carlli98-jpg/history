@@ -1,5 +1,36 @@
 import { resolveBilingualText } from './historyUtils.js';
 
+const WIKI_TIMEOUT_MS = 10000;
+
+async function fetchWithTimeout(url, externalSignal, timeoutMs = WIKI_TIMEOUT_MS) {
+  const controller = new AbortController();
+  const onExternalAbort = () => controller.abort(externalSignal?.reason);
+  if (externalSignal) {
+    if (externalSignal.aborted) {
+      const err = new Error('Aborted');
+      err.name = 'AbortError';
+      throw err;
+    }
+    externalSignal.addEventListener('abort', onExternalAbort, { once: true });
+  }
+  const timer = setTimeout(() => controller.abort(new Error('Request timed out')), timeoutMs);
+  try {
+    return await fetch(url, { signal: controller.signal });
+  } catch (err) {
+    if (externalSignal?.aborted) {
+      const abortErr = new Error('Aborted');
+      abortErr.name = 'AbortError';
+      throw abortErr;
+    }
+    throw err;
+  } finally {
+    clearTimeout(timer);
+    if (externalSignal) {
+      externalSignal.removeEventListener('abort', onExternalAbort);
+    }
+  }
+}
+
 export function cleanWikiSlug(raw) {
   if (!raw || typeof raw !== 'string') return '';
   let slug = raw.trim();
@@ -27,9 +58,9 @@ export function getWikiCacheKey(target, lang) {
 
 export async function fetchExactWikiSummary(slug, lang, signal) {
   if (lang === 'en') {
-    const res = await fetch(
+    const res = await fetchWithTimeout(
       `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(slug)}`,
-      { signal }
+      signal
     );
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
@@ -55,7 +86,7 @@ export async function fetchExactWikiSummary(slug, lang, signal) {
     format: 'json',
     origin: '*',
     variant: 'zh-hk',
-    prop: 'extracts|pageimages|info',
+    prop: 'extracts|pageimages|info|description',
     inprop: 'url',
     exintro: '1',
     explaintext: '1',
@@ -64,7 +95,7 @@ export async function fetchExactWikiSummary(slug, lang, signal) {
     titles: slug,
   });
 
-  const res = await fetch(`https://zh.wikipedia.org/w/api.php?${params.toString()}`, { signal });
+  const res = await fetchWithTimeout(`https://zh.wikipedia.org/w/api.php?${params.toString()}`, signal);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const json = await res.json();
   const pages = json?.query?.pages || {};
@@ -80,7 +111,7 @@ export async function fetchExactWikiSummary(slug, lang, signal) {
 
   return {
     title: page.title,
-    subtitle: '',
+    subtitle: page.description || '',
     paragraphs,
     thumbnail: page.thumbnail?.source || null,
     url: zhUrl,
@@ -98,7 +129,7 @@ async function searchBestWikiTitle(query, lang, signal) {
     namespace: '0',
     search: query,
   });
-  const res = await fetch(`https://${host}/w/api.php?${params.toString()}`, { signal });
+  const res = await fetchWithTimeout(`https://${host}/w/api.php?${params.toString()}`, signal);
   if (!res.ok) return null;
   const data = await res.json();
   return Array.isArray(data?.[1]) && data[1][0] ? data[1][0] : null;
@@ -121,8 +152,14 @@ export async function fetchWikipediaSummary(target, lang, signal) {
     try {
       return await fetchExactWikiSummary(primarySlug, lang, signal);
     } catch (err) {
-      if (err?.name === 'AbortError') throw err;
+      if (err?.name === 'AbortError' || signal?.aborted) throw err;
     }
+  }
+
+  if (signal?.aborted) {
+    const abortErr = new Error('Aborted');
+    abortErr.name = 'AbortError';
+    throw abortErr;
   }
 
   // Step 2: Opensearch in requested language using display label or cleaned slug
@@ -139,8 +176,14 @@ export async function fetchWikipediaSummary(target, lang, signal) {
         return { ...result, isFallback: true };
       }
     } catch (err) {
-      if (err?.name === 'AbortError') throw err;
+      if (err?.name === 'AbortError' || signal?.aborted) throw err;
     }
+  }
+
+  if (signal?.aborted) {
+    const abortErr = new Error('Aborted');
+    abortErr.name = 'AbortError';
+    throw abortErr;
   }
 
   // Step 3: Cross-language fallback if target language has no article

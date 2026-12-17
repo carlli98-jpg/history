@@ -32,6 +32,11 @@ const description =
         ) {
           document.documentElement.classList.add('dark');
         }
+        const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+        const savedLang = hashParams.get('lang') || localStorage.getItem('history-lang');
+        if (savedLang === 'en') {
+          document.documentElement.lang = 'en';
+        }
       } catch {}
     </script>
   </head>

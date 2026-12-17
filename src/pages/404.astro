@@ -6,23 +6,47 @@ import '../styles/global.css';
 <html lang="zh-HK">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>找不到頁面｜history.3hk.fyi</title>
+    <meta name="robots" content="noindex, follow" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      try {
+        const t = localStorage.getItem('theme');
+        if (
+          t === 'dark' ||
+          (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch {}
+    </script>
   </head>
-  <body class="min-h-screen flex items-center justify-center bg-[#F3F0FA] text-slate-900 p-4 font-sans">
-    <div class="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-8 text-center shadow-xs space-y-4">
-      <div class="text-xs font-mono font-bold text-purple-700">404 · 找不到頁面</div>
+  <body class="min-h-screen flex items-center justify-center bg-[#F3F0FA] dark:bg-[#190F33] text-slate-900 dark:text-slate-100 p-4 font-sans antialiased">
+    <main class="max-w-md w-full bg-white dark:bg-[#251748] border border-slate-200 dark:border-purple-800 rounded-2xl p-8 text-center shadow-sm space-y-4">
+      <div class="text-xs font-mono font-bold text-purple-700 dark:text-amber-300">404 · 找不到頁面</div>
       <h1 class="text-2xl font-bold">這頁歷史檔案暫時找不到</h1>
-      <p class="text-sm text-slate-600">請返回中外歷史同步年表首頁，或前往 3hk.fyi 主站。</p>
+      <p class="text-sm text-slate-600 dark:text-slate-300">請返回中外歷史同步年表首頁，或前往 3hk.fyi 主站。</p>
       <div class="flex items-center justify-center gap-3 pt-2">
-        <a href="/" class="px-4 py-2 rounded-xl bg-[#46178F] text-white text-xs font-semibold hover:opacity-90 transition">
+        <a
+          href="/"
+          class="px-4 py-2 rounded-xl bg-[#46178F] hover:bg-[#5B21B6] text-white text-xs font-semibold transition"
+        >
           返回歷史年表
         </a>
-        <a href="https://3hk.fyi/" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-50 transition">
+        <a
+          href="https://3hk.fyi/"
+          class="px-4 py-2 rounded-xl border border-slate-300 dark:border-purple-700 text-slate-700 dark:text-slate-200 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-purple-900/50 transition"
+        >
           前往 3hk.fyi ↗
         </a>
       </div>
-    </div>
+    </main>
   </body>
 </html>

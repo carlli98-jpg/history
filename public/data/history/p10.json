@@ -7128,16 +7128,6 @@
           },
           {
             "label": {
-              "zh": "IPhone",
-              "en": "iPhone"
-            },
-            "wiki": {
-              "zh": "IPhone_(第一代)",
-              "en": "IPhone_(1st_generation)"
-            }
-          },
-          {
-            "label": {
               "zh": "IPhone 3GS",
               "en": "iPhone 3GS"
             },
@@ -12125,8 +12115,8 @@
             "en": "Michael D. Griffin"
           },
           "wiki": {
-            "zh": "麥高芬",
-            "en": "MacGuffin"
+            "zh": "麥可·格里芬",
+            "en": "Michael_D._Griffin"
           },
           "role": "science"
         },
@@ -15105,16 +15095,6 @@
             "wiki": {
               "zh": "IPhone_3G",
               "en": "IPhone_3G"
-            }
-          },
-          {
-            "label": {
-              "zh": "IPhone",
-              "en": "iPhone"
-            },
-            "wiki": {
-              "zh": "IPhone_(第一代)",
-              "en": "IPhone_(1st_generation)"
             }
           },
           {
@@ -20663,16 +20643,6 @@
           },
           {
             "label": {
-              "zh": "IPhone",
-              "en": "iPhone"
-            },
-            "wiki": {
-              "zh": "IPhone_(第一代)",
-              "en": "IPhone_(1st_generation)"
-            }
-          },
-          {
-            "label": {
               "zh": "MobileMe",
               "en": "MobileMe"
             },
@@ -21743,8 +21713,8 @@
             "en": "Roger L. Easton"
           },
           "wiki": {
-            "zh": "史帝夫·羅傑斯_(漫威電影宇宙)",
-            "en": "Steve_Rogers_(Marvel_Cinematic_Universe)"
+            "zh": "羅傑·伊斯頓",
+            "en": "Roger_L._Easton"
           },
           "role": "science"
         },
@@ -23255,8 +23225,8 @@
             "en": "Azim Premji"
           },
           "wiki": {
-            "zh": "納吉·伊姆雷",
-            "en": "Imre_Nagy"
+            "zh": "阿齊姆·普雷姆吉",
+            "en": "Azim_Premji"
           },
           "role": "society"
         }
